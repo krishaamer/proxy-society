@@ -5,7 +5,7 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { readdirSync } from "node:fs";
-import { join, relative } from "node:path";
+import { join, relative, sep } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
@@ -55,8 +55,8 @@ async function main() {
     });
   }
   const concretePages = collectPages("app")
-    .map(file => "/" + relative("app", file).replaceAll("\\\\", "/").replace(/(^|\\/)page\\.tsx$/, ""))
-    .map(path => path.replace(/\\/$/, "") || "/")
+    .map(file => "/" + relative("app", file).split(sep).join("/").replace(/(^|\/)page\.tsx$/, ""))
+    .map(path => path.replace(/\/$/, "") || "/")
     .filter(path => !path.includes("["));
   for (const path of concretePages) assert(paths.includes(path), "Page exists but is omitted from sitemap: " + path);
 
@@ -71,7 +71,7 @@ async function main() {
     assert.match(html, /class="mobile-menu"/, "Missing mobile menu: " + path);
     assert(html.includes('href="/research"') || html.includes('href="/zh-tw/research"'), "Missing research hub navigation: " + path);
 
-    const links = [...html.matchAll(/<a\\b[^>]*href="([^"]+)"/g)]
+    const links = [...html.matchAll(/<a\b[^>]*href="([^"]+)"/g)]
       .map(match => match[1].replaceAll("&amp;", "&"))
       .filter(href => !href.startsWith("mailto:") && !href.startsWith("tel:"))
       .map(href => new URL(href, base + path))
