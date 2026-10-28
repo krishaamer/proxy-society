@@ -1,3 +1,5 @@
+import SiteHeader from "./SiteHeader";
+import SectionNav from "./SectionNav";
 import Link from "next/link";
 import styles from "./VariFilmClub.module.css";
 
@@ -127,26 +129,29 @@ const copy = {
 export default function VariFilmClub({ locale }: { locale: VariLocale }) {
   const t = locale === "zh-TW" ? copy.zh : copy.en;
   const home = locale === "zh-TW" ? "/zh-tw" : "/";
-  const other = locale === "zh-TW" ? "/vari" : "/zh-tw/vari";
-  const contact = locale === "zh-TW" ? "/zh-tw/contact" : "/contact";
   const joinEmail = "mailto:hello@proxysociety.org?subject=VARI%20Film%20Club%20-%20Founding%20circle";
 
   return (
-    <main className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : "en"} id="top">
-      <header className="site-header shell">
-        <Link className="wordmark" href={home} aria-label="Proxy Society home">
-          <span className="mark" aria-hidden="true">P/S</span>
-          <span className="wordmark-copy"><strong>PROXY SOCIETY</strong><small>HUMAN / AGENT / SOCIETY</small></span>
-        </Link>
-        <nav aria-label="VARI navigation">
-          <a href="#about">{t.navigation.about}</a>
-          <a href="#format">{t.navigation.format}</a>
-          <a href="#principles">{t.navigation.values}</a>
-          <a href="#join">{t.navigation.join}</a>
-          <Link className="locale-switch" href={other} hrefLang={locale === "zh-TW" ? "en" : "zh-Hant-TW"}>{t.navigation.other}</Link>
-          <Link className="nav-cta" href={contact}>{t.navigation.contact}</Link>
-        </nav>
-      </header>
+    <main id="main-content" className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : "en"}>
+      <SiteHeader
+        locale={locale}
+        active="cinema"
+        languageLinks={[{
+          href: locale === "zh-TW" ? "/vari" : "/zh-tw/vari",
+          label: t.navigation.other,
+          hrefLang: locale === "zh-TW" ? "en" : "zh-Hant-TW",
+          ariaLabel: locale === "zh-TW" ? "VARI Film Club in English" : "以繁體中文閱讀 VARI 電影俱樂部"
+        }]}
+      />
+      <SectionNav
+        label={locale === "zh-TW" ? "本頁導覽" : "On this page"}
+        links={[
+          { href: "#about", label: t.navigation.about },
+          { href: "#format", label: t.navigation.format },
+          { href: "#principles", label: t.navigation.values },
+          { href: "#join", label: t.navigation.join }
+        ]}
+      />
 
       <section className={styles.hero}>
         <div className="shell">
