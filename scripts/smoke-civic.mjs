@@ -65,7 +65,7 @@ async function main() {
     if (path.endsWith("/rights")) {
       assert(body.includes("hello@proxysociety.org"), path + " rights contact");
     } else {
-      const rows = (body.match(/<details\b/g) || []).length;
+      const rows = (body.match(/<details\\b[^>]*class="[^"]*entry__[^"]*"/g) || []).length;
       assert.equal(rows, 12, path + " limited initial directory entries");
       assert(body.includes("101"), path + " documented coverage");
       assert(body.includes("/portraits/urmas-kruuse.webp"), path + " first-party cached portrait");
