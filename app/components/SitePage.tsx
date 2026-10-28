@@ -1,3 +1,5 @@
+import SiteHeader from "./SiteHeader";
+import SectionNav from "./SectionNav";
 import EtiquetteLab from "./EtiquetteLab";
 import LineageTrail from "./LineageTrail";
 import ProjectsPreview from "./ProjectsPreview";
@@ -6,33 +8,30 @@ import type { SiteContent } from "../site-content";
 
 export default function SitePage({ content }: { content: SiteContent }) {
   const spectrumPositions = [4, 16, 31, 49, 67, 82, 93];
-  const contactHref = content.lang === "zh-Hant-TW" ? "/zh-tw/contact" : "/contact";
-  const projectsHref = content.lang === "zh-Hant-TW" ? "/zh-tw/projects" : "/projects";
   const variHref = content.lang === "zh-Hant-TW" ? "/zh-tw/vari" : "/vari";
   const isTraditionalChinese = content.lang === "zh-Hant-TW";
 
   return (
-    <main lang={content.lang}>
+    <main id="main-content" lang={content.lang}>
       <div className="ambient-grid" aria-hidden="true" />
-      <header className="site-header shell">
-        <a className="wordmark" href="#top" aria-label="Proxy Society home">
-          <span className="mark" aria-hidden="true">P/S</span>
-          <span className="wordmark-copy">
-            <strong>PROXY SOCIETY</strong>
-            <small>HUMAN / AGENT / SOCIETY</small>
-          </span>
-        </a>
-        <nav aria-label="Primary navigation">
-          <a href="#etiquette">{content.nav.etiquette}</a>
-          <a href="#principles">{content.nav.principles}</a>
-          <a href={projectsHref}>{content.nav.projects}</a>
-          <a href="/architecture">{content.lang === "zh-Hant-TW" ? "建築" : "Architecture"}</a>
-          <a className={variStyles.homeNavLink} href={variHref}>{isTraditionalChinese ? "電影" : "Cinema"}</a>
-          <a href="#research">{content.nav.research}</a>
-          <a className="locale-switch" href={content.otherLocaleHref}>{content.otherLocaleLabel}</a>
-          <a className="nav-cta" href={contactHref}>{content.nav.contact}</a>
-        </nav>
-      </header>
+      <SiteHeader
+        locale={isTraditionalChinese ? "zh-TW" : "en"}
+        active="home"
+        languageLinks={[{
+          href: content.otherLocaleHref,
+          label: content.otherLocaleLabel,
+          hrefLang: isTraditionalChinese ? "en" : "zh-Hant-TW",
+          ariaLabel: isTraditionalChinese ? "Read this page in English" : "以繁體中文閱讀這個頁面"
+        }]}
+      />
+      <SectionNav
+        label={isTraditionalChinese ? "本頁導覽" : "On this page"}
+        links={[
+          { href: "#etiquette", label: content.nav.etiquette },
+          { href: "#principles", label: content.nav.principles },
+          { href: "#research", label: isTraditionalChinese ? "思想脈絡" : "Intellectual lineage" }
+        ]}
+      />
 
       <section className="hero shell" id="top">
         <div className="hero-status">
@@ -216,6 +215,11 @@ export default function SitePage({ content }: { content: SiteContent }) {
             <p>{content.research.copy}</p>
           </div>
           <LineageTrail locale={content.lang === "zh-Hant-TW" ? "zh-TW" : "en"} />
+          <div className="research-hub-cta">
+            <a className="button ghost" href={isTraditionalChinese ? "/zh-tw/research" : "/research"}>
+              {isTraditionalChinese ? "探索所有研究方向 ↗" : "EXPLORE ALL RESEARCH ↗"}
+            </a>
+          </div>
         </div>
       </section>
 
