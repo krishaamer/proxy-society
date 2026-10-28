@@ -390,7 +390,7 @@ body:has(#outreach)::after { display: none; }
   outline: 3px solid var(--cyan);
   outline-offset: 4px;
 }
-.site-header .desktop-nav { gap: clamp(13px, 1.5vw, 24px); }
+.site-header .desktop-nav { gap: clamp(13px, 1.5vw, 24px); font-size: 12px; line-height: 1.4; letter-spacing: .05em; }
 .site-header .desktop-nav a[aria-current="page"],
 .site-header .mobile-menu a[aria-current="page"] {
   color: var(--cyan);
@@ -461,6 +461,8 @@ body:has(#outreach)::after { display: none; }
   padding-top: 14px;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 1.5;
 }
 .section-nav > span {
   color: var(--faint);
