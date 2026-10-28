@@ -13,6 +13,7 @@ import {
 export const metadata: Metadata = {
   title: "The Architecture of Presence | Proxy Society",
   description: "A research proposal on delegated presence, humane architecture and the spatial consequences of AI agents acting on behalf of humans.",
+  alternates: { canonical: "https://proxysociety.org/proposal" },
 };
 
 const diagramStyle = { width: "100%", height: "auto", display: "block", marginTop: "18px" } as const;
