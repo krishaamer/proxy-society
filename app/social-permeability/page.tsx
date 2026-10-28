@@ -1,3 +1,5 @@
+import RelatedResearch, { researchLanguageLinks } from "../components/RelatedResearch";
+import SiteHeader from "../components/SiteHeader";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -178,8 +180,9 @@ function EncounterDiagram() {
 
 export default function SocialPermeabilityPage() {
   return (
-    <main lang="en">
+    <main id="main-content" lang="en">
       <div className="ambient-grid" aria-hidden="true" />
+      <SiteHeader active="research" languageLinks={researchLanguageLinks} />
 
       <section className="hero shell">
         <div className="hero-status">
@@ -311,6 +314,12 @@ export default function SocialPermeabilityPage() {
           </div>
         </div>
       </section>
+      <RelatedResearch current="/social-permeability" />
+      <footer className="site-footer shell">
+        <span>© 2026 PROXY SOCIETY MTÜ</span>
+        <a href="/research">ALL RESEARCH</a>
+        <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
+      </footer>
     </main>
   );
 }
