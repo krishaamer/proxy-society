@@ -11,7 +11,7 @@ export default function ChickenLegislativeUpdate({ locale }: { locale: CivicLoca
     <section className={styles.issuePanel} aria-labelledby="latest-legislation-heading" id="latest-legislation">
       <div className={styles.subhead}>
         <p className={styles.kicker}>{t.checked}: <time dateTime={chickenLegislationChecked}>{chickenLegislationChecked}</time></p>
-        <h3 id="latest-legislation-heading">{t.heading}</h3>
+        <h2 id="latest-legislation-heading" style={{ fontSize: "clamp(28px, 3vw, 43px)", fontWeight: 660, letterSpacing: "-.04em", lineHeight: 1.02, margin: "0 0 10px" }}>{t.heading}</h2>
         <p>{t.dates} <a href={chickenLegislativeSources.proposal} target="_blank" rel="noopener noreferrer">{t.source}</a></p>
       </div>
       {chickenLegislativeDevelopments.map((event) => (
