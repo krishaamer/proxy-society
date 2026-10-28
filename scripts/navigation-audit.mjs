@@ -4,6 +4,8 @@
  */
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
+import { readdirSync } from "node:fs";
+import { join, relative } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
@@ -43,6 +45,22 @@ async function main() {
     "/contact", "/zh-tw/contact", "/et/projects/chickens-no-cages"
   ];
   for (const path of required) assert(paths.includes(path), "Missing from sitemap: " + path);
+
+  // Every concrete App Router page must be indexed. Dynamic [slug] routes
+  // are verified through their expanded project sitemap entries below.
+  function collectPages(dir) {
+    return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+      const fullPath = join(dir, entry.name);
+      return entry.isDirectory() ? collectPages(fullPath) : entry.name === "page.tsx" ? [fullPath] : [];
+    });
+  }
+  const concretePages = collectPages("app")
+    .map(file => "/" + relative("app", file).replaceAll("\\\\", "/").replace(/(^|\\/)page\\.tsx$/, ""))
+    .map(path => path.replace(/\\/$/, "") || "/")
+    .filter(path => !path.includes("["));
+  for (const path of concretePages) assert(paths.includes(path), "Page exists but is omitted from sitemap: " + path);
+
+  const graph = new Map();
   for (const path of paths) {
     const response = await fetch(base + path, { signal: AbortSignal.timeout(10000) });
     assert.equal(response.status, 200, "Invalid sitemap page: " + path);
@@ -52,8 +70,29 @@ async function main() {
     assert.match(html, /class="desktop-nav"/, "Missing site-wide navigation: " + path);
     assert.match(html, /class="mobile-menu"/, "Missing mobile menu: " + path);
     assert(html.includes('href="/research"') || html.includes('href="/zh-tw/research"'), "Missing research hub navigation: " + path);
+
+    const links = [...html.matchAll(/<a\\b[^>]*href="([^"]+)"/g)]
+      .map(match => match[1].replaceAll("&amp;", "&"))
+      .filter(href => !href.startsWith("mailto:") && !href.startsWith("tel:"))
+      .map(href => new URL(href, base + path))
+      .filter(url => url.origin === base)
+      .map(url => url.pathname);
+    graph.set(path, links);
   }
-  console.log("Checked all " + paths.length + " sitemap pages for global navigation and valid landmarks.");
+
+  const reachable = new Set(["/"]);
+  const queue = ["/"];
+  while (queue.length > 0) {
+    for (const next of graph.get(queue.shift()) ?? []) {
+      if (!reachable.has(next) && graph.has(next)) {
+        reachable.add(next);
+        queue.push(next);
+      }
+    }
+  }
+  const stranded = paths.filter(path => !reachable.has(path));
+  assert.deepEqual(stranded, [], "Sitemap pages not discoverable from home through internal links");
+  console.log("Checked all " + paths.length + " sitemap pages, including static route coverage and inbound link reachability.");
 
   browser = await chromium.launch({ headless: true });
   const desktop = await browser.newPage({ viewport: { width: 1280, height: 900 } });
