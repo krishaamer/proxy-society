@@ -1,0 +1,58 @@
+name: Chickens October legislative refresh
+on:
+  push:
+    paths:
+      - scripts/refresh-chickens-2026-10-28.mjs
+      - .github/workflows/chickens-october-refresh.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: chickens-october-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply source-checked trilingual update and prepare unsent texts
+        run: node scripts/refresh-chickens-2026-10-28.mjs
+      - name: Install dependencies
+        run: npm install
+      - name: Lint
+        run: npm run lint
+      - name: Build
+        run: npm run build
+      - name: Validate original MP citations
+        run: npm run test:research
+      - name: Verify six routes, local image budget and security headers
+        run: npm run test:smoke
+      - name: Install browser
+        run: npx playwright install --with-deps chromium
+      - name: Accessibility regression
+        run: npm run test:a11y
+      - name: Dependency audit
+        run: npm audit --omit=dev --audit-level=critical
+      - name: Export source-derived, unsent draft text (no private mail metadata)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cage-outreach-2026-10-28
+          path: outreach-artifact/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Commit only tested public changes
+        run: |
+          git config user.name 'proxy-society-research[bot]'
+          git config user.email 'proxy-society-research[bot]@users.noreply.github.com'
+          git add app/components/ChickenOutreachTracker.tsx app/projects-data.ts app/chicken-locales.ts README.md research/README.md research/chickens-no-cages/README.md writing/README.md writing/programmes/chickens-outreach-tracker.md writing/programmes/chickens-outreach-et.md writing/outreach/chickens-no-cages/2026-10-28
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish verified 28 October legislative update and refreshed unsent outreach'
+            git push origin HEAD:main
+          fi
