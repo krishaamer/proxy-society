@@ -1,3 +1,6 @@
+import RelatedResearch, { researchLanguageLinks } from "../components/RelatedResearch";
+import SectionNav from "../components/SectionNav";
+import SiteHeader from "../components/SiteHeader";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -111,26 +114,16 @@ function ThresholdDiagram() {
 
 export default function ArchitecturePage() {
   return (
-    <main lang="en">
+    <main id="main-content" lang="en">
       <div className="ambient-grid" aria-hidden="true" />
 
-      <header className="site-header shell">
-        <Link className="wordmark" href="/" aria-label="Proxy Society home">
-          <span className="mark" aria-hidden="true">P/S</span>
-          <span className="wordmark-copy">
-            <strong>PROXY SOCIETY</strong>
-            <small>HUMAN / AGENT / SOCIETY</small>
-          </span>
-        </Link>
-        <nav aria-label="Architecture research navigation">
-          <a href="#thesis">THESIS</a>
-          <a href="#directions">DIRECTIONS</a>
-          <a href="#pilot">PILOT</a>
-          <a href="#methods">METHODS</a>
-          <Link href="/human-intent">HUMAN INTENT</Link>
-          <Link className="nav-cta" href="/contact">TRANSMIT</Link>
-        </nav>
-      </header>
+      <SiteHeader active="research" languageLinks={researchLanguageLinks} />
+      <SectionNav links={[
+        { href: "#thesis", label: "Thesis" },
+        { href: "#directions", label: "Directions" },
+        { href: "#pilot", label: "Pilot" },
+        { href: "#methods", label: "Methods" }
+      ]} />
 
       <section className="hero shell" id="top">
         <div className="hero-status">
@@ -308,6 +301,7 @@ export default function ArchitecturePage() {
         </div>
       </section>
 
+      <RelatedResearch current="/architecture" />
       <footer className="site-footer shell">
         <span>© 2026 PROXY SOCIETY</span>
         <span>ARCHITECTURE / PRESENCE / AUTHORITY / SHARED LIFE</span>
