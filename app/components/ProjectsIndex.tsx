@@ -1,3 +1,4 @@
+import SiteHeader from "./SiteHeader";
 import styles from "./Projects.module.css";
 import { getProjects, type ProjectLocale } from "../projects-data";
 
@@ -42,23 +43,18 @@ export default function ProjectsIndex({ locale }: { locale: ProjectLocale }) {
   const base = locale === "zh-TW" ? "/zh-tw/projects" : "/projects";
 
   return (
-    <main className={styles.page} lang={t.lang}>
+    <main id="main-content" className={styles.page} lang={t.lang}>
       <div className="ambient-grid" aria-hidden="true" />
-      <header className="site-header shell">
-        <a className="wordmark" href={t.home} aria-label="Proxy Society home">
-          <span className="mark" aria-hidden="true">P/S</span>
-          <span className="wordmark-copy">
-            <strong>PROXY SOCIETY</strong>
-            <small>HUMAN / AGENT / SOCIETY</small>
-          </span>
-        </a>
-        <nav aria-label="Primary navigation">
-          <a href={base}>{t.nav.projects}</a>
-          <a href={`${t.home}#research`}>{t.nav.research}</a>
-          <a className="locale-switch" href={t.other}>{t.otherLabel}</a>
-          <a className="nav-cta" href={t.contact}>{t.nav.contact}</a>
-        </nav>
-      </header>
+      <SiteHeader
+        locale={locale}
+        active="projects"
+        languageLinks={[{
+          href: t.other,
+          label: t.otherLabel,
+          hrefLang: locale === "zh-TW" ? "en" : "zh-Hant-TW",
+          ariaLabel: locale === "zh-TW" ? "Read the projects index in English" : "以繁體中文閱讀專案"
+        }]}
+      />
 
       <section className={`${styles.hero} shell`}>
         <div className={styles.statusLine}>

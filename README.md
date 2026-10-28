@@ -39,6 +39,22 @@ Keep new leads and research in `research/`, and proposals, essays, briefs and ou
 
 The repository is public. Keep public research and publishable writing here, and retain private correspondence, personal records and credentials in their appropriate private storage.
 
+## Public website navigation
+
+The website has a shared, responsive primary navigation: **Home · Projects · Research · Cinema · Contact**. Keep the core navigation in `app/components/SiteHeader.tsx` rather than creating independent menus on each page. The compact mobile menu uses native HTML disclosure and stays keyboard operable. Use `SectionNav` separately for links to sections *within* a long article.
+
+| Area | Entry points and organization |
+| --- | --- |
+| Overview and agent etiquette | `/` (English), `/zh-tw` (Traditional Chinese) |
+| Field projects and cases | `/projects`, `/zh-tw/projects`; the cage-free hen campaign also has Estonian and legal-rights routes |
+| Research atlas and related essays | `/research`, `/zh-tw/research`; connects `/human-intent`, `/architecture`, `/proposal`, `/social-permeability` |
+| Cinema and VARI | `/vari`, `/zh-tw/vari` |
+| Contact and registered association | `/contact`, `/zh-tw/contact` |
+
+When publishing a new public page, make sure it has a discoverable inbound link from the appropriate index or another relevant page, a logical path in `app/sitemap.ts`, a unique `<h1>`, `id="main-content"` on its `<main>`, and the shared `SiteHeader`. For localized pages, send visitors to the translated equivalent where it exists. Otherwise, label the language of the destination explicitly rather than pretending a translation exists.
+
+After building, `npm run test:navigation` exercises the sitemap, verifies that pages can be reached from the homepage, checks desktop and keyboard-driven mobile navigation, and runs automated accessibility scans. `npm run test:a11y` still covers the civic tracker. Automated scans are useful regression checks but cannot substitute for human accessibility testing.
+
 ## Run locally
 
 ```bash

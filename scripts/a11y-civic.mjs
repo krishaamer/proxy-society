@@ -52,12 +52,12 @@ async function main() {
       await page.goto(base + path, { waitUntil: "load" });
       assert.equal(await page.locator("h1").count(), 1, "One primary heading on " + path);
       if (!path.endsWith("/rights")) {
-        assert.equal(await page.locator("details").count(), 12, "12 entry initial paging");
+        assert.equal(await page.locator("#outreach details").count(), 12, "12 entry initial paging");
         const field = page.getByRole("searchbox");
         await field.fill("Kruuse");
         assert.equal(await page.locator("details").count(), 1, "Search filters all 101 records");
         await field.fill("");
-        await page.locator("details summary").first().click();
+        await page.locator("#outreach details summary").first().click();
       }
       const result = await new AxeBuilder({ page }).withTags(tags).analyze();
       if (result.violations.length) {

@@ -1,3 +1,4 @@
+import SiteHeader from "./SiteHeader";
 import Link from "next/link";
 import styles from "./Projects.module.css";
 import ChickenOutreachTracker from "./ChickenOutreachTracker";
@@ -86,30 +87,29 @@ export default function ProjectCasePage({ locale, slug }: { locale: CivicLocale;
   const next = index < projects.length - 1 ? projects[index + 1] : projects[0];
 
   return (
-    <main className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : locale}>
+    <main id="main-content" className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : locale}>
       <div className="ambient-grid" aria-hidden="true" />
-      <header className="site-header shell">
-        <a className="wordmark" href={t.home}>
-          <span className="mark" aria-hidden="true">P/S</span>
-          <span className="wordmark-copy"><strong>PROXY SOCIETY</strong><small>HUMAN / AGENT / SOCIETY</small></span>
-        </a>
-        <nav aria-label={locale === "et" ? "Põhinavigatsioon" : "Primary navigation"}>
-          <a href={t.index}>{t.back}</a>
-          {civic ? <>
-            {([
-              { code: "et", label: "ET", lang: "et" },
-              { code: "en", label: "EN", lang: "en" },
-              { code: "zh-TW", label: "繁中", lang: "zh-Hant-TW" }
-            ] as const).filter((option) => option.code !== locale).map((option) => (
-              <a key={option.code} className="locale-switch" href={civicLanguageRoutes[option.code]} hrefLang={option.lang} lang={option.lang}
-                aria-label={`${option.label} · ${locale === "et" ? `Loe projekti ${option.code === "en" ? "inglise" : "hiina"} keeles` : `Read this case in ${option.code === "et" ? "Estonian" : option.code === "en" ? "English" : "Traditional Chinese"}`}`}>
-                {option.label}
-              </a>
-            ))}
-          </> : <a className="locale-switch" href={`${t.otherPrefix}/${project.slug}`}>{t.otherLabel}</a>}
-          <a className="nav-cta" href={t.contact}>{t.contactLabel}</a>
-        </nav>
-      </header>
+      <SiteHeader
+        locale={locale}
+        active="projects"
+        languageLinks={slug === "chickens-no-cages"
+          ? ([
+              { code: "et", label: "ET", hrefLang: "et", href: civicLanguageRoutes.et },
+              { code: "en", label: "EN", hrefLang: "en", href: civicLanguageRoutes.en },
+              { code: "zh-TW", label: "繁中", hrefLang: "zh-Hant-TW", href: civicLanguageRoutes["zh-TW"] }
+            ] as const).filter((link) => link.code !== locale).map((link) => ({
+              href: link.href,
+              label: link.label,
+              hrefLang: link.hrefLang,
+              ariaLabel: "Read this case in " + (link.code === "et" ? "Estonian" : link.code === "en" ? "English" : "Traditional Chinese")
+            }))
+          : [{
+              href: t.otherPrefix + "/" + project.slug,
+              label: t.otherLabel,
+              hrefLang: locale === "zh-TW" ? "en" : "zh-Hant-TW",
+              ariaLabel: locale === "zh-TW" ? "Read this case in English" : "以繁體中文閱讀這個專案"
+            }]}
+      />
       <section className={`${styles.caseHero} shell`}>
         <div className={styles.caseMeta}>
           <a href={t.index}>← {t.back}</a>

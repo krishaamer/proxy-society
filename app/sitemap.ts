@@ -182,6 +182,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       }
     },
     {
+      url: "https://proxysociety.org/research",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: {
+        languages: {
+          en: "https://proxysociety.org/research",
+          "zh-Hant-TW": "https://proxysociety.org/zh-tw/research"
+        }
+      }
+    },
+    {
+      url: "https://proxysociety.org/zh-tw/research",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.9,
+      alternates: {
+        languages: {
+          en: "https://proxysociety.org/research",
+          "zh-Hant-TW": "https://proxysociety.org/zh-tw/research"
+        }
+      }
+    },
+    {
       url: "https://proxysociety.org/proposal",
       lastModified: new Date(),
       changeFrequency: "monthly",
