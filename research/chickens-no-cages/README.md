@@ -1,83 +1,67 @@
-# Chickens, No Cages: public outreach tracker
+# Chickens, No Cages: public evidence and outreach
 
-**Snapshot:** 23 October 2026  
-**Status:** Published source snapshot in the website code, not a live connection to Gmail or Riigikogu  
-**Page:** [Eesti](https://proxysociety.org/et/projects/chickens-no-cages#outreach) · [English](https://proxysociety.org/projects/chickens-no-cages#outreach) · [Traditional Chinese](https://proxysociety.org/zh-tw/projects/chickens-no-cages#outreach)
+**Latest legislative check: 28 October 2026.** The individual-quotation research retains its separate **23 October** snapshot; committee-role observations retain their original audit dates. The website is not a live connection to Gmail or Riigikogu.
 
-## Public legal and image rights notice
+**Public pages:** [Eesti](https://www.proxysociety.org/et/projects/chickens-no-cages#latest-legislation) · [English](https://www.proxysociety.org/projects/chickens-no-cages#latest-legislation) · [Traditional Chinese](https://www.proxysociety.org/zh-tw/projects/chickens-no-cages#latest-legislation).
 
-- [Eesti: Allikad, isikuandmed ja fotode kasutusõigused](https://proxysociety.org/et/projects/chickens-no-cages/rights)
-- [English: Sources, privacy and image rights](https://proxysociety.org/projects/chickens-no-cages/rights)
-- [Traditional Chinese: 資料來源、個資與圖片使用權](https://proxysociety.org/zh-tw/projects/chickens-no-cages/rights)
-- [GDPR, photo clearance and editorial review](legal-and-photo-review.md): case-by-case Article 6 / 9 / 14 considerations, rights handling, source-to-quote checks, copyright and legitimate-interest assessment outline. **Not lawyer-certified; obtain qualified Estonian review before expanding to broader political profiling or public replies.**
-- [Image rights manifest](../../app/chicken-portrait-rights.ts): only three individually rights-checked Wikimedia Commons photos; others remain unillustrated.
-- [Bilingual legal policy source](../../app/components/ChickenLegalNotice.tsx): publisher/controller, correction route and source credits.
+## Current legislative record
 
-A public statement and a copyrighted portrait have different reuse rules. Publicly accessible material is not automatically free to republish; every item requires a source and permission/exception assessment. The public site does not include private correspondence or unverified statuses.
+[Read the verified 28 October update](legislative-update-2026-10-28.md) for source links, event/publication dates and uncertainties.
 
-## October 23, 2026: expanded 101-member public quotation evidence
+- **970 SE:** official status is sent to first reading. No plenary first-reading date or detailed outcome of the 26 October committee agenda item was independently verified.
+- **828 SE:** first reading completed, at the second-reading stage. That is not proof that a second reading has occurred.
+- **19 October committee vote:** Allas and Stoicescu supported adding 828 SE to that week's work programme; Kruuse, Ruusmann and Seeme opposed adding that item. The minutes were registered on 26 October. This was an agenda decision, **not** a vote on banning cages. Pohlak was recorded absent, with no vote inferred.
+- **899 SE, adopted 21 October:** different animal-welfare legislation, not the hen-cage ban. The press service's account of Kruuse's view about clear rules and goodwill is an attributed paraphrase, not a direct quotation or endorsement of 970 SE.
+- **Proposed dates:** the 2027 start for new cage-based production restrictions and the 2035 phase-out remain proposals, not enacted obligations.
 
-- [2026 official 101-MP source review](2026-101-mp-source-review.md): all 101 names reconciled with the Riigikogu's current official API; 99 MPs with 2026 plenary excerpts, two with other official individual statements; **20** individually selected issue/welfare quotations, with all other snippets explicitly separated from positions on cage housing.
-- [Source collection audit, 2026 January–October](official-2026-speech-audit.json): per-MP date, exact excerpt, original sitting URL, agenda topic and relevance classification. This is publicly recorded speech research, not any political prediction or synthetic quotation.
-- [Public 101-MP source dataset](../../app/chicken-outreach-data.ts) and [automatic citation integrity test](../../scripts/validate-chicken-citations.mjs).
-- The site's 101-entry table supports global search, topic/source links, dated quotation cards and consistent "not contacted" statuses. **Unrelated public remarks must not be repurposed as cage-policy positions.**
+A daily condition-based check is enabled for meaningful verified changes. It reports new dates, decisions, minutes and actual readings/votes with their implications for outreach. It **does not send mail or automatically publish changes**.
 
-## Intent
+## Outreach: preparation is not delivery
+
+[28 October revised Estonian draft packet and synchronization record](../../writing/outreach/chickens-no-cages/2026-10-28/README.md).
+
+| State | Count / result |
+| --- | --- |
+| Revised standalone texts prepared | 101 Markdown and 101 HTML drafts, with manifest |
+| Relevant individual source-specific openings | 29; human review still required |
+| No relevant individual hook established | 72; research hold, not fake personalization |
+| Existing Gmail drafts actually updated | 1, Urmas Kruuse |
+| Gmail drafts left unchanged | 100, to preserve the existing sender alias |
+| Sent emails / recorded replies | 0 / 0 |
+
+The Gmail update reset the sender of the first edited draft to the account's primary address. That draft remains unsent and was labeled for sender review. Its From address has not been restored by the connector. The remaining 100 drafts were not overwritten. **The prepared text packet is not evidence of a completed Gmail synchronization.**
+
+[Manual draft-only exporter](../../scripts/refresh-chickens-2026-10-28.mjs). It writes review files only, with no mail access, delivery, automatic commit or website mutation. Re-check sources and recipients before using the dated texts.
+
+## Human intent and evidence boundaries
 
 > Laying hens should not be kept in cages.
 
-The website deliberately keeps this preference separate from the evidence of what public officials have said, done or answered. The project records **an individual's** attributable evidence, never a guessed position based on party, committee office, silence or a missing reply.
+That preference is distinct from the evidence of what public officials have said, done or answered. A historical quotation, a question, a committee role, bill initiation, a procedural vote, and a response are different facts. Party affiliation, silence or absence must not be turned into a personal political position.
 
-## Public interface
+The [23 October 101-MP review](2026-101-mp-source-review.md) and [official transcript candidate audit](official-2026-speech-audit.json) preserve the research provenance. The approved [public dataset](../../app/chicken-outreach-data.ts) contains 101 individuals and their source-linked public excerpts, with 20 separately selected quotations. Many other excerpts concern unrelated topics and **must not be used as evidence of a hen-cage view or as deceptive email personalization**.
 
-- [Tracker component](../../app/components/ChickenOutreachTracker.tsx): bilingual, searchable 101-member register, two independent filters for public evidence and outreach, four featured source-attributed statements, legislative timeline and dated counters.
-- [Styles](../../app/components/ChickenOutreachTracker.module.css): desktop/mobile/keyboard presentation.
-- [Public snapshot](../../app/chicken-outreach-data.ts): publishable data only, 101 MPs, dated citations and empty outreach states. This is the **source of truth for the numbers actually displayed**. Public GitHub history preserves revisions.
-- [Page composition](../../app/components/ProjectCasePage.tsx): tracker appears only for \`chickens-no-cages\` in both language routes; all other project cases are unaffected.
-- [Project copy](../../app/projects-data.ts): English and Traditional Chinese summaries.
+These figures supersede the initial four-quotation baseline documented in Git history. An early first-pass profile count was a research-progress measure, not a count of verified statements.
 
-### Snapshot counters and what they mean
+## Website implementation and verification
 
-| Metric | Value (23 Oct 2026) | Rule |
-| --- | ---: | --- |
-| Riigikogu members in the map | 101 | Original roster first fully checked 28 Sep 2026 |
-| First-pass research recorded | 48 | A profile was recorded, **not** a verified direct quote |
-| Verified individual public quotations | 4 | Named individual + exact original words, date and source |
-| Members with recorded public actions | 27 | Initiated a bill, committee office, named debate participation, or independent different-issue legislative action |
-| Action only, no verified quote | 24 | Does not imply legislative support or opposition |
-| No direct quote and no qualifying action yet | 73 | Evidence absent, **position not inferred** |
-| Emails confirmed sent | 0 | Unsent Gmail drafts **do not** count as sent |
-| Replies recorded | 0 | Cannot assume silence before contact |
+- [Latest legislative data](../../app/chicken-legislation.ts): trilingual, separately dated status and procedural records.
+- [Latest-update component](../../app/components/ChickenLegislativeUpdate.tsx): source-linked public update panel. The named per-member component is available but is not yet inserted into the legacy directory rows.
+- [Page composition](../../app/components/ProjectCasePage.tsx): current panel and status in EN, ET and Traditional Chinese, before the historical quotation snapshot; unrelated projects are unchanged.
+- [Historical MP tracker](../../app/components/ChickenOutreachTracker.tsx) and [styles](../../app/components/ChickenOutreachTracker.module.css): global search, filters and 12-row initial pagination.
+- [Source integrity checks](../../scripts/validate-chicken-citations.mjs), [smoke checks](../../scripts/smoke-civic.mjs) and [accessibility checks](../../scripts/a11y-civic.mjs).
+- [Earlier performance/accessibility/security audit](performance-accessibility-security-audit.md): historical successful test runs, not certification of a later commit.
 
-Prior conversation notes had somewhat different researched/action counts because they were approximations from directory files. The implementation calculates current totals from all 101 actual public snapshot entries.
+The 28 October production deployment succeeded on Vercel and the live Estonian page returned HTTP 200 with the new panel and existing security headers. The new GitHub Actions attempt failed **before any steps ran**. Do not claim the new full lint, accessibility, smoke or dependency suite passed. The failed one-off automatic publisher was removed; ordinary CI remains separate.
 
-## Verified quotations
+## Privacy, copyright and corrections
 
-Only short, attributable excerpt material is displayed; the website always links the original source.
+[Estonian rights notice](https://www.proxysociety.org/et/projects/chickens-no-cages/rights) · [English](https://www.proxysociety.org/projects/chickens-no-cages/rights) · [Traditional Chinese](https://www.proxysociety.org/zh-tw/projects/chickens-no-cages/rights).
 
-1. **Tiit Maran**, 19 Feb 2026, quoted by Riigikogu regarding 828 SE: https://www.riigikogu.ee/pressiteated/18-riigikogu-liiget-esitas-eeln-u-kanade-puurispidamise-keelustamiseks/
-2. **Urmas Kruuse**, 10 Nov 2025, Riigikogu committee press release: https://www.riigikogu.ee/pressiteated/maaelukomisjon-arutas-eesti-pollumajandus-kaubanduskoja-poordumist-valitsuse-ja-maaelukomisjoni-poole/ . **Scope note:** he was explaining the committee's then-current approach; do not present this as his promised 2026 vote.
-3. **Arvo Aller**, 13 Jun 2024, Riigikogu press release: https://www.riigikogu.ee/pressiteated/maaelukomisjon-kanade-puurispidamise-lopetamist-on-vaja-suvitsi-analuusida/ . **Scope note:** he discussed a proposed 4-to-5-year transition, not the later 2035 deadline.
-4. **Züleyxa Izmailova**, 21 May 2026, her individual remarks in a party-published statement: https://www.sotsid.ee/sotsiaaldemokraadid-kusivad-peaministrilt-miks-valitsus-ei-liigu-edasi-kanade-puurispidamise-lopetamise-eelnouga/ . **Scope note:** this refers to the government draft delay at that time, not proof of today's exact committee status.
+[Legal and photograph review](legal-and-photo-review.md) covers the case-specific Article 6 / 9 / 14 questions, source attribution, correction procedure and copyright. It is not a lawyer-approved legal opinion. The [photo manifest](../../app/chicken-portrait-rights.ts) documents the three individually cleared images; no extra photos were added by this update.
 
-## Legislative sources
+Public availability alone is not reuse permission. The public website must not query Gmail or private campaign records, expose private replies or recipients, or infer sensitive beliefs. Preserve the speaker, original language, exact relevant date and source. Publish reply content only after an appropriate separate review and agreement. A drafted message never advances the contact counter.
 
-- 828 SE official file: https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/
-- 828 SE first-reading report: https://www.riigikogu.ee/pressiteated/riigikogus-labis-munakanade-puurispidamist-keelav-eelnou-esimese-lugemise/
-- 970 SE introduction and committee assignment: https://www.riigikogu.ee/pressiteated/muu-pressiteade-et/menetlusse-voeti-eelnou-tarbijakaitse-kohta/
-- Industry's voluntary 2035 undertaking (not an enacted legal requirement): https://epkk.ee/eesti-suurimad-munatootjad-allkirjastasid-pidulikult-kokkuleppe-uleminekuks-puurivabadele-tootmisviisidele-hiljemalt-2035-aastaks/
-- October 2026 reporting of legislative delay (media account, not official bill status): https://www.tv3.ee/tv3telekanal/tv3-uudised/tv3-uudised-kanad-jaavad-puuridesse-keelustav-eelnou-istub-riigikogulaste-sahtlis/
+## Next evidence gaps
 
-## Publication and update protocol
-
-1. Keep the separate campaign research workspace and original Gmail drafts private. The public website must not import or query the private repository or Gmail at runtime.
-2. On every update, verify the subject's present parliamentary mandate, source date and wording. Keep quotes in the original Estonian, attribute the speaker, and include a dated source URL. When no qualifying quote exists, do not invent one.
-3. Maintain \`app/chicken-outreach-data.ts\` as the public **approved export**. Do not expose addresses, draft bodies, campaign scoring, private replies, metadata from private email or speculative classifications.
-4. Record \`outreach.status = "contacted"\` only after a sent message is verified, with ISO contact date in \`contactedAt\`. Record \`"replied"\` only after an actual response with a verified \`repliedAt\`. Never infer response status from absence of a reply.
-5. Before publishing any *content* of a reply, review consent/expectations, applicable publication and privacy rules, attribution, corrections, redactions, source and original wording. The current export deliberately tracks only outcome status and dates.
-6. Rerun type-check/build and review both EN and zh-TW public routes. Update \`chickenOutreachSnapshot\` only when the snapshot truly changed. The member audit date changes only after a complete roster refresh.
-7. This page is not a public blacklist, automatically updated Gmail dashboard or quantitative score of a politician's beliefs. In particular, research completeness and contact counts are **process measures**.
-
-## Suggested next research priorities
-
-Locate the individual 22 Apr 2026 first-reading interventions by Andrei Korobeinik, Toomas Uibo and Mait Klaassen from the official stenogram before expanding the quote count. Continue committee and bill-sponsor research. New quotations must pass individual attribution and scope review before display.
+The principal remaining legislative gaps are the precise 970 SE plenary date and the detailed 26 October committee outcome. The 72 held outreach texts still need genuinely relevant personal evidence. A daily check or a source-linked public register does not resolve either gap automatically.
