@@ -1,3 +1,6 @@
+import RelatedResearch, { researchLanguageLinks } from "../components/RelatedResearch";
+import SectionNav from "../components/SectionNav";
+import SiteHeader from "../components/SiteHeader";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -256,25 +259,16 @@ function SpatialPermissionDiagram() {
 
 export default function HumanIntentPage() {
   return (
-    <main lang="en">
+    <main id="main-content" lang="en">
       <div className="ambient-grid" aria-hidden="true" />
 
-      <header className="site-header shell">
-        <Link className="wordmark" href="/" aria-label="Proxy Society home">
-          <span className="mark" aria-hidden="true">P/S</span>
-          <span className="wordmark-copy">
-            <strong>PROXY SOCIETY</strong>
-            <small>HUMAN / AGENT / SOCIETY</small>
-          </span>
-        </Link>
-        <nav aria-label="Research navigation">
-          <a href="#intent">INTENT</a>
-          <a href="#harness">HARNESS</a>
-          <a href="#architecture">ARCHITECTURE</a>
-          <a href="#precedents">PRECEDENTS</a>
-          <Link className="nav-cta" href="/proposal">ARCHITECTURE OF PRESENCE</Link>
-        </nav>
-      </header>
+      <SiteHeader active="research" languageLinks={researchLanguageLinks} />
+      <SectionNav links={[
+        { href: "#intent", label: "Intent" },
+        { href: "#harness", label: "Harness" },
+        { href: "#architecture", label: "Architecture" },
+        { href: "#precedents", label: "Precedents" }
+      ]} />
 
       <section className="hero shell" id="top">
         <div className="hero-status">
@@ -490,6 +484,7 @@ export default function HumanIntentPage() {
         </div>
       </section>
 
+      <RelatedResearch current="/human-intent" />
       <footer className="site-footer shell">
         <span>© 2026 PROXY SOCIETY</span>
         <span>MAINTAIN HUMAN INTENT / KEEP AUTHORITY LEGIBLE</span>
