@@ -1,3 +1,4 @@
+import SiteHeader from "./SiteHeader";
 import styles from "./ContactPage.module.css";
 
 type Locale = "en" | "zh-TW";
@@ -85,29 +86,21 @@ const content = {
 
 export default function ContactPage({ locale }: { locale: Locale }) {
   const t = content[locale];
-  const projectsHref = locale === "zh-TW" ? "/zh-tw/projects" : "/projects";
 
   return (
-    <main lang={t.lang}>
+    <main id="main-content" lang={t.lang}>
       <div className="ambient-grid" aria-hidden="true" />
 
-      <header className="site-header shell">
-        <a className="wordmark" href={t.homeHref} aria-label="Proxy Society home">
-          <span className="mark" aria-hidden="true">P/S</span>
-          <span className="wordmark-copy">
-            <strong>PROXY SOCIETY</strong>
-            <small>HUMAN / AGENT / SOCIETY</small>
-          </span>
-        </a>
-        <nav aria-label="Primary navigation">
-          <a href={`${t.homeHref}#etiquette`}>{t.nav.etiquette}</a>
-          <a href={`${t.homeHref}#principles`}>{t.nav.principles}</a>
-          <a href={projectsHref}>{t.nav.projects}</a>
-          <a href={`${t.homeHref}#research`}>{t.nav.research}</a>
-          <a className="locale-switch" href={t.otherHref}>{t.otherLabel}</a>
-          <a className="nav-cta" href="mailto:hello@proxysociety.org">{t.nav.contact}</a>
-        </nav>
-      </header>
+      <SiteHeader
+        locale={locale}
+        active="contact"
+        languageLinks={[{
+          href: t.otherHref,
+          label: t.otherLabel,
+          hrefLang: locale === "zh-TW" ? "en" : "zh-Hant-TW",
+          ariaLabel: locale === "zh-TW" ? "Contact page in English" : "以繁體中文閱讀聯絡資訊"
+        }]}
+      />
 
       <section className={`${styles.hero} shell`} id="top">
         <div className={styles.statusLine}>
