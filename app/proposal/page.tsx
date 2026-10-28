@@ -1,3 +1,5 @@
+import RelatedResearch, { researchLanguageLinks } from "../components/RelatedResearch";
+import SiteHeader from "../components/SiteHeader";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -16,8 +18,9 @@ export const metadata: Metadata = {
 const diagramStyle = { width: "100%", height: "auto", display: "block", marginTop: "18px" } as const;
 
 export default function ProposalPage() {
-  return <main lang="en">
+  return <main id="main-content" lang="en">
     <div className="ambient-grid" aria-hidden="true" />
+    <SiteHeader active="research" languageLinks={researchLanguageLinks} />
 
     <section className="hero shell">
       <div className="hero-status">
@@ -109,5 +112,11 @@ export default function ProposalPage() {
         <div className="closing-actions"><p>The dissertation&apos;s wager is that the rise of proxies does not make architecture less important. It makes the spatial, social and sensory value of being somewhere together newly visible.</p></div>
       </div>
     </section>
+    <RelatedResearch current="/proposal" />
+    <footer className="site-footer shell">
+      <span>© 2026 PROXY SOCIETY MTÜ</span>
+      <Link href="/research">ALL RESEARCH</Link>
+      <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
+    </footer>
   </main>;
 }
