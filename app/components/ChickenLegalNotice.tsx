@@ -1,3 +1,4 @@
+import SiteHeader from "./SiteHeader";
 import { civicPortraits } from "../chicken-portrait-rights";
 import type { CivicLocale } from "../chicken-locales";
 import styles from "./ChickenLegalNotice.module.css";
@@ -119,34 +120,22 @@ const links = [
 export default function ChickenLegalNotice({ locale }: { locale: CivicLocale }) {
   const t = copy[locale];
   return (
-    <main className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : locale}>
+    <main id="main-content" className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : locale}>
       <div className="ambient-grid" aria-hidden="true" />
-      <header className="site-header shell">
-        <a className="wordmark" href={locale === "zh-TW" ? "/zh-tw" : "/"} >
-          <span className="mark" aria-hidden="true">P/S</span>
-          <span className="wordmark-copy"><strong>PROXY SOCIETY</strong><small>HUMAN / AGENT / SOCIETY</small></span>
-        </a>
-        <nav aria-label={locale === "et" ? "Põhinavigatsioon" : "Primary navigation"}>
-          <a href={t.home}>{t.back}</a>
-          {([
-            { code: "et", label: "ET", lang: "et", href: "/et/projects/chickens-no-cages/rights" },
-            { code: "en", label: "EN", lang: "en", href: "/projects/chickens-no-cages/rights" },
-            { code: "zh-TW", label: "繁中", lang: "zh-Hant-TW", href: "/zh-tw/projects/chickens-no-cages/rights" }
-          ] as const).filter((option) => option.code !== locale).map((option) => (
-            <a
-              key={option.code}
-              className="locale-switch"
-              href={option.href}
-              hrefLang={option.lang}
-              lang={option.lang}
-              aria-label={`${option.label} · ${locale === "et" ? `Loe õigusteavet ${option.code === "en" ? "inglise" : "hiina"} keeles` : `Read these terms in ${option.code === "et" ? "Estonian" : option.code === "en" ? "English" : "Traditional Chinese"}`}`}
-            >
-              {option.label}
-            </a>
-          ))}
-          <a className="nav-cta" href="mailto:hello@proxysociety.org">{locale === "et" ? "Kontakt" : "Contact"}</a>
-        </nav>
-      </header>
+      <SiteHeader
+        locale={locale}
+        active="projects"
+        languageLinks={( [
+          { code: "et", label: "ET", hrefLang: "et", href: "/et/projects/chickens-no-cages/rights" },
+          { code: "en", label: "EN", hrefLang: "en", href: "/projects/chickens-no-cages/rights" },
+          { code: "zh-TW", label: "繁中", hrefLang: "zh-Hant-TW", href: "/zh-tw/projects/chickens-no-cages/rights" }
+        ] as const).filter((link) => link.code !== locale).map((link) => ({
+          href: link.href,
+          label: link.label,
+          hrefLang: link.hrefLang,
+          ariaLabel: "Read these publication and privacy terms in " + (link.code === "et" ? "Estonian" : link.code === "en" ? "English" : "Traditional Chinese")
+        }))}
+      />
       <article className={styles.content + " shell"}>
         <div className={styles.meta}><span>{locale === "et" ? "AVALIK REGISTER / ÕIGUSTEAVE" : "PUBLIC RECORD / LEGAL INFORMATION"}</span><span>{t.updated}</span></div>
         <h1>{t.title}</h1>
