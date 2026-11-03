@@ -1,0 +1,22 @@
+{
+  "app/page.tsx": "23e3485023fc7e62205ba37d1cc339e21042261a2c88a4a9005f699032e0ad8c",
+  "app/research/page.tsx": "aff3c0d4283ddcf3111107ec8bae88b419fb37b608e44d3596e47e71fef8c41f",
+  "app/vari/page.tsx": "87d5209eba9b62ceb1b8e5b7f8d9865304dfb8d07a4fd35b9b16d5c5197db2c3",
+  "app/contact/page.tsx": "dd034acdfddea644a097df5e5891938296cb8cc10921e218de8281c95ceaeb9f",
+  "app/projects/page.tsx": "5d8c7df3ef876355cee7b78d6aa9ead4bbad54f987fea41b2e7b3829044198dd",
+  "app/architecture/page.tsx": "00cb0d81f8b58605c65b4b1f4b54f575bd6b8254f6aba8eaaef426ff76d549be",
+  "app/proposal/page.tsx": "b77a6a80c53033c7bb3ba73480519c56b0b3cc571a5533c1393a5c9f27a3be61",
+  "app/social-permeability/page.tsx": "2df026dde70147bc82e6fb42fb9fd3020a14afec0eb3dce1859493559db4ecde",
+  "app/zh-tw/page.tsx": "15c7a7ab78a16454c76f494bbfc38217d92bef4fc70fbd86edd5b074ce721944",
+  "app/human-intent/page.tsx": "50dd3e3ffddfc3bcbc5bc0b9b139de294e947c94b9069c120e7c0d40a94603e8",
+  "app/et/projects/chickens-no-cages/page.tsx": "2b43b49ea4724f64eb9c0aea5a63782607996ef9e67e53d5b67643902920db9e",
+  "app/et/projects/chickens-no-cages/rights/page.tsx": "90cdc4c289845569930915f7e405da9202532366fd569147c256fccdcc82cc70",
+  "app/zh-tw/research/page.tsx": "04951ab5f3421babf6b12efaffcd733a187bca2793a8aee52ed8334d66597cef",
+  "app/zh-tw/vari/page.tsx": "21ecf71a0184c9089c3b9511327fb34b7f86c0fd94d38f990ba29222f245fe5c",
+  "app/zh-tw/contact/page.tsx": "4f22678369f14da1b96892096cf003aed660550136737b2cab2c96d0c80a4fb7",
+  "app/zh-tw/projects/page.tsx": "2bfc6dece831925b92fdd90b6257a236fc4fd52f933c0fdd71c489aa3555ff2d",
+  "app/zh-tw/projects/[slug]/page.tsx": "8e0e6dc824967da5fde02982b4a5d1975b1241bc76b2f4d6ad6ac56150461ef5",
+  "app/zh-tw/projects/chickens-no-cages/rights/page.tsx": "c03d69a61d485caf7c9c9a9a60e7c81993e0422ea384f3de363e67cf08cd256e",
+  "app/projects/[slug]/page.tsx": "8e35aaf65f313f9356fb687230393b91cecb653bdf00b513e997617f9a6ba486",
+  "app/projects/chickens-no-cages/rights/page.tsx": "8722a0895a1104ce9944696310bb554cc046fb2322e8dfb8fa1f87dae112b349"
+}

@@ -1,3 +1,5 @@
+import { localizedTree } from "../localization/render";
+import etCatalog from "../localization/et/home.json";
 import SiteHeader from "./SiteHeader";
 import SectionNav from "./SectionNav";
 import EtiquetteLab from "./EtiquetteLab";
@@ -7,11 +9,12 @@ import variStyles from "./VariFilmClub.module.css";
 import type { SiteContent } from "../site-content";
 
 export default function SitePage({ content }: { content: SiteContent }) {
+  const renderLocale = content.lang === "et" ? "et" : content.lang === "zh-Hant-TW" ? "zh-TW" : "en";
   const spectrumPositions = [4, 16, 31, 49, 67, 82, 93];
   const variHref = content.lang === "zh-Hant-TW" ? "/zh-tw/vari" : "/vari";
   const isTraditionalChinese = content.lang === "zh-Hant-TW";
 
-  return (
+  return localizedTree((
     <main id="main-content" lang={content.lang}>
       <div className="ambient-grid" aria-hidden="true" />
       <SiteHeader
@@ -256,5 +259,5 @@ export default function SitePage({ content }: { content: SiteContent }) {
         <a href="https://github.com/krishaamer/proxy-society" target="_blank" rel="noreferrer">{content.footer.github}</a>
       </footer>
     </main>
-  );
+  ), renderLocale, etCatalog);
 }

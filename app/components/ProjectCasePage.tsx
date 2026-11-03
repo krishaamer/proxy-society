@@ -1,3 +1,5 @@
+import { localizedTree } from "../localization/render";
+import etCatalog from "../localization/et/projects.json";
 import SiteHeader from "./SiteHeader";
 import Link from "next/link";
 import styles from "./Projects.module.css";
@@ -21,8 +23,8 @@ const labels = {
     previous: "上一個", next: "下一個", contactLabel: "聯絡"
   },
   et: {
-    home: "/", index: "/projects", otherPrefix: "/projects", otherLabel: "EN", contact: "/contact",
-    back: "Kõik projektid (EN)", intent: "Inimese soov", action: "Süsteemi / agendi tegevus", boundary: "Põhimõtteline piir",
+    home: "/et", index: "/et/projects", otherPrefix: "/projects", otherLabel: "EN", contact: "/et/contact",
+    back: "Kõik projektid", intent: "Inimese soov", action: "Süsteemi / agendi tegevus", boundary: "Põhimõtteline piir",
     evidence: "Kontrollitavad tõendid", question: "Proxy Society uurimisküsimus", status: "Praegune seis",
     previous: "Eelmine", next: "Järgmine", contactLabel: "Kontakt"
   }
@@ -86,7 +88,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: CivicLocale;
   const previous = index > 0 ? projects[index - 1] : projects[projects.length - 1];
   const next = index < projects.length - 1 ? projects[index + 1] : projects[0];
 
-  return (
+  return localizedTree((
     <main id="main-content" className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : locale}>
       <div className="ambient-grid" aria-hidden="true" />
       <SiteHeader
@@ -152,10 +154,8 @@ export default function ProjectCasePage({ locale, slug }: { locale: CivicLocale;
           </aside>
         </div>
         <nav className={styles.caseNav} aria-label={locale === "et" ? "Projektide vahel liikumine" : "Project cases"}>
-          {locale === "et" ? <Link href="/projects">← Teised projektid inglise keeles</Link> : <>
-            <a href={`${t.index}/${previous.slug}`}>← {t.previous}: {previous.name}</a>
-            <a href={`${t.index}/${next.slug}`}>{t.next}: {next.name} →</a>
-          </>}
+          <Link href={`${t.index}/${previous.slug}`}>← {t.previous}: {previous.name}</Link>
+          <Link href={`${t.index}/${next.slug}`}>{t.next}: {next.name} →</Link>
         </nav>
       </section>
       <footer className="site-footer shell">
@@ -163,5 +163,5 @@ export default function ProjectCasePage({ locale, slug }: { locale: CivicLocale;
         <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
       </footer>
     </main>
-  );
+  ), locale, etCatalog);
 }

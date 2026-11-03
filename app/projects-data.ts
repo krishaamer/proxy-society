@@ -1,4 +1,4 @@
-export type ProjectLocale = "en" | "zh-TW";
+export type ProjectLocale = "en" | "zh-TW" | "et";
 
 export type ProjectCase = {
   number: string;

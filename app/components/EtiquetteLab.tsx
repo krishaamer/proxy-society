@@ -1,5 +1,9 @@
 "use client";
 
+import { localizedTree } from "../localization/render";
+import etCatalog from "../localization/et/etiquette.json";
+
+
 import { useMemo, useState } from "react";
 
 type Scenario = {
@@ -15,9 +19,9 @@ type Scenario = {
   principle: string;
 };
 
-type Locale = "en" | "zh-TW";
+type Locale = "en" | "zh-TW" | "et";
 
-const scenarios: Record<Locale, Scenario[]> = {
+const scenarios: Record<Exclude<Locale,"et">, Scenario[]> = {
   en: [
     {
       id: "gdpr",
@@ -168,7 +172,7 @@ const scenarios: Record<Locale, Scenario[]> = {
   ],
 };
 
-const ui: Record<Locale, {
+const ui: Record<Exclude<Locale,"et">, {
   verdicts: Record<Scenario["verdict"], string>;
   disclosure: Record<Scenario["disclosure"], string>;
   disclosureLabel: string;
@@ -211,25 +215,26 @@ function Meter({ label, value }: { label: string; value: number }) {
 
 export default function EtiquetteLab({ locale = "en" }: { locale?: Locale }) {
   const [selectedId, setSelectedId] = useState("gdpr");
-  const localizedScenarios = scenarios[locale];
-  const labels = ui[locale];
+  const localizedScenarios = scenarios[locale === "et" ? "en" : locale];
+  const labels = ui[locale === "et" ? "en" : locale];
   const selected = useMemo(
     () => localizedScenarios.find((scenario) => scenario.id === selectedId) ?? localizedScenarios[0],
     [localizedScenarios, selectedId],
   );
 
-  return (
+  return localizedTree((
     <div className="lab-shell">
       <div className="lab-topline">
         <span>{labels.systemLabel}</span>
         <span>MODE: HUMAN_PROXY / v0.1</span>
       </div>
       <div className="lab-grid">
-        <div className="scenario-list" role="list" aria-label="AI delegation scenarios">
+        <div className="scenario-list" role="group" aria-label="AI delegation scenarios">
           {localizedScenarios.map((scenario, index) => (
             <button
               className={`scenario-button ${selected.id === scenario.id ? "is-active" : ""}`}
               key={scenario.id}
+              aria-pressed={selected.id === scenario.id}
               onClick={() => setSelectedId(scenario.id)}
               type="button"
             >
@@ -258,5 +263,5 @@ export default function EtiquetteLab({ locale = "en" }: { locale?: Locale }) {
         </article>
       </div>
     </div>
-  );
+  ), locale, etCatalog);
 }

@@ -1,6 +1,8 @@
+import { localizedTree } from "../localization/render";
+import etCatalog from "../localization/et/lineage.json";
 import styles from "./LineageTrail.module.css";
 
-type Locale = "en" | "zh-TW";
+type Locale = "en" | "zh-TW" | "et";
 
 type LineageEntry = {
   year: string;
@@ -357,7 +359,7 @@ export default function LineageTrail({ locale }: { locale: Locale }) {
   const isChinese = locale === "zh-TW";
   const entries = isChinese ? traditionalChineseEntries : englishEntries;
 
-  return (
+  return localizedTree((
     <div className={styles.wrap}>
       <div className={styles.methodNote}>
         <span>{isChinese ? "讀法 / TRACE METHOD" : "HOW TO READ / TRACE METHOD"}</span>
@@ -404,5 +406,5 @@ export default function LineageTrail({ locale }: { locale: Locale }) {
         })}
       </div>
     </div>
-  );
+  ), locale, etCatalog);
 }

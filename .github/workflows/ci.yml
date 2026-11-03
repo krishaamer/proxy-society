@@ -31,6 +31,8 @@ jobs:
         run: npm run test:a11y
       - name: Test sitemap links and keyboard/mobile site navigation
         run: npm run test:navigation
+      - name: Check Estonian translation coverage, navigation and interaction
+        run: npm run test:localization
       - name: Check critical production dependency advisories
         run: npm audit --omit=dev --audit-level=critical
 

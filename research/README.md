@@ -1,6 +1,10 @@
 # Proxy Society research
 
-This is the project's research index. Index updated 23 October 2026 (Asia/Taipei); individual source dates retain their provenance.
+This is the project's research index. Index updated 4 November 2026 (Asia/Tokyo); individual source dates retain their provenance.
+
+## Website languages
+
+- [Estonian translation, terminology and wider language plan](localization/README.md): 21 local Estonian routes; all official EU languages plus Japanese, Korean and Ukrainian prepared in the locale registry. Existing English and Traditional Chinese retained. [Review copy and provenance](../writing/localization/README.md).
 
 ## Civic evidence and accountability
 

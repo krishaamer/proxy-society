@@ -1,3 +1,5 @@
+import { localizedTree } from "../localization/render";
+import etCatalog from "../localization/et/research.json";
 import Link from "next/link";
 
 export const researchTracks = [
@@ -31,11 +33,11 @@ export const researchLanguageLinks = [{
   href: "/zh-tw/research",
   label: "研究導覽（繁中）",
   hrefLang: "zh-Hant-TW",
-  ariaLabel: "Traditional Chinese research overview. This article is available in English only."
+  ariaLabel: "Traditional Chinese research overview. This article is available in English and Estonian."
 }];
 
-export default function RelatedResearch({ current }: { current?: string }) {
-  return (
+export default function RelatedResearch({ current, locale = "en" }: { current?: string; locale?: "en" | "zh-TW" | "et" }) {
+  return localizedTree((
     <section className="section shell related-research" aria-labelledby="related-research-heading">
       <div className="section-heading compact">
         <div>
@@ -55,5 +57,5 @@ export default function RelatedResearch({ current }: { current?: string }) {
         ))}
       </nav>
     </section>
-  );
+  ), locale, etCatalog);
 }

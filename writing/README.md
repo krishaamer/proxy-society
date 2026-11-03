@@ -1,11 +1,12 @@
 # Proxy Society prepared writing
 
-Prepared writing lives in this repository alongside the website and research. Index updated 23 October 2026.
+Prepared writing lives in this repository alongside the website and research. Index updated 4 November 2026.
 
 ## Writing index
 
 | Writing | Status | Purpose and provenance |
 | --- | --- | --- |
+| [Estonian website translation and language preparation](localization/README.md) | Local review draft, 4 November 2026; not deployed | 21 Estonian routes using the corrected voice guide, rendered review copy, source provenance and broader language plan. |
 | [Kanad ilma puurideta / eestikeelne register](programmes/chickens-outreach-et.md) | Avaldatud eestikeelse veebilehe ja õigusteabe tekst; 23.10.2026, mitte kirjade saatmise luba | Projekti eestikeelne tekst asub `app/chicken-locales.ts`, `app/components/ChickenOutreachTracker.tsx` ja `app/components/ChickenLegalNotice.tsx`. [Veebileht](https://proxysociety.org/et/projects/chickens-no-cages#outreach) · [Õigusteave](https://proxysociety.org/et/projects/chickens-no-cages/rights). |
 | [Chickens, No Cages / outreach tracker copy](programmes/chickens-outreach-tracker.md) | Current English and Traditional Chinese website-derived copy, 23 October; **not** outreach authorization | Source: `app/components/ChickenOutreachTracker.tsx`, `app/projects-data.ts`, and public evidence snapshot `app/chicken-outreach-data.ts`. Distinguishes quotes, parliamentary action and confirmed communication status. [Research](../research/chickens-no-cages/README.md) · [bilingual rights notice](https://proxysociety.org/projects/chickens-no-cages/rights). |
 | [VARI Film Club / website copy](programmes/vari-film-club.md) | Current bilingual website-derived program copy; proposed session only | VARI experimental film club public copy, sourced from `app/components/VariFilmClub.tsx` and associated with `/vari` and `/zh-tw/vari`. |
