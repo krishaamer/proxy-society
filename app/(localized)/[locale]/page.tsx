@@ -1,6 +1,9 @@
-import type { Metadata } from "next";
-import SitePage from "../../components/SitePage";
+import {metadata as sourceMetadata} from "../../(en)/page";
+import {requireLocale,localizedMetadata} from "../../localization/metadata";
+import Content from "../../components/SitePage";
 import {englishContent} from "../../site-content";
-import {pageAlternates} from "../../localization/locales";
-export const metadata:Metadata={title:"Proxy Society | AI head tavad",description:"Uurime, kuidas säilib inimese tahe ja vastutus, kui tehisintellekt meid esindab.",alternates:pageAlternates("/","et")};
-export default function Page(){return <SitePage content={{...englishContent,lang:"et"}}/>;}
+type Props={params:Promise<{locale:string}>};
+export async function generateMetadata({params}:Props){const locale=requireLocale((await params).locale);return localizedMetadata(locale,"/",sourceMetadata,"home");}
+export default async function Page({params}:Props){const locale=requireLocale((await params).locale);
+ return <Content content={englishContent} locale={locale}/>;
+}

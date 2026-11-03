@@ -1,0 +1,18 @@
+{
+  "name": "Proxy Society",
+  "short_name": "Proxy Society",
+  "lang": "ro",
+  "description": "IA acționează deja pentru noi. Cum ne purtăm cu considerație?",
+  "start_url": "/ro",
+  "scope": "/ro",
+  "display": "standalone",
+  "background_color": "#05050a",
+  "theme_color": "#05050a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

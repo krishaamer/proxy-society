@@ -1,0 +1,42 @@
+{
+  "/": {
+    "title": "Proxy Society | AI head tavad",
+    "description": "Uurime, kuidas säilib inimese tahe ja vastutus, kui tehisintellekt meid esindab."
+  },
+  "/research": {
+    "title": "Uurimistöö",
+    "description": "Inimese tahe, AI esindajad, ühine ruum ja kohalolu: Proxy Society uurimissuunad."
+  },
+  "/vari": {
+    "title": "VARI filmiklubi",
+    "description": "Vaatame, teeme ja arutame filme, mis sünnivad tehisintellekti abil. Inimese kavatsus, looming ja vastutus jäävad arutelu keskmesse."
+  },
+  "/contact": {
+    "title": "Kontakt",
+    "description": "Kirjuta Proxy Societyle uurimistöö, koostöö, filmide või ühiste küsimuste asjus."
+  },
+  "/projects": {
+    "title": "Projektid",
+    "description": "Proxy Society projektid näitavad, kuidas inimese soov liigub tegudeni ja millised piirid peavad seejuures säilima."
+  },
+  "/architecture": {
+    "title": "Delegeeritud kohalolu arhitektuur",
+    "description": "Kuidas muutuvad hooned, läved ja avalik ruum, kui meie eest tegutsevad AI esindajad?"
+  },
+  "/proposal": {
+    "title": "Kohalolu arhitektuur",
+    "description": "Arhitektuurse uurimuse ettepanek: mis teeb ise kohal olemise väärtuslikuks ja kuidas saab ruum seda toetada?"
+  },
+  "/social-permeability": {
+    "title": "Sotsiaalne läbitavus",
+    "description": "Uurime ruume ja olukordi, kus võõraste inimeste tähenduslikud kohtumised saavad võimalikuks."
+  },
+  "/human-intent": {
+    "title": "Inimese tahte hoidmine",
+    "description": "Kuidas säilib inimese tahe, kui anname otsuseid ja tegevusi üle AI-le, organisatsioonidele ja institutsioonidele?"
+  },
+  "/projects/chickens-no-cages/rights": {
+    "title": "Kanad ilma puurideta: allikad, isikuandmed ja kasutusõigused",
+    "description": "Kuidas Proxy Society MTÜ käsitleb avalikke Riigikogu sõnavõtte, portreefotosid, isikuandmeid, autoriõigust ja parandustaotlusi."
+  }
+}

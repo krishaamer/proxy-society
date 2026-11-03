@@ -1,0 +1,25 @@
+# Slovak assistant translation/editorial review
+
+Status: complete local translation draft; 2026-11-04. This is an assistant translation and editorial review, not native-speaker certification or independent human review.
+
+Sources: frozen `multilingual-source.json`, SHA-256 `0c9764a3d490c61ecc2650fa8cdee9cba8fa78aff01063cf4b1c79791ec814d2`; ordered `supplemental-source.json`, SHA-256 `d65b6547b6291e8cf786b045dd35ea28a919fdac240ee8a7843dc7154758007b`; six separately supplied SVG labels. Project AGENTS.md and translation-instructions.md were read.
+
+Deliverables: `app/localization/drafts/sk.json` contains all 13 scopes and 1,475 ordered values; `app/localization/supplemental/sk.json` contains 27 values; `app/localization/assets/sk.json` contains six labels. No frozen inventory, shared route/compiler, unassigned language, publication or commit was changed.
+
+Terminology: enduring human intent is “ľudský zámer”, while a particular intention is “úmysel”. Human agency is “schopnosť konať”, distinct from an AI “agent”. Authorized proxy is “zástupca”; delegated presence is “delegovaná prítomnosť”; authority is “právomoc”; harness is “riadiaci rámec”. Social permeability is “sociálna priepustnosť” and concerns encounters rather than pedestrian counts. “Prevádzkovateľ” is used for the personal-data controller. SVG labels use “ZÁSTUPCA” consistently and preserve `/` in paired labels.
+
+The editorial comparison covered complete paragraphs, split headings, diagram labels and recurring terms. Home[18] “Prečítať hlavnú tézu” concerns the central proposition, while doctoral research uses “dizertačná práca” and retains its degree meaning. Hypotheses, proposed pilots and unconfirmed VARI events remain qualified. External publication titles, proper names, registered addresses, brands, technical values and original quotation data remain intact. `contact` and `page` stay as code values. SYS/FIELD identifiers are unchanged while statuses and descriptions are translated.
+
+A separate civic/legal read-back checked GDPR Articles 6(1)(f), 9, 9(2)(e), 85, Estonian section 4 and Copyright Act section 19, including all conditional and case-by-case limits. Rights, review and retention terms, individual photo licenses and non-endorsement remain. The 23 October quotation research and 28 October legislative check stay distinct. A scheduled point is not a completed reading, an agenda vote is not a substantive cage-ban vote, and an unsent draft is not contact. Supplemental notes preserve incomplete-excerpt warnings, individual/committee attribution, no inferred voting commitment and the 4-5-year transition versus later 2035 deadline.
+
+Validation: valid UTF-8 JSON; exact scope order and array lengths; 1,475 nonempty base values, 27 supplemental values, six SVG labels and no placeholders. Numeric-token multisets match every source string. Standalone ALLOW/ASK/DENY, GDPR, MCP, API, SYS, TRACE_ID and FIELD: identifiers were checked, alongside named brands and researchers. Unchanged long values consist of original publication titles, names, registered address or technical identifiers. “Foto” is also natural Slovak in the Sillerkiil credit; no copied source prose paragraph remains. Corrected the completed-check label to “overené” during review.
+
+Remaining limits: integration owns rendered routes and SVG text-fit checks, which were not performed here. This is translation of the dated source, not fresh legal or legislative verification. No concrete content blocker remains.
+
+## Design direction and applicable-condition follow-up, 2026-11-04
+
+Corrected common[24] and home[103] from interaction with machines to interaction design for machines acting on behalf of humans. Civic[128] already retains the applicable condition. Projects[32] now makes what the person does not want explicit and binding through every handoff; access/portability-only remains a hard constraint. All eight owned languages were scanned at the matching frozen-source locations. Validation passed again for exact 13-scope ordering/lengths, 1,475 base + 27 supplemental + 6 asset values, per-string numeric tokens and technical identifiers (normalizing the English plural APIs for the identifier check). Source inventories and legal references are unchanged; this remains assistant editorial review, without native/human certification.
+
+## Generic diagram handoff follow-up, 2026-11-04
+
+Checked architecture[57,99,101] against their exact diagram context. In [100], HANDOFF transfers objects, information or responsibility at an explicit spatial boundary; [101–102] separately return authorship to the person. Changed [99] from “ODOVZDANIE ČLOVEKU” to generic “ODOVZDANIE”, avoiding a return-to-human meaning at this earlier transfer stage. [57] already used a generic transfer verb and [101] already expressed the separate RETURN stage, so both remain unchanged. Exact 13-scope ordering and all 1,475 base values were revalidated. This is a narrow assistant source-context correction, not a broader rewrite or native/human certification.

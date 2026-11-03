@@ -1,7 +1,7 @@
 "use client";
 
 import { localizedTree } from "../localization/render";
-import etCatalog from "../localization/et/etiquette.json";
+import {contentLocale, type ActiveLocale, type TranslationCatalog} from "../localization/locales";
 
 
 import { useMemo, useState } from "react";
@@ -19,9 +19,9 @@ type Scenario = {
   principle: string;
 };
 
-type Locale = "en" | "zh-TW" | "et";
+type Locale = ActiveLocale;
 
-const scenarios: Record<Exclude<Locale,"et">, Scenario[]> = {
+const scenarios: Record<"en"|"zh-TW", Scenario[]> = {
   en: [
     {
       id: "gdpr",
@@ -172,7 +172,7 @@ const scenarios: Record<Exclude<Locale,"et">, Scenario[]> = {
   ],
 };
 
-const ui: Record<Exclude<Locale,"et">, {
+const ui: Record<"en"|"zh-TW", {
   verdicts: Record<Scenario["verdict"], string>;
   disclosure: Record<Scenario["disclosure"], string>;
   disclosureLabel: string;
@@ -213,10 +213,10 @@ function Meter({ label, value }: { label: string; value: number }) {
   );
 }
 
-export default function EtiquetteLab({ locale = "en" }: { locale?: Locale }) {
+export default function EtiquetteLab({ locale = "en", catalog = {} }: { locale?: Locale;catalog?:TranslationCatalog }) {
   const [selectedId, setSelectedId] = useState("gdpr");
-  const localizedScenarios = scenarios[locale === "et" ? "en" : locale];
-  const labels = ui[locale === "et" ? "en" : locale];
+  const localizedScenarios = scenarios[contentLocale(locale)];
+  const labels = ui[contentLocale(locale)];
   const selected = useMemo(
     () => localizedScenarios.find((scenario) => scenario.id === selectedId) ?? localizedScenarios[0],
     [localizedScenarios, selectedId],
@@ -263,5 +263,5 @@ export default function EtiquetteLab({ locale = "en" }: { locale?: Locale }) {
         </article>
       </div>
     </div>
-  ), locale, etCatalog);
+  ), locale, catalog);
 }

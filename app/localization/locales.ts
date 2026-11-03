@@ -1,8 +1,13 @@
-export type ActiveLocale = "en" | "et" | "zh-TW";
+import {completedTranslations} from "./availability.generated";
+
+export type ActiveLocale = typeof languagePlan[number][0];
+export type SourceLocale = "en" | "et" | "zh-TW";
+export function sourceLocale(locale:ActiveLocale):SourceLocale{return locale==="et"||locale==="zh-TW"?locale:"en";}
+export function contentLocale(locale:ActiveLocale):"en"|"zh-TW"{return locale==="zh-TW"?locale:"en";}
 export type TranslationCatalog = Readonly<Record<string, string>>;
 
 /** A language is selectable only when its actual page translations exist. */
-export const activeLocales: readonly ActiveLocale[] = ["en", "et", "zh-TW"];
+export const activeLocales: readonly ActiveLocale[] = ["en", "et", "zh-TW", ...completedTranslations];
 export const languagePlan = [
   ["bg","български",true], ["hr","hrvatski",true], ["cs","čeština",true],
   ["da","dansk",true], ["nl","Nederlands",true], ["en","English",true],
@@ -16,8 +21,13 @@ export const languagePlan = [
   ["zh-TW","繁體中文",false],
 ] as const;
 
-export const languageNames: Record<ActiveLocale,string> = {en:"English",et:"Eesti","zh-TW":"繁體中文"};
-export const htmlLanguages: Record<ActiveLocale,string> = {en:"en",et:"et","zh-TW":"zh-Hant-TW"};
+export const languageNames = Object.fromEntries(languagePlan.map(([code,name])=>[code,name])) as Record<ActiveLocale,string>;
+export const htmlLanguages = Object.fromEntries(languagePlan.map(([code])=>[code,code==="zh-TW"?"zh-Hant-TW":code])) as Record<ActiveLocale,string>;
+export const openGraphLanguages:Record<ActiveLocale,string>={
+ bg:"bg_BG",hr:"hr_HR",cs:"cs_CZ",da:"da_DK",nl:"nl_NL",en:"en_US",et:"et_EE",fi:"fi_FI",fr:"fr_FR",de:"de_DE",el:"el_GR",hu:"hu_HU",ga:"ga_IE",it:"it_IT",lv:"lv_LV",lt:"lt_LT",mt:"mt_MT",pl:"pl_PL",pt:"pt_PT",ro:"ro_RO",sk:"sk_SK",sl:"sl_SI",es:"es_ES",sv:"sv_SE",ja:"ja_JP",ko:"ko_KR",uk:"uk_UA","zh-TW":"zh_TW",
+};
+export function isActiveLocale(value:string):value is ActiveLocale{return activeLocales.includes(value as ActiveLocale);}
+export function localeFromHtml(value:string):ActiveLocale{return value==="zh-Hant-TW"?"zh-TW":isActiveLocale(value)?value:"en";}
 export const projectPaths = ["ziran","haam-pay","gdpr-agent","haam-jobs","flight-rights","chickens-no-cages","my-voice","keha","humanitys-backlog","swimmable-cities","wifi-ee"].map(slug=>`/projects/${slug}`);
 export const articlePaths = ["/human-intent","/architecture","/proposal","/social-permeability"];
 export const translatedPaths = ["/","/projects","/research","/contact","/vari",...projectPaths,...articlePaths,"/projects/chickens-no-cages/rights"];
@@ -37,7 +47,7 @@ export function localePath(locale: ActiveLocale, path: string): string {
 export function localesForPath(path: string): ActiveLocale[] {
   const canonical = canonicalPath(path);
   if (!translatedPaths.includes(canonical)) return ["en"];
-  return articlePaths.includes(canonical) ? ["en","et"] : [...activeLocales];
+  return articlePaths.includes(canonical) ? activeLocales.filter(code=>code!=="zh-TW") : [...activeLocales];
 }
 
 export function localizeHref(href: string, locale: ActiveLocale): string {

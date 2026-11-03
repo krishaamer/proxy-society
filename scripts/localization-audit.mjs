@@ -4,13 +4,11 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import {spawn} from "node:child_process";
 import {setTimeout as delay} from "node:timers/promises";
-import ts from "typescript";
 import {chromium} from "playwright";
 import AxeBuilder from "@axe-core/playwright";
 
-const source=fs.readFileSync("app/localization/locales.ts","utf8");
-const registry=await import("data:text/javascript;base64,"+Buffer.from(ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText).toString("base64"));
-const {translatedPaths,localePath,localesForPath,languagePlan,htmlLanguages}=registry;
+import {registry} from "./language-registry.mjs";
+const {translatedPaths,localePath,localesForPath,languagePlan,htmlLanguages,activeLocales}=registry;
 assert.equal(languagePlan.filter(([, ,eu])=>eu).length,24,"All official EU languages planned");
 assert.equal(languagePlan.length,28,"EU languages plus Japanese, Korean, Ukrainian and existing Chinese");
 const inventory=JSON.parse(fs.readFileSync("writing/localization/source-strings.json"));
@@ -66,7 +64,7 @@ try{
  }
  await page.setViewportSize({width:390,height:844});
  for(const path of ['/', '/architecture', '/projects/haam-pay']){
-  await page.goto(base+localePath('et',path));const menu=page.locator('.mobile-menu');await menu.locator('summary').focus();await page.keyboard.press('Enter');assert(await menu.evaluate(el=>el.open),'Keyboard opens mobile menu');await menu.locator('a[href="/et/research"]').click();await page.waitForURL(base+'/et/research');assert.equal(new URL(page.url()).pathname,'/et/research');
+  await page.goto(base+localePath('et',path));const menu=page.locator('.mobile-menu');await menu.locator(':scope > summary').focus();await page.keyboard.press('Enter');assert(await menu.evaluate(el=>el.open),'Keyboard opens mobile menu');await menu.locator('a[href="/et/research"]').click();await page.waitForURL(base+'/et/research');assert.equal(new URL(page.url()).pathname,'/et/research');
  }
  await page.goto(base+'/et');const lab=page.locator('.lab-shell');assert.equal(await lab.locator('.scenario-button').count(),6);
  // Compare the Estonian interaction with the canonical English interaction,
@@ -83,9 +81,9 @@ try{
  for(const route of ['/et/research','/et/architecture','/et/human-intent','/et/proposal','/et/social-permeability','/et/projects','/et/vari','/et/contact']){
   await page.goto(base+route);const scan=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();assert.deepEqual(scan.violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})),[],route+' automated accessibility');
  }
- for(const code of languagePlan.map(([c])=>c).filter(c=>!['en','et','zh-TW'].includes(c)))assert.equal((await fetch(base+'/'+code.toLowerCase())).status,404,'Planned language has no misleading fallback '+code);
+ for(const code of languagePlan.map(([c])=>c).filter(c=>!activeLocales.includes(c)))assert.equal((await fetch(base+'/'+code.toLowerCase())).status,404,'Planned language has no misleading fallback '+code);
  const manifest=await fetch(base+'/et/manifest.webmanifest').then(r=>r.json());assert.equal(manifest.lang,'et');assert.equal(manifest.start_url,'/et');
  assert.deepEqual(errors,[],'No browser errors or hydration failures');
  if(process.env.LOCALIZATION_REVIEW_DIR){fs.mkdirSync(process.env.LOCALIZATION_REVIEW_DIR,{recursive:true});fs.writeFileSync(process.env.LOCALIZATION_REVIEW_DIR+'/estonian-copy.md','# Proxy Society eestikeelne veebitekst\n\nStaatus: kohalik ülevaatusmustand, avaldamata. Lähtekood: `app/localization/et/` ja olemasolevad eestikeelsed kanaprojekti moodulid. Genereeritud brauseris renderdatud tekstist.\n\n'+review.map(p=>'## '+p.route+'\n\nPealkiri: '+p.title+'\n\nKirjeldus: '+p.description+'\n\n'+p.body+'\n').join('\n'));}
- console.log(`PASS: ${translatedPaths.length} Estonian pages, 5 viewport widths, equivalent-page switches, metadata, catalogs, diagrams, all 6 interactive scenarios and automated accessibility checks. Planned languages return 404.`);
+ console.log(`PASS: ${translatedPaths.length} Estonian pages, 5 viewport widths, equivalent-page switches, metadata, catalogs, diagrams, all 6 interactive scenarios and automated accessibility checks. Availability follows the ${activeLocales.length}-language registry.`);
 }finally{if(browser)await browser.close();child.kill('SIGTERM');await delay(200);if(child.exitCode===null)child.kill('SIGKILL');}

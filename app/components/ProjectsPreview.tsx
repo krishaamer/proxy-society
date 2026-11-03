@@ -1,5 +1,6 @@
 import { localizedTree } from "../localization/render";
-import etCatalog from "../localization/et/projects.json";
+import {getCatalog} from "../localization/catalogs";
+import {contentLocale} from "../localization/locales";
 import styles from "./Projects.module.css";
 import { getProjects, type ProjectLocale } from "../projects-data";
 
@@ -21,7 +22,7 @@ const copy = {
 } as const;
 
 export default function ProjectsPreview({ locale }: { locale: ProjectLocale }) {
-  const t = copy[locale === "et" ? "en" : locale];
+  const t = copy[contentLocale(locale)];
   const projects = getProjects(locale);
   const base = locale === "zh-TW" ? "/zh-tw/projects" : "/projects";
 
@@ -50,5 +51,5 @@ export default function ProjectsPreview({ locale }: { locale: ProjectLocale }) {
         </div>
       </div>
     </section>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"projects"));
 }

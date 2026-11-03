@@ -1,10 +1,11 @@
 import { localizedTree } from "../localization/render";
-import etCatalog from "../localization/et/research.json";
+import {getCatalog} from "../localization/catalogs";
+import {contentLocale, type ActiveLocale} from "../localization/locales";
 import Link from "next/link";
 import SiteHeader from "./SiteHeader";
 import { researchTracks } from "./RelatedResearch";
 
-type Locale = "en" | "zh-TW" | "et";
+type Locale = ActiveLocale;
 
 const content = {
   en: {
@@ -57,7 +58,7 @@ const trackTranslations: Record<string, { title: string; copy: string }> = {
 };
 
 export default function ResearchIndex({ locale }: { locale: Locale }) {
-  const t = content[locale === "et" ? "en" : locale];
+  const t = content[contentLocale(locale)];
   const isChinese = locale === "zh-TW";
 
   return localizedTree((
@@ -117,5 +118,5 @@ export default function ResearchIndex({ locale }: { locale: Locale }) {
         <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
       </footer>
     </main>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"research"));
 }

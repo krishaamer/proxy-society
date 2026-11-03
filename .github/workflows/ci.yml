@@ -33,6 +33,8 @@ jobs:
         run: npm run test:navigation
       - name: Check Estonian translation coverage, navigation and interaction
         run: npm run test:localization
+      - name: Check every complete language and export rendered review text
+        run: npm run test:languages
       - name: Check critical production dependency advisories
         run: npm audit --omit=dev --audit-level=critical
 

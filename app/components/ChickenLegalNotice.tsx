@@ -1,6 +1,8 @@
+import {getCatalog} from "../localization/catalogs";
+import {localizedTree,translatedObject} from "../localization/render";
+import {sourceLocale, type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import { civicPortraits } from "../chicken-portrait-rights";
-import type { CivicLocale } from "../chicken-locales";
 import styles from "./ChickenLegalNotice.module.css";
 
 const copy = {
@@ -117,9 +119,9 @@ const links = [
   { label: "Public civic dataset", url: "https://github.com/krishaamer/proxy-society/blob/main/app/chicken-outreach-data.ts" }
 ];
 
-export default function ChickenLegalNotice({ locale }: { locale: CivicLocale }) {
-  const t = copy[locale];
-  return (
+export default function ChickenLegalNotice({ locale }: { locale: ActiveLocale }) {
+  const t = translatedObject(copy[sourceLocale(locale)],getCatalog(locale,"civic"));
+  return localizedTree((
     <main id="main-content" className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : locale}>
       <div className="ambient-grid" aria-hidden="true" />
       <SiteHeader
@@ -197,5 +199,5 @@ export default function ChickenLegalNotice({ locale }: { locale: CivicLocale }) 
         <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
       </footer>
     </main>
-  );
+  ), locale, getCatalog(locale,"civic"));
 }

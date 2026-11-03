@@ -1,11 +1,12 @@
 import { localizedTree } from "../localization/render";
-import etCatalog from "../localization/et/vari.json";
+import {getCatalog} from "../localization/catalogs";
+import {type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import SectionNav from "./SectionNav";
 import Link from "next/link";
 import styles from "./VariFilmClub.module.css";
 
-export type VariLocale = "en" | "zh-TW" | "et";
+export type VariLocale = ActiveLocale;
 
 const copy = {
   en: {
@@ -305,5 +306,5 @@ export default function VariFilmClub({ locale }: { locale: VariLocale }) {
         </div>
       </footer>
     </main>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"vari"));
 }

@@ -10,6 +10,8 @@ import {
   type ChickenMember,
 } from "../chicken-outreach-data";
 import type { CivicLocale } from "../chicken-locales";
+import {sourceLocale, type ActiveLocale, type TranslationCatalog} from "../localization/locales";
+import {localizedTree,translatedText,translatedObject} from "../localization/render";
 import { civicPortraits } from "../chicken-portrait-rights";
 import styles from "./ChickenOutreachTracker.module.css";
 
@@ -419,8 +421,8 @@ function normalizeName(value: string) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
 
-function actionDescription(action: ChickenAction, locale: CivicLocale) {
-  const t = text[locale].actions;
+function actionDescription(action: ChickenAction, locale: CivicLocale, catalog:TranslationCatalog = {}) {
+  const t = translatedObject(text[locale].actions,catalog);
   if (action.kind === "committee") {
     if (locale === "et") {
       const role = action.detail?.includes("Chair;")
@@ -438,7 +440,7 @@ function actionDescription(action: ChickenAction, locale: CivicLocale) {
           : "（委員）";
       return t.committee + role;
     }
-    return t.committee + (action.detail ? ": " + action.detail : "");
+    return t.committee + (action.detail ? ": " + translatedText(action.detail,catalog) : "");
   }
   return t[action.kind];
 }
@@ -449,8 +451,9 @@ function evidenceKind(member: ChickenMember): EvidenceFilter {
   return "unknown";
 }
 
-export default function ChickenOutreachTracker({ locale }: { locale: CivicLocale }) {
-  const t = text[locale];
+export default function ChickenOutreachTracker({ locale, catalog = {} }: { locale: ActiveLocale;catalog?:TranslationCatalog }) {
+  const copyLocale = sourceLocale(locale);
+  const t = translatedObject(text[copyLocale],catalog);
   const [query, setQuery] = useState("");
   const [evidence, setEvidence] = useState<EvidenceFilter>("all");
   const [outreach, setOutreach] = useState<OutreachFilter>("all");
@@ -490,7 +493,7 @@ export default function ChickenOutreachTracker({ locale }: { locale: CivicLocale
     setOutreach("all");
   };
 
-  return (
+  return localizedTree((
     <section id="outreach" className={styles.tracker} aria-labelledby="outreach-heading">
       <div className={styles.introduction}>
         <div>
@@ -611,7 +614,7 @@ export default function ChickenOutreachTracker({ locale }: { locale: CivicLocale
                 ) : null}
                 <p className={styles.languageNote}>{t.originalLanguage}</p>
                 <blockquote lang="et">“{quote.text}”</blockquote>
-<p className={styles.citationTitle}>{quote.sourcePublisher}{quote.sourceAuthor ? " · " + quote.sourceAuthor : ""}: <cite>{quote.sourceTitle}</cite></p>
+<p className={styles.citationTitle}>{quote.sourcePublisher}{quote.sourceAuthor ? " · " + quote.sourceAuthor : ""}: <cite lang="et">{quote.sourceTitle}</cite></p>
                 <a href={quote.source} aria-label={`${t.source}: ${quote.sourcePublisher}: ${quote.sourceTitle}`} target="_blank" rel="noopener noreferrer">{t.source}</a>
               </article>
             );
@@ -699,7 +702,7 @@ export default function ChickenOutreachTracker({ locale }: { locale: CivicLocale
                             member.publicResearch.category === "agriculture_and_food" ? t.agricultureCategory :
                             member.publicResearch.category === "other_official_statement" ? t.noTranscriptCategory : t.otherCategory}
                           </p>
-                          <p className={styles.researchTopic}>{member.publicResearch.sourceTitle}</p>
+                          <p className={styles.researchTopic} lang="et">{member.publicResearch.sourceTitle}</p>
                           {member.publicResearch.excerpt !== member.quote?.text && (
                             <blockquote lang="et">“{member.publicResearch.excerpt}”</blockquote>
                           )}
@@ -729,7 +732,7 @@ export default function ChickenOutreachTracker({ locale }: { locale: CivicLocale
                           <span>{t.originalLanguage} / {member.quote.date}</span>
                           <blockquote lang="et">“{member.quote.text}”</blockquote>
                           <p>{t.scope}: {locale === "zh-TW" ? (quoteContextZh[member.name] ?? member.quote.context) : locale === "et" ? (quoteContextEt[member.name] ?? "Tsitaadi tähendus sõltub täielikust kontekstist. See ei näita iseenesest saadiku hääletamiskavatsust.") : member.quote.context}</p>
-<p className={styles.citationTitle}>{member.quote.sourcePublisher}{member.quote.sourceAuthor ? " · " + member.quote.sourceAuthor : ""}: <cite>{member.quote.sourceTitle}</cite></p>
+<p className={styles.citationTitle}>{member.quote.sourcePublisher}{member.quote.sourceAuthor ? " · " + member.quote.sourceAuthor : ""}: <cite lang="et">{member.quote.sourceTitle}</cite></p>
                           <a href={member.quote.source} aria-label={`${t.sourceLabel}: ${member.name}: ${member.quote.sourceTitle}`} target="_blank" rel="noopener noreferrer">{t.sourceLabel}</a>
                         </div>
                       ) : <p className={styles.muted}>{t.noQuote}</p>}
@@ -739,8 +742,8 @@ export default function ChickenOutreachTracker({ locale }: { locale: CivicLocale
                           <ul>
                             {member.actions.map((action) => (
                               <li key={action.kind}>
-                                <span>{actionDescription(action, locale)} ({action.date})</span>
-                                <a href={action.source} aria-label={`${t.sourceLabel}: ${member.name}: ${actionDescription(action, locale)} (${action.date})`} target="_blank" rel="noopener noreferrer">{t.sourceLabel}</a>
+                                <span>{actionDescription(action, copyLocale, catalog)} ({action.date})</span>
+                                <a href={action.source} aria-label={`${t.sourceLabel}: ${member.name}: ${actionDescription(action, copyLocale, catalog)} (${action.date})`} target="_blank" rel="noopener noreferrer">{t.sourceLabel}</a>
                               </li>
                             ))}
                           </ul>
@@ -796,5 +799,5 @@ export default function ChickenOutreachTracker({ locale }: { locale: CivicLocale
         </div>
       </div>
     </section>
-  );
+  ), locale, catalog);
 }

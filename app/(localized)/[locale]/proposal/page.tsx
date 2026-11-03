@@ -1,7 +1,10 @@
-import type {Metadata} from "next";
+import {metadata as sourceMetadata} from "../../../(en)/proposal/page";
+import {requireLocale,localizedMetadata} from "../../../localization/metadata";
 import EnglishPage from "../../../(en)/proposal/page";
 import {localizedTree} from "../../../localization/render";
-import {pageAlternates} from "../../../localization/locales";
-import catalog from "../../../localization/et/proposal.json";
-export const metadata:Metadata={title:'Kohalolu arhitektuur',description:'Arhitektuurse uurimuse ettepanek: mis teeb ise kohal olemise väärtuslikuks ja kuidas saab ruum seda toetada?',alternates:pageAlternates("/proposal","et")};
-export default function Page(){return localizedTree(EnglishPage(),"et",catalog);}
+import {getCatalog} from "../../../localization/catalogs";
+type Props={params:Promise<{locale:string}>};
+export async function generateMetadata({params}:Props){const locale=requireLocale((await params).locale);return localizedMetadata(locale,"/proposal",sourceMetadata,"proposal");}
+export default async function Page({params}:Props){const locale=requireLocale((await params).locale);
+ return localizedTree(EnglishPage(),locale,getCatalog(locale,"proposal"));
+}

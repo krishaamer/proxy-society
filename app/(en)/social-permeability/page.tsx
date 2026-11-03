@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { localizedTree } from "../../localization/render";
 import { pageAlternates, type ActiveLocale } from "../../localization/locales";
-import etCatalog from "../../localization/et/permeability.json";
+import {getCatalog} from "../../localization/catalogs";
 import RelatedResearch, { researchLanguageLinks } from "../../components/RelatedResearch";
 import SiteHeader from "../../components/SiteHeader";
 import type { Metadata } from "next";
@@ -91,7 +91,7 @@ function CityMapDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
         <text data-fit-width="990" x="52" y="626" fontSize="12" letterSpacing="2" opacity="0.62">CIRCLE SIZE = MEANINGFUL ENCOUNTER RATE / RING = REPEAT OBSERVATIONS</text>
       </g>
     </svg>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"permeability"));
 }
 
 function SpatialSceneDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
@@ -128,7 +128,7 @@ function SpatialSceneDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) 
         <path d="M892 232 H934 M897 285 H943" stroke="#111" strokeWidth="2" strokeDasharray="4 5" />
       </g>
     </svg>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"permeability"));
 }
 
 function RouteDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
@@ -156,7 +156,7 @@ function RouteDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
         <text data-fit-width="160" x="650" y="410" opacity="0.62">SOLID: SHORTEST ROUTE</text><text data-fit-width="210" x="830" y="410">DASHED: SERENDIPITY ROUTE</text>
       </g>
     </svg>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"permeability"));
 }
 
 function EncounterDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
@@ -179,7 +179,7 @@ function EncounterDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
         <text x="550" y="270" fontSize="16">EVENT: conversation begins / continues / changes trajectory</text>
       </g>
     </svg>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"permeability"));
 }
 
 export default function SocialPermeabilityPage() {

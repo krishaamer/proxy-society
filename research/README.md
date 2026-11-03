@@ -4,7 +4,7 @@ This is the project's research index. Index updated 4 November 2026 (Asia/Tokyo)
 
 ## Website languages
 
-- [Estonian translation, terminology and wider language plan](localization/README.md): 21 local Estonian routes; all official EU languages plus Japanese, Korean and Ukrainian prepared in the locale registry. Existing English and Traditional Chinese retained. [Review copy and provenance](../writing/localization/README.md).
+- [Website languages, terminology and verification](localization/README.md): 25 new assistant translations with editorial review, 21 routes each, following the Estonian-first phase. All official EU languages plus Japanese, Korean and Ukrainian; existing English and Traditional Chinese retained. [Translation record](../writing/localization/multilingual-rollout.md) · [Reading copies and local previews](../writing/localization/copy/README.md).
 
 ## Civic evidence and accountability
 
@@ -37,7 +37,7 @@ This is the project's research index. Index updated 4 November 2026 (Asia/Tokyo)
 - [CSV tracker](phd-contact-map/contacts.csv) and [structured records](phd-contact-map/contacts.json).
 - [Prepared writing index](../writing/README.md): the current architecture track, earlier proposal, social permeability, human intent and first-contact wording.
 
-The current architecture framing proposes a civic-building threshold pilot and comparison with ordinary booking, fixed automation and human assistance. It treats robot circulation and dedicated entrances as hypotheses to test. The website source is [app/architecture/page.tsx](../app/architecture/page.tsx).
+The current architecture framing proposes a civic-building threshold pilot and comparison with ordinary booking, fixed automation and human assistance. It treats robot circulation and dedicated entrances as hypotheses to test. The website source is [app/architecture/page.tsx](../app/%28en%29/architecture/page.tsx).
 
 Next research work is to prepare programme-specific fit material using the recruitment screen, confirm formal eligibility and funding terms, and narrow the pilot to one willing operator and bounded task. Methods and access permissions need agreement. These are proposed next steps, not agreed collaborations.
 
@@ -46,10 +46,10 @@ Next research work is to prepare programme-specific fit material using the recru
 | Strand | Current source | Readable writing record |
 | --- | --- | --- |
 | Agent etiquette and delegated social action | [Site content](../app/site-content.ts) | [Agent etiquette](../writing/propositions/agent-etiquette.md) |
-| Architecture of delegated presence | [Architecture route](../app/architecture/page.tsx) | [Current architecture research brief](../writing/proposals/architecture-of-delegated-presence.md) |
-| Architecture of presence | [Proposal route](../app/proposal/page.tsx) and [proposal data](../app/proposal/data.ts) | [Earlier proposal framing](../writing/proposals/architecture-of-presence.md) |
-| Social permeability | [Social permeability route](../app/social-permeability/page.tsx) | [Social permeability map](../writing/propositions/social-permeability-map.md) |
-| Maintaining human intent | [Human intent route](../app/human-intent/page.tsx) | [Human intent proposition](../writing/propositions/maintaining-human-intent.md) |
+| Architecture of delegated presence | [Architecture route](../app/%28en%29/architecture/page.tsx) | [Current architecture research brief](../writing/proposals/architecture-of-delegated-presence.md) |
+| Architecture of presence | [Proposal route](../app/%28en%29/proposal/page.tsx) and [proposal data](../app/proposal/data.ts) | [Earlier proposal framing](../writing/proposals/architecture-of-presence.md) |
+| Social permeability | [Social permeability route](../app/%28en%29/social-permeability/page.tsx) | [Social permeability map](../writing/propositions/social-permeability-map.md) |
+| Maintaining human intent | [Human intent route](../app/%28en%29/human-intent/page.tsx) | [Human intent proposition](../writing/propositions/maintaining-human-intent.md) |
 
 ## Field projects
 

@@ -1,5 +1,5 @@
 import { Children, cloneElement, isValidElement, type ReactNode, type ReactElement } from "react";
-import { localizeHref, type ActiveLocale, type TranslationCatalog } from "./locales";
+import { htmlLanguages, localizeHref, type ActiveLocale, type TranslationCatalog } from "./locales";
 
 export function translatedText(value: string, catalog: TranslationCatalog): string {
   const key = value.replace(/\s+/g," ").trim();
@@ -13,7 +13,7 @@ export function translatedText(value: string, catalog: TranslationCatalog): stri
  * Child components with a locale prop render their own scoped catalog.
  */
 export function localizedTree(node: ReactNode, locale: ActiveLocale, catalog: TranslationCatalog): ReactNode {
-  if (locale !== "et") return node;
+  if (locale === "en" || locale === "zh-TW") return node;
   if (typeof node === "string") return translatedText(node,catalog);
   if (Array.isArray(node)) return Children.map(node,child=>localizedTree(child,locale,catalog));
   if (!isValidElement(node)) return node;
@@ -25,13 +25,13 @@ export function localizedTree(node: ReactNode, locale: ActiveLocale, catalog: Tr
     if (typeof value === "string") props[key] = translatedText(value,catalog);
   }
   if ("locale" in element.props) props.locale = locale;
-  if (element.type === "main") props.lang = locale;
+  if (element.type === "main") props.lang = htmlLanguages[locale];
   if (element.type === "text" && element.props["data-fit-width"]) {
     const width = Number(element.props["data-fit-width"]);
     const copy = String(props.children ?? "");
     const fontSize = Number(element.props.fontSize ?? 14);
     const letterSpacing = Number(element.props.letterSpacing ?? 0);
-    if (copy.length * (fontSize * 0.65 + letterSpacing) > width) {
+    if (copy.length * (fontSize * (/[^\u0000-\u024f\u0370-\u052f]/.test(copy) && (locale === "ja" || locale === "ko") ? 1.05 : 0.65) + letterSpacing) > width) {
       props.textLength = width;
       props.lengthAdjust = "spacingAndGlyphs";
     }
@@ -54,9 +54,18 @@ export function localizedTree(node: ReactNode, locale: ActiveLocale, catalog: Tr
   if (typeof href === "string" && !isLanguageLink) {
     props.href = localizeHref(href,locale);
     if (props.href !== href) {
-      if (element.props.hrefLang === "en") props.hrefLang = "et";
-      if (element.props.lang === "en") props.lang = "et";
+      if (element.props.hrefLang === "en") props.hrefLang = htmlLanguages[locale];
+      if (element.props.lang === "en") props.lang = htmlLanguages[locale];
     }
   }
   return cloneElement(element,props);
+}
+
+/** Translate copy before interpolation so accessible names and compound labels
+ * use the same wording as their visible control. Raw source records stay intact. */
+export function translatedObject<T>(value:T,catalog:TranslationCatalog):T {
+ if(typeof value==="string")return translatedText(value,catalog) as T;
+ if(Array.isArray(value))return value.map(item=>translatedObject(item,catalog)) as T;
+ if(value&&typeof value==="object")return Object.fromEntries(Object.entries(value).map(([key,item])=>[key,translatedObject(item,catalog)])) as T;
+ return value;
 }

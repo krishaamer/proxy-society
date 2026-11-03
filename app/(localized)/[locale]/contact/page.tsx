@@ -1,5 +1,8 @@
-import type { Metadata } from "next";
+import {metadata as sourceMetadata} from "../../../(en)/contact/page";
+import {requireLocale,localizedMetadata} from "../../../localization/metadata";
 import Content from "../../../components/ContactPage";
-import {pageAlternates} from "../../../localization/locales";
-export const metadata:Metadata={title:'Kontakt',description:'Kirjuta Proxy Societyle uurimistöö, koostöö, filmide või ühiste küsimuste asjus.',alternates:pageAlternates("/contact","et")};
-export default function Page(){return <Content locale="et"/>;}
+type Props={params:Promise<{locale:string}>};
+export async function generateMetadata({params}:Props){const locale=requireLocale((await params).locale);return localizedMetadata(locale,"/contact",sourceMetadata,"contact");}
+export default async function Page({params}:Props){const locale=requireLocale((await params).locale);
+ return <Content locale={locale}/>;
+}

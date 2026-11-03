@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import ts from 'typescript';
+const readModule=async path=>import('data:text/javascript;base64,'+Buffer.from(ts.transpileModule(fs.readFileSync(path,'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText).toString('base64'));
+const {chickenMembers}=await readModule('app/chicken-outreach-data.ts');
+const {civicPortraits}=await readModule('app/chicken-portrait-rights.ts');
+export const publicIdentities=new Set(['haam-pay','MODE: HUMAN_PROXY / v0.1','24 FPS','hello@proxysociety.org ↗','Jahu tn 14-219, Põhja-Tallinna linnaosa, 10415 Tallinn, Harju maakond, Estonia']);
+for(const member of chickenMembers){publicIdentities.add(member.name);if(member.publicResearch?.sourceTitle)publicIdentities.add(member.publicResearch.sourceTitle);if(member.quote){for(const k of ['sourceTitle','sourcePublisher','sourceAuthor'])if(member.quote[k])publicIdentities.add(member.quote[k]);if(member.quote.sourceAuthor)publicIdentities.add('· '+member.quote.sourceAuthor);}}
+for(const portrait of Object.values(civicPortraits))for(const key of ['credit','attribution','license'])if(portrait[key])publicIdentities.add(portrait[key]);
+const ast=ts.createSourceFile('lineage.tsx',fs.readFileSync('app/components/LineageTrail.tsx','utf8'),ts.ScriptTarget.Latest,true,ts.ScriptKind.TSX);
+function walk(n){if(ts.isPropertyAssignment(n)&&n.name.getText(ast)==='creator'&&ts.isStringLiteral(n.initializer)&&n.initializer.text!=='Korean educational media')publicIdentities.add(n.initializer.text);ts.forEachChild(n,walk);}walk(ast);

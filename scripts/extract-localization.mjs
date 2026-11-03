@@ -28,12 +28,13 @@ for (const [scope,paths] of Object.entries(files)) {
         if (ts.isJsxText(node)) value = decode(value);
         const normalized = value.replace(/\s+/g,' ').trim();
         let allowed = /[A-Za-z]/.test(normalized) && !/[\u3400-\u9fff]/.test(normalized);
+        if (ts.isCallExpression(parent) && parent.expression.getText(source)==="getCatalog") allowed=false;
         if (ts.isImportDeclaration(parent) || ts.isExportDeclaration(parent) || ts.isLiteralTypeNode(parent)) allowed=false;
         if (ts.isJsxAttribute(parent) && !['alt','aria-label','title','placeholder'].includes(parent.name.text)) allowed=false;
         if (ts.isPropertyAssignment(parent) && excludedKeys.has(parent.name.getText(source))) allowed=false;
         if (/^(https?:|mailto:|\/\S|#|\.|[a-z]+(?:-[a-z]+)+$)/.test(normalized)) allowed=false;
         if (/^[a-zA-Z][a-zA-Z0-9_]*$/.test(normalized) && normalized.length<3) allowed=false;
-        if (/^(use client|en|zh-TW|zh-Hant-TW|et|delegate|human|care|low|context|high|current|direct|button|string|number|true|false)$/.test(normalized)) allowed=false;
+        if (/^(use client|en|zh-TW|zh-Hant-TW|zh-Hant|et|delegate|human|care|low|context|high|current|direct|button|string|number|true|false)$/.test(normalized)) allowed=false;
         if (allowed) values.add(normalized);
       }
       ts.forEachChild(node,visit);

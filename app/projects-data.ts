@@ -1,4 +1,5 @@
-export type ProjectLocale = "en" | "zh-TW" | "et";
+import type {ActiveLocale} from "./localization/locales";
+export type ProjectLocale = ActiveLocale;
 
 export type ProjectCase = {
   number: string;

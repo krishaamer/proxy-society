@@ -1,0 +1,21 @@
+# Greek assistant translation and editorial review
+
+Status: complete local draft; not activated or published. Reviewed 2026-11-04.
+
+Source: ordered `writing/localization/multilingual-source.json`, SHA-256 `0c9764a3d490c61ecc2650fa8cdee9cba8fa78aff01063cf4b1c79791ec814d2`, revision 717bb25. Output: `app/localization/drafts/el.json`. Additional files: six SVG labels in `app/localization/assets/el.json`; all 27 ordered strings from `writing/localization/supplemental-source.json` in `app/localization/supplemental/el.json`. Source inventory unchanged.
+
+All 13 scopes and 1,475 prose strings are present in exact source order. JSON parsing, scope order and lengths, nonempty strings, numerical tokens, repeated-source consistency and paragraph completeness were checked. Unchanged long strings are original publication titles, addresses, credits and technical identities. The split proposal title intentionally reads «Η ΑΡΧΙΤΕΚΤΟΝΙΚΗ / ΤΗΣ ΠΑΡΟΥΣΙΑΣ». Technical contact/page remain unchanged; raw SYS/FIELD rows match the translated supplemental values.
+
+Public-facing copy uses direct singular address. Lasting intent is «ανθρώπινη βούληση», a specific intention «πρόθεση», and agency «δυνατότητα δράσης», distinct from an AI «πράκτορας». Proxy is «εκπρόσωπος». Delegated presence is expressed naturally as «παρουσία μέσω εκπροσώπου»; the surrounding paragraphs preserve authorization, scope and responsibility. Harness is «πλαίσιο διακυβέρνησης» and bounded authority is generally «εξουσιοδότηση». Social etiquette uses the accessible «καλοί τρόποι», with research/draft qualifications intact. Authorship remains explicit as «δημιουργική πατρότητα» and human handoff restores «πατρότητα της πράξης». The home thesis link is the central idea; actual degree dissertations retain their academic context. Humane architecture is «ανθρωποκεντρική αρχιτεκτονική» and physical co-presence is «συμπαρουσία».
+
+Editorial review covered complete paragraphs and especially conditional GDPR grounds, copyright exceptions, retention and rights, civic attribution, 23/28 October dates, drafts versus confirmed contact, and procedural versus substantive votes. ΓΚΠΔ is explained alongside preserved GDPR. The 27 supplemental strings retain truncated-excerpt warnings, personal-versus-committee distinctions and limits on inferred votes. No MP position, confirmed event, legal guarantee or personal experience was added. Original publication titles, names, IDs, dates and system values remain intact.
+
+No known missing content or blocking issue remains. This is an assistant translation/editorial review, not native-speaker certification or independent human review. Rendered diagram fit and final human language review remain downstream checks.
+
+Independent RO/EL sample feedback applied: civic[128] now says «τεκμηρίωση στο πλαίσιο της συμμετοχής στα κοινά», making civic documentation explicit instead of implying documentation of citizens. The related civic-dataset label was clarified too; other civic-purpose phrases were checked and remain about public participation/parliamentary activity. Home[35] was smoothed to remove the repeated design noun/verb. The independent sample found no further substantive legal/evidence issue.
+
+Representative-interaction scan: common[24] and home[103] retain design FOR machines acting on behalf of people. Related home[13]/[36] headings now explicitly say design FOR agents, avoiding the earlier possible reading as only human interaction WITH agents. The historic human-uses-computer versus computer-acts-for-human distinction remains.
+
+Explicit-prohibition check: projects[32] describes actions the person does not want, with access/portability-only and no unauthorized deletion boundaries retained; it does not characterize the person as having malicious intentions.
+
+Contextual diagram/title follow-up: architecture[57]/[99] now keep generic handoff/transfer distinct from the separate RETURN stage [101], because objects, information or responsibility may pass at [100]. Standalone architecture[120] was checked separately from the reordered intent[120–121] title; corrected the inherited verbal fragment (KO/GA) or genitive form (RO/EL) to a standalone human-intent noun phrase.

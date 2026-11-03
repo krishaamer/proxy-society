@@ -4,6 +4,8 @@ Status: **local review draft; not deployed**. Begun 3 November, checked 4 Novemb
 
 [Rendered Estonian copy](estonian-copy.md) · [Language plan and terminology](../../research/localization/README.md) · [Source string inventory](source-strings.json) · [Original route hashes](source-route-hashes.json)
 
+**Follow-on:** [25-language translation record](multilingual-rollout.md) · [Reading copies](copy/README.md). This page retains the Estonian-first phase history.
+
 ## Source and voice
 
 The English website at revision `24d11bd5320bc9fa6387a76e022fc6d71f9f9f87` is the translation source. The 11 published project cases, four research articles, overview, research index, contact page, VARI and existing Estonian rights notice give 21 Estonian page routes. Existing Traditional Chinese copy remains in use. Unpublished work in another checkout, including its additional project and design-system work, is outside this version.

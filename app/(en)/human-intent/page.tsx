@@ -1,6 +1,6 @@
 import { localizedTree } from "../../localization/render";
 import { pageAlternates, type ActiveLocale } from "../../localization/locales";
-import etCatalog from "../../localization/et/intent.json";
+import {getCatalog} from "../../localization/catalogs";
 import RelatedResearch, { researchLanguageLinks } from "../../components/RelatedResearch";
 import SectionNav from "../../components/SectionNav";
 import SiteHeader from "../../components/SiteHeader";
@@ -216,7 +216,7 @@ function IntentFlowDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
         <text x="600" y="549" textAnchor="middle" fill="#a3a0b7" fontSize="12">not just the first prompt</text>
       </g>
     </svg>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"intent"));
 }
 
 function SpatialPermissionDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
@@ -257,7 +257,7 @@ function SpatialPermissionDiagram({ locale = "en" }: { locale?: ActiveLocale } =
         <text data-fit-width="1080" x="58" y="458" fill="#6f6a86" fontSize="12">A DOOR BECOMES AN AUTHORITY BOUNDARY, NOT ONLY A PHYSICAL BOUNDARY.</text>
       </g>
     </svg>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"intent"));
 }
 
 export default function HumanIntentPage() {

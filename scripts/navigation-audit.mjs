@@ -9,6 +9,7 @@ import { join, relative, sep } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
+import {registry} from "./language-registry.mjs";
 
 const port = 34571;
 const base = "http://127.0.0.1:" + port;
@@ -69,7 +70,8 @@ async function main() {
     assert.match(html, /<h1\b/, "Missing primary heading: " + path);
     assert.match(html, /class="desktop-nav"/, "Missing site-wide navigation: " + path);
     assert.match(html, /class="mobile-menu"/, "Missing mobile menu: " + path);
-    assert(html.includes('href="/research"') || html.includes('href="/zh-tw/research"') || html.includes('href="/et/research"'), "Missing research hub navigation: " + path);
+    const locale=registry.activeLocales.find(code=>code!=="en"&&(path==="/"+code.toLowerCase()||path.startsWith("/"+code.toLowerCase()+"/")))??"en";
+    assert(html.includes('href="'+registry.localePath(locale,"/research")+'"'), "Missing research hub navigation: " + path);
 
     const links = [...html.matchAll(/<a\b[^>]*href="([^"]+)"/g)]
       .map(match => match[1].replaceAll("&amp;", "&"))
@@ -115,9 +117,9 @@ async function main() {
   for (const [start, target] of [["/", "/research"], ["/zh-tw", "/zh-tw/research"], ["/social-permeability", "/research"]]) {
     await mobile.goto(base + start);
     const menu = mobile.locator(".mobile-menu");
-    assert(await menu.locator("summary").isVisible(), "Mobile menu trigger hidden: " + start);
+    assert(await menu.locator(":scope > summary").isVisible(), "Mobile menu trigger hidden: " + start);
     assert(!(await mobile.locator(".desktop-nav").isVisible()), "Desktop links visible at mobile size: " + start);
-    await menu.locator("summary").focus();
+    await menu.locator(":scope > summary").focus();
     await mobile.keyboard.press("Enter");
     assert(await menu.evaluate(element => element.open), "Enter did not open mobile menu: " + start);
     const item = menu.locator('nav a[href="' + target + '"]');

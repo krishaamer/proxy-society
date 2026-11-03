@@ -1,8 +1,9 @@
-import { localizedTree } from "../localization/render";
-import etCatalog from "../localization/et/lineage.json";
+import { localizedTree, translatedText } from "../localization/render";
+import {getCatalog} from "../localization/catalogs";
+import {htmlLanguages,type ActiveLocale} from "../localization/locales";
 import styles from "./LineageTrail.module.css";
 
-type Locale = "en" | "zh-TW" | "et";
+type Locale = ActiveLocale;
 
 type LineageEntry = {
   year: string;
@@ -357,6 +358,7 @@ const traditionalChineseEntries: LineageEntry[] = [
 
 export default function LineageTrail({ locale }: { locale: Locale }) {
   const isChinese = locale === "zh-TW";
+  const catalog=getCatalog(locale,"lineage");
   const entries = isChinese ? traditionalChineseEntries : englishEntries;
 
   return localizedTree((
@@ -381,6 +383,9 @@ export default function LineageTrail({ locale }: { locale: Locale }) {
             .filter(Boolean)
             .join(" ");
 
+          const titleTranslation=translatedText(item.title,catalog);
+          const originalTitleLanguage=/[\uac00-\ud7af]/.test(item.title)?"ko":/[\u3400-\u9fff]/.test(item.title)?"zh-Hant":"en";
+          const titleLanguage=titleTranslation===item.title?originalTitleLanguage:htmlLanguages[locale];
           return (
             <a
               className={className}
@@ -396,7 +401,7 @@ export default function LineageTrail({ locale }: { locale: Locale }) {
               </div>
               <div className={styles.identity}>
                 <small>{item.medium} / {item.relation}</small>
-                <h3>{item.title}</h3>
+                <h3 lang={titleLanguage}>{item.title}</h3>
                 <span>{item.creator}</span>
               </div>
               <p className={styles.breadcrumb}>{item.breadcrumb}</p>
@@ -406,5 +411,5 @@ export default function LineageTrail({ locale }: { locale: Locale }) {
         })}
       </div>
     </div>
-  ), locale, etCatalog);
+  ), locale, catalog);
 }

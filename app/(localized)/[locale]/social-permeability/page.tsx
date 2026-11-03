@@ -1,7 +1,10 @@
-import type {Metadata} from "next";
+import {metadata as sourceMetadata} from "../../../(en)/social-permeability/page";
+import {requireLocale,localizedMetadata} from "../../../localization/metadata";
 import EnglishPage from "../../../(en)/social-permeability/page";
 import {localizedTree} from "../../../localization/render";
-import {pageAlternates} from "../../../localization/locales";
-import catalog from "../../../localization/et/permeability.json";
-export const metadata:Metadata={title:'Sotsiaalne läbitavus',description:'Uurime ruume ja olukordi, kus võõraste inimeste tähenduslikud kohtumised saavad võimalikuks.',alternates:pageAlternates("/social-permeability","et")};
-export default function Page(){return localizedTree(EnglishPage(),"et",catalog);}
+import {getCatalog} from "../../../localization/catalogs";
+type Props={params:Promise<{locale:string}>};
+export async function generateMetadata({params}:Props){const locale=requireLocale((await params).locale);return localizedMetadata(locale,"/social-permeability",sourceMetadata,"permeability");}
+export default async function Page({params}:Props){const locale=requireLocale((await params).locale);
+ return localizedTree(EnglishPage(),locale,getCatalog(locale,"permeability"));
+}

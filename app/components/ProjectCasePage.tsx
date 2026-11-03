@@ -1,5 +1,6 @@
 import { localizedTree } from "../localization/render";
-import etCatalog from "../localization/et/projects.json";
+import {getCatalog} from "../localization/catalogs";
+import {contentLocale, sourceLocale, type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import Link from "next/link";
 import styles from "./Projects.module.css";
@@ -7,7 +8,7 @@ import ChickenOutreachTracker from "./ChickenOutreachTracker";
 import ChickenLegislativeUpdate from "./ChickenLegislativeUpdate";
 import { chickenLegislativeSources } from "../chicken-legislation";
 import { getProject, getProjects } from "../projects-data";
-import { civicLanguageRoutes, estonianChickensProject, type CivicLocale } from "../chicken-locales";
+import {civicLanguageRoutes, estonianChickensProject} from "../chicken-locales";
 
 const labels = {
   en: {
@@ -66,15 +67,15 @@ const civicUpdate = {
   }
 } as const;
 
-export default function ProjectCasePage({ locale, slug }: { locale: CivicLocale; slug: string }) {
-  const t = labels[locale];
-  const fallbackLocale = locale === "et" ? "en" : locale;
+export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale; slug: string }) {
+  const t = labels[sourceLocale(locale)];
+  const fallbackLocale = contentLocale(locale);
   const projects = getProjects(fallbackLocale);
   const originalProject = locale === "et" && slug === "chickens-no-cages"
     ? estonianChickensProject : getProject(slug, fallbackLocale);
   if (!originalProject) return null;
   const civic = slug === "chickens-no-cages";
-  const update = civicUpdate[locale];
+  const update = civicUpdate[sourceLocale(locale)];
   const project = civic ? {
     ...originalProject,
     status: update.status,
@@ -132,7 +133,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: CivicLocale;
         {civic && <>
           <ChickenLegislativeUpdate locale={locale} />
           <div className={styles.boundary}><span>28.10.2026 / 23.10.2026</span><p>{update.historical}</p></div>
-          <ChickenOutreachTracker locale={locale} />
+          <ChickenOutreachTracker locale={locale} catalog={getCatalog(locale,"civic")} />
         </>}
         <div className={styles.signalGrid}>
           <article className={styles.signal}><span>01 / {t.intent}</span><h2>{t.intent}</h2><p>{project.humanIntent}</p></article>
@@ -163,5 +164,5 @@ export default function ProjectCasePage({ locale, slug }: { locale: CivicLocale;
         <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
       </footer>
     </main>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"projects"));
 }

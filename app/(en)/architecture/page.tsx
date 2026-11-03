@@ -1,6 +1,6 @@
 import { localizedTree } from "../../localization/render";
 import { pageAlternates, type ActiveLocale } from "../../localization/locales";
-import etCatalog from "../../localization/et/architecture.json";
+import {getCatalog} from "../../localization/catalogs";
 import RelatedResearch, { researchLanguageLinks } from "../../components/RelatedResearch";
 import SectionNav from "../../components/SectionNav";
 import SiteHeader from "../../components/SiteHeader";
@@ -112,7 +112,7 @@ function ThresholdDiagram({ locale = "en" }: { locale?: ActiveLocale } = {}) {
         <text data-fit-width="454" x="666" y="419" fill="#f5f4ff" fontSize="17">How should space make the limits of delegated authority understandable?</text>
       </g>
     </svg>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"architecture"));
 }
 
 export default function ArchitecturePage() {

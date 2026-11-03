@@ -1,5 +1,8 @@
-import type { Metadata } from "next";
+import {metadata as sourceMetadata} from "../../../(en)/projects/page";
+import {requireLocale,localizedMetadata} from "../../../localization/metadata";
 import Content from "../../../components/ProjectsIndex";
-import {pageAlternates} from "../../../localization/locales";
-export const metadata:Metadata={title:'Projektid',description:'Proxy Society projektid näitavad, kuidas inimese soov liigub tegudeni ja millised piirid peavad seejuures säilima.',alternates:pageAlternates("/projects","et")};
-export default function Page(){return <Content locale="et"/>;}
+type Props={params:Promise<{locale:string}>};
+export async function generateMetadata({params}:Props){const locale=requireLocale((await params).locale);return localizedMetadata(locale,"/projects",sourceMetadata,"projects");}
+export default async function Page({params}:Props){const locale=requireLocale((await params).locale);
+ return <Content locale={locale}/>;
+}

@@ -1,9 +1,10 @@
 import { localizedTree } from "../localization/render";
-import etCatalog from "../localization/et/contact.json";
+import {getCatalog} from "../localization/catalogs";
+import {contentLocale, type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import styles from "./ContactPage.module.css";
 
-type Locale = "en" | "zh-TW" | "et";
+type Locale = ActiveLocale;
 
 const content = {
   en: {
@@ -87,7 +88,7 @@ const content = {
 } as const;
 
 export default function ContactPage({ locale }: { locale: Locale }) {
-  const t = content[locale === "et" ? "en" : locale];
+  const t = content[contentLocale(locale)];
 
   return localizedTree((
     <main id="main-content" lang={t.lang}>
@@ -200,5 +201,5 @@ export default function ContactPage({ locale }: { locale: Locale }) {
         </a>
       </footer>
     </main>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"contact"));
 }

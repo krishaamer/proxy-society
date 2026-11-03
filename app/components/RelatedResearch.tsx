@@ -1,5 +1,6 @@
 import { localizedTree } from "../localization/render";
-import etCatalog from "../localization/et/research.json";
+import {getCatalog} from "../localization/catalogs";
+import {type ActiveLocale} from "../localization/locales";
 import Link from "next/link";
 
 export const researchTracks = [
@@ -36,7 +37,7 @@ export const researchLanguageLinks = [{
   ariaLabel: "Traditional Chinese research overview. This article is available in English and Estonian."
 }];
 
-export default function RelatedResearch({ current, locale = "en" }: { current?: string; locale?: "en" | "zh-TW" | "et" }) {
+export default function RelatedResearch({ current, locale = "en" }: { current?: string; locale?: ActiveLocale }) {
   return localizedTree((
     <section className="section shell related-research" aria-labelledby="related-research-heading">
       <div className="section-heading compact">
@@ -57,5 +58,5 @@ export default function RelatedResearch({ current, locale = "en" }: { current?: 
         ))}
       </nav>
     </section>
-  ), locale, etCatalog);
+  ), locale, getCatalog(locale,"research"));
 }

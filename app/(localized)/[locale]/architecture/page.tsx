@@ -1,7 +1,10 @@
-import type {Metadata} from "next";
+import {metadata as sourceMetadata} from "../../../(en)/architecture/page";
+import {requireLocale,localizedMetadata} from "../../../localization/metadata";
 import EnglishPage from "../../../(en)/architecture/page";
 import {localizedTree} from "../../../localization/render";
-import {pageAlternates} from "../../../localization/locales";
-import catalog from "../../../localization/et/architecture.json";
-export const metadata:Metadata={title:'Delegeeritud kohalolu arhitektuur',description:'Kuidas muutuvad hooned, läved ja avalik ruum, kui meie eest tegutsevad AI esindajad?',alternates:pageAlternates("/architecture","et")};
-export default function Page(){return localizedTree(EnglishPage(),"et",catalog);}
+import {getCatalog} from "../../../localization/catalogs";
+type Props={params:Promise<{locale:string}>};
+export async function generateMetadata({params}:Props){const locale=requireLocale((await params).locale);return localizedMetadata(locale,"/architecture",sourceMetadata,"architecture");}
+export default async function Page({params}:Props){const locale=requireLocale((await params).locale);
+ return localizedTree(EnglishPage(),locale,getCatalog(locale,"architecture"));
+}

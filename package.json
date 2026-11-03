@@ -4,14 +4,16 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/compile-translations.mjs --all-requested && next build",
     "start": "next start",
     "lint": "eslint .",
     "test:smoke": "node scripts/smoke-civic.mjs",
     "test:navigation": "node scripts/navigation-audit.mjs",
     "test:a11y": "node scripts/a11y-civic.mjs",
     "test:research": "node scripts/validate-chicken-citations.mjs",
-    "test:localization": "node scripts/extract-localization.mjs && node scripts/localization-audit.mjs"
+    "test:localization": "node scripts/extract-localization.mjs && node scripts/localization-audit.mjs",
+    "localization:compile": "node scripts/compile-translations.mjs",
+    "test:languages": "node scripts/audit-languages.mjs"
   },
   "dependencies": {
     "next": "16.4.2",

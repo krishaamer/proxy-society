@@ -1,7 +1,10 @@
-import type {Metadata} from "next";
+import {metadata as sourceMetadata} from "../../../(en)/human-intent/page";
+import {requireLocale,localizedMetadata} from "../../../localization/metadata";
 import EnglishPage from "../../../(en)/human-intent/page";
 import {localizedTree} from "../../../localization/render";
-import {pageAlternates} from "../../../localization/locales";
-import catalog from "../../../localization/et/intent.json";
-export const metadata:Metadata={title:'Inimese tahte hoidmine',description:'Kuidas säilib inimese tahe, kui anname otsuseid ja tegevusi üle AI-le, organisatsioonidele ja institutsioonidele?',alternates:pageAlternates("/human-intent","et")};
-export default function Page(){return localizedTree(EnglishPage(),"et",catalog);}
+import {getCatalog} from "../../../localization/catalogs";
+type Props={params:Promise<{locale:string}>};
+export async function generateMetadata({params}:Props){const locale=requireLocale((await params).locale);return localizedMetadata(locale,"/human-intent",sourceMetadata,"intent");}
+export default async function Page({params}:Props){const locale=requireLocale((await params).locale);
+ return localizedTree(EnglishPage(),locale,getCatalog(locale,"intent"));
+}
