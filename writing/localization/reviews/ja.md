@@ -1,0 +1,20 @@
+# Japanese assistant translation and editorial review
+
+Status: complete local translation draft; not activated or published.
+Source: `writing/localization/multilingual-source.json`, semantic source revision 717bb25, SHA-256 `0c9764a3d490c61ecc2650fa8cdee9cba8fa78aff01063cf4b1c79791ec814d2`.
+
+Completed seven scopes and independently reviewed the six previously prepared scopes against the English source. All 13 scopes / 1,475 strings are present in exact source order, valid JSON and nonempty, with every array length checked. Original publication titles, addresses, proper names, system tokens and CSS values remain intact. A numeric comparison was manually assessed for Japanese date order, digits used for English spelled-out quantities, and first/second readings. The 1:1 prototype scale is explicit.
+
+Terminology: enduring human intent is 人の意思, an individual intention 意図, agency 主体性, AI agents AIエージェント, authorized proxies 代理者, and delegated presence 代理を通じた参加 / 代理参加. Harness is 制御の枠組み. Social permeability is explained as 社会的な交流の生まれやすさ, retaining spatial encounter conditions rather than implying pedestrian flow. Physical presence is 身体を伴ってその場にいること; interpersonal presence is 本人が関わること, avoiding an unintended reduction to kindness alone. Doctoral research and dissertations are 博士研究 / 博士論文; the Green Filter MA remains a 修士論文.
+
+Review corrections included an ambiguous partner-apology sentence, collaborative diversity, protocol wording, authorship rather than responsibility alone in VARI, Taiwanese Hokkien, meaningful consent grammar, and the criterion of good films regardless of production method. Split headlines use natural Japanese order. Long paragraphs retain the source's claims, conditions and research/proposal status.
+
+The civic legal and evidence review retained GDPR articles 6(1)(f), 9(2)(e), 85, Estonian Personal Data Protection Act section 4 and Copyright Act section 19 as conditional, case-specific grounds; proportionate retention, individual rights and photograph permissions remain explicit. It preserves the separate 23 October quotation and 28 October legislation research dates, procedural votes, unverified plenary results, proposed 2027/2035 dates, no inferred individual MP positions, and unsent drafts versus contact. Original Estonian quotations supplied separately in the UI are not replaced by invented translated quotations.
+
+`app/localization/supplemental/ja.json` contains all 27 additional strings: attribution, historical committee position, truncated excerpts, no inferred vote, generic Korean educational media and translated SYS/FIELD descriptions. `app/localization/assets/ja.json` supplies all six SVG labels with consistent 代理者 terminology and paired-label separators.
+
+This is an assistant translation and editorial review, not independent human or native-speaker certification. A final Japanese human proofread in the rendered pages remains appropriate before publication, especially for legal terminology and diagram fit. No known substantive source ambiguity remains unresolved in the draft.
+
+Independent cross-review follow-up: common[30] now uses 作者のあり方 for authorship rather than the person 作り手. Architecture[4,5,72] explicitly preserve bodily being-there, distinguishing it from proxy participation; [80] avoids reducing presence to seat occupancy. A scan of every source presence occurrence found and corrected the same distinction in proposal[9,64,76,85] and permeability[113]. Delegated presence remains 代理参加 / 代理を通じた参加, while chosen/physical human presence is 身体を伴ってその場にいること. The condolence scenario retains interpersonal involvement without inventing a requirement for physical attendance. Array lengths and source meaning are unchanged.
+
+Final conceptual scan: common[24]/home[103] now explicitly say 人に代わって行動する機械のためのインタラクションデザイン. The earlier genitive 機械の could already denote the machines' interaction design; ための makes FOR unambiguous without changing the research scope. Related home[13,35–36,89], projects[36], architecture[37] and proposal[86] preserve representative machines acting for humans rather than narrowing the field to people using machines.

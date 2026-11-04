@@ -1,0 +1,18 @@
+{
+  "name": "Proxy Society",
+  "short_name": "Proxy Society",
+  "lang": "lt",
+  "description": "DI jau veikia mūsų vardu. Kas yra mandagu?",
+  "start_url": "/lt",
+  "scope": "/lt",
+  "display": "standalone",
+  "background_color": "#05050a",
+  "theme_color": "#05050a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

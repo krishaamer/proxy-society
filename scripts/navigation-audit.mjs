@@ -9,6 +9,7 @@ import { join, relative, sep } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
+import {registry} from "./language-registry.mjs";
 
 const port = 34571;
 const base = "http://127.0.0.1:" + port;
@@ -55,7 +56,7 @@ async function main() {
     });
   }
   const concretePages = collectPages("app")
-    .map(file => "/" + relative("app", file).split(sep).join("/").replace(/(^|\/)page\.tsx$/, ""))
+    .map(file => "/" + relative("app", file).split(sep).filter(part => !/^\(.+\)$/.test(part)).join("/").replace(/(^|\/)page\.tsx$/, ""))
     .map(path => path.replace(/\/$/, "") || "/")
     .filter(path => !path.includes("["));
   for (const path of concretePages) assert(paths.includes(path), "Page exists but is omitted from sitemap: " + path);
@@ -69,7 +70,8 @@ async function main() {
     assert.match(html, /<h1\b/, "Missing primary heading: " + path);
     assert.match(html, /class="desktop-nav"/, "Missing site-wide navigation: " + path);
     assert.match(html, /class="mobile-menu"/, "Missing mobile menu: " + path);
-    assert(html.includes('href="/research"') || html.includes('href="/zh-tw/research"'), "Missing research hub navigation: " + path);
+    const locale=registry.activeLocales.find(code=>code!=="en"&&(path==="/"+code.toLowerCase()||path.startsWith("/"+code.toLowerCase()+"/")))??"en";
+    assert(html.includes('href="'+registry.localePath(locale,"/research")+'"'), "Missing research hub navigation: " + path);
 
     const links = [...html.matchAll(/<a\b[^>]*href="([^"]+)"/g)]
       .map(match => match[1].replaceAll("&amp;", "&"))
@@ -94,11 +96,13 @@ async function main() {
   assert.deepEqual(stranded, [], "Sitemap pages not discoverable from home through internal links");
   console.log("Checked all " + paths.length + " sitemap pages, including static route coverage and inbound link reachability.");
 
-  browser = await chromium.launch({ headless: true });
-  const desktop = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  browser = await chromium.launch({ headless: true, channel: process.env.PLAYWRIGHT_CHANNEL || undefined });
+  const desktopContext = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const desktop = await desktopContext.newPage();
   await desktop.goto(base + "/");
   assert(await desktop.locator(".desktop-nav").isVisible(), "Desktop navigation hidden");
   await desktop.locator('.desktop-nav a[href="/research"]').click();
+  await desktop.waitForURL(base + '/research');
   assert(new URL(desktop.url()).pathname === "/research", "Research not reachable from desktop menu");
 
   const researchLinks = await desktop.locator(".research-track-grid a").evaluateAll(elements => elements.map(el => el.getAttribute("href")));
@@ -108,18 +112,20 @@ async function main() {
   await desktop.goto(base + "/proposal");
   assert(await desktop.locator('.related-research a[href="/social-permeability"]').count() > 0, "Missing cross-links on proposal");
 
-  const mobile = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  const mobileContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const mobile = await mobileContext.newPage();
   for (const [start, target] of [["/", "/research"], ["/zh-tw", "/zh-tw/research"], ["/social-permeability", "/research"]]) {
     await mobile.goto(base + start);
     const menu = mobile.locator(".mobile-menu");
-    assert(await menu.locator("summary").isVisible(), "Mobile menu trigger hidden: " + start);
+    assert(await menu.locator(":scope > summary").isVisible(), "Mobile menu trigger hidden: " + start);
     assert(!(await mobile.locator(".desktop-nav").isVisible()), "Desktop links visible at mobile size: " + start);
-    await menu.locator("summary").focus();
+    await menu.locator(":scope > summary").focus();
     await mobile.keyboard.press("Enter");
     assert(await menu.evaluate(element => element.open), "Enter did not open mobile menu: " + start);
     const item = menu.locator('nav a[href="' + target + '"]');
     assert(await item.isVisible(), "Mobile research link hidden: " + start);
     await item.click();
+    await mobile.waitForURL(base + target);
     assert.equal(new URL(mobile.url()).pathname, target, "Mobile navigation did not reach " + target);
   }
   for (const path of ["/", "/research", "/architecture", "/human-intent", "/proposal", "/social-permeability", "/projects", "/vari", "/contact", "/zh-tw", "/zh-tw/research", "/zh-tw/projects", "/zh-tw/vari", "/zh-tw/contact"]) {

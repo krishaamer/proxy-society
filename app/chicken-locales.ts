@@ -1,9 +1,9 @@
-import type { ProjectCase, ProjectLocale } from "./projects-data";
+import type { ProjectCase } from "./projects-data";
 
 /** Estonian is available for the Chickens, No Cages case and rights notice.
  * Other project cases retain their existing English and Traditional Chinese routes.
  */
-export type CivicLocale = ProjectLocale | "et";
+export type CivicLocale = "en" | "et" | "zh-TW";
 
 export const civicLanguageRoutes = {
   en: "/projects/chickens-no-cages",

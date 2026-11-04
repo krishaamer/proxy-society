@@ -1,3 +1,6 @@
+import { localizedTree } from "../localization/render";
+import {getCatalog} from "../localization/catalogs";
+import {contentLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import styles from "./Projects.module.css";
 import { getProjects, type ProjectLocale } from "../projects-data";
@@ -38,11 +41,11 @@ const copy = {
 } as const;
 
 export default function ProjectsIndex({ locale }: { locale: ProjectLocale }) {
-  const t = copy[locale];
+  const t = copy[contentLocale(locale)];
   const projects = getProjects(locale);
   const base = locale === "zh-TW" ? "/zh-tw/projects" : "/projects";
 
-  return (
+  return localizedTree((
     <main id="main-content" className={styles.page} lang={t.lang}>
       <div className="ambient-grid" aria-hidden="true" />
       <SiteHeader
@@ -93,5 +96,5 @@ export default function ProjectsIndex({ locale }: { locale: ProjectLocale }) {
         <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
       </footer>
     </main>
-  );
+  ), locale, getCatalog(locale,"projects"));
 }

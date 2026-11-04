@@ -1,0 +1,18 @@
+{
+  "name": "Proxy Society",
+  "short_name": "Proxy Society",
+  "lang": "it",
+  "description": "L’IA agisce già per noi. Come agire con riguardo?",
+  "start_url": "/it",
+  "scope": "/it",
+  "display": "standalone",
+  "background_color": "#05050a",
+  "theme_color": "#05050a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

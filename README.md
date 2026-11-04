@@ -32,6 +32,7 @@ This repository is the home for the entire Proxy Society project: the website, r
 | Institutional referral wording | [World architecture referral draft](writing/outreach/world-architecture-referral.md) |
 | Chickens, No Cages | [Eestikeelne register (ET)](https://proxysociety.org/et/projects/chickens-no-cages#outreach) · [Public EN tracker](https://proxysociety.org/projects/chickens-no-cages#outreach) · [Traditional Chinese tracker](https://proxysociety.org/zh-tw/projects/chickens-no-cages#outreach) · [101-member public source-and-quotation register](app/chicken-outreach-data.ts) · [ET: allikad ja isikuandmed](https://proxysociety.org/et/projects/chickens-no-cages/rights) · [Privacy and photo rights](https://proxysociety.org/projects/chickens-no-cages/rights) · [Source and publication protocol](research/chickens-no-cages/README.md) · [2026 research: every MP, 20 reviewed quotations](research/chickens-no-cages/2026-101-mp-source-review.md) · [Legal/photograph due-diligence notes](research/chickens-no-cages/legal-and-photo-review.md). Evidence and email-contact outcomes are distinct; 23 Oct 2026 snapshot; no emails sent. |
 | VARI film club | [English film club page](https://proxysociety.org/vari) · [Traditional Chinese page](https://proxysociety.org/zh-tw/vari) · [Program research](research/vari/README.md) · [Website copy record](writing/programmes/vari-film-club.md). Bilingual cultural program in formation; no screening announced. |
+| Website languages | [25 new language translations](writing/localization/multilingual-rollout.md) · [Reading copies and local previews](writing/localization/copy/README.md) · [Coverage and verification](research/localization/README.md). All official EU languages plus Japanese, Korean and Ukrainian; [deployment history](https://github.com/krishaamer/proxy-society/deployments). |
 | Website | `app/` and `public/` |
 | Working conventions | [AGENTS.md](AGENTS.md) |
 
@@ -39,15 +40,19 @@ Keep new leads and research in `research/`, and proposals, essays, briefs and ou
 
 The repository is public. Keep public research and publishable writing here, and retain private correspondence, personal records and credentials in their appropriate private storage.
 
+## Website localization
+
+The website source adds 25 languages after the [Estonian-first phase](writing/localization/README.md), using the corrected Kris Haamer voice guide. Each new language covers 21 pages: 11 cases, four research texts, the home, research and project indexes, contact, VARI and the civic rights notice. See the [translation and review record](writing/localization/multilingual-rollout.md), [reading copies](writing/localization/copy/README.md) and [verification](research/localization/README.md). `app/localization/locales.ts` records actual coverage; complete catalogs supply the native-language picker, metadata, interactive copy and diagrams. The 28-language registry includes existing English and Traditional Chinese; Chinese retains 17 pages and its explicit article-overview links. Publication status is recorded in the [deployment history](https://github.com/krishaamer/proxy-society/deployments).
+
 ## Public website navigation
 
 The website has a shared, responsive primary navigation: **Home · Projects · Research · Cinema · Contact**. Keep the core navigation in `app/components/SiteHeader.tsx` rather than creating independent menus on each page. The compact mobile menu uses native HTML disclosure and stays keyboard operable. Use `SectionNav` separately for links to sections *within* a long article.
 
 | Area | Entry points and organization |
 | --- | --- |
-| Overview and agent etiquette | `/` (English), `/zh-tw` (Traditional Chinese) |
-| Field projects and cases | `/projects`, `/zh-tw/projects`; the cage-free hen campaign also has Estonian and legal-rights routes |
-| Research atlas and related essays | `/research`, `/zh-tw/research`; connects `/human-intent`, `/architecture`, `/proposal`, `/social-permeability` |
+| Overview and agent etiquette | `/` (English), `/zh-tw` (Traditional Chinese), `/et` (Estonian local draft) |
+| Field projects and cases | `/projects`, `/zh-tw/projects`, `/et/projects`; civic legal-rights routes exist in all three languages |
+| Research atlas and related essays | `/research`, `/zh-tw/research`, `/et/research`; four essays in English and Estonian, with a Chinese overview |
 | Cinema and VARI | `/vari`, `/zh-tw/vari` |
 | Contact and registered association | `/contact`, `/zh-tw/contact` |
 

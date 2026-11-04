@@ -1,3 +1,6 @@
+import { localizedTree } from "../localization/render";
+import {getCatalog} from "../localization/catalogs";
+import {localeFromHtml, type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import SectionNav from "./SectionNav";
 import EtiquetteLab from "./EtiquetteLab";
@@ -6,12 +9,13 @@ import ProjectsPreview from "./ProjectsPreview";
 import variStyles from "./VariFilmClub.module.css";
 import type { SiteContent } from "../site-content";
 
-export default function SitePage({ content }: { content: SiteContent }) {
+export default function SitePage({ content, locale }: { content: SiteContent;locale?:ActiveLocale }) {
+  const renderLocale = locale ?? localeFromHtml(content.lang);
   const spectrumPositions = [4, 16, 31, 49, 67, 82, 93];
   const variHref = content.lang === "zh-Hant-TW" ? "/zh-tw/vari" : "/vari";
   const isTraditionalChinese = content.lang === "zh-Hant-TW";
 
-  return (
+  return localizedTree((
     <main id="main-content" lang={content.lang}>
       <div className="ambient-grid" aria-hidden="true" />
       <SiteHeader
@@ -97,7 +101,7 @@ export default function SitePage({ content }: { content: SiteContent }) {
           </div>
           <p>{content.etiquette.copy}</p>
         </div>
-        <EtiquetteLab locale={content.lang === "zh-Hant-TW" ? "zh-TW" : "en"} />
+        <EtiquetteLab locale={renderLocale} catalog={getCatalog(renderLocale,"etiquette")} />
       </section>
 
       <section className="section shell asymmetry-section">
@@ -256,5 +260,5 @@ export default function SitePage({ content }: { content: SiteContent }) {
         <a href="https://github.com/krishaamer/proxy-society" target="_blank" rel="noreferrer">{content.footer.github}</a>
       </footer>
     </main>
-  );
+  ), renderLocale, getCatalog(renderLocale,"home"));
 }

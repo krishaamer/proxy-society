@@ -1,9 +1,12 @@
+import { localizedTree } from "../localization/render";
+import {getCatalog} from "../localization/catalogs";
+import {type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import SectionNav from "./SectionNav";
 import Link from "next/link";
 import styles from "./VariFilmClub.module.css";
 
-export type VariLocale = "en" | "zh-TW";
+export type VariLocale = ActiveLocale;
 
 const copy = {
   en: {
@@ -131,7 +134,7 @@ export default function VariFilmClub({ locale }: { locale: VariLocale }) {
   const home = locale === "zh-TW" ? "/zh-tw" : "/";
   const joinEmail = "mailto:hello@proxysociety.org?subject=VARI%20Film%20Club%20-%20Founding%20circle";
 
-  return (
+  return localizedTree((
     <main id="main-content" className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : "en"}>
       <SiteHeader
         locale={locale}
@@ -303,5 +306,5 @@ export default function VariFilmClub({ locale }: { locale: VariLocale }) {
         </div>
       </footer>
     </main>
-  );
+  ), locale, getCatalog(locale,"vari"));
 }

@@ -1,7 +1,10 @@
+import { localizedTree } from "../localization/render";
+import {getCatalog} from "../localization/catalogs";
+import {contentLocale, type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import styles from "./ContactPage.module.css";
 
-type Locale = "en" | "zh-TW";
+type Locale = ActiveLocale;
 
 const content = {
   en: {
@@ -85,9 +88,9 @@ const content = {
 } as const;
 
 export default function ContactPage({ locale }: { locale: Locale }) {
-  const t = content[locale];
+  const t = content[contentLocale(locale)];
 
-  return (
+  return localizedTree((
     <main id="main-content" lang={t.lang}>
       <div className="ambient-grid" aria-hidden="true" />
 
@@ -198,5 +201,5 @@ export default function ContactPage({ locale }: { locale: Locale }) {
         </a>
       </footer>
     </main>
-  );
+  ), locale, getCatalog(locale,"contact"));
 }

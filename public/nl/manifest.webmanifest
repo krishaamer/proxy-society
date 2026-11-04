@@ -1,0 +1,18 @@
+{
+  "name": "Proxy Society",
+  "short_name": "Proxy Society",
+  "lang": "nl",
+  "description": "AI handelt nu namens ons. Wat is beleefd?",
+  "start_url": "/nl",
+  "scope": "/nl",
+  "display": "standalone",
+  "background_color": "#05050a",
+  "theme_color": "#05050a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

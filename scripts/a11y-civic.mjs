@@ -34,7 +34,7 @@ async function start() {
 
 async function main() {
   await start();
-  browser = await chromium.launch({ headless: true });
+  browser = await chromium.launch({ headless: true, channel: process.env.PLAYWRIGHT_CHANNEL || undefined });
   const routes = [
     "/projects/chickens-no-cages",
     "/zh-tw/projects/chickens-no-cages",
@@ -55,7 +55,7 @@ async function main() {
         assert.equal(await page.locator("#outreach details").count(), 12, "12 entry initial paging");
         const field = page.getByRole("searchbox");
         await field.fill("Kruuse");
-        assert.equal(await page.locator("details").count(), 1, "Search filters all 101 records");
+        assert.equal(await page.locator("#outreach details").count(), 1, "Search filters all 101 records");
         await field.fill("");
         await page.locator("#outreach details summary").first().click();
       }
@@ -74,7 +74,7 @@ async function main() {
     await context.close();
   }
   assert.equal(failed, 0, "Axe reported WCAG A/AA violations. See log for failed selectors.");
-  console.log("Automated WCAG browser scans passed on 4 routes at 2 viewport sizes.");
+  console.log(`Automated WCAG browser scans passed on ${routes.length} routes at 2 viewport sizes.`);
 }
 
 try { await main(); }

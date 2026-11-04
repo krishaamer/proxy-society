@@ -1,0 +1,247 @@
+{
+  "status": "Local verified assistant translation drafts; not deployed",
+  "date": "2026-11-04",
+  "timezone": "Asia/Tokyo",
+  "sourceRevision": "717bb25",
+  "baseSourceSha256": "0c9764a3d490c61ecc2650fa8cdee9cba8fa78aff01063cf4b1c79791ec814d2",
+  "supplementalSourceSha256": "d65b6547b6291e8cf786b045dd35ea28a919fdac240ee8a7843dc7154758007b",
+  "newLanguageAudit": {
+    "report": [
+      {
+        "locale": "bg",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "cs",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "da",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "de",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "el",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "es",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "fi",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "fr",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "ga",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "hr",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "hu",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "it",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "ja",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "ko",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "lt",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "lv",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "mt",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "nl",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "pl",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "pt",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "ro",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "sk",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "sl",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "sv",
+        "pages": 21,
+        "issues": 0
+      },
+      {
+        "locale": "uk",
+        "pages": 21,
+        "issues": 0
+      }
+    ],
+    "issues": []
+  },
+  "estonianRegressionAudit": {
+    "report": [
+      {
+        "locale": "et",
+        "pages": 21,
+        "issues": 0
+      }
+    ],
+    "issues": []
+  },
+  "resolvedInitialEstonianFindings": [
+    "Translated generic Korean educational-media descriptor as Korea õppemeedia.",
+    "Added original photographer attribution strings to the proper-name exemption; original credits remain unchanged."
+  ],
+  "browserScope": {
+    "translatedPages": 546,
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "scenariosPerLanguage": 6,
+    "directoryRecordsPerLanguage": 101,
+    "accessibilityPagesPerLanguage": 4,
+    "externalSvgAssets": 78
+  },
+  "checks": {
+    "strictCompiler": {
+      "complete": 25,
+      "incomplete": 0,
+      "baseStringsPerLanguage": 1475,
+      "supplementalStringsPerLanguage": 27,
+      "svgLabelsPerLanguage": 6
+    },
+    "build": {
+      "passed": true,
+      "generatedStaticEntries": 589,
+      "publicContentPages": 584,
+      "includesTypeScript": true
+    },
+    "lint": {
+      "errors": 0,
+      "existingWarnings": 4
+    },
+    "navigation": {
+      "reachableSitemapPages": 584,
+      "keyboardAndMajorRouteAccessibility": "passed"
+    },
+    "civicSourceValidation": {
+      "members": 101,
+      "publicTranscriptRecords": 101,
+      "selectedVerifiedQuotations": 20,
+      "uncontactedRecords": 101
+    },
+    "civicSmoke": "6 routes and 3 local licensed images passed",
+    "civicAccessibility": "6 routes at 2 viewports; zero detected violations",
+    "estonianBaseline": "21 routes, 5 viewports, 6 scenarios and automated accessibility passed",
+    "localizedSvgXml": "78 files parsed successfully",
+    "installedProductionDependencies": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    }
+  },
+  "optionalLanguageIdentification": {
+    "scopeSamples": 325,
+    "unsupportedLocalModelLocales": [
+      "ga",
+      "lt",
+      "lv",
+      "mt",
+      "sl"
+    ],
+    "supportedModelMismatches": [
+      {
+        "scope": "da/proposal",
+        "detected": "nb"
+      }
+    ],
+    "qualification": "Not a translation-quality score. Danish/Norwegian ambiguity prompted owner review; wording was corrected and no specifically Norwegian forms were found."
+  },
+  "reviewLimits": "Full owner read-back plus second bounded assistant source comparisons for every new language; not native-speaker or independent human certification. Automated checks do not certify complete accessibility conformance.",
+  "dependencyAuditProvenance": "npm audit --omit=dev --audit-level=critical; temporary manifest/lock derived from node_modules/.package-lock.json with root package metadata; repository has no committed lockfile.",
+  "factBoundaries": "Existing 23 October quotation snapshot and 28 October legislative panel unchanged. No new law/position research, correspondence or deployment.",
+  "recordStage": "Pre-publication translation verification; later publication is recorded in GitHub deployments.",
+  "publicationPreparation": {
+    "releasePullRequest": "https://github.com/krishaamer/proxy-society/pull/15",
+    "initialLinuxRun": "https://github.com/krishaamer/proxy-society/actions/runs/41691628683",
+    "initialLinuxOutcome": "All26 language checks reported zero issues; final report write failed on a macOS-only default path.",
+    "corrections": [
+      "Use node:os tmpdir for the default audit report, create its parent and print detailed issue output.",
+      "Use absolute metadata titles when already branded, retaining the template for unbranded titles."
+    ],
+    "targetedRecheck": {
+      "languages": [
+        "mt",
+        "et"
+      ],
+      "pages": 42,
+      "issues": 0,
+      "defaultTemporaryReportWrite": "passed"
+    },
+    "buildAndTypeScript": "passed"
+  }
+}

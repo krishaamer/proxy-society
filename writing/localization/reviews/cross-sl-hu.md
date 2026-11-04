@@ -1,0 +1,24 @@
+# Bounded Slovenian / Hungarian assistant cross-review
+
+Scope: independently compared all common/home strings, civic legal-notice strings 120–144 and all 27 supplemental caveats against the frozen English source. Also sampled projects[16–22,29–35,42,44–45,48,55,58–60,68–69,72–73,93–100] for payment authority, access without deletion, submission/contact evidence, remedy choice and health-data interpretation boundaries. This is an assistant cross-review, not native-speaker certification, independent human review or a full review of all thirteen scopes. No Slovenian or Hungarian files were edited.
+
+## Concrete findings
+
+1. **Both languages common[24] and home[103]: design for machines versus interaction with machines.** Slovenian `oblikovanje interakcij s stroji` and Hungarian `gépekkel való interakció tervezése` mean designing interaction with machines. The source says interaction design *for* machines acting for humans: their interaction with the wider social world. This distinction is central to home[35–36], which otherwise preserves the old/new contrast correctly. Suggested Slovenian phrase: `oblikovanje interakcij za stroje, ki delujejo v imenu ljudi`. Suggested Hungarian phrase: `az emberek nevében cselekvő gépek interakcióinak tervezése` (inflect to fit each sentence). Preserve the rest of the existing paragraphs.
+
+2. **Slovenian projects[99]: repair the case required by slediti.** `Federirana predstavitev lahko izpeljano trditev sledi ...` uses an accusative object with a verb requiring the dative. Minimal correction: `Federirana predstavitev lahko izpeljani trditvi sledi nazaj do vsakega izvornega opažanja, uporabljenega kot dokaz.` This preserves tracing the derived claim back to every evidential observation; the surrounding raw/derived/interpretation boundary is sound.
+
+3. **Slovenian civic[128]: sharpen the applicable-condition wording.** `dodaten uporaben pogoj` can sound like an additional useful/usable condition. The source requires an additional legally applicable condition for special-category data. Suggested: `Politična mnenja so posebna vrsta podatkov po členu 9 in zahtevajo izpolnitev dodatnega pogoja, ki se uporablja v konkretnem primeru.` Keep the surrounding conditional 9(2)(e), Article 85/section 4 and no-blanket-permission wording. This is legal precision, not a finding that the whole paragraph grants a blanket exception.
+
+4. **Optional clarity, Slovenian projects[32].** `negativna namera` can evoke harmful intent rather than what the person expressly does not want. Suggested clause: `Hkrati mora tudi to, česar človek ne želi, preživeti vsako predajo: ...`. The current explicit `samo dostop in prenosljivost` and the separate no-deletion sentence already preserve the operational prohibition.
+
+## Checks with no substantive issue found in this sample
+
+- **Controller roles are correct.** Slovenian civic[123–124] uses upravljavec, not obdelovalec or a data-protection officer. Hungarian uses adatkezelő, not adatfeldolgozó or adatvédelmi tisztviselő. Projects[31] uses the same appropriate controller terminology.
+- Civic purpose remains proportionate public-interest documentation in both languages. Conditional GDPR 6(1)(f), 9(2)(e), 85 and Estonian section 4 grounds, special-category political opinions, individual rights and retention review remain explicit.
+- Civic[132] in both languages clearly applies proportionality and attribution to both quotations and summaries, rejects general US-style fair use and requires separate photographic permission. No new copyright exception was introduced.
+- Attribution remains distinct from a committee decision, individual current position or recorded vote. Supplemental caveats retain the historical 2025 versus individual 2026 distinction, the proposed 4–5-year transition versus 2035, incomplete excerpts and no complete-platform inference.
+- Payment examples retain explicit human approval, ALLOW/ASK/DENY before signing, revocation, independent limits and paper-only Kraken activity. Access/portability expressly avoids deletion without separate authorization.
+- Submission artifacts, current state and immutable historical evidence remain distinct; unconfirmed refunds/credits/insurer outcomes remain unverified; civic outreach results are independently confirmed separate states. No additional receipt or successful-delivery claim appears in the sampled source sentences.
+- Health examples preserve owner-only raw observations, distinct deterministic metrics and interpretation, source traceability, no direct web HealthKit claim and no collapse of observation/inference/advice into one authority.
+- No invented MP position, new personal experience, completed event or newly certified legal status was found in the inspected text. This limited finding does not constitute approval of unsampled passages or native-language certification.

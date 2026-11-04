@@ -1,3 +1,6 @@
+import { localizedTree } from "../localization/render";
+import {getCatalog} from "../localization/catalogs";
+import {contentLocale} from "../localization/locales";
 import styles from "./Projects.module.css";
 import { getProjects, type ProjectLocale } from "../projects-data";
 
@@ -19,11 +22,11 @@ const copy = {
 } as const;
 
 export default function ProjectsPreview({ locale }: { locale: ProjectLocale }) {
-  const t = copy[locale];
+  const t = copy[contentLocale(locale)];
   const projects = getProjects(locale);
   const base = locale === "zh-TW" ? "/zh-tw/projects" : "/projects";
 
-  return (
+  return localizedTree((
     <section className={styles.preview} id="projects">
       <div className="shell">
         <div className={styles.previewHeading}>
@@ -48,5 +51,5 @@ export default function ProjectsPreview({ locale }: { locale: ProjectLocale }) {
         </div>
       </div>
     </section>
-  );
+  ), locale, getCatalog(locale,"projects"));
 }
