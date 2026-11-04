@@ -1,6 +1,6 @@
 # Multilingual website translation
 
-Status: **local review drafts, not deployed**. Prepared 4 November 2026 (Asia/Tokyo), following the Estonian-first phase. The user requested the other languages at high quality and explicitly authorized parallel language reviewers.
+Status: **assistant translation and editorial record**. This preparation record predates publication; see the [deployment history](https://github.com/krishaamer/proxy-society/deployments). Prepared 4 November 2026 (Asia/Tokyo), following the Estonian-first phase. The user requested the other languages at high quality and explicitly authorized parallel language reviewers.
 
 ## Scope and provenance
 
@@ -47,7 +47,7 @@ Translated text can be longer than English. Grid children can shrink, long words
 
 ## Evidence boundaries
 
-This task translates the existing source. It does not refresh legislation or individual representatives' positions. The hen tracker retains the **23 October quotation snapshot** and **28 October legislative panel**. A translation date or sitemap modification date does not become a new factual check. Public statements, committee actions, recorded votes, unsent drafts, confirmed delivery and responses remain separate facts. No correspondence was sent and no production deployment occurred in this task.
+This task translates the existing source. It does not refresh legislation or individual representatives' positions. The hen tracker retains the **23 October quotation snapshot** and **28 October legislative panel**. A translation date or sitemap modification date does not become a new factual check. Public statements, committee actions, recorded votes, unsent drafts, confirmed delivery and responses remain separate facts. Translation preparation sent no correspondence and did not deploy production. Later publication is recorded in the deployment history.
 
 ## Validation
 

@@ -223,5 +223,25 @@
   },
   "reviewLimits": "Full owner read-back plus second bounded assistant source comparisons for every new language; not native-speaker or independent human certification. Automated checks do not certify complete accessibility conformance.",
   "dependencyAuditProvenance": "npm audit --omit=dev --audit-level=critical; temporary manifest/lock derived from node_modules/.package-lock.json with root package metadata; repository has no committed lockfile.",
-  "factBoundaries": "Existing 23 October quotation snapshot and 28 October legislative panel unchanged. No new law/position research, correspondence or deployment."
+  "factBoundaries": "Existing 23 October quotation snapshot and 28 October legislative panel unchanged. No new law/position research, correspondence or deployment.",
+  "recordStage": "Pre-publication translation verification; later publication is recorded in GitHub deployments.",
+  "publicationPreparation": {
+    "releasePullRequest": "https://github.com/krishaamer/proxy-society/pull/15",
+    "initialLinuxRun": "https://github.com/krishaamer/proxy-society/actions/runs/41691628683",
+    "initialLinuxOutcome": "All26 language checks reported zero issues; final report write failed on a macOS-only default path.",
+    "corrections": [
+      "Use node:os tmpdir for the default audit report, create its parent and print detailed issue output.",
+      "Use absolute metadata titles when already branded, retaining the template for unbranded titles."
+    ],
+    "targetedRecheck": {
+      "languages": [
+        "mt",
+        "et"
+      ],
+      "pages": 42,
+      "issues": 0,
+      "defaultTemporaryReportWrite": "passed"
+    },
+    "buildAndTypeScript": "passed"
+  }
 }

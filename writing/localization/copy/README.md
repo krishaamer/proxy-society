@@ -1,6 +1,6 @@
 # Multilingual reading copies
 
-Status: local assistant translations with editorial review, prepared 4 November 2026; not deployed. [Scope, provenance and limits](../multilingual-rollout.md) · [Verification](../../../research/localization/README.md).
+Status: assistant translations with editorial review, generated 4 November 2026 before publication. Status lines inside the copies describe that preparation snapshot; see the [deployment history](https://github.com/krishaamer/proxy-society/deployments) for later publication. [Scope, provenance and limits](../multilingual-rollout.md) · [Verification](../../../research/localization/README.md).
 
 Each copy is generated from all 21 built content pages and includes all 101 public directory records and the six interactive lab verdicts. The original source quotations remain Estonian. Canonical wording lives in the localization catalogs; regenerate these derivatives after edits. Preview links require the local preview server on port 3103.
 

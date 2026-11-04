@@ -1,6 +1,8 @@
 /** Built-page checks and review exports for every complete translation. */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {tmpdir} from 'node:os';
+import {dirname,join} from 'node:path';
 import {spawn} from 'node:child_process';
 import {setTimeout as delay} from 'node:timers/promises';
 import {chromium} from 'playwright';
@@ -63,7 +65,7 @@ try{
   if(locale!=='et'){const catalogs=JSON.parse(fs.readFileSync('app/localization/catalogs/'+locale+'.json'));for(const scope of Object.values(catalogs))for(const [key,value] of Object.entries(scope)){if(key===value)localIdentity.add(key);if(/^[\p{L}]{3,}$/u.test(value))localIdentity.add(value);}}
   for(const path of translatedPaths){
    const route=localePath(locale,path),response=await page.goto(base+route,{waitUntil:'load'}),data=await content(page);
-   check(response.status()===200,locale,route,'http',response.status());check(data.lang===htmlLanguages[locale]&&data.mainLang===htmlLanguages[locale],locale,route,'language',[data.lang,data.mainLang]);check(await page.locator('h1').count()===1,locale,route,'h1',null);check(data.canonical==='https://proxysociety.org'+route,locale,route,'canonical',data.canonical);check(data.ogLocale===openGraphLanguages[locale],locale,route,'social metadata language',data.ogLocale);
+   check(response.status()===200,locale,route,'http',response.status());check(data.lang===htmlLanguages[locale]&&data.mainLang===htmlLanguages[locale],locale,route,'language',[data.lang,data.mainLang]);check(await page.locator('h1').count()===1,locale,route,'h1',null);check(data.canonical==='https://proxysociety.org'+route,locale,route,'canonical',data.canonical);check(data.ogLocale===openGraphLanguages[locale],locale,route,'social metadata language',data.ogLocale);check((data.title.match(/Proxy Society/g)??[]).length===1,locale,route,'single site name in title',data.title);
    const expected=localesForPath(path).map(c=>[htmlLanguages[c],'https://proxysociety.org'+localePath(c,path)]);expected.push(['x-default','https://proxysociety.org'+path]);check(JSON.stringify(data.alternates)===JSON.stringify(expected),locale,route,'alternates',data.alternates);check(!data.overflow,locale,route,'overflow',1440);const desktopClipping=await clipping(page);check(!desktopClipping.length,locale,route,'text-clipping',desktopClipping);check(!data.svg.length,locale,route,'svg',data.svg);
    const original=references[path];check(!original.description||data.description!==original.description,locale,route,'translated metadata description',data.description);
    const ref=new Set(original.texts),leaks=[...new Set(data.texts.filter(t=>ref.has(t)&&/[A-Za-z]{3}/.test(t)&&!localIdentity.has(t)))];if(leaks.length)issues.push({locale,route,kind:'unchanged-source',detail:leaks});
@@ -93,5 +95,5 @@ try{
   if(process.env.LOCALIZATION_REVIEW_DIR){fs.mkdirSync(process.env.LOCALIZATION_REVIEW_DIR,{recursive:true});fs.writeFileSync(process.env.LOCALIZATION_REVIEW_DIR+'/'+locale+'.md',cleanReadingCopy('# Proxy Society · '+languageNames[locale]+'\n\nStatus: local assistant translation/editorial review; not deployed. Source: 717bb25 and frozen multilingual inventory.\n\n'+review.map(p=>'## '+p.route+'\n\n'+p.markdown+'\n').join('\n')+'\n## Directory: all 101 public records\n\n'+allMembers.entries.join('\n\n---\n\n')+'\n\n## Interactive lab: all six states\n\n'+labReview.map(p=>'### '+p.title+'\n\n'+p.body+'\n').join('\n')));}
   report.push({locale,pages:review.length,issues:issues.filter(i=>i.locale===locale).length});console.log(JSON.stringify(report.at(-1)));
  }
- if(errors.length)issues.push({kind:'browser-errors',detail:errors});const path=process.env.LOCALIZATION_REPORT??'/private/tmp/proxy-society-language-audit.json';fs.writeFileSync(path,JSON.stringify({report,issues},null,2)+'\n');console.log('Report: '+path+'; issues: '+issues.length);if(issues.length)process.exitCode=1;
+ if(errors.length)issues.push({kind:'browser-errors',detail:errors});const path=process.env.LOCALIZATION_REPORT??join(tmpdir(),'proxy-society-language-audit.json');fs.mkdirSync(dirname(path),{recursive:true});fs.writeFileSync(path,JSON.stringify({report,issues},null,2)+'\n');console.log('Report: '+path+'; issues: '+issues.length);if(issues.length){console.error(JSON.stringify(issues,null,2));process.exitCode=1;}
 }finally{await browser?.close();child.kill('SIGTERM');await delay(200);if(child.exitCode===null)child.kill('SIGKILL');}

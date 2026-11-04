@@ -1,6 +1,6 @@
 # Website languages
 
-Status: **25 additional language drafts, locally reviewed; not deployed**. Updated 4 November 2026 (Asia/Tokyo). [Translation record](../../writing/localization/multilingual-rollout.md) · [Reading copies and previews](../../writing/localization/copy/README.md).
+Status: **25 additional assistant translations, reviewed for publication**. [Deployment history](https://github.com/krishaamer/proxy-society/deployments). Updated 4 November 2026 (Asia/Tokyo). [Translation record](../../writing/localization/multilingual-rollout.md) · [Reading copies and previews](../../writing/localization/copy/README.md).
 
 ## Coverage
 
@@ -91,6 +91,8 @@ The 25 new-language audit passed before a final Estonian-only descriptor correct
 Optional local language identification sampled all 325 new-language scope catalogs. The local model could not identify Irish, Latvian, Lithuanian, Maltese or Slovenian under their constrained labels; those are recorded as unsupported, not failures. Its Danish/Norwegian ambiguity in the proposal scope prompted a full owner reread and wording corrections. Language identification is not a grammar or meaning score and is not the editorial acceptance gate.
 
 Each new language has full owner read-back plus a second assistant's bounded source comparison. [Review notes](../../writing/localization/reviews/README.md) distinguish those scopes and corrections. These are assistant reviews, not native-speaker or independent human certification. Automated accessibility scans are bounded and do not establish complete conformance. No production deployment or correspondence occurred.
+
+Publication preparation caught and corrected a platform-specific report path: every Linux language check passed, then saving to a macOS-only path failed. The audit now uses the operating system temporary directory and prints detailed failures. Localized metadata also avoids appending the site name twice. [Release PR #15](https://github.com/krishaamer/proxy-society/pull/15) tracks the subsequent checks and merge.
 
 ## Earlier Estonian-first verification
 

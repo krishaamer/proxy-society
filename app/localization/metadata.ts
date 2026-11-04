@@ -14,7 +14,7 @@ export function localizedMetadata(locale:ActiveLocale,path:string,source:Metadat
  const override=locale==="et"?(etMetadata as Record<string,{title:string;description:string}>)[path]:undefined;
  const title=override?.title??translatedText(typeof source.title==="string"?source.title:"Proxy Society",catalog);
  const description=override?.description??translatedText(source.description??"",catalog);
- return {title,description,alternates:pageAlternates(path,locale),
+ return {title:title.includes("Proxy Society")?{absolute:title}:title,description,alternates:pageAlternates(path,locale),
   openGraph:{title,description,url:pageAlternates(path,locale).canonical,siteName:"Proxy Society",type:"website",locale:openGraphLanguages[locale]},
   twitter:{card:"summary_large_image",title,description},
  };
