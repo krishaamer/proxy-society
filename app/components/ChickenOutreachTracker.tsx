@@ -704,10 +704,8 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                             member.publicResearch.category === "other_official_statement" ? t.noTranscriptCategory : t.otherCategory}
                           </p>
                           <p className={styles.researchTopic} lang="et">{member.publicResearch.sourceTitle}</p>
-                          {member.publicResearch.excerpt !== member.quote?.text && (
-                            member.publicResearch.verifiedAttribution === "official_membership_record"
-                              ? <p lang="et">{member.publicResearch.excerpt}</p>
-                              : <blockquote lang="et">“{member.publicResearch.excerpt}”</blockquote>
+                          {member.publicResearch.verifiedAttribution !== "official_membership_record" && member.publicResearch.excerpt !== member.quote?.text && (
+                            <blockquote lang="et">“{member.publicResearch.excerpt}”</blockquote>
                           )}
                           <p className={styles.researchWarning}>{t.researchCaution}</p>
                           <div className={styles.researchLinks}>
