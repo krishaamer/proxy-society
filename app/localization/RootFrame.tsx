@@ -1,10 +1,11 @@
 import type {Metadata,Viewport} from "next";
-import {htmlLanguages,openGraphLanguages,localePath,pageAlternates,type ActiveLocale} from "./locales";
+import {htmlLanguages,openGraphLanguages,localePath,pageAlternates,textDirection,type ActiveLocale} from "./locales";
 import {getCatalog} from "./catalogs";
 import {translatedText} from "./render";
 import "../globals.css";
 import "../haam-visual.css";
 import "./languages.css";
+import "./script-fonts.css";
 
 const englishDescription="Proxy Society studies the social rules of AI agents acting on behalf of humans: etiquette, delegated presence, authority, disclosure, reciprocity, and human control.";
 const originalDescriptions={
@@ -26,5 +27,5 @@ export function rootMetadata(locale:ActiveLocale):Metadata {
 export const rootViewport:Viewport={themeColor:"#0f0e0c",colorScheme:"dark"};
 export default function RootFrame({locale,children}:{locale:ActiveLocale;children:React.ReactNode}) {
  const skip=locale==="zh-TW"?"跳到主要內容":translatedText("Skip to main content",getCatalog(locale,"home"));
- return <html lang={htmlLanguages[locale]}><body><a className="skip-link" href="#main-content">{skip}</a>{children}</body></html>;
+ return <html lang={htmlLanguages[locale]} dir={textDirection(locale)}><body><a className="skip-link" href="#main-content">{skip}</a>{children}</body></html>;
 }

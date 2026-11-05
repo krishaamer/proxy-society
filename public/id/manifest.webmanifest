@@ -1,0 +1,18 @@
+{
+  "name": "Proxy Society",
+  "short_name": "Proxy Society",
+  "lang": "id",
+  "description": "AI kini bertindak untuk kita. Apa yang dianggap sopan?",
+  "start_url": "/id",
+  "scope": "/id",
+  "display": "standalone",
+  "background_color": "#05050a",
+  "theme_color": "#05050a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

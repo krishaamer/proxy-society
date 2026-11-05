@@ -2,9 +2,11 @@
 
 - [Chickens, No Cages: 101 verified sends and current membership](chickens-no-cages/outreach-2026-11-05.md)
 
-This is the project's research index. Index updated 4 November 2026 (Asia/Tokyo); individual source dates retain their provenance.
+This is the project's research index. Index updated 6 November 2026 (Asia/Tokyo); individual source dates retain their provenance.
 
 ## Website languages
+
+- [Ten further language and regional editions](../writing/localization/next-language-editions.md): eight additional language/script editions plus Brazilian Portuguese and Latin American Spanish, with full assistant translation, bounded cross-reviews, Arabic direction support and script-font checks. Release verification is recorded in the linked writing record.
 
 - [Website languages, terminology and verification](localization/README.md): 25 new assistant translations with editorial review, 21 routes each, following the Estonian-first phase. All official EU languages plus Japanese, Korean and Ukrainian; existing English and Traditional Chinese retained. [Translation record](../writing/localization/multilingual-rollout.md) · [Reading copies and local previews](../writing/localization/copy/README.md).
 

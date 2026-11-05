@@ -10,7 +10,7 @@ import AxeBuilder from '@axe-core/playwright';
 import {registry} from './language-registry.mjs';
 import {publicIdentities} from './language-identities.mjs';
 function cleanReadingCopy(text){return text.split('\n').map(line=>line.trimEnd()).filter(line=>!/^\s*(?:#{1,6}|>|-)\s*$/.test(line)).join('\n').replace(/\n{3,}/g,'\n\n').trim()+'\n';}
-const {activeLocales,translatedPaths,localesForPath,localePath,htmlLanguages,openGraphLanguages,languageNames}=registry;
+const {activeLocales,translatedPaths,localesForPath,localePath,htmlLanguages,openGraphLanguages,languageNames,textDirection}=registry;
 const chosen=process.env.LOCALES?.split(',')??activeLocales.filter(c=>c!=='en'&&c!=='zh-TW');
 const port=Number(process.env.LOCALIZATION_PORT??34575);
 const base='http://127.0.0.1:'+port;
@@ -67,6 +67,18 @@ try{
    const route=localePath(locale,path),response=await page.goto(base+route,{waitUntil:'load'}),data=await content(page);
    check(response.status()===200,locale,route,'http',response.status());check(data.lang===htmlLanguages[locale]&&data.mainLang===htmlLanguages[locale],locale,route,'language',[data.lang,data.mainLang]);check(await page.locator('h1').count()===1,locale,route,'h1',null);check(data.canonical==='https://proxysociety.org'+route,locale,route,'canonical',data.canonical);check(data.ogLocale===openGraphLanguages[locale],locale,route,'social metadata language',data.ogLocale);check((data.title.match(/Proxy Society/g)??[]).length===1,locale,route,'single site name in title',data.title);
    const expected=localesForPath(path).map(c=>[htmlLanguages[c],'https://proxysociety.org'+localePath(c,path)]);expected.push(['x-default','https://proxysociety.org'+path]);check(JSON.stringify(data.alternates)===JSON.stringify(expected),locale,route,'alternates',data.alternates);check(!data.overflow,locale,route,'overflow',1440);const desktopClipping=await clipping(page);check(!desktopClipping.length,locale,route,'text-clipping',desktopClipping);check(!data.svg.length,locale,route,'svg',data.svg);
+   check(await page.locator('html').getAttribute('dir')===textDirection(locale),locale,route,'document direction',textDirection(locale));
+   if(locale==='ar'){
+    check(await page.evaluate(()=>getComputedStyle(document.body).direction)==='rtl',locale,route,'Arabic page direction',null);
+    check(await page.evaluate(()=>getComputedStyle(document.querySelector('main')).direction)==='rtl',locale,route,'Arabic content direction',null);
+    const font=await page.evaluate(()=>getComputedStyle(document.body).fontFamily);
+    check(font.includes('Noto Sans Arabic'),locale,route,'Arabic script font',font);
+    if(path==='/projects/chickens-no-cages'){
+     const buttons=await page.locator('#outreach nav button').allInnerTexts();
+     check(buttons[0]?.includes('→')&&buttons[1]?.includes('←'),locale,route,'Arabic pagination direction',buttons);
+     check(await page.locator('#outreach blockquote[lang="et"]').first().getAttribute('dir')==='ltr',locale,route,'Original quotation direction',null);
+    }
+   }
    const original=references[path];check(!original.description||data.description!==original.description,locale,route,'translated metadata description',data.description);
    const ref=new Set(original.texts),leaks=[...new Set(data.texts.filter(t=>ref.has(t)&&/[A-Za-z]{3}/.test(t)&&!localIdentity.has(t)))];if(leaks.length)issues.push({locale,route,kind:'unchanged-source',detail:leaks});
    const links=await page.locator('.desktop-nav .locale-switch').evaluateAll(es=>es.map(e=>e.getAttribute('href')));check(links.includes(path),locale,route,'English equivalent link',links);
@@ -87,11 +99,14 @@ try{
   const directoryEnglish=new Set(originalDirectory.texts),directoryLeaks=[...new Set(allMembers.texts.filter(text=>directoryEnglish.has(text)&&/[A-Za-z]{3}/.test(text)&&!localIdentity.has(text)))];
   check(!directoryLeaks.length,locale,'/projects/chickens-no-cages','all directory text translated',directoryLeaks);
   for(const scene of ['threshold-reception','room-deliberation','domestic-dispatch']){
-   const asset='/proposal/'+locale+'/'+scene+'.svg';await page.goto(base+asset);await page.evaluate(()=>document.fonts.ready);
+   const asset='/proposal/'+locale.toLowerCase()+'/'+scene+'.svg';await page.goto(base+asset);await page.evaluate(()=>document.fonts.ready);
    const bounds=await page.evaluate(()=>{const root=document.documentElement,view=root.viewBox.baseVal;return [...root.querySelectorAll('text')].flatMap(node=>{const b=node.getBBox();return b.x< -1||b.y< -1||b.x+b.width>view.width+1||b.y+b.height>view.height+1?[{text:node.textContent,box:{x:b.x,y:b.y,width:b.width,height:b.height}}]:[];});});
    check(!bounds.length,locale,asset,'external SVG bounds',bounds);
   }
-  check((await fetch(base+'/'+locale.toLowerCase()+'/manifest.webmanifest')).status===200,locale,'/','manifest',null);
+  const manifestResponse=await fetch(base+'/'+locale.toLowerCase()+'/manifest.webmanifest');
+  check(manifestResponse.status===200,locale,'/','manifest',null);
+  const manifest=await manifestResponse.json();
+  check(manifest.lang===locale&&manifest.start_url===localePath(locale,'/'),locale,'/','manifest language and start URL',manifest);
   if(process.env.LOCALIZATION_REVIEW_DIR){fs.mkdirSync(process.env.LOCALIZATION_REVIEW_DIR,{recursive:true});fs.writeFileSync(process.env.LOCALIZATION_REVIEW_DIR+'/'+locale+'.md',cleanReadingCopy('# Proxy Society · '+languageNames[locale]+'\n\nStatus: local assistant translation/editorial review; not deployed. Source: 717bb25 and frozen multilingual inventory.\n\n'+review.map(p=>'## '+p.route+'\n\n'+p.markdown+'\n').join('\n')+'\n## Directory: all 101 public records\n\n'+allMembers.entries.join('\n\n---\n\n')+'\n\n## Interactive lab: all six states\n\n'+labReview.map(p=>'### '+p.title+'\n\n'+p.body+'\n').join('\n')));}
   report.push({locale,pages:review.length,issues:issues.filter(i=>i.locale===locale).length});console.log(JSON.stringify(report.at(-1)));
  }

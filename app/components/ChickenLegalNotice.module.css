@@ -9,8 +9,8 @@
 .section h2 {font-size:clamp(24px,3vw,39px);line-height:1.12;letter-spacing:-.036em;font-weight:640;margin:0 0 17px}
 .section p {max-width:930px;margin:0 0 16px;color:#c9c5d3;font-size:15px;line-height:1.75}
 .section a {color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
-.photos {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-left:1px solid var(--line);border-top:1px solid var(--line);margin:25px 0}
-.photo {border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:10px}
+.photos {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-inline-start:1px solid var(--line);border-top:1px solid var(--line);margin:25px 0}
+.photo {border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:10px}
 .photo h3 {margin:0;color:var(--ink);font-size:20px;font-weight:630;letter-spacing:-.03em}
 .photo p {font-size:12px;line-height:1.55;margin:0}
 .photo small {margin-top:auto;color:var(--faint);font-size:10px}
