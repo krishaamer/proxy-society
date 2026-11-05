@@ -1,3 +1,4 @@
+import { chickenCampaignCopy } from "../chicken-campaign-copy";
 import { localizedTree } from "../localization/render";
 import {getCatalog} from "../localization/catalogs";
 import {contentLocale, sourceLocale, type ActiveLocale} from "../localization/locales";
@@ -32,39 +33,24 @@ const labels = {
 } as const;
 
 const civicUpdate = {
-  en: {
-    status: "Legislation checked 28 October 2026 / quotation research dated 23 October",
+  "en": {
+    status: chickenCampaignCopy["en"].status,
     latest: "Latest legislative update ↓",
-    historical: "The parliamentary quotations and research below retain their original audit dates. For the latest bill status, use the separately dated 28 October panel above. Earlier agenda listings do not establish completed readings or decisions.",
-    evidence: [
-      "828 SE remains at the second-reading stage, with first reading completed. This does not establish that the second reading has occurred.",
-      "970 SE is marked sent to first reading. A plenary date and the detailed outcome of the 26 October committee item have not been independently verified.",
-      "The 19 October votes concerned adding 828 SE to a weekly work programme, not the substantive cage ban. The minutes were registered on 26 October.",
-      "An unsent draft is not contact; a missing reply is not opposition. The 101-member quotation research retains its own source dates."
-    ]
+    historical: chickenCampaignCopy["en"].historical,
+    evidence: [chickenCampaignCopy["en"].sent, chickenCampaignCopy["en"].verified, chickenCampaignCopy["en"].legislation]
   },
-  et: {
-    status: "Menetlus kontrollitud 28.10.2026 / tsitaatide uurimisväljavõte 23.10.2026",
+  "et": {
+    status: chickenCampaignCopy["et"].status,
     latest: "Viimased menetlusandmed ↓",
-    historical: "Allpool olevate tsitaatide ja uurimiskirjete algsed kontrollikuupäevad jäävad alles. Eelnõude värskeim seis on ülal eraldi 28. oktoobri paneelis. Varasem päevakorrakirje ei kinnita lugemise toimumist ega otsust.",
-    evidence: [
-      "828 SE on teise lugemise etapis ning esimene lugemine on lõpetatud. Sellest ei järeldu, et teine lugemine oleks toimunud.",
-      "970 SE on saadetud esimesele lugemisele. Täiskogu kuupäeva ja 26. oktoobri komisjoni päevakorrapunkti täpset tulemust ei ole kinnitatud.",
-      "19. oktoobri hääled puudutasid 828 SE lisamist nädala töökavasse, mitte puurispidamise keelustamist. Protokoll registreeriti 26. oktoobril.",
-      "Saatmata mustand ei ole pöördumine ning vastamata kiri ei tähenda vastuseisu. 101 saadiku tsitaatide uurimisandmetel säilivad nende allikakuupäevad."
-    ]
+    historical: chickenCampaignCopy["et"].historical,
+    evidence: [chickenCampaignCopy["et"].sent, chickenCampaignCopy["et"].verified, chickenCampaignCopy["et"].legislation]
   },
   "zh-TW": {
-    status: "立法資料查核：2026 年 10 月 28 日／引言研究快照：10 月 23 日",
+    status: chickenCampaignCopy["zh-TW"].status,
     latest: "最新立法進展 ↓",
-    historical: "下方國會引言及研究紀錄保留原始查核日期。最新法案狀態請以上方獨立標示的 10 月 28 日更新為準。先前列入議程不代表已完成審議或作成決議。",
-    evidence: [
-      "828 SE 仍在二讀階段，一讀已完成；這不代表二讀已舉行。",
-      "970 SE 已列為送交一讀。尚未核實院會日期或 10 月 26 日委員會議程項目的具體結果。",
-      "10 月 19 日的表決只涉及是否把 828 SE 納入當週工作議程，不是對禁籠政策的表決。會議紀錄於 10 月 26 日登錄。",
-      "未寄出的草稿不算聯繫，未回覆也不等於反對。101 位議員的引言研究保留各自來源日期。"
-    ]
-  }
+    historical: chickenCampaignCopy["zh-TW"].historical,
+    evidence: [chickenCampaignCopy["zh-TW"].sent, chickenCampaignCopy["zh-TW"].verified, chickenCampaignCopy["zh-TW"].legislation]
+  },
 } as const;
 
 export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale; slug: string }) {
@@ -132,7 +118,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
       <section className={`${styles.caseBody} shell`}>
         {civic && <>
           <ChickenLegislativeUpdate locale={locale} />
-          <div className={styles.boundary}><span>28.10.2026 / 23.10.2026</span><p>{update.historical}</p></div>
+          <div className={styles.boundary}><span>05.11.2026 / 23.10.2026</span><p>{update.historical}</p></div>
           <ChickenOutreachTracker locale={locale} catalog={getCatalog(locale,"civic")} />
         </>}
         <div className={styles.signalGrid}>

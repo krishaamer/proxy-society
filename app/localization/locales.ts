@@ -9,15 +9,15 @@ export type TranslationCatalog = Readonly<Record<string, string>>;
 /** A language is selectable only when its actual page translations exist. */
 export const activeLocales: readonly ActiveLocale[] = ["en", "et", "zh-TW", ...completedTranslations];
 export const languagePlan = [
-  ["bg","български",true], ["hr","hrvatski",true], ["cs","čeština",true],
-  ["da","dansk",true], ["nl","Nederlands",true], ["en","English",true],
-  ["et","Eesti",true], ["fi","suomi",true], ["fr","français",true],
-  ["de","Deutsch",true], ["el","ελληνικά",true], ["hu","magyar",true],
-  ["ga","Gaeilge",true], ["it","italiano",true], ["lv","latviešu",true],
-  ["lt","lietuvių",true], ["mt","Malti",true], ["pl","polski",true],
-  ["pt","português",true], ["ro","română",true], ["sk","slovenčina",true],
-  ["sl","slovenščina",true], ["es","español",true], ["sv","svenska",true],
-  ["ja","日本語",false], ["ko","한국어",false], ["uk","українська",false],
+  ["bg","Български",true], ["hr","Hrvatski",true], ["cs","Čeština",true],
+  ["da","Dansk",true], ["nl","Nederlands",true], ["en","English",true],
+  ["et","Eesti",true], ["fi","Suomi",true], ["fr","Français",true],
+  ["de","Deutsch",true], ["el","Ελληνικά",true], ["hu","Magyar",true],
+  ["ga","Gaeilge",true], ["it","Italiano",true], ["lv","Latviešu",true],
+  ["lt","Lietuvių",true], ["mt","Malti",true], ["pl","Polski",true],
+  ["pt","Português",true], ["ro","Română",true], ["sk","Slovenčina",true],
+  ["sl","Slovenščina",true], ["es","Español",true], ["sv","Svenska",true],
+  ["ja","日本語",false], ["ko","한국어",false], ["uk","Українська",false],
   ["zh-TW","繁體中文",false],
 ] as const;
 

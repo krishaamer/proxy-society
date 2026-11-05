@@ -1,6 +1,7 @@
 import "server-only";
 import {compiledCatalogs} from "./catalogs.generated";
 import zhCommon from "./zh-common.json";
+import civicUpdate from "./civic-update.json";
 import type {ActiveLocale,TranslationCatalog} from "./locales";
 import et_home from "./et/home.json";
 import et_projects from "./et/projects.json";
@@ -19,10 +20,10 @@ const et:Record<string,TranslationCatalog> = {"home":et_home,"projects":et_proje
 const cache=new Map<string,TranslationCatalog>();
 export function getCatalog(locale:ActiveLocale,scope:CatalogScope):TranslationCatalog{
  if(locale==="en")return {};
- if(locale==="zh-TW")return zhCommon;
+ if(locale==="zh-TW")return {...zhCommon,...civicUpdate[locale]};
  const key=locale+":"+scope;
  const cached=cache.get(key);if(cached)return cached;
  const all=locale==="et"?et:compiledCatalogs[locale];
  if(!all)throw new Error("No completed translation catalog for "+locale);
- const result={...all.common,...all[scope]};cache.set(key,result);return result;
+ const result={...all.common,...all[scope],...civicUpdate[locale]};cache.set(key,result);return result;
 }

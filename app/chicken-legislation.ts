@@ -1,15 +1,17 @@
 import type { CivicLocale } from "./chicken-locales";
+import { chickenCampaignCopy } from "./chicken-campaign-copy";
 
 type Localized = Record<CivicLocale, string>;
-export const chickenLegislationChecked = "2026-10-28";
+export const chickenLegislationChecked = "2026-11-05";
 export const chickenLegislativeSources = {
   bill828: "https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/",
   bill970: "https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/",
   minutes: "https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/2e5fed35-e084-4f40-98e2-8ead948e3529/",
   minutesCopy: "https://dokumendiregistrid.karlerss.com/dokumendid/1168780/maek-protokoll-19102026",
+  minutes26October: "https://api.riigikogu.ee/api/files/e66d9772-10cf-4bef-819a-083a2a399fd5/download",
   agenda: "https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-26-oktoobrist-1-novembrini-2/",
   welfare899: "https://www.riigikogu.ee/pressiteated/riigikogu-tugevdab-loomade-heaolu-kaitset-ja-jarelevalvet/",
-  proposal: "https://www.riigikogu.ee/pressiteated/menetlusse-voeti-eelnou-tarbijakaitse-kohta/"
+  proposal: "https://api.riigikogu.ee/api/files/cd7e1299-ea87-45d8-9c96-14378402ae1b/download"
 } as const;
 
 export type LegislativeDevelopment = {
@@ -24,15 +26,15 @@ export type LegislativeDevelopment = {
 
 export const chickenLegislativeDevelopments: LegislativeDevelopment[] = [
   {
-    id: "970-status-2026-10-28", eventDate: "2026-10-28", kind: "status_snapshot",
+    id: "970-first-reading-proposal-2026-10-26", eventDate: "2026-10-26", kind: "status_snapshot",
     description: {
-      en: "970 SE is marked ‘Sent to first reading’. A plenary first-reading date and the detailed outcome of the 26 October committee item have not been verified. The date here records our check, not when the status changed.",
-      et: "970 SE staatus on „Saadetud esimesele lugemisele“. Täiskogu esimese lugemise kuupäeva ja 26. oktoobri komisjoni päevakorrapunkti täpset tulemust ei ole kinnitatud. Kuupäev näitab kontrolli aega, mitte staatuse muutumise päeva.",
-      "zh-TW": "970 SE 官方狀態為「已送交一讀」。尚未核實院會一讀日期或 10 月 26 日委員會議程項目的具體結果。此處日期是查核日，不代表狀態變更日。"
-    }, source: chickenLegislativeSources.bill970
+      en: chickenCampaignCopy.en.legislation,
+      et: chickenCampaignCopy.et.legislation,
+      "zh-TW": chickenCampaignCopy["zh-TW"].legislation
+    }, source: chickenLegislativeSources.minutes26October
   },
   {
-    id: "828-status-2026-10-28", eventDate: "2026-10-28", kind: "status_snapshot",
+    id: "828-status-2026-11-05", eventDate: "2026-11-05", kind: "status_snapshot",
     description: {
       en: "828 SE remains at the second-reading stage, with its first reading completed. That label is not evidence that the second reading has taken place.",
       et: "828 SE on teise lugemise etapis; esimene lugemine on lõpetatud. See märge ei kinnita, et teine lugemine oleks juba toimunud.",
@@ -77,7 +79,7 @@ export const chickenLatestCopy: Record<CivicLocale, {
   en: {
     heading: "Latest verified legislative developments", checked: "Legislation checked", eventDate: "Event / check", publication: "Published / registered",
     source: "Official source ↗", copy: "Readable minutes copy ↗",
-    dates: "970 SE proposes rules for new cage-based operations from 1 January 2027 and a phase-out ending 1 January 2035. These are proposed dates, not enacted requirements. No campaign email has been sent merely because this record was updated.",
+    dates: chickenCampaignCopy.en.provisions,
     memberHeading: "Recent documented activity", motionFor: "Voted to add discussion of 828 SE to the weekly work programme on 19 October 2026.",
     motionAgainst: "Voted against adding discussion of 828 SE to that week's work programme on 19 October 2026.",
     absent: "Recorded absent from the 19 October committee meeting. No vote or opinion is inferred.",
@@ -87,7 +89,7 @@ export const chickenLatestCopy: Record<CivicLocale, {
   et: {
     heading: "Viimased kontrollitud menetlusandmed", checked: "Menetluse seis kontrollitud", eventDate: "Sündmus / kontroll", publication: "Avaldatud / registreeritud",
     source: "Ametlik allikas ↗", copy: "Protokolli loetav koopia ↗",
-    dates: "970 SE näeb uute puuripõhiste tootmissüsteemide piirangu ette alates 1. jaanuarist 2027 ning ülemineku lõppu 1. jaanuaril 2035. Need on eelnõu kuupäevad, mitte jõustunud kohustused. Registri uuendamine ei tähenda kirjade saatmist.",
+    dates: chickenCampaignCopy.et.provisions,
     memberHeading: "Hiljutine dokumenteeritud tegevus", motionFor: "Hääletas 19. oktoobril 2026 selle poolt, et lisada 828 SE arutelu nädala töökavasse.",
     motionAgainst: "Hääletas 19. oktoobril 2026 selle vastu, et lisada 828 SE arutelu selle nädala töökavasse.",
     absent: "19. oktoobri komisjoniistungi protokollis märgitud puudujaks. Sellest ei järeldata häält ega seisukohta.",
@@ -97,7 +99,7 @@ export const chickenLatestCopy: Record<CivicLocale, {
   "zh-TW": {
     heading: "最新已核實的立法進展", checked: "立法資料查核日", eventDate: "事件／查核日期", publication: "發布／登錄日期",
     source: "官方來源 ↗", copy: "會議紀錄可讀副本 ↗",
-    dates: "970 SE 提議自 2027 年 1 月 1 日限制新增籠飼設施，並於 2035 年 1 月 1 日結束過渡期。這些是草案日期，不是已生效規定。更新本紀錄不等於寄出信件。",
+    dates: chickenCampaignCopy["zh-TW"].provisions,
     memberHeading: "近期有紀錄的行動", motionFor: "於 2026 年 10 月 19 日贊成把 828 SE 討論納入當週工作議程。",
     motionAgainst: "於 2026 年 10 月 19 日反對把 828 SE 討論納入該週工作議程。",
     absent: "10 月 19 日委員會紀錄列為缺席。不據此推定任何投票或立場。",

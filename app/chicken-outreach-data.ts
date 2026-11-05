@@ -1,7 +1,7 @@
 /**
  * Publishable snapshot from the separate, private Chickens, No Cages research workspace.
  *
- * Updated: 2026-10-23. The 101-member / committee first-pass review is from
+ * Outreach and current membership updated: 2026-11-05. The committee first-pass review is from
  * 2026-09-28; attributed quotations were rechecked on 2026-10-23.
  *
  * Only public parliamentary actions, attributable published quotations and
@@ -38,7 +38,7 @@ export type ChickenMember = {
     officialRoster: string;
     officialMemberUuid: string;
     checkedAt: string;
-    recordedSpeechesIn2026: number;
+    recordedSpeechesIn2026?: number;
   };
   publicResearch?: {
     excerpt: string;
@@ -56,9 +56,9 @@ export type ChickenMember = {
     repliedAt: string | null;
   };
 };
-export const chickenOutreachSnapshot = "2026-10-23";
+export const chickenOutreachSnapshot = "2026-11-05";
 export const chickenResearchWindow = "2026-01-01 to 2026-10-22";
-export const chickenMembershipAudit = "2026-09-28";
+export const chickenMembershipAudit = "2026-11-05";
 export const chickenMembers: ChickenMember[] = [
   {
     "name": "Jaak Aab",
@@ -84,8 +84,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -111,8 +111,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -144,8 +144,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -195,8 +195,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -229,8 +229,8 @@ export const chickenMembers: ChickenMember[] = [
     },
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -256,8 +256,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -283,8 +283,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -310,8 +310,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -348,8 +348,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -375,8 +375,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -409,8 +409,8 @@ export const chickenMembers: ChickenMember[] = [
     },
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -436,8 +436,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -463,8 +463,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -503,8 +503,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -530,8 +530,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -557,8 +557,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -584,8 +584,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -611,8 +611,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -638,8 +638,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -665,8 +665,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -711,8 +711,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -738,8 +738,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -765,8 +765,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -792,8 +792,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -819,8 +819,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -852,8 +852,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -897,8 +897,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -924,8 +924,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -957,8 +957,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -984,8 +984,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1024,8 +1024,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1051,8 +1051,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1078,8 +1078,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1105,8 +1105,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1132,8 +1132,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1172,8 +1172,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1199,8 +1199,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1226,8 +1226,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1276,8 +1276,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1321,8 +1321,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1348,8 +1348,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1389,8 +1389,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1422,8 +1422,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1467,8 +1467,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1494,8 +1494,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1521,8 +1521,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1548,8 +1548,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1575,8 +1575,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1597,30 +1597,29 @@ export const chickenMembers: ChickenMember[] = [
     }
   },
   {
-    "name": "Maris Lauri",
+    "name": "Toomas Järveoja",
     "profileRecorded": false,
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
-      "officialRoster": "https://api.riigikogu.ee/api/plenary-members?lang=ET",
-      "officialMemberUuid": "315ea785-8f59-40e5-a158-3de8b908572f",
-      "checkedAt": "2026-10-23",
-      "recordedSpeechesIn2026": 17
+      "officialRoster": "https://api.riigikogu.ee/api/plenary-members?active=true&lang=et",
+      "officialMemberUuid": "db46f14c-3bdf-47a0-bed4-0172f7d942db",
+      "checkedAt": "2026-11-05"
     },
     "publicResearch": {
-      "excerpt": "Ja neid tuli mitmeid, kusjuures osa arvamusi oli nii, et hiljem tulid ka teised arvamused.",
-      "date": "2026-10-21",
-      "source": "https://stenogrammid.riigikogu.ee/202610211400",
-      "sourceTitle": "Maksukorralduse seaduse, rahapesu ja terrorismi rahastamise tõkestamise seaduse ning tsiviilkohtumenetluse seadustiku ja täitemenetluse seadustiku rakendamise seaduse muutmise seaduse eelnõu (924 SE) teine lugemine",
-      "category": "other_parliamentary_speech",
-      "verifiedAttribution": "official_named_public_speech",
-      "editorialCaveat": "Public remark on an unrelated issue, included for attributable quotation coverage only; not evidence of the MP's position on hen cages.",
-      "excerptReview": "automatically_extracted_verbatim_check_context"
+      "excerpt": "Toomas Järveoja on Riigikogu kehtivas ametlikus koosseisunimekirjas.",
+      "date": "2026-11-05",
+      "source": "https://api.riigikogu.ee/api/plenary-members?active=true&lang=et",
+      "sourceTitle": "Riigikogu kehtiv koosseis",
+      "category": "other_official_statement",
+      "verifiedAttribution": "official_membership_record",
+      "editorialCaveat": "Official membership record, not the member’s own policy statement.",
+      "excerptReview": "membership_record_paraphrase_not_personal_statement"
     }
   },
   {
@@ -1629,8 +1628,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1656,8 +1655,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1683,8 +1682,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1721,8 +1720,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1748,8 +1747,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1798,8 +1797,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1825,8 +1824,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1852,8 +1851,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1879,8 +1878,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1906,8 +1905,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1933,8 +1932,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -1978,8 +1977,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2005,8 +2004,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2039,8 +2038,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2073,8 +2072,8 @@ export const chickenMembers: ChickenMember[] = [
     },
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2100,8 +2099,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2127,8 +2126,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2154,8 +2153,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2181,8 +2180,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2226,8 +2225,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2253,8 +2252,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2280,8 +2279,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2307,8 +2306,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2334,8 +2333,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2368,8 +2367,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2395,8 +2394,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "knownAs": [
@@ -2425,8 +2424,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2452,8 +2451,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2486,8 +2485,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2513,8 +2512,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2540,8 +2539,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2585,8 +2584,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2629,8 +2628,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "knownAs": [
@@ -2659,8 +2658,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2686,8 +2685,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2713,8 +2712,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2740,8 +2739,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2767,8 +2766,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2794,8 +2793,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2821,8 +2820,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2848,8 +2847,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2875,8 +2874,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2902,8 +2901,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2929,8 +2928,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2956,8 +2955,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -2983,8 +2982,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -3023,8 +3022,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -3050,8 +3049,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -3095,8 +3094,8 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -3122,8 +3121,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -3149,8 +3148,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "parliamentarySource": {
@@ -3176,8 +3175,8 @@ export const chickenMembers: ChickenMember[] = [
     "quote": null,
     "actions": [],
     "outreach": {
-      "status": "not_contacted",
-      "contactedAt": null,
+      "status": "contacted",
+      "contactedAt": "2026-11-05",
       "repliedAt": null
     },
     "knownAs": [

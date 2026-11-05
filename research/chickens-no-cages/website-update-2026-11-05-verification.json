@@ -1,0 +1,690 @@
+{
+  "date": "2026-11-05",
+  "build": "passed",
+  "typescript": "passed in production build",
+  "http_pages_checked": 84,
+  "locales_checked": 28,
+  "all_new_civic_fields_translated": true,
+  "english_fallbacks_in_new_status_copy": 0,
+  "current_members": 101,
+  "verified_sent_contacts": 101,
+  "recorded_replies": 0,
+  "reviewed_historical_quotes_unchanged": 20,
+  "desktop_keyboard_switching": "passed",
+  "desktop_arrow_vertical_alignment_px": 0,
+  "narrow_native_interaction": "Not independently verified in this environment",
+  "pages": [
+    {
+      "locale": "bg",
+      "route": "/bg/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Български",
+      "updated_copy": false
+    },
+    {
+      "locale": "bg",
+      "route": "/bg/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Български",
+      "updated_copy": true
+    },
+    {
+      "locale": "bg",
+      "route": "/bg/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Български",
+      "updated_copy": true
+    },
+    {
+      "locale": "hr",
+      "route": "/hr/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Hrvatski",
+      "updated_copy": false
+    },
+    {
+      "locale": "hr",
+      "route": "/hr/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Hrvatski",
+      "updated_copy": true
+    },
+    {
+      "locale": "hr",
+      "route": "/hr/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Hrvatski",
+      "updated_copy": true
+    },
+    {
+      "locale": "cs",
+      "route": "/cs/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Čeština",
+      "updated_copy": false
+    },
+    {
+      "locale": "cs",
+      "route": "/cs/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Čeština",
+      "updated_copy": true
+    },
+    {
+      "locale": "cs",
+      "route": "/cs/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Čeština",
+      "updated_copy": true
+    },
+    {
+      "locale": "da",
+      "route": "/da/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Dansk",
+      "updated_copy": false
+    },
+    {
+      "locale": "da",
+      "route": "/da/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Dansk",
+      "updated_copy": true
+    },
+    {
+      "locale": "da",
+      "route": "/da/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Dansk",
+      "updated_copy": true
+    },
+    {
+      "locale": "nl",
+      "route": "/nl/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Nederlands",
+      "updated_copy": false
+    },
+    {
+      "locale": "nl",
+      "route": "/nl/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Nederlands",
+      "updated_copy": true
+    },
+    {
+      "locale": "nl",
+      "route": "/nl/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Nederlands",
+      "updated_copy": true
+    },
+    {
+      "locale": "en",
+      "route": "/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "English",
+      "updated_copy": false
+    },
+    {
+      "locale": "en",
+      "route": "/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "English",
+      "updated_copy": true
+    },
+    {
+      "locale": "en",
+      "route": "/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "English",
+      "updated_copy": true
+    },
+    {
+      "locale": "et",
+      "route": "/et/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Eesti",
+      "updated_copy": false
+    },
+    {
+      "locale": "et",
+      "route": "/et/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Eesti",
+      "updated_copy": true
+    },
+    {
+      "locale": "et",
+      "route": "/et/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Eesti",
+      "updated_copy": true
+    },
+    {
+      "locale": "fi",
+      "route": "/fi/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Suomi",
+      "updated_copy": false
+    },
+    {
+      "locale": "fi",
+      "route": "/fi/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Suomi",
+      "updated_copy": true
+    },
+    {
+      "locale": "fi",
+      "route": "/fi/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Suomi",
+      "updated_copy": true
+    },
+    {
+      "locale": "fr",
+      "route": "/fr/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Français",
+      "updated_copy": false
+    },
+    {
+      "locale": "fr",
+      "route": "/fr/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Français",
+      "updated_copy": true
+    },
+    {
+      "locale": "fr",
+      "route": "/fr/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Français",
+      "updated_copy": true
+    },
+    {
+      "locale": "de",
+      "route": "/de/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Deutsch",
+      "updated_copy": false
+    },
+    {
+      "locale": "de",
+      "route": "/de/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Deutsch",
+      "updated_copy": true
+    },
+    {
+      "locale": "de",
+      "route": "/de/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Deutsch",
+      "updated_copy": true
+    },
+    {
+      "locale": "el",
+      "route": "/el/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Ελληνικά",
+      "updated_copy": false
+    },
+    {
+      "locale": "el",
+      "route": "/el/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Ελληνικά",
+      "updated_copy": true
+    },
+    {
+      "locale": "el",
+      "route": "/el/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Ελληνικά",
+      "updated_copy": true
+    },
+    {
+      "locale": "hu",
+      "route": "/hu/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Magyar",
+      "updated_copy": false
+    },
+    {
+      "locale": "hu",
+      "route": "/hu/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Magyar",
+      "updated_copy": true
+    },
+    {
+      "locale": "hu",
+      "route": "/hu/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Magyar",
+      "updated_copy": true
+    },
+    {
+      "locale": "ga",
+      "route": "/ga/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Gaeilge",
+      "updated_copy": false
+    },
+    {
+      "locale": "ga",
+      "route": "/ga/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Gaeilge",
+      "updated_copy": true
+    },
+    {
+      "locale": "ga",
+      "route": "/ga/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Gaeilge",
+      "updated_copy": true
+    },
+    {
+      "locale": "it",
+      "route": "/it/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Italiano",
+      "updated_copy": false
+    },
+    {
+      "locale": "it",
+      "route": "/it/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Italiano",
+      "updated_copy": true
+    },
+    {
+      "locale": "it",
+      "route": "/it/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Italiano",
+      "updated_copy": true
+    },
+    {
+      "locale": "lv",
+      "route": "/lv/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Latviešu",
+      "updated_copy": false
+    },
+    {
+      "locale": "lv",
+      "route": "/lv/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Latviešu",
+      "updated_copy": true
+    },
+    {
+      "locale": "lv",
+      "route": "/lv/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Latviešu",
+      "updated_copy": true
+    },
+    {
+      "locale": "lt",
+      "route": "/lt/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Lietuvių",
+      "updated_copy": false
+    },
+    {
+      "locale": "lt",
+      "route": "/lt/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Lietuvių",
+      "updated_copy": true
+    },
+    {
+      "locale": "lt",
+      "route": "/lt/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Lietuvių",
+      "updated_copy": true
+    },
+    {
+      "locale": "mt",
+      "route": "/mt/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Malti",
+      "updated_copy": false
+    },
+    {
+      "locale": "mt",
+      "route": "/mt/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Malti",
+      "updated_copy": true
+    },
+    {
+      "locale": "mt",
+      "route": "/mt/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Malti",
+      "updated_copy": true
+    },
+    {
+      "locale": "pl",
+      "route": "/pl/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Polski",
+      "updated_copy": false
+    },
+    {
+      "locale": "pl",
+      "route": "/pl/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Polski",
+      "updated_copy": true
+    },
+    {
+      "locale": "pl",
+      "route": "/pl/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Polski",
+      "updated_copy": true
+    },
+    {
+      "locale": "pt",
+      "route": "/pt/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Português",
+      "updated_copy": false
+    },
+    {
+      "locale": "pt",
+      "route": "/pt/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Português",
+      "updated_copy": true
+    },
+    {
+      "locale": "pt",
+      "route": "/pt/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Português",
+      "updated_copy": true
+    },
+    {
+      "locale": "ro",
+      "route": "/ro/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Română",
+      "updated_copy": false
+    },
+    {
+      "locale": "ro",
+      "route": "/ro/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Română",
+      "updated_copy": true
+    },
+    {
+      "locale": "ro",
+      "route": "/ro/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Română",
+      "updated_copy": true
+    },
+    {
+      "locale": "sk",
+      "route": "/sk/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Slovenčina",
+      "updated_copy": false
+    },
+    {
+      "locale": "sk",
+      "route": "/sk/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Slovenčina",
+      "updated_copy": true
+    },
+    {
+      "locale": "sk",
+      "route": "/sk/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Slovenčina",
+      "updated_copy": true
+    },
+    {
+      "locale": "sl",
+      "route": "/sl/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Slovenščina",
+      "updated_copy": false
+    },
+    {
+      "locale": "sl",
+      "route": "/sl/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Slovenščina",
+      "updated_copy": true
+    },
+    {
+      "locale": "sl",
+      "route": "/sl/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Slovenščina",
+      "updated_copy": true
+    },
+    {
+      "locale": "es",
+      "route": "/es/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Español",
+      "updated_copy": false
+    },
+    {
+      "locale": "es",
+      "route": "/es/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Español",
+      "updated_copy": true
+    },
+    {
+      "locale": "es",
+      "route": "/es/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Español",
+      "updated_copy": true
+    },
+    {
+      "locale": "sv",
+      "route": "/sv/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Svenska",
+      "updated_copy": false
+    },
+    {
+      "locale": "sv",
+      "route": "/sv/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Svenska",
+      "updated_copy": true
+    },
+    {
+      "locale": "sv",
+      "route": "/sv/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Svenska",
+      "updated_copy": true
+    },
+    {
+      "locale": "ja",
+      "route": "/ja/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "日本語",
+      "updated_copy": false
+    },
+    {
+      "locale": "ja",
+      "route": "/ja/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "日本語",
+      "updated_copy": true
+    },
+    {
+      "locale": "ja",
+      "route": "/ja/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "日本語",
+      "updated_copy": true
+    },
+    {
+      "locale": "ko",
+      "route": "/ko/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "한국어",
+      "updated_copy": false
+    },
+    {
+      "locale": "ko",
+      "route": "/ko/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "한국어",
+      "updated_copy": true
+    },
+    {
+      "locale": "ko",
+      "route": "/ko/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "한국어",
+      "updated_copy": true
+    },
+    {
+      "locale": "uk",
+      "route": "/uk/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Українська",
+      "updated_copy": false
+    },
+    {
+      "locale": "uk",
+      "route": "/uk/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Українська",
+      "updated_copy": true
+    },
+    {
+      "locale": "uk",
+      "route": "/uk/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "Українська",
+      "updated_copy": true
+    },
+    {
+      "locale": "zh-TW",
+      "route": "/zh-tw/",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "繁體中文",
+      "updated_copy": false
+    },
+    {
+      "locale": "zh-TW",
+      "route": "/zh-tw/projects",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "繁體中文",
+      "updated_copy": true
+    },
+    {
+      "locale": "zh-TW",
+      "route": "/zh-tw/projects/chickens-no-cages",
+      "status": 200,
+      "two_hidden_decorative_chevrons": true,
+      "native_current_label": "繁體中文",
+      "updated_copy": true
+    }
+  ]
+}

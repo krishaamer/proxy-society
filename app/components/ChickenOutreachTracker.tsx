@@ -1,5 +1,6 @@
 "use client";
 
+import { chickenCampaignCopy } from "../chicken-campaign-copy";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import {
@@ -26,7 +27,7 @@ const text = {
     description:
       "One human preference, 101 elected representatives, two bills. This register shows what an MP has publicly said or done separately from whether Proxy Society has contacted them. It does not score political beliefs.",
     snapshotLabel: "Evidence snapshot",
-    snapshotNote: "Public quotations checked 23 Oct 2026. The full member and committee review dates to 28 Sep 2026. This is a dated research snapshot, not a live parliamentary feed.",
+    snapshotNote: chickenCampaignCopy["en"].snapshot,
     metrics: {
       members: "MPs in the research map",
       profiles: "MPs with sourced public excerpts",
@@ -44,7 +45,7 @@ const text = {
     billOne: "828 SE",
     billOneStatus: "First reading completed, at second-reading stage",
     billTwo: "970 SE",
-    billTwoStatus: "Introduced 17 June 2026, referred to the Rural Affairs Committee",
+    billTwoStatus: chickenCampaignCopy["en"].billStatus,
     noLaw: "Neither proposal is recorded here as an enacted cage ban.",
     timeline: "How this issue reached Parliament",
     source: "Original source ↗",
@@ -54,7 +55,7 @@ const text = {
     originalLanguage: "Original Estonian statement",
     directory: "Every member, every recorded step",
     directoryIntro:
-      "All 101 MPs now have an attributable public excerpt and source. Some concern entirely different issues and are never evidence of a view on hens. Open a row for context, official links and outreach history.",
+      chickenCampaignCopy["en"].directory,
     search: "Find a member",
     searchPlaceholder: "Name, for example Maran or Kruuse",
     evidenceLabel: "Public evidence",
@@ -130,13 +131,13 @@ const text = {
     description:
       "Üks inimese soov, 101 Riigikogu liiget ja kaks eelnõu. Siin on eraldi näha, mida saadikud on avalikult öelnud või teinud ning kas Proxy Society on neile kirjutanud. See pole saadikute ega erakondade edetabel.",
     snapshotLabel: "Andmete seis",
-    snapshotNote: "Avalikud tsitaadid kontrollitud 23.10.2026. Saadikute ja komisjonide täielik nimekiri vaadati üle 28.09.2026. See on kuupäevastatud uurimisväljavõte, mitte reaalajas uuenev Riigikogu register.",
+    snapshotNote: chickenCampaignCopy["et"].snapshot,
     metrics: {
       members: "Kaardistatud saadikuid",
       profiles: "Allikaga avalikke sõnavõtte",
       quotes: "Eraldi üle vaadatud tsitaate",
       contacted: "Kinnitatud saadetud kirju",
-      replies: "Saabunud vastuseid"
+      replies: "Registreeritud vastuseid"
     },
     coverage: "Isikustatud tõendite kaetus",
     quoteLegend: "Üle vaadatud tsitaat",
@@ -147,7 +148,7 @@ const text = {
     billOne: "828 SE",
     billOneStatus: "Esimene lugemine lõpetatud; teise lugemise etapis",
     billTwo: "970 SE",
-    billTwoStatus: "Algatatud 17.06.2026; juhtivkomisjon on maaelukomisjon",
+    billTwoStatus: chickenCampaignCopy["et"].billStatus,
     noLaw: "Kumbagi eelnõu ei käsitleta siin juba vastu võetud puurispidamise keeluna.",
     timeline: "Kuidas küsimus Riigikokku jõudis",
     source: "Algallikas ↗",
@@ -155,7 +156,7 @@ const text = {
     quotesIntro: "Valik konteksti arvestades üle vaadatud isikustatud sõnavõtte. Kõigi 101 saadiku kohta on allpool ka allikaga avalik väljavõte, kuid osa neist käsitleb muid teemasid.",
     originalLanguage: "Eestikeelne algtsitaat",
     directory: "Kõik 101 Riigikogu liiget",
-    directoryIntro: "Otsi saadikut nime järgi. Iga nime juures on kuupäevaga avalik sõnavõtt, algallikas ning meie pöördumise seis. Muul teemal öeldu ei näita saadiku suhtumist kanade puurispidamisse.",
+    directoryIntro: chickenCampaignCopy["et"].directory,
     search: "Otsi saadikut",
     searchPlaceholder: "Näiteks Maran või Kruuse",
     evidenceLabel: "Avalikud tõendid",
@@ -229,7 +230,7 @@ const text = {
     description:
       "一項明確的人類意願、101 位國會議員、兩項法案。這份公開紀錄分開呈現議員說過或做過什麼，以及 Proxy Society 是否已經聯繫對方；不會依政治立場評分。",
     snapshotLabel: "證據資料快照",
-    snapshotNote: "公開引言於 2026 年 10 月 23 日核對；完整議員與委員會名單上次全面檢查為 9 月 28 日。這是有日期的研究紀錄，並非即時國會資料。",
+    snapshotNote: chickenCampaignCopy["zh-TW"].snapshot,
     metrics: {
       members: "追蹤的國會議員",
       profiles: "已附來源的議員公開發言",
@@ -247,7 +248,7 @@ const text = {
     billOne: "828 SE",
     billOneStatus: "已完成一讀，目前處於二讀階段",
     billTwo: "970 SE",
-    billTwoStatus: "2026 年 6 月 17 日提出，交由農村事務委員會審查",
+    billTwoStatus: chickenCampaignCopy["zh-TW"].billStatus,
     noLaw: "本紀錄並未將任一提案視為已經通過的禁養法。",
     timeline: "這項議題如何進入國會",
     source: "原始資料 ↗",
@@ -255,7 +256,7 @@ const text = {
     quotesIntro: "此處精選經過脈絡檢視的發言。下方 101 位議員各附公開來源引言，其中部分 2026 年國會發言與蛋雞議題無關。",
     originalLanguage: "愛沙尼亞語原文",
     directory: "逐一檢視 101 位議員",
-    directoryIntro: "101 位議員均附有來源可追溯的公開發言節錄。部分言論涉及其他議題，不能視為蛋雞籠飼立場；請展開紀錄查看來源、背景與聯繫進度。",
+    directoryIntro: chickenCampaignCopy["zh-TW"].directory,
     search: "搜尋議員",
     searchPlaceholder: "姓名，例如 Maran 或 Kruuse",
     evidenceLabel: "公開證據",
@@ -409,7 +410,7 @@ const quoteContextZh: Record<string, string> = {
 
 const counts = {
   members: chickenMembers.length,
-  profiles: chickenMembers.filter((m) => m.publicResearch?.source).length,
+  profiles: chickenMembers.filter((m) => m.publicResearch?.source && m.publicResearch.verifiedAttribution !== "official_membership_record").length,
   quotes: chickenMembers.filter((m) => m.quote !== null).length,
   actionOnly: chickenMembers.filter((m) => m.quote === null && m.actions.length > 0).length,
   contacted: chickenMembers.filter((m) => m.outreach.status !== "not_contacted").length,
@@ -559,7 +560,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           <a href="https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/" target="_blank" rel="noreferrer">
             <strong>{t.billOne}</strong><span>{t.billOneStatus}</span><small>{t.source}</small>
           </a>
-          <a href="https://www.riigikogu.ee/pressiteated/muu-pressiteade-et/menetlusse-voeti-eelnou-tarbijakaitse-kohta/" target="_blank" rel="noreferrer">
+          <a href="https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/" target="_blank" rel="noreferrer">
             <strong>{t.billTwo}</strong><span>{t.billTwoStatus}</span><small>{t.source}</small>
           </a>
         </div>
@@ -587,7 +588,6 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
         <div className={styles.subhead}>
           <span className={styles.kicker}>03 / {t.quotesTitle}</span>
           <h3>{t.quotesTitle}</h3>
-          <p>{t.quotesIntro}</p>
         </div>
         <div className={styles.quoteGrid}>
           {featured.map((member) => {
@@ -645,7 +645,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
               <option value="all">{t.evidenceAll}</option>
               <option value="quote">{t.evidenceQuote}</option>
               <option value="action">{t.evidenceAction}</option>
-              <option value="unknown">{t.evidenceUnknown}</option>
+              <option value="unknown">{t.unknownLegend}</option>
             </select>
           </label>
           <label>
@@ -680,7 +680,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                   <summary>
                     <strong>{member.name}</strong>
                     <span className={kind === "quote" ? styles.quoteState : styles.mutedState}>
-                      {kind === "quote" ? t.quoteEvidence : kind === "action" ? t.actionEvidence : t.unknownEvidence}
+                      {kind === "quote" ? t.quoteEvidence : kind === "action" ? t.actionEvidence : member.publicResearch?.verifiedAttribution === "official_membership_record" ? t.officialDirectory.replace(/\s*↗$/, "") : t.unknownEvidence}
                     </span>
                     <span className={styles.contactState}>
                       {member.outreach.status === "not_contacted"
@@ -692,18 +692,19 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                     <div>
                       {member.publicResearch && (
                         <section className={styles.researchRecord} aria-label={t.researchTitle}>
-                          <h4>{t.researchTitle}</h4>
+                          <h4>{member.publicResearch.verifiedAttribution === "official_membership_record" ? t.officialDirectory.replace(/\s*↗$/, "") : t.researchTitle}</h4>
                           <p className={styles.researchSubject}>
                             <time dateTime={member.publicResearch.date}>{member.publicResearch.date}</time>
                             {" / "}
-                            {member.publicResearch.category === "cage_bill_debate" ? t.issueCategory :
+                            {member.publicResearch.verifiedAttribution === "official_membership_record" ? t.actionsTitle :
+                            member.publicResearch.category === "cage_bill_debate" ? t.issueCategory :
                             member.publicResearch.category === "laying_hen_cages" ? t.henCategory :
                             member.publicResearch.category === "animal_welfare" ? t.welfareCategory :
                             member.publicResearch.category === "agriculture_and_food" ? t.agricultureCategory :
                             member.publicResearch.category === "other_official_statement" ? t.noTranscriptCategory : t.otherCategory}
                           </p>
                           <p className={styles.researchTopic} lang="et">{member.publicResearch.sourceTitle}</p>
-                          {member.publicResearch.excerpt !== member.quote?.text && (
+                          {member.publicResearch.verifiedAttribution !== "official_membership_record" && member.publicResearch.excerpt !== member.quote?.text && (
                             <blockquote lang="et">“{member.publicResearch.excerpt}”</blockquote>
                           )}
                           <p className={styles.researchWarning}>{t.researchCaution}</p>
