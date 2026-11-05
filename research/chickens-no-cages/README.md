@@ -1,5 +1,9 @@
 # Chickens, No Cages: public evidence and outreach
 
+- [Website status, language-selector changes and validation](website-update-2026-11-05.md)
+
+- [Current outreach update: 101 verified sends, 5 November 2026](outreach-2026-11-05.md)
+
 **Latest legislative check: 28 October 2026.** The individual-quotation research retains its separate **23 October** snapshot; committee-role observations retain their original audit dates. The website is not a live connection to Gmail or Riigikogu.
 
 **Public pages:** [Eesti](https://www.proxysociety.org/et/projects/chickens-no-cages#latest-legislation) · [English](https://www.proxysociety.org/projects/chickens-no-cages#latest-legislation) · [Traditional Chinese](https://www.proxysociety.org/zh-tw/projects/chickens-no-cages#latest-legislation).

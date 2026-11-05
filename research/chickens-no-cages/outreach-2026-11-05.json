@@ -1,0 +1,516 @@
+{
+  "snapshot": "2026-11-05",
+  "sent": 101,
+  "sentCopiesVerified": 101,
+  "recordedReplies": 0,
+  "verification": "Each Gmail Sent copy was read back against the approved letter; provider identifiers and correspondence remain private.",
+  "officialRoster": "https://api.riigikogu.ee/api/plenary-members?active=true&lang=et",
+  "membershipCheckedAt": "2026-11-05",
+  "members": [
+    {
+      "name": "Jaak Aab",
+      "officialMemberUuid": "6b45cfb5-8a17-481c-b674-80fc00c6cf5d",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Annely Akkermann",
+      "officialMemberUuid": "7655e8d3-b658-49f0-8e09-f6cbc4a2c714",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Yoko Alender",
+      "officialMemberUuid": "90074aa2-4938-41a9-8275-3a6efa1cee31",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Anti Allas",
+      "officialMemberUuid": "f6353ede-a0a5-4918-ab8b-790a1957c5cd",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Arvo Aller",
+      "officialMemberUuid": "a39c4392-bbc8-4036-b923-0f5f2b3d9766",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Vladimir Arhipov",
+      "officialMemberUuid": "586335bd-0e3f-4cee-a325-7af602224ca7",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Vadim Belobrovtsev",
+      "officialMemberUuid": "80eac2f1-bb1e-4996-ac5a-4c3dba91bade",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Lea Danilson-Järg",
+      "officialMemberUuid": "7f83e40c-4854-4632-9372-448b3a5dc93a",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Enn Eesmaa",
+      "officialMemberUuid": "07132cc4-5afc-4edb-9537-7c721ec39b2d",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Rain Epler",
+      "officialMemberUuid": "94ffc777-09a5-4472-bf5d-ce16e78a2341",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Peeter Ernits",
+      "officialMemberUuid": "f8a770b2-916c-4172-84b3-005ba9906a18",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Ants Frosch",
+      "officialMemberUuid": "c4e3fc0f-80fb-4a3e-b49e-80045c5253d9",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Kalle Grünthal",
+      "officialMemberUuid": "db532de2-5abd-4b6d-a82c-2d9a75fd9d18",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Andre Hanimägi",
+      "officialMemberUuid": "80f542c1-393a-46e2-9fca-99948e59850d",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Anti Haugas",
+      "officialMemberUuid": "07003549-aa42-4764-8bdd-cab06cb94a92",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Helle-Moonika Helme",
+      "officialMemberUuid": "f4e5d00e-19d1-428a-ba5e-5ce9ae4ef2c2",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Mart Helme",
+      "officialMemberUuid": "4b96f3e5-af5e-41ce-86c9-3fdee3ce51da",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Martin Helme",
+      "officialMemberUuid": "98008392-64a2-4429-8a41-fb051823e402",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Lauri Hussar",
+      "officialMemberUuid": "64c0141f-371b-4520-8a50-09e65231f775",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Diana Ingerainen",
+      "officialMemberUuid": "8946b072-80c5-436e-95b2-41f928a7c636",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Züleyxa Izmailova",
+      "officialMemberUuid": "658c9d00-82c9-4161-8314-48ff1d67e3b7",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Jüri Jaanson",
+      "officialMemberUuid": "09500870-255e-416d-8eda-f80e9929adda",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Aleksei Jevgrafov",
+      "officialMemberUuid": "0ef9e676-8ee6-481a-ae29-e1ce75af5aaa",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Maria Jufereva-Skuratovski",
+      "officialMemberUuid": "a5af5ad0-6e31-443a-9b12-15769d43e784",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Toomas Järveoja",
+      "officialMemberUuid": "db46f14c-3bdf-47a0-bed4-0172f7d942db",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Mario Kadastik",
+      "officialMemberUuid": "53141769-f7bb-4995-8d12-5ff0d9c1eca1",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Raimond Kaljulaid",
+      "officialMemberUuid": "989194b6-b6cc-4c8f-9e6a-8eb8913d103e",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Madis Kallas",
+      "officialMemberUuid": "c7f4f213-58a3-4b6f-a236-153644653d17",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Jaanus Karilaid",
+      "officialMemberUuid": "94351dfe-449e-48db-9396-06cf204ce22e",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Ester Karuse",
+      "officialMemberUuid": "d5c54f88-dff3-486b-aac6-2cd124577d38",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Liina Kersna",
+      "officialMemberUuid": "a12ffc5c-0809-46cb-abc4-cc99a7fa3f60",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Tanel Kiik",
+      "officialMemberUuid": "561abe91-76eb-45f3-90b0-efa94c663689",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Meelis Kiili",
+      "officialMemberUuid": "7251e077-1964-4f2b-9dba-349dc127b56e",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Signe Kivi",
+      "officialMemberUuid": "71bdc9b2-841d-408f-8ace-909e8c11d7d5",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Ando Kiviberg",
+      "officialMemberUuid": "4e2e1744-16b5-4d88-a08a-cf250c776956",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Toomas Kivimägi",
+      "officialMemberUuid": "906f1a0a-0000-4a96-866c-b30f2b6adc49",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Mait Klaassen",
+      "officialMemberUuid": "122e850b-5e6b-41f6-8b91-830ca8de8450",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Aivar Kokk",
+      "officialMemberUuid": "2dcb35ed-acbc-4bcf-9e9d-9da681842d6d",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Rene Kokk",
+      "officialMemberUuid": "694b084f-e151-4f7e-8a5c-2664a40cee7a",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Andrei Korobeinik",
+      "officialMemberUuid": "a62b7530-a1fb-4c0b-b041-f10c2cfaa31a",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Anastassia Kovalenko-Kõlvart",
+      "officialMemberUuid": "04510d7c-b12a-48aa-8402-80b0efb114a6",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Eerik-Niiles Kross",
+      "officialMemberUuid": "b2226516-4cd4-4471-b93b-696c40b7a9e2",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Urmas Kruuse",
+      "officialMemberUuid": "4a332fbb-be05-4cb2-b6a0-5916eb40fe89",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Leo Kunnas",
+      "officialMemberUuid": "fd2d1dd5-ff19-445e-b190-28aabb07763a",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Helmen Kütt",
+      "officialMemberUuid": "1d0b281d-b769-4e94-8c67-faa1cb1b1395",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Kalle Laanet",
+      "officialMemberUuid": "31eee189-0019-469f-8469-7da564bf1af9",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Lauri Laats",
+      "officialMemberUuid": "1839253a-aec0-4019-995a-1c031db8fd10",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Hanah Lahe",
+      "officialMemberUuid": "d18cee4c-7b30-405f-96f2-4ab6f81efaf2",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Alar Laneman",
+      "officialMemberUuid": "563f86fd-db45-4046-b8ed-b66e5a2aec45",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Mihkel Lees",
+      "officialMemberUuid": "1c173f0d-6c5e-445a-934f-32e7edf903db",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Tõnis Lukas",
+      "officialMemberUuid": "9a8a55b8-c946-47a2-9e17-9978c3fd23f8",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Irja Lutsar",
+      "officialMemberUuid": "3febb869-f443-4aba-908e-7c0c30f8c4dd",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Lauri Läänemets",
+      "officialMemberUuid": "d557812c-971d-415b-827d-aa6a382ec6ef",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Mart Maastik",
+      "officialMemberUuid": "29068268-672d-451a-a08a-5727ec4300f4",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Tiit Maran",
+      "officialMemberUuid": "9d863d49-8bfb-4314-bd3c-cfa143f518c8",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Eero Merilind",
+      "officialMemberUuid": "7d6b0605-e425-41c8-9a53-3b92b81f21b1",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Andres Metsoja",
+      "officialMemberUuid": "d5f3dddb-d809-448a-a94f-adbf208e408a",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Marko Mihkelson",
+      "officialMemberUuid": "58be6531-1f4b-4b0b-9c21-92566a40ae8b",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Tõnis Mölder",
+      "officialMemberUuid": "d7d9e4d7-699e-4038-83c3-d13369f644c9",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Hanno Pevkur",
+      "officialMemberUuid": "cf42a56a-b91a-4a51-913b-a489305326a2",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Heljo Pikhof",
+      "officialMemberUuid": "b5922bb2-56bb-4de6-a7e1-754553191c27",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Õnne Pillak",
+      "officialMemberUuid": "8d9daaeb-dbaf-4887-8311-881b29bedfa9",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Siim Pohlak",
+      "officialMemberUuid": "d8b9f165-31aa-46a4-8dbd-964cbe89cfb8",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Anti Poolamets",
+      "officialMemberUuid": "bc9c1725-2fd8-4f54-a0e3-58b87e9dfe1f",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Evelin Poolamets",
+      "officialMemberUuid": "afc264da-dc7d-4885-a971-0e645995e6de",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Henn Põlluaas",
+      "officialMemberUuid": "65b1d8bb-7f45-48f5-b4aa-7ba4ca459824",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Juku-Kalle Raid",
+      "officialMemberUuid": "a5d17c31-61e5-4e45-87b0-5834b6728fe6",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Mati Raidma",
+      "officialMemberUuid": "410c0030-7bcd-4977-85c2-27af3439770f",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Reili Rand",
+      "officialMemberUuid": "988995d4-3cbe-4ea7-acdd-6222d0b658b1",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Valdo Randpere",
+      "officialMemberUuid": "966e7ccd-b097-4e49-923c-c8d39dae2d62",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Marek Reinaas",
+      "officialMemberUuid": "798de8ee-0587-4543-aa2e-89c3f6c8f914",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Urmas Reinsalu",
+      "officialMemberUuid": "a78027e5-2480-49f2-a340-ee88daf92d53",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Signe Riisalo",
+      "officialMemberUuid": "0e66e826-df65-4fdd-a098-66a7e9a7c911",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Maido Ruusmann",
+      "officialMemberUuid": "d4effc9d-0aee-4450-9926-5246efcda08c",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Stig Rästa",
+      "officialMemberUuid": "6434e7ab-6aba-4945-9812-e7a2e7c8bf3f",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Kersti Sarapuu",
+      "officialMemberUuid": "caea357b-12c0-4069-b53e-89f69f517212",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Helir-Valdor Seeder",
+      "officialMemberUuid": "23161df7-bc1b-442e-b4cd-2d1f37627658",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Andrus Seeme",
+      "officialMemberUuid": "fd57045c-5dde-4c26-bf60-e5c294da0e4c",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Priit Sibul",
+      "officialMemberUuid": "8940964b-6bfd-482d-a4f5-53f2cccb149d",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Pipi-Liis Siemann",
+      "officialMemberUuid": "9035e217-d990-40ca-87ed-54c77653c6d7",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Riina Sikkut",
+      "officialMemberUuid": "76c477e6-4b49-4d49-ad7b-a4853182a1da",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Kalev Stoicescu",
+      "officialMemberUuid": "987e47c7-929b-4437-9385-fab4f4fd7824",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Timo Suslov",
+      "officialMemberUuid": "0f9372ee-f108-47f9-9192-82ff84cf3efb",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Margit Sutrop",
+      "officialMemberUuid": "ee639cdf-b86c-48b7-9b34-fbba9b83826d",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Andres Sutt",
+      "officialMemberUuid": "8e9879fd-2967-45ca-892b-42e927b22d75",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Aivar Sõerd",
+      "officialMemberUuid": "5650dddf-f2ca-4b94-8888-e7482808f81b",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Kristina Šmigun-Vähi",
+      "officialMemberUuid": "28e48bd7-9f1f-4d6a-b40c-9c6ff6d445e5",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Kadri Tali",
+      "officialMemberUuid": "2bc608c1-1c67-4db8-968b-94bc3947dfac",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Peeter Tali",
+      "officialMemberUuid": "b6f8dff5-7c69-4d4c-b978-be0a2ad6e161",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Tarmo Tamm",
+      "officialMemberUuid": "236e49d6-eecb-4562-8ad4-bedd586bb149",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Tanel Tein",
+      "officialMemberUuid": "4f816f8e-1501-4940-b87a-af029fcd98c0",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Urve Tiidus",
+      "officialMemberUuid": "0c571754-914d-406a-baba-6734212353de",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Madis Timpson",
+      "officialMemberUuid": "429e71ce-d5ba-4617-8db4-d546482d43bc",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Vilja Toomast",
+      "officialMemberUuid": "7b6823ed-96f9-462b-b931-3dd4faceb09e",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Aleksandr Tšaplõgin",
+      "officialMemberUuid": "fe6fcd51-6911-4dc6-9232-ddeac5ec1155",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Toomas Uibo",
+      "officialMemberUuid": "d0d7a6a5-25de-40d0-b5df-09575a7c9bfc",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Kristo Enn Vaga",
+      "officialMemberUuid": "1600fe77-4b45-44ab-972a-181a5ef71767",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Jaak Valge",
+      "officialMemberUuid": "54bc0d5b-7c98-4245-8682-4a3a0b6e0275",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Varro Vooglaid",
+      "officialMemberUuid": "b5e0d7fe-b784-4057-bf7e-cc3f1873887d",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Mart Võrklaev",
+      "officialMemberUuid": "8600af41-4dcc-424d-9d05-7c851e5270b5",
+      "contactedAt": "2026-11-05"
+    },
+    {
+      "name": "Luisa Värk",
+      "officialMemberUuid": "17d27ea5-b5e6-43e0-86db-ebc15bdd5788",
+      "contactedAt": "2026-11-05"
+    }
+  ]
+}

@@ -10,24 +10,42 @@ const offset=source.indexOf(marker);
 assert(offset>=0,"typed member array exists");
 const members=JSON.parse(source.slice(offset+marker.length).trim().replace(/;\s*$/,""));
 const audit=JSON.parse(readFileSync("research/chickens-no-cages/official-2026-speech-audit.json","utf8"));
+const campaign=JSON.parse(readFileSync("research/chickens-no-cages/outreach-2026-11-05.json","utf8"));
 assert.equal(members.length,101,"101 official current MPs");
-assert.equal(audit.people.length,101,"101 official roster source entries");
+assert.equal(audit.people.length,101,"101 historical speech-audit entries");
+assert.equal(campaign.members.length,101,"101 checked current members");
+assert.equal(campaign.sentCopiesVerified,101,"sent copies individually verified");
+const current=new Map(campaign.members.map(x=>[x.officialMemberUuid,x]));
 assert.equal(new Set(members.map(x=>x.name)).size,101,"member names unique");
 const official=new Map(audit.people.map(x=>[x.name,x]));
 const isSafe=(url)=>{let u=new URL(url);return u.protocol==="https:"&&(/(^|\.)riigikogu\.ee$|(^|\.)err\.ee$|(^|\.)valitsus\.ee$|(^|\.)sotsid\.ee$/).test(u.hostname)};
-let withExcerpt=0,withQuoted=0,issueExcerpt=0,nonIssue=0,additionalExternal=0;
+let withExcerpt=0,withQuoted=0,issueExcerpt=0,nonIssue=0,additionalExternal=0,membershipRecords=0;
 for(const member of members){
  const x=official.get(member.name);
- assert(x,"official name must match "+member.name);
- assert.equal(member.parliamentarySource?.officialMemberUuid,x.uuid,"official member id "+member.name);
- assert.equal(member.parliamentarySource?.recordedSpeechesIn2026,x.parliamentaryInterventions);
+ const person=current.get(member.parliamentarySource?.officialMemberUuid);
+ assert(person,"current member identity "+member.name);
+ assert.equal(member.name,person.name,"current official name");
+ const membershipRecord=member.publicResearch?.verifiedAttribution==="official_membership_record";
+ if(membershipRecord){
+  membershipRecords++;
+  assert.equal(member.name,"Toomas Järveoja");
+  assert.equal(member.quote,null,"membership is not a personal policy quote");
+  assert.equal(member.parliamentarySource.recordedSpeechesIn2026,undefined,"unknown speech count is not fabricated");
+  assert.equal(member.publicResearch.source,campaign.officialRoster);
+ }else{
+  assert(x,"historical source must match "+member.name);
+  assert.equal(member.parliamentarySource?.officialMemberUuid,x.uuid,"official member id "+member.name);
+  assert.equal(member.parliamentarySource?.recordedSpeechesIn2026,x.parliamentaryInterventions);
+ }
  assert(isSafe(member.parliamentarySource.officialRoster),"official roster source");
  const research=member.publicResearch;
  assert(research&&research.excerpt&&research.source&&research.sourceTitle&&research.date,"attributable speech record "+member.name);
  assert(isSafe(research.source),"approved research source host "+member.name);
  assert(research.excerpt.length < 420,"short non-wholesale research excerpt "+member.name);
  assert(!research.excerpt.includes("<script"),"no HTML markup in public snippet");
- if(x.parliamentaryInterventions>0){
+ if(membershipRecord){
+  assert.equal(research.excerptReview,"membership_record_paraphrase_not_personal_statement");
+ }else if(x.parliamentaryInterventions>0){
   const candidates=[x.highestRelevant,x.otherParliamentaryExcerpt,...x.topicCandidates].filter(Boolean);
   assert(candidates.some(y=>y.excerpt===research.excerpt && y.source===research.source && y.date===research.date),"research matches an official speech event "+member.name);
   assert.equal(research.verifiedAttribution,"official_named_public_speech");
@@ -48,12 +66,14 @@ for(const member of members){
  }
  if(["cage_bill_debate","laying_hen_cages"].includes(research.category))issueExcerpt++;
  else nonIssue++;
- assert.equal(member.outreach.status,"not_contacted","No outreach may be inferred from a draft");
- assert(member.outreach.contactedAt===null&&member.outreach.repliedAt===null,"No speculative correspondence");
+ assert.equal(member.outreach.status,"contacted","contact requires the verified sent record");
+ assert.equal(member.outreach.contactedAt,person.contactedAt,"contact date matches verified send");
+ assert.equal(member.outreach.repliedAt,null,"sending does not establish a reply");
 }
 assert.equal(withExcerpt,101);
 assert.equal(additionalExternal,2);
+assert.equal(membershipRecords,1);
 assert.equal(withQuoted,20);
 assert.equal(issueExcerpt+nonIssue,101);
-const summary={members:members.length,individualPublicExcerpts:withExcerpt,sourceCheckedQuoted:withQuoted,topicRelatedSpeechExcerpts:issueExcerpt,otherSpeechExcerpts:nonIssue,fallbackExternalStatements:additionalExternal,uncontacted:members.filter(m=>m.outreach.status==="not_contacted").length};
+const summary={members:members.length,individualPublicExcerpts:withExcerpt,sourceCheckedQuoted:withQuoted,topicRelatedSpeechExcerpts:issueExcerpt,otherSpeechExcerpts:nonIssue,fallbackExternalStatements:additionalExternal,membershipRecords,contacted:members.filter(m=>m.outreach.status==="contacted").length,replies:members.filter(m=>m.outreach.status==="replied").length};
 console.log("PUBLIC_RESEARCH_VALIDATION",JSON.stringify(summary));

@@ -29,7 +29,12 @@ export default function SiteHeader({locale="en",active,languageLinks,currentPath
  // A language change starts a fresh document with its own HTML language and metadata.
  languages.sort((a,b)=>a.label.localeCompare(b.label,"en",{sensitivity:"base"}));
  const choices=(<details key={locale+":"+route} className="language-menu" title={translate("Choose language")}>
-  <summary>{translate("Language")}: <span lang={htmlLanguages[locale]}>{languageNames[locale]}</span></summary>
+  <summary>
+   <span className="language-current">{translate("Language")}: <span lang={htmlLanguages[locale]}>{languageNames[locale]}</span></span>
+   <svg className="language-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+    <path d="m4 6 4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+   </svg>
+  </summary>
   <ul className="language-options" aria-label={translate("Available languages")}>
    {languages.map(link=><li key={link.href}><a href={link.href} className="locale-switch" hrefLang={link.hrefLang} lang={link.hrefLang}>{link.label}</a></li>)}
   </ul>
