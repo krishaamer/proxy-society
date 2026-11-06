@@ -202,32 +202,35 @@ nav a:hover { color: var(--cyan); }
 .statement h2 { max-width: 1040px; margin-top: 0; }
 .statement h2 + h2 { margin-top: 32px; }
 .muted-heading { color: #625c79; }
-.statement .shift-first { color: var(--muted); }
+.statement { --shift-muted: #817b78; }
+.statement .shift-first { color: var(--shift-muted); }
 .statement .shift-second { color: var(--ink); }
 
-/* Hand the emphasis from human action to delegated action as this section passes.
+/* Wait until the second sentence is well inside the viewport, then dim the
+   first before brightening the second. Its own timeline adapts to copy length.
    Reduced motion and browsers without view timelines keep the final hierarchy. */
-@supports (animation-timeline: view()) {
+@supports (animation-timeline: view()) and (timeline-scope: --thesis-emphasis) {
   @media (prefers-reduced-motion: no-preference) {
-    .statement { view-timeline: --thesis-emphasis block; }
+    .statement { timeline-scope: --thesis-emphasis; }
+    .statement .shift-second { view-timeline: --thesis-emphasis block; }
     .statement .shift-first {
-      animation: thesis-context-recedes 1s linear both;
+      animation: thesis-context-recedes 1s ease-in-out both;
       animation-timeline: --thesis-emphasis;
-      animation-range: cover 15% cover 55%;
+      animation-range: contain 10% contain 20%;
     }
     .statement .shift-second {
-      animation: thesis-question-emerges 1s linear both;
+      animation: thesis-question-emerges 1s ease-in-out both;
       animation-timeline: --thesis-emphasis;
-      animation-range: cover 15% cover 55%;
+      animation-range: contain 20% contain 35%;
     }
   }
 }
 @keyframes thesis-context-recedes {
   from { color: var(--ink); }
-  to { color: var(--muted); }
+  to { color: var(--shift-muted); }
 }
 @keyframes thesis-question-emerges {
-  from { color: var(--muted); }
+  from { color: var(--shift-muted); }
   to { color: var(--ink); }
 }
 
