@@ -87,8 +87,8 @@ export default function SitePage({ content, locale }: { content: SiteContent;loc
         <div className="shell statement-grid">
           <p className="section-kicker">{content.shift.kicker}</p>
           <div>
-            <h2>{content.shift.first}</h2>
-            <h2 className="muted-heading">{content.shift.second}</h2>
+            <h2 className="shift-first">{content.shift.first}</h2>
+            <h2 className="shift-second">{content.shift.second}</h2>
           </div>
         </div>
       </section>
