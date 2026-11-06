@@ -70,13 +70,13 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--line);
-  border-left: 1px solid var(--line);
+  border-inline-start: 1px solid var(--line);
 }
 
 .projectCard {
   min-height: 330px;
   padding: 26px;
-  border-right: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   background: rgba(255,255,255,.012);
   display: flex;
@@ -108,7 +108,7 @@
   font: 750 8px/1.35 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   text-transform: uppercase;
   letter-spacing: .1em;
-  text-align: right;
+  text-align: end;
 }
 
 .projectCard h2 {
@@ -197,13 +197,13 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   border-top: 1px solid var(--line);
-  border-left: 1px solid var(--line);
+  border-inline-start: 1px solid var(--line);
 }
 
 .previewCard {
   min-height: 220px;
   padding: 20px;
-  border-right: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   display: flex;
   flex-direction: column;
@@ -308,13 +308,13 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   border-top: 1px solid var(--line);
-  border-left: 1px solid var(--line);
+  border-inline-start: 1px solid var(--line);
 }
 
 .signal {
   min-height: 290px;
   padding: 26px;
-  border-right: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   background: rgba(255,255,255,.01);
 }
@@ -402,7 +402,8 @@
 
 .evidencePanel li {
   position: relative;
-  padding: 17px 0 17px 28px;
+  padding-block: 17px;
+  padding-inline: 28px 0;
   border-bottom: 1px solid var(--line);
   color: var(--muted);
   line-height: 1.5;
@@ -411,7 +412,7 @@
 .evidencePanel li::before {
   content: "↳";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   color: var(--violet);
 }
 
@@ -544,3 +545,5 @@
     flex-direction: column;
   }
 }
+
+.evidencePanel li:dir(rtl)::before { content: "↲"; }

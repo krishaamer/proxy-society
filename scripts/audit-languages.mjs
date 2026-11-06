@@ -10,7 +10,7 @@ import AxeBuilder from '@axe-core/playwright';
 import {registry} from './language-registry.mjs';
 import {publicIdentities} from './language-identities.mjs';
 function cleanReadingCopy(text){return text.split('\n').map(line=>line.trimEnd()).filter(line=>!/^\s*(?:#{1,6}|>|-)\s*$/.test(line)).join('\n').replace(/\n{3,}/g,'\n\n').trim()+'\n';}
-const {activeLocales,translatedPaths,localesForPath,localePath,htmlLanguages,openGraphLanguages,languageNames}=registry;
+const {activeLocales,translatedPaths,localesForPath,localePath,htmlLanguages,openGraphLanguages,languageNames,textDirection}=registry;
 const chosen=process.env.LOCALES?.split(',')??activeLocales.filter(c=>c!=='en'&&c!=='zh-TW');
 const port=Number(process.env.LOCALIZATION_PORT??34575);
 const base='http://127.0.0.1:'+port;
@@ -30,7 +30,9 @@ async function clipping(page){return page.evaluate(()=>{
  }
  return issues.slice(0,12);
 });}
-async function content(page){return page.evaluate(()=>{
+async function content(page){
+ await page.evaluate(()=>document.fonts.ready);
+ return page.evaluate(()=>{
  const main=document.querySelector('main'),walker=document.createTreeWalker(main,NodeFilter.SHOW_TEXT),texts=[];let node;
  while((node=walker.nextNode()))if(!node.parentElement.closest('script,style,footer,blockquote[lang="et"],cite')){const t=node.textContent.replace(/\s+/g,' ').trim();if(t)texts.push(t);}
  const svg=[...main.querySelectorAll('svg text')].flatMap(t=>{const b=t.getBBox(),v=t.closest('svg').viewBox.baseVal,budget=Number(t.getAttribute('data-fit-width')||Infinity);return b.x< -1||b.x+b.width>v.width+1||b.width>budget+1?[{text:t.textContent,x:b.x,width:b.width,viewWidth:v.width,budget}]:[];});
@@ -67,6 +69,22 @@ try{
    const route=localePath(locale,path),response=await page.goto(base+route,{waitUntil:'load'}),data=await content(page);
    check(response.status()===200,locale,route,'http',response.status());check(data.lang===htmlLanguages[locale]&&data.mainLang===htmlLanguages[locale],locale,route,'language',[data.lang,data.mainLang]);check(await page.locator('h1').count()===1,locale,route,'h1',null);check(data.canonical==='https://proxysociety.org'+route,locale,route,'canonical',data.canonical);check(data.ogLocale===openGraphLanguages[locale],locale,route,'social metadata language',data.ogLocale);check((data.title.match(/Proxy Society/g)??[]).length===1,locale,route,'single site name in title',data.title);
    const expected=localesForPath(path).map(c=>[htmlLanguages[c],'https://proxysociety.org'+localePath(c,path)]);expected.push(['x-default','https://proxysociety.org'+path]);check(JSON.stringify(data.alternates)===JSON.stringify(expected),locale,route,'alternates',data.alternates);check(!data.overflow,locale,route,'overflow',1440);const desktopClipping=await clipping(page);check(!desktopClipping.length,locale,route,'text-clipping',desktopClipping);check(!data.svg.length,locale,route,'svg',data.svg);
+   check(await page.locator('html').getAttribute('dir')===textDirection(locale),locale,route,'document direction',textDirection(locale));
+   if(locale==='ar'||locale==='hi'){
+    const required=locale==='ar'?['Noto Sans Arabic','العربية']:['Noto Sans Devanagari','हिन्दी'];
+    check(await page.evaluate(([font,sample])=>document.fonts.check('16px "'+font+'"',sample),required),locale,route,'script font loaded',required[0]);
+   }
+   if(locale==='ar'){
+    check(await page.evaluate(()=>getComputedStyle(document.body).direction)==='rtl',locale,route,'Arabic page direction',null);
+    check(await page.evaluate(()=>getComputedStyle(document.querySelector('main')).direction)==='rtl',locale,route,'Arabic content direction',null);
+    const font=await page.evaluate(()=>getComputedStyle(document.body).fontFamily);
+    check(font.includes('Noto Sans Arabic'),locale,route,'Arabic script font',font);
+    if(path==='/projects/chickens-no-cages'){
+     const buttons=await page.locator('#outreach nav button').allInnerTexts();
+     check(buttons[0]?.includes('→')&&buttons[1]?.includes('←'),locale,route,'Arabic pagination direction',buttons);
+     check(await page.locator('#outreach blockquote[lang="et"]').first().getAttribute('dir')==='ltr',locale,route,'Original quotation direction',null);
+    }
+   }
    const original=references[path];check(!original.description||data.description!==original.description,locale,route,'translated metadata description',data.description);
    const ref=new Set(original.texts),leaks=[...new Set(data.texts.filter(t=>ref.has(t)&&/[A-Za-z]{3}/.test(t)&&!localIdentity.has(t)))];if(leaks.length)issues.push({locale,route,kind:'unchanged-source',detail:leaks});
    const links=await page.locator('.desktop-nav .locale-switch').evaluateAll(es=>es.map(e=>e.getAttribute('href')));check(links.includes(path),locale,route,'English equivalent link',links);
@@ -81,17 +99,20 @@ try{
   await page.setViewportSize({width:390,height:844});await page.goto(base+localePath(locale,'/architecture'));const menu=page.locator('.mobile-menu');await menu.locator(':scope > summary').focus();await page.keyboard.press('Enter');check(await menu.evaluate(e=>e.open),locale,'/architecture','keyboard menu',null);await menu.locator('a[href="'+localePath(locale,'/research')+'"]').click();await page.waitForURL(base+localePath(locale,'/research'));
   const labReview=[];
   await page.goto(base+localePath(locale,'/'));await english.goto(base+'/');for(let i=0;i<6;i++){await page.locator('.scenario-button').nth(i).click();await english.locator('.scenario-button').nth(i).click();check(JSON.stringify(await page.locator('.meter-label span:last-child').allTextContents())===JSON.stringify(await english.locator('.meter-label span:last-child').allTextContents()),locale,'/','scenario scores',i);check(await page.locator('.verdict-pill').getAttribute('class')===await english.locator('.verdict-pill').getAttribute('class'),locale,'/','scenario verdict',i);check(await page.locator('.verdict-summary').innerText()!==await english.locator('.verdict-summary').innerText(),locale,'/','scenario translation',i);labReview.push({title:await page.locator('.verdict-card h3').innerText(),body:await page.locator('.verdict-card').innerText()});}
-  for(const path of ['/','/research','/projects/chickens-no-cages','/projects/chickens-no-cages/rights']){await page.goto(base+localePath(locale,path));if(path==='/projects/chickens-no-cages'){await page.getByRole('searchbox').fill('Kruuse');check(await page.locator('#outreach details').count()===1,locale,path,'member search',null);await page.locator('#outreach details summary').click();}const scan=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();check(!scan.violations.length,locale,path,'accessibility',scan.violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})));}
+  for(const path of ['/','/research','/projects/chickens-no-cages','/projects/chickens-no-cages/rights']){await page.goto(base+localePath(locale,path));await page.evaluate(()=>document.fonts.ready);if(path==='/projects/chickens-no-cages'){await page.getByRole('searchbox').fill('Kruuse');check(await page.locator('#outreach details').count()===1,locale,path,'member search',null);await page.locator('#outreach details summary').click();}const scan=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();check(!scan.violations.length,locale,path,'accessibility',scan.violations.map(v=>({id:v.id,targets:v.nodes.map(n=>n.target)})));}
   await page.goto(base+localePath(locale,'/projects/chickens-no-cages'));const allMembers=await directoryAtCurrentPage(page);
   check(JSON.stringify(allMembers.names)===JSON.stringify(originalDirectory.names),locale,'/projects/chickens-no-cages','all 101 directory entries',allMembers.names.length);
   const directoryEnglish=new Set(originalDirectory.texts),directoryLeaks=[...new Set(allMembers.texts.filter(text=>directoryEnglish.has(text)&&/[A-Za-z]{3}/.test(text)&&!localIdentity.has(text)))];
   check(!directoryLeaks.length,locale,'/projects/chickens-no-cages','all directory text translated',directoryLeaks);
   for(const scene of ['threshold-reception','room-deliberation','domestic-dispatch']){
-   const asset='/proposal/'+locale+'/'+scene+'.svg';await page.goto(base+asset);await page.evaluate(()=>document.fonts.ready);
+   const asset='/proposal/'+locale.toLowerCase()+'/'+scene+'.svg';await page.goto(base+asset);await page.evaluate(()=>document.fonts.ready);
    const bounds=await page.evaluate(()=>{const root=document.documentElement,view=root.viewBox.baseVal;return [...root.querySelectorAll('text')].flatMap(node=>{const b=node.getBBox();return b.x< -1||b.y< -1||b.x+b.width>view.width+1||b.y+b.height>view.height+1?[{text:node.textContent,box:{x:b.x,y:b.y,width:b.width,height:b.height}}]:[];});});
    check(!bounds.length,locale,asset,'external SVG bounds',bounds);
   }
-  check((await fetch(base+'/'+locale.toLowerCase()+'/manifest.webmanifest')).status===200,locale,'/','manifest',null);
+  const manifestResponse=await fetch(base+'/'+locale.toLowerCase()+'/manifest.webmanifest');
+  check(manifestResponse.status===200,locale,'/','manifest',null);
+  const manifest=await manifestResponse.json();
+  check(manifest.lang===locale&&manifest.start_url===localePath(locale,'/'),locale,'/','manifest language and start URL',manifest);
   if(process.env.LOCALIZATION_REVIEW_DIR){fs.mkdirSync(process.env.LOCALIZATION_REVIEW_DIR,{recursive:true});fs.writeFileSync(process.env.LOCALIZATION_REVIEW_DIR+'/'+locale+'.md',cleanReadingCopy('# Proxy Society · '+languageNames[locale]+'\n\nStatus: local assistant translation/editorial review; not deployed. Source: 717bb25 and frozen multilingual inventory.\n\n'+review.map(p=>'## '+p.route+'\n\n'+p.markdown+'\n').join('\n')+'\n## Directory: all 101 public records\n\n'+allMembers.entries.join('\n\n---\n\n')+'\n\n## Interactive lab: all six states\n\n'+labReview.map(p=>'### '+p.title+'\n\n'+p.body+'\n').join('\n')));}
   report.push({locale,pages:review.length,issues:issues.filter(i=>i.locale===locale).length});console.log(JSON.stringify(report.at(-1)));
  }

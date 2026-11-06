@@ -19,15 +19,21 @@ export const languagePlan = [
   ["sl","Slovenščina",true], ["es","Español",true], ["sv","Svenska",true],
   ["ja","日本語",false], ["ko","한국어",false], ["uk","Українська",false],
   ["zh-TW","繁體中文",false],
+  ["ru","Русский",false], ["nb","Norsk bokmål",false], ["tr","Türkçe",false],
+  ["zh-CN","简体中文",false], ["id","Bahasa Indonesia",false], ["vi","Tiếng Việt",false],
+  ["ar","العربية",false], ["hi","हिन्दी",false],
+  ["pt-BR","Português (Brasil)",false], ["es-419","Español (Latinoamérica)",false],
 ] as const;
 
 export const languageNames = Object.fromEntries(languagePlan.map(([code,name])=>[code,name])) as Record<ActiveLocale,string>;
-export const htmlLanguages = Object.fromEntries(languagePlan.map(([code])=>[code,code==="zh-TW"?"zh-Hant-TW":code])) as Record<ActiveLocale,string>;
+export const htmlLanguages = Object.fromEntries(languagePlan.map(([code])=>[code,code==="zh-TW"?"zh-Hant-TW":code==="zh-CN"?"zh-Hans-CN":code])) as Record<ActiveLocale,string>;
+export function textDirection(locale:ActiveLocale):"ltr"|"rtl"{return locale==="ar"?"rtl":"ltr";}
 export const openGraphLanguages:Record<ActiveLocale,string>={
- bg:"bg_BG",hr:"hr_HR",cs:"cs_CZ",da:"da_DK",nl:"nl_NL",en:"en_US",et:"et_EE",fi:"fi_FI",fr:"fr_FR",de:"de_DE",el:"el_GR",hu:"hu_HU",ga:"ga_IE",it:"it_IT",lv:"lv_LV",lt:"lt_LT",mt:"mt_MT",pl:"pl_PL",pt:"pt_PT",ro:"ro_RO",sk:"sk_SK",sl:"sl_SI",es:"es_ES",sv:"sv_SE",ja:"ja_JP",ko:"ko_KR",uk:"uk_UA","zh-TW":"zh_TW",
+ bg:"bg_BG",hr:"hr_HR",cs:"cs_CZ",da:"da_DK",nl:"nl_NL",en:"en_US",et:"et_EE",fi:"fi_FI",fr:"fr_FR",de:"de_DE",el:"el_GR",hu:"hu_HU",ga:"ga_IE",it:"it_IT",lv:"lv_LV",lt:"lt_LT",mt:"mt_MT",pl:"pl_PL",pt:"pt_PT",ro:"ro_RO",sk:"sk_SK",sl:"sl_SI",es:"es_ES",sv:"sv_SE",ja:"ja_JP",ko:"ko_KR",uk:"uk_UA","zh-TW":"zh_TW",ru:"ru_RU",nb:"nb_NO",tr:"tr_TR","zh-CN":"zh_CN",id:"id_ID",vi:"vi_VN",ar:"ar_AR",hi:"hi_IN","pt-BR":"pt_BR","es-419":"es_LA",
 };
 export function isActiveLocale(value:string):value is ActiveLocale{return activeLocales.includes(value as ActiveLocale);}
-export function localeFromHtml(value:string):ActiveLocale{return value==="zh-Hant-TW"?"zh-TW":isActiveLocale(value)?value:"en";}
+export function localeFromPath(value:string):ActiveLocale|undefined{return activeLocales.find(code=>code.toLowerCase()===value.toLowerCase());}
+export function localeFromHtml(value:string):ActiveLocale{return activeLocales.find(code=>htmlLanguages[code].toLowerCase()===value.toLowerCase())??"en";}
 export const projectPaths = ["ziran","haam-pay","gdpr-agent","haam-jobs","flight-rights","chickens-no-cages","my-voice","keha","humanitys-backlog","swimmable-cities","wifi-ee"].map(slug=>`/projects/${slug}`);
 export const articlePaths = ["/human-intent","/architecture","/proposal","/social-permeability"];
 export const translatedPaths = ["/","/projects","/research","/contact","/vari",...projectPaths,...articlePaths,"/projects/chickens-no-cages/rights"];

@@ -44,8 +44,8 @@
 }
 
 .entry:hover {
-  padding-left: 10px;
-  padding-right: 10px;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
   background: rgba(141, 107, 255, 0.055);
   border-color: var(--line-strong);
 }
@@ -53,7 +53,7 @@
 .entry::before {
   content: "";
   position: absolute;
-  left: 43px;
+  inset-inline-start: 43px;
   top: 0;
   bottom: 0;
   width: 1px;
@@ -82,7 +82,7 @@
 }
 
 .sequence {
-  padding-left: 2px;
+  padding-inline-start: 2px;
   color: var(--faint);
   font: 800 7px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
   letter-spacing: 0.12em;
@@ -90,7 +90,7 @@
 
 .yearColumn i {
   position: absolute;
-  left: 39px;
+  inset-inline-start: 39px;
   top: 50%;
   width: 9px;
   height: 9px;
@@ -183,16 +183,16 @@
   }
 
   .entry::before {
-    left: 35px;
+    inset-inline-start: 35px;
   }
 
   .yearColumn i {
-    left: 31px;
+    inset-inline-start: 31px;
   }
 
   .breadcrumb {
     grid-column: 2;
-    padding-right: 18px;
+    padding-inline-end: 18px;
   }
 
   .external {
@@ -217,12 +217,12 @@
   }
 
   .entry:hover {
-    padding-left: 5px;
-    padding-right: 5px;
+    padding-inline-start: 5px;
+    padding-inline-end: 5px;
   }
 
   .entry::before {
-    left: 28px;
+    inset-inline-start: 28px;
   }
 
   .yearColumn {
@@ -236,7 +236,7 @@
   }
 
   .yearColumn i {
-    left: 24px;
+    inset-inline-start: 24px;
     top: 55px;
   }
 
@@ -250,6 +250,8 @@
 
   .breadcrumb {
     font-size: 14px;
-    padding-right: 4px;
+    padding-inline-end: 4px;
   }
 }
+
+.yearColumn i:dir(rtl) { transform: translate(50%, -50%); }

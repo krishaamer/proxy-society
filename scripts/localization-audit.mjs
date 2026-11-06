@@ -10,7 +10,8 @@ import AxeBuilder from "@axe-core/playwright";
 import {registry} from "./language-registry.mjs";
 const {translatedPaths,localePath,localesForPath,languagePlan,htmlLanguages,activeLocales}=registry;
 assert.equal(languagePlan.filter(([, ,eu])=>eu).length,24,"All official EU languages planned");
-assert.equal(languagePlan.length,28,"EU languages plus Japanese, Korean, Ukrainian and existing Chinese");
+assert.equal(languagePlan.length,38,"All requested languages and regional editions are planned");
+for(const code of ['ru','nb','tr','zh-CN','id','vi','ar','hi','pt-BR','es-419'])assert(languagePlan.some(([planned])=>planned===code),'Requested edition '+code);
 const inventory=JSON.parse(fs.readFileSync("writing/localization/source-strings.json"));
 const untranslated=new Set();
 for(const [scope,strings] of Object.entries(inventory)){

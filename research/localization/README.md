@@ -1,6 +1,8 @@
 # Website languages
 
-Status: **25 additional assistant translations, reviewed for publication**. [Deployment history](https://github.com/krishaamer/proxy-society/deployments). Updated 4 November 2026 (Asia/Tokyo). [Translation record](../../writing/localization/multilingual-rollout.md) · [Reading copies and previews](../../writing/localization/copy/README.md).
+Current expansion: [ten further editions](../../writing/localization/next-language-editions.md), translated and assistant-reviewed on 5–6 November 2026. The coverage below describes the 38-edition source tree; public release is tracked separately in deployment history.
+
+Status: **38 language and regional editions in source, with assistant editorial review**. [Deployment history](https://github.com/krishaamer/proxy-society/deployments). Updated 6 November 2026 (Asia/Tokyo). [Translation record](../../writing/localization/multilingual-rollout.md) · [Reading copies and previews](../../writing/localization/copy/README.md).
 
 ## Coverage
 
@@ -34,8 +36,18 @@ Status: **25 additional assistant translations, reviewed for publication**. [Dep
 | Japanese / 日本語 | ja | 21 local translated routes |
 | Korean / 한국어 | ko | 21 local translated routes |
 | Ukrainian / українська | uk | 21 local translated routes |
+| Russian / Русский | ru | 21 translated routes |
+| Norwegian Bokmål / Norsk bokmål | nb | 21 translated routes |
+| Turkish / Türkçe | tr | 21 translated routes |
+| Simplified Chinese / 简体中文 | zh-CN | 21 translated routes |
+| Indonesian / Bahasa Indonesia | id | 21 translated routes |
+| Vietnamese / Tiếng Việt | vi | 21 translated routes |
+| Arabic / العربية | ar | 21 translated routes, right-to-left |
+| Hindi / हिन्दी | hi | 21 translated routes |
+| Brazilian Portuguese / Português (Brasil) | pt-BR | 21 regional routes |
+| Latin American Spanish / Español (Latinoamérica) | es-419 | 21 regional routes |
 
-The registry includes all **24 official EU languages** plus Japanese, Korean, Ukrainian and the existing Traditional Chinese: 28 active entries and 584 public content pages. The 25 new languages contribute 525 pages. Portuguese uses European Portuguese as its initial reference. [EU language list](https://european-union.europa.eu/principles-countries-history/languages_en), consulted 3 November 2026.
+The registry includes all **24 official EU languages** plus Japanese, Korean, Ukrainian and the existing Traditional Chinese: 38 language and regional entries and 794 public content pages. The earlier 25-language phase contributed 525 pages; the new ten-edition expansion contributes 210. Portuguese retains its European reference and adds a separate Brazilian edition; Spanish adds a separate Latin American edition. [EU language list](https://european-union.europa.eu/principles-countries-history/languages_en), consulted 3 November 2026.
 
 ## Working terminology
 

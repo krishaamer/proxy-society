@@ -1,0 +1,12 @@
+{
+  "ar": {
+    "file": "NotoSansArabic-diagrams.woff2",
+    "textSha256": "42adafcc299f51b7ed290213c785e6e3f1650010170a4a51791a1f77d4e37175",
+    "fontSha256": "06536f392e28d085aa9928917b79630333e81bb6279774ee6a82a3d14188a4e1"
+  },
+  "hi": {
+    "file": "NotoSansDevanagari-diagrams.woff2",
+    "textSha256": "518ab1d8112d5e68328b10909e5d1643236781bf194636f30149b368d7690503",
+    "fontSha256": "af607752c692d7cbb57dd8609b3b745c494190e63bc0cd308a44471a38940ca3"
+  }
+}

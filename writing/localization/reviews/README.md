@@ -1,5 +1,7 @@
 # Translation editorial review
 
+The [ten-edition expansion](../next-language-editions.md) adds [ru](ru.md), [nb](nb.md), [tr](tr.md), [zh-CN](zh-CN.md), [id](id.md), [vi](vi.md), [ar](ar.md), [hi](hi.md), [pt-BR](pt-BR.md) and [es-419](es-419.md), with an additional [regional cross-review](cross-regional-editions.md). Translation and assistant review are complete; release verification follows. Additional bounded reviews: [Russian/Norwegian/Chinese/Indonesian](cross-new-languages-one.md) and [Arabic/Hindi/Turkish/Vietnamese](cross-new-languages-two.md).
+
 Prepared 4 November 2026. Each of the 25 new languages has a model-assisted translation and full owner read-back. Cross-review is a second assistant's bounded comparison, with the scope stated in each record. It is not native-speaker review, independent human certification or a legal audit. [Translation record](../multilingual-rollout.md) · [Reading copies](../copy/README.md).
 
 | Language | Full owner review |

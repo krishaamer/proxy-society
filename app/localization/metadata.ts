@@ -2,12 +2,13 @@ import type {Metadata} from "next";
 import {notFound} from "next/navigation";
 import {getCatalog,type CatalogScope} from "./catalogs";
 import {translatedText} from "./render";
-import {isActiveLocale,openGraphLanguages,pageAlternates,type ActiveLocale} from "./locales";
+import {localeFromPath,openGraphLanguages,pageAlternates,type ActiveLocale} from "./locales";
 import etMetadata from "./metadata.et.json";
 
 export function requireLocale(value:string):ActiveLocale {
- if(!isActiveLocale(value)||value==="en"||value==="zh-TW")notFound();
- return value;
+ const locale=localeFromPath(value);
+ if(!locale||locale==="en"||locale==="zh-TW")notFound();
+ return locale;
 }
 export function localizedMetadata(locale:ActiveLocale,path:string,source:Metadata,scope:CatalogScope):Metadata {
  const catalog=getCatalog(locale,scope);

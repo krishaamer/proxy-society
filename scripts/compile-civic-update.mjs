@@ -1,10 +1,10 @@
 /** Compile the dated, reviewed civic update without changing frozen translations. */
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import {registry} from "./language-registry.mjs";
 
 const directory = "writing/chickens-no-cages/2026-11-05-localization";
-const registry = fs.readFileSync("app/localization/locales.ts", "utf8").split("export const languagePlan = [")[1].split("] as const;")[0];
-const locales = [...registry.matchAll(/\["([^"]+)",/g)].map(match => match[1]);
+const locales = registry.languagePlan.map(([code])=>code).filter(code=>registry.activeLocales.includes(code));
 const copies = Object.fromEntries(locales.map(locale => [locale, JSON.parse(fs.readFileSync(`${directory}/${locale}.json`, "utf8"))]));
 const fields = Object.keys(copies.en);
 assert.equal(fields.length, 9);

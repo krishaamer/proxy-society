@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/compile-civic-update.mjs && node scripts/compile-translations.mjs --all-requested && next build",
+    "build": "node scripts/compile-translations.mjs --all-requested && node scripts/compile-civic-update.mjs && next build",
     "start": "next start",
     "lint": "eslint .",
     "test:smoke": "node scripts/smoke-civic.mjs",

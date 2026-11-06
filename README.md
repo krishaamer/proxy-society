@@ -42,7 +42,9 @@ The repository is public. Keep public research and publishable writing here, and
 
 ## Website localization
 
-The website source adds 25 languages after the [Estonian-first phase](writing/localization/README.md), using the corrected Kris Haamer voice guide. Each new language covers 21 pages: 11 cases, four research texts, the home, research and project indexes, contact, VARI and the civic rights notice. See the [translation and review record](writing/localization/multilingual-rollout.md), [reading copies](writing/localization/copy/README.md) and [verification](research/localization/README.md). `app/localization/locales.ts` records actual coverage; complete catalogs supply the native-language picker, metadata, interactive copy and diagrams. The 28-language registry includes existing English and Traditional Chinese; Chinese retains 17 pages and its explicit article-overview links. Publication status is recorded in the [deployment history](https://github.com/krishaamer/proxy-society/deployments).
+[Ten further language and regional editions](writing/localization/next-language-editions.md) are implemented with assistant editorial review: Russian, Norwegian Bokmål, Turkish, Simplified Chinese, Indonesian, Vietnamese, Arabic, Hindi, Brazilian Portuguese and Latin American Spanish. Arabic includes right-to-left support; Arabic and Hindi use locally served script fonts.
+
+The website source adds 25 languages after the [Estonian-first phase](writing/localization/README.md), using the corrected Kris Haamer voice guide. Each new language covers 21 pages: 11 cases, four research texts, the home, research and project indexes, contact, VARI and the civic rights notice. See the [translation and review record](writing/localization/multilingual-rollout.md), [reading copies](writing/localization/copy/README.md) and [verification](research/localization/README.md). `app/localization/locales.ts` records actual coverage; complete catalogs supply the native-language picker, metadata, interactive copy and diagrams. The registry now contains 38 language and regional editions, including 210 additional content routes from the ten-edition expansion. Traditional Chinese retains 17 pages and its explicit article-overview links; Simplified Chinese has all 21 routes. Publication status is recorded in the [deployment history](https://github.com/krishaamer/proxy-society/deployments).
 
 ## Public website navigation
 
@@ -50,11 +52,11 @@ The website has a shared, responsive primary navigation: **Home · Projects · R
 
 | Area | Entry points and organization |
 | --- | --- |
-| Overview and agent etiquette | `/` (English), `/zh-tw` (Traditional Chinese), `/et` (Estonian local draft) |
-| Field projects and cases | `/projects`, `/zh-tw/projects`, `/et/projects`; civic legal-rights routes exist in all three languages |
-| Research atlas and related essays | `/research`, `/zh-tw/research`, `/et/research`; four essays in English and Estonian, with a Chinese overview |
-| Cinema and VARI | `/vari`, `/zh-tw/vari` |
-| Contact and registered association | `/contact`, `/zh-tw/contact` |
+| Overview and agent etiquette | `/` and each registered locale root, including `/et`, `/ar`, `/hi` and `/zh-cn` |
+| Field projects and cases | `/projects` and its equivalent in all 38 editions; civic legal-rights routes are localized too |
+| Research atlas and related essays | `/research` and localized equivalents; all four essays in 37 editions, with a Traditional Chinese overview |
+| Cinema and VARI | `/vari` and localized equivalents |
+| Contact and registered association | `/contact` and localized equivalents |
 
 When publishing a new public page, make sure it has a discoverable inbound link from the appropriate index or another relevant page, a logical path in `app/sitemap.ts`, a unique `<h1>`, `id="main-content"` on its `<main>`, and the shared `SiteHeader`. For localized pages, send visitors to the translated equivalent where it exists. Otherwise, label the language of the destination explicitly rather than pretending a translation exists.
 

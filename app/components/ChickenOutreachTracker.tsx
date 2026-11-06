@@ -614,7 +614,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                 ) : null}
                 <p className={styles.languageNote}>{t.originalLanguage}</p>
                 <blockquote lang="et">“{quote.text}”</blockquote>
-<p className={styles.citationTitle}>{quote.sourcePublisher}{quote.sourceAuthor ? " · " + quote.sourceAuthor : ""}: <cite lang="et">{quote.sourceTitle}</cite></p>
+                <p className={styles.citationTitle} dir="ltr">{quote.sourcePublisher}{quote.sourceAuthor ? " · " + quote.sourceAuthor : ""}: <cite lang="et">{quote.sourceTitle}</cite></p>
                 <a href={quote.source} aria-label={`${t.source}: ${quote.sourcePublisher}: ${quote.sourceTitle}`} target="_blank" rel="noopener noreferrer">{t.source}</a>
               </article>
             );
@@ -733,7 +733,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                           <span>{t.originalLanguage} / {member.quote.date}</span>
                           <blockquote lang="et">“{member.quote.text}”</blockquote>
                           <p>{t.scope}: {locale === "zh-TW" ? (quoteContextZh[member.name] ?? member.quote.context) : locale === "et" ? (quoteContextEt[member.name] ?? "Tsitaadi tähendus sõltub täielikust kontekstist. See ei näita iseenesest saadiku hääletamiskavatsust.") : member.quote.context}</p>
-<p className={styles.citationTitle}>{member.quote.sourcePublisher}{member.quote.sourceAuthor ? " · " + member.quote.sourceAuthor : ""}: <cite lang="et">{member.quote.sourceTitle}</cite></p>
+                          <p className={styles.citationTitle} dir="ltr">{member.quote.sourcePublisher}{member.quote.sourceAuthor ? " · " + member.quote.sourceAuthor : ""}: <cite lang="et">{member.quote.sourceTitle}</cite></p>
                           <a href={member.quote.source} aria-label={`${t.sourceLabel}: ${member.name}: ${member.quote.sourceTitle}`} target="_blank" rel="noopener noreferrer">{t.sourceLabel}</a>
                         </div>
                       ) : <p className={styles.muted}>{t.noQuote}</p>}

@@ -2,12 +2,13 @@
 
 - [Chickens, No Cages: dated website status and 28-language update](chickens-no-cages/2026-11-05-status.md)
 
-Prepared writing lives in this repository alongside the website and research. Index updated 4 November 2026.
+Prepared writing lives in this repository alongside the website and research. Index updated 6 November 2026.
 
 ## Writing index
 
 | Writing | Status | Purpose and provenance |
 | --- | --- | --- |
+| [Ten further language and regional editions](localization/next-language-editions.md) | Assistant translation and editorial review complete, 5–6 November 2026; release verification pending | Eight additional language/script editions and two regional adaptations, Arabic direction and mixed-script handling, self-hosted script fonts and bounded cross-reviews. |
 | [25-language website translation](localization/multilingual-rollout.md) | Assistant translation and editorial record, 4 November 2026; publication tracked in deployment history | 525 new translated pages, shared terminology, per-language and bounded cross-reviews, [rendered reading copies](localization/copy/README.md) and verification. |
 | [Estonian website translation and language preparation](localization/README.md) | Local review draft, 4 November 2026; not deployed | 21 Estonian routes using the corrected voice guide, rendered review copy, source provenance and broader language plan. |
 | [Kanad ilma puurideta / eestikeelne register](programmes/chickens-outreach-et.md) | Avaldatud eestikeelse veebilehe ja õigusteabe tekst; 23.10.2026, mitte kirjade saatmise luba | Projekti eestikeelne tekst asub `app/chicken-locales.ts`, `app/components/ChickenOutreachTracker.tsx` ja `app/components/ChickenLegalNotice.tsx`. [Veebileht](https://proxysociety.org/et/projects/chickens-no-cages#outreach) · [Õigusteave](https://proxysociety.org/et/projects/chickens-no-cages/rights). |
