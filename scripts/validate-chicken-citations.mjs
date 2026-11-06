@@ -11,6 +11,16 @@ assert(offset>=0,"typed member array exists");
 const members=JSON.parse(source.slice(offset+marker.length).trim().replace(/;\s*$/,""));
 const audit=JSON.parse(readFileSync("research/chickens-no-cages/official-2026-speech-audit.json","utf8"));
 const campaign=JSON.parse(readFileSync("research/chickens-no-cages/outreach-2026-11-05.json","utf8"));
+const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-06.json","utf8"));
+const replyByName=new Map(replies.replies.map(reply=>[reply.name,reply]));
+assert.equal(replyByName.size,replies.replies.length,"one counted reply per distinct member");
+assert.equal(new Set(replies.replies.map(reply=>reply.id)).size,replies.replies.length,"unique public reply anchors");
+for(const reply of replies.replies){
+ assert(members.some(member=>member.name===reply.name),"reply attributed to a current member");
+ assert(/^\d{4}-\d{2}-\d{2}$/.test(reply.date)&&reply.date<=replies.reviewedAt,"dated and reviewed reply");
+ assert(reply.paragraphs.length>0&&reply.paragraphs.every(paragraph=>typeof paragraph==="string"&&paragraph.trim()),"substantive reply excerpt");
+ assert(!/[<>@]|In-Reply-To:|Message-ID:|https:\/\/mail\.google\.com/.test(reply.paragraphs.join(" ")),"no mail headers, addresses or markup in public excerpts");
+}
 assert.equal(members.length,101,"101 official current MPs");
 assert.equal(audit.people.length,101,"101 historical speech-audit entries");
 assert.equal(campaign.members.length,101,"101 checked current members");
@@ -66,14 +76,15 @@ for(const member of members){
  }
  if(["cage_bill_debate","laying_hen_cages"].includes(research.category))issueExcerpt++;
  else nonIssue++;
- assert.equal(member.outreach.status,"contacted","contact requires the verified sent record");
+ const reply=replyByName.get(member.name);
+ assert.equal(member.outreach.status,reply?"replied":"contacted","reply status requires a separately verified reply");
  assert.equal(member.outreach.contactedAt,person.contactedAt,"contact date matches verified send");
- assert.equal(member.outreach.repliedAt,null,"sending does not establish a reply");
+ assert.equal(member.outreach.repliedAt,reply?.date??null,"reply date matches the reviewed correspondence record");
 }
 assert.equal(withExcerpt,101);
 assert.equal(additionalExternal,2);
 assert.equal(membershipRecords,1);
 assert.equal(withQuoted,20);
 assert.equal(issueExcerpt+nonIssue,101);
-const summary={members:members.length,individualPublicExcerpts:withExcerpt,sourceCheckedQuoted:withQuoted,topicRelatedSpeechExcerpts:issueExcerpt,otherSpeechExcerpts:nonIssue,fallbackExternalStatements:additionalExternal,membershipRecords,contacted:members.filter(m=>m.outreach.status==="contacted").length,replies:members.filter(m=>m.outreach.status==="replied").length};
+const summary={members:members.length,individualPublicExcerpts:withExcerpt,sourceCheckedQuoted:withQuoted,topicRelatedSpeechExcerpts:issueExcerpt,otherSpeechExcerpts:nonIssue,fallbackExternalStatements:additionalExternal,membershipRecords,contacted:members.filter(m=>m.outreach.status!=="not_contacted").length,replies:members.filter(m=>m.outreach.status==="replied").length};
 console.log("PUBLIC_RESEARCH_VALIDATION",JSON.stringify(summary));

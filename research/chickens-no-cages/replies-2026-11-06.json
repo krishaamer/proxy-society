@@ -1,0 +1,36 @@
+{
+  "reviewedAt": "2026-11-06",
+  "sourceLanguage": "et",
+  "sourceKind": "email_reply",
+  "dateConvention": "Dates are the dates of the original correspondence, 5 November 2026; editorial review took place on 6 November.",
+  "verification": "Three distinct replies checked in their original Gmail conversations against the sent letters and matching In-Reply-To headers. Sender authentication passed; Andrei Korobeinik replied from another address in the original conversation. Provider identifiers, addresses, mail headers and quoted sent letters remain private.",
+  "publicationBasis": "The sent letters stated that substantive replies, including comments about AI, would be published with name and date on proxysociety.org, and invited background-only passages to be marked. None of the three replies marks a passage as background-only. The user requested publication of quotes on 6 November.",
+  "editing": "Original Estonian excerpts. Standalone greetings, thanks, signatures and quoted earlier messages are omitted; only mail line wrapping is normalized. Jaak Valge's transition caveat and AI disclosure are retained. Andrei Korobeinik's comment about AI is retained with the original spelling. No AI use is inferred for anyone who did not state it.",
+  "replies": [
+    {
+      "id": "andrei-korobeinik",
+      "name": "Andrei Korobeinik",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Hei, esiteks, tuttavatele võiks kirjtada ka ilma AI-ta. Teiseks, loomulikult toetan eelnõu. See ei mõjuta olulisel määral turgu ja parandab kanade heaolu oluliselt."
+      ]
+    },
+    {
+      "id": "jaak-valge",
+      "name": "Jaak Valge",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Toetan munakanade puurispidamise keelustamist Eestis, sest loomade heaolu peab hõlmama võimalust liikuda ja käituda liigiomaselt. Pean oluliseks, et üleminek oleks läbimõeldud ning tootjatele antaks muudatustega kohanemiseks mõistlik aeg.",
+        "Kasutasin vastuse sõnastamisel AI abi. Väljendatud seisukoht on minu enda oma."
+      ]
+    },
+    {
+      "id": "tanel-kiik",
+      "name": "Tanel Kiik",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Toetan jätkuvalt kanade puurispidamise lõpetamist ja vastavasisulisi seadusemuudatusi."
+      ]
+    }
+  ]
+}

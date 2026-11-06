@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [Chickens, No Cages: first three verified replies, 6 November](chickens-no-cages/replies-2026-11-06.json)
+
 - [Chickens, No Cages: 101 verified sends and current membership](chickens-no-cages/outreach-2026-11-05.md)
 
 This is the project's research index. Index updated 6 November 2026 (Asia/Tokyo); individual source dates retain their provenance.
