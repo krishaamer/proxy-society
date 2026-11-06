@@ -3,6 +3,8 @@ import {localizedTree,translatedObject} from "../localization/render";
 import {sourceLocale, type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import { civicPortraits } from "../chicken-portrait-rights";
+import { chickenCampaignCopy } from "../chicken-campaign-copy";
+import { chickenReplyReview } from "../chicken-replies";
 import styles from "./ChickenLegalNotice.module.css";
 
 const copy = {
@@ -120,7 +122,9 @@ const links = [
 ];
 
 export default function ChickenLegalNotice({ locale }: { locale: ActiveLocale }) {
-  const t = translatedObject(copy[sourceLocale(locale)],getCatalog(locale,"civic"));
+  const catalog = getCatalog(locale,"civic");
+  const t = translatedObject(copy[sourceLocale(locale)],catalog);
+  const publication = translatedObject(chickenCampaignCopy[sourceLocale(locale)],catalog);
   return localizedTree((
     <main id="main-content" className={styles.page} lang={locale === "zh-TW" ? "zh-Hant-TW" : locale}>
       <div className="ambient-grid" aria-hidden="true" />
@@ -146,7 +150,11 @@ export default function ChickenLegalNotice({ locale }: { locale: ActiveLocale })
         {t.items.map((entry, index) => (
           <section className={styles.section} key={entry[0]}>
             <span>{String(index + 1).padStart(2, "0")}</span>
-            <div><h2>{entry[0]}</h2><p>{entry[1]}</p></div>
+            <div>
+              <h2>{entry[0]}</h2>
+              <p>{index === 1 ? publication.publicationScope : entry[1]}</p>
+              {index === 1 && <p><time dateTime={chickenReplyReview}>{publication.publicationUpdated}</time></p>}
+            </div>
           </section>
         ))}
         <section className={styles.section}>

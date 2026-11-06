@@ -1,6 +1,7 @@
 "use client";
 
 import { chickenCampaignCopy } from "../chicken-campaign-copy";
+import { chickenReplies } from "../chicken-replies";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import {
@@ -455,6 +456,7 @@ function evidenceKind(member: ChickenMember): EvidenceFilter {
 export default function ChickenOutreachTracker({ locale, catalog = {} }: { locale: ActiveLocale;catalog?:TranslationCatalog }) {
   const copyLocale = sourceLocale(locale);
   const t = translatedObject(text[copyLocale],catalog);
+  const replyCopy = translatedObject(chickenCampaignCopy[copyLocale],catalog);
   const [query, setQuery] = useState("");
   const [evidence, setEvidence] = useState<EvidenceFilter>("all");
   const [outreach, setOutreach] = useState<OutreachFilter>("all");
@@ -528,6 +530,27 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           </div>
         ))}
       </div>
+
+      <section id="replies" className={styles.featuredSection} aria-labelledby="replies-heading">
+        <div className={styles.subhead}>
+          <h3 id="replies-heading">{replyCopy.repliesTitle}</h3>
+          <p>{replyCopy.repliesIntro}</p>
+        </div>
+        <div className={`${styles.quoteGrid} ${styles.replyGrid}`}>
+          {chickenReplies.map((reply) => (
+            <article id={`reply-${reply.id}`} className={styles.quoteCard} key={reply.id} aria-labelledby={`reply-name-${reply.id}`}>
+              <div className={styles.quoteHead}>
+                <h4 id={`reply-name-${reply.id}`}>{reply.name}</h4>
+                <time dateTime={reply.date}>{reply.date}</time>
+              </div>
+              <p className={styles.languageNote}>{replyCopy.replySource} / {t.originalLanguage}</p>
+              <blockquote lang="et" dir="ltr">
+                {reply.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              </blockquote>
+            </article>
+          ))}
+        </div>
+      </section>
 
       <div className={styles.coverage}>
         <div className={styles.coverageHeading}>
@@ -675,6 +698,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
             </div>
             {pageMembers.map((member) => {
               const kind = evidenceKind(member);
+              const publishedReply = chickenReplies.find((reply) => reply.name === member.name);
               return (
                 <details className={styles.entry} key={member.name}>
                   <summary>
@@ -749,7 +773,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                             ))}
                           </ul>
                         </div>
-                      ) : !member.quote ? <p className={styles.muted}>{t.noAction}</p> : null}
+                      ) : !member.quote && !publishedReply ? <p className={styles.muted}>{t.noAction}</p> : null}
                     </div>
                     <aside className={styles.contactDetail}>
                       <h4>{t.outreachTitle}</h4>
@@ -757,7 +781,12 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                         <p>{t.sentOn}: {member.outreach.contactedAt}</p>
                       ) : <p>{t.noSent}</p>}
                       {member.outreach.repliedAt && (
-                        <p>{t.repliedOn}: {member.outreach.repliedAt}. {t.replyCaution}</p>
+                        <>
+                          <p>{t.repliedOn}: {member.outreach.repliedAt}.</p>
+                          {publishedReply
+                            ? <a href={`#reply-${publishedReply.id}`}>{replyCopy.readReply} ↑</a>
+                            : <p>{t.replyCaution}</p>}
+                        </>
                       )}
                     </aside>
                   </div>

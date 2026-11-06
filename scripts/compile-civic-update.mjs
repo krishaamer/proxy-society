@@ -4,10 +4,16 @@ import fs from "node:fs";
 import {registry} from "./language-registry.mjs";
 
 const directory = "writing/chickens-no-cages/2026-11-05-localization";
+const replyDirectory = "writing/chickens-no-cages/2026-11-06-localization";
 const locales = registry.languagePlan.map(([code])=>code).filter(code=>registry.activeLocales.includes(code));
-const copies = Object.fromEntries(locales.map(locale => [locale, JSON.parse(fs.readFileSync(`${directory}/${locale}.json`, "utf8"))]));
+const replyFields = ["verified", "snapshot", "repliesTitle", "repliesIntro", "replySource", "readReply", "publicationScope", "publicationUpdated"];
+const copies = Object.fromEntries(locales.map(locale => {
+  const reply = JSON.parse(fs.readFileSync(`${replyDirectory}/${locale}.json`, "utf8"));
+  assert.deepEqual(Object.keys(reply), replyFields, `${locale}: reviewed reply-update fields`);
+  return [locale, {...JSON.parse(fs.readFileSync(`${directory}/${locale}.json`, "utf8")), ...reply}];
+}));
 const fields = Object.keys(copies.en);
-assert.equal(fields.length, 9);
+assert.equal(fields.length, 15);
 for (const [locale, copy] of Object.entries(copies)) {
   assert.deepEqual(Object.keys(copy), fields, `${locale}: all fields in source order`);
   for (const field of fields) assert(typeof copy[field] === "string" && copy[field].trim(), `${locale}/${field}: empty`);

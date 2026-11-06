@@ -266,6 +266,14 @@
   border-top: 1px solid var(--line);
   border-inline-start: 1px solid var(--line);
 }
+.replyGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.replyGrid h4 { margin: 0; font-size: 19px; font-weight: 650; }
+.replyGrid blockquote p { margin: 0; }
+.replyGrid blockquote p + p { margin-top: 1em; }
+.replyGrid article { scroll-margin-top: 24px; }
+@media (max-width: 900px) {
+  .replyGrid { grid-template-columns: 1fr; }
+}
 .quoteCard {
   display: flex;
   flex-direction: column;
