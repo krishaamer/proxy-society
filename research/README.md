@@ -1,6 +1,6 @@
 # Proxy Society research
 
-- [Chickens, No Cages: first three verified replies, 6 November](chickens-no-cages/replies-2026-11-06.json)
+- [Chickens, No Cages: five verified replies, updated 9 November](chickens-no-cages/replies-2026-11-09.json) · [First three replies, 6 November](chickens-no-cages/replies-2026-11-06.json)
 
 - [Chickens, No Cages: 101 verified sends and current membership](chickens-no-cages/outreach-2026-11-05.md)
 

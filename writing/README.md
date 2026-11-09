@@ -1,10 +1,10 @@
 # Proxy Society prepared writing
 
-- [Chickens, No Cages: first three replies and 38-language publication update](chickens-no-cages/2026-11-06-replies.md)
+- [Chickens, No Cages: five replies and updated publication wording, 9 November](chickens-no-cages/2026-11-09-replies.md) · [First three replies, 6 November](chickens-no-cages/2026-11-06-replies.md)
 
 - [Chickens, No Cages: dated website status and 28-language update](chickens-no-cages/2026-11-05-status.md)
 
-Prepared writing lives in this repository alongside the website and research. Index updated 6 November 2026.
+Prepared writing lives in this repository alongside the website and research. Index updated 9 November 2026.
 
 ## Writing index
 
