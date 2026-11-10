@@ -1,4 +1,4 @@
-import record from "../research/chickens-no-cages/replies-2026-11-09.json";
+import record from "../research/chickens-no-cages/replies-2026-11-11.json";
 
 /** Reviewed, publishable excerpts; raw correspondence stays outside the public repository. */
 export const chickenReplies = record.replies;

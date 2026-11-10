@@ -1,6 +1,6 @@
 # Proxy Society prepared writing
 
-- [Chickens, No Cages: five replies and updated publication wording, 9 November](chickens-no-cages/2026-11-09-replies.md) · [First three replies, 6 November](chickens-no-cages/2026-11-06-replies.md)
+- [Chickens, No Cages: nine replies and updated publication wording, 11 November](chickens-no-cages/2026-11-11-replies.md) · [Five replies, 9 November](chickens-no-cages/2026-11-09-replies.md) · [First three replies, 6 November](chickens-no-cages/2026-11-06-replies.md)
 
 - [Chickens, No Cages: dated website status and 28-language update](chickens-no-cages/2026-11-05-status.md)
 
