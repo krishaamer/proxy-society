@@ -1,6 +1,6 @@
 # Chickens, No Cages: public evidence and outreach
 
-- [First three replies: reviewed excerpts and source notes, 6 November 2026](replies-2026-11-06.json) · [Website and editorial record](../../writing/chickens-no-cages/2026-11-06-replies.md)
+- [Five replies: current reviewed excerpts and source notes, 9 November 2026](replies-2026-11-09.json) · [Current editorial record](../../writing/chickens-no-cages/2026-11-09-replies.md) · [First three replies, 6 November](replies-2026-11-06.json)
 
 - [Website status, language-selector changes and validation](website-update-2026-11-05.md)
 

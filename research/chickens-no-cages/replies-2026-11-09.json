@@ -1,0 +1,54 @@
+{
+  "reviewedAt": "2026-11-09",
+  "sourceLanguage": "et",
+  "sourceKind": "email_reply",
+  "dateConvention": "Dates follow the original correspondence in Estonia: the first three replies are dated 5 November, Mait Klaassen 8 November and Züleyxa Izmailova 9 November 2026. Editorial updates are dated separately.",
+  "verification": "Five distinct MP replies found in campaign and recipient searches covering all mail, including Spam and Trash, with no remaining result pages. The two new replies were checked in their original Gmail conversations and original-message views; matching In-Reply-To headers and SPF, DKIM and DMARC results were verified. The three previously published excerpts retain their 6 November source verification. Mailbox identifiers, addresses, raw headers and quoted sent letters remain private.",
+  "publicationBasis": "The sent letters disclosed publication of substantive replies, including comments about AI, with name and date on proxysociety.org and invited background-only markings. The user requested a Gmail recheck and corresponding website update on 9 November. Recipient limits are respected when selecting excerpts. Mait Klaassen’s excerpt covers his policy position only.",
+  "editing": "Original Estonian excerpts. Greetings, signatures, quoted earlier messages and link-preview material are omitted; mail line wrapping is normalized. The first three excerpts are unchanged. Mait Klaassen’s two policy paragraphs are retained together, including his preference for an agreement rather than further legislation; other material is omitted. Züleyxa Izmailova’s policy paragraph and explicit statement that she did not use AI for this reply are retained with original spelling. Reply status does not imply support for a legal ban, a voting commitment or an assessment of AI ability.",
+  "replies": [
+    {
+      "id": "andrei-korobeinik",
+      "name": "Andrei Korobeinik",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Hei, esiteks, tuttavatele võiks kirjtada ka ilma AI-ta. Teiseks, loomulikult toetan eelnõu. See ei mõjuta olulisel määral turgu ja parandab kanade heaolu oluliselt."
+      ]
+    },
+    {
+      "id": "jaak-valge",
+      "name": "Jaak Valge",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Toetan munakanade puurispidamise keelustamist Eestis, sest loomade heaolu peab hõlmama võimalust liikuda ja käituda liigiomaselt. Pean oluliseks, et üleminek oleks läbimõeldud ning tootjatele antaks muudatustega kohanemiseks mõistlik aeg.",
+        "Kasutasin vastuse sõnastamisel AI abi. Väljendatud seisukoht on minu enda oma."
+      ]
+    },
+    {
+      "id": "tanel-kiik",
+      "name": "Tanel Kiik",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Toetan jätkuvalt kanade puurispidamise lõpetamist ja vastavasisulisi seadusemuudatusi."
+      ]
+    },
+    {
+      "id": "mait-klaassen",
+      "name": "Mait Klaassen",
+      "date": "2026-11-08",
+      "paragraphs": [
+        "Olen veendumusel, et kõiki loomi ja linde peab pidama nende liigile bioloogiliselt võimalikult lähedastes tingimustes. Seega ei poolda ma kanade puuris pidamise tehnoloogiat, kuid samas pean märkima, et ühiskondlik kokkulepe ettevõtjate ja ministeeriumi vahel on piisav, et minna üle õrrel ja vabalt kanade pidavatele tehnoloogiatele.",
+        "Kõiki eluvaldkondi pole võimalik ega ka otstarbekas reguleerida seadustega."
+      ]
+    },
+    {
+      "id": "zuleyxa-izmailova",
+      "name": "Züleyxa Izmailova",
+      "date": "2026-11-09",
+      "paragraphs": [
+        "Toetan puuripidamise keelustamist ja olen ka vastavate eelnõude algataja ja allkirjastanud Nähtamatute Loomade petistiooni ning samas selle ka Riigikogus poolt vastu võtnud. Olen osalenud kõigil Tallinnas toimunud meeleavaldustel, tõstatanud küsimust Riigikogu suures saalis ning avaldanud arvamusartikleid.",
+        "AId hetkel vastuse koostamiseks ei kasuta."
+      ]
+    }
+  ]
+}
