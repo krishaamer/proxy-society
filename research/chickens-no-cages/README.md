@@ -1,16 +1,18 @@
 # Chickens, No Cages: public evidence and outreach
 
+**Current legislative check: 13 November 2026.** [970 SE has completed its first reading; amendments are due 26 November at 17:15 Estonian time](legislative-update-2026-11-13.md). Both 970 SE and 828 SE are listed at the second-reading stage. [Structured source record](legislation-2026-11-13.json). Nine replies remain reviewed as of 11 November; Gmail was unavailable for a new check.
+
 - [Nine replies: current reviewed excerpts and source notes, 11 November 2026](replies-2026-11-11.json) · [Current editorial record](../../writing/chickens-no-cages/2026-11-11-replies.md) · [Five replies, 9 November](replies-2026-11-09.json) · [First three replies, 6 November](replies-2026-11-06.json)
 
 - [Website status, language-selector changes and validation](website-update-2026-11-05.md)
 
 - [Current outreach update: 101 verified sends, 5 November 2026](outreach-2026-11-05.md)
 
-**Latest legislative check: 28 October 2026.** The individual-quotation research retains its separate **23 October** snapshot; committee-role observations retain their original audit dates. The website is not a live connection to Gmail or Riigikogu.
+**Historical legislative snapshot: 28 October 2026.** The individual-quotation research retains its separate **23 October** snapshot; committee-role observations retain their original audit dates. The website is not a live connection to Gmail or Riigikogu.
 
 **Public pages:** [Eesti](https://www.proxysociety.org/et/projects/chickens-no-cages#latest-legislation) · [English](https://www.proxysociety.org/projects/chickens-no-cages#latest-legislation) · [Traditional Chinese](https://www.proxysociety.org/zh-tw/projects/chickens-no-cages#latest-legislation).
 
-## Current legislative record
+## Earlier legislative record — 28 October
 
 [Read the verified 28 October update](legislative-update-2026-10-28.md) for source links, event/publication dates and uncertainties.
 
@@ -22,7 +24,7 @@
 
 A daily condition-based check is enabled for meaningful verified changes. It reports new dates, decisions, minutes and actual readings/votes with their implications for outreach. It **does not send mail or automatically publish changes**.
 
-## Outreach: preparation is not delivery
+## Earlier outreach preparation — 28 October
 
 [28 October revised Estonian draft packet and synchronization record](../../writing/outreach/chickens-no-cages/2026-10-28/README.md).
 
@@ -68,6 +70,6 @@ The 28 October production deployment succeeded on Vercel and the live Estonian p
 
 Public availability alone is not reuse permission. The public website must not query Gmail or private campaign records, expose private replies or recipients, or infer sensitive beliefs. Preserve the speaker, original language, exact relevant date and source. Publish reply content only after an appropriate separate review and agreement. A drafted message never advances the contact counter.
 
-## Next evidence gaps
+## Current evidence gaps
 
-The principal remaining legislative gaps are the precise 970 SE plenary date and the detailed 26 October committee outcome. The 72 held outreach texts still need genuinely relevant personal evidence. A daily check or a source-linked public register does not resolve either gap automatically.
+The 13 November check establishes the current bill stage and amendment deadline. The precise first-reading sitting date and individual voting records were not recovered in this check. A new Gmail refresh is pending restored access. Earlier preparation and delivery states above remain dated historical records; use the 5 November send and 11 November reply records for the later campaign state.

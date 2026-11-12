@@ -2,7 +2,7 @@ import type { CivicLocale } from "./chicken-locales";
 import { chickenCampaignCopy } from "./chicken-campaign-copy";
 
 type Localized = Record<CivicLocale, string>;
-export const chickenLegislationChecked = "2026-11-05";
+export const chickenLegislationChecked = "2026-11-13";
 export const chickenLegislativeSources = {
   bill828: "https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/",
   bill970: "https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/",
@@ -26,15 +26,23 @@ export type LegislativeDevelopment = {
 
 export const chickenLegislativeDevelopments: LegislativeDevelopment[] = [
   {
-    id: "970-first-reading-proposal-2026-10-26", eventDate: "2026-10-26", kind: "status_snapshot",
+    id: "970-status-2026-11-13", eventDate: "2026-11-13", kind: "status_snapshot",
     description: {
       en: chickenCampaignCopy.en.legislation,
       et: chickenCampaignCopy.et.legislation,
       "zh-TW": chickenCampaignCopy["zh-TW"].legislation
+    }, source: chickenLegislativeSources.bill970
+  },
+  {
+    id: "970-first-reading-proposal-2026-10-26", eventDate: "2026-10-26", kind: "status_snapshot",
+    description: {
+      en: "On 26 October, the Rural Affairs Committee proposed 11 November for the first reading of 970 SE and appointed Urmas Kruuse rapporteur. This is a proposed date.",
+      et: "26. oktoobril tegi maaelukomisjon ettepaneku võtta 970 SE esimesele lugemisele 11. novembril ning määras ettekandjaks Urmas Kruuse. See on komisjoni pakutud kuupäev.",
+      "zh-TW": "10 月 26 日，農村事務委員會建議於 11 月 11 日對 970 SE 進行一讀，並指定 Urmas Kruuse 為報告人。此日期仍屬委員會的提議。"
     }, source: chickenLegislativeSources.minutes26October
   },
   {
-    id: "828-status-2026-11-05", eventDate: "2026-11-05", kind: "status_snapshot",
+    id: "828-status-2026-11-13", eventDate: "2026-11-13", kind: "status_snapshot",
     description: {
       en: "828 SE remains at the second-reading stage, with its first reading completed. That label is not evidence that the second reading has taken place.",
       et: "828 SE on teise lugemise etapis; esimene lugemine on lõpetatud. See märge ei kinnita, et teine lugemine oleks juba toimunud.",
