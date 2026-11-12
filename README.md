@@ -8,7 +8,7 @@ Proxy Society is an independent research and design initiative studying the soci
 
 ## Project workspace
 
-Chickens, No Cages: [nine replies reviewed on 11 November](writing/chickens-no-cages/2026-11-11-replies.md), following the 101 verified sends. Original Estonian excerpts and the reply counter are maintained separately from earlier parliamentary quotations. Reply status does not imply support for a legal ban.
+Chickens, No Cages: [ten replies reviewed on 13 November](writing/chickens-no-cages/2026-11-13-replies.md), including Reili Rand’s 12 November response, following the 101 verified sends. Original Estonian excerpts and the reply counter are maintained separately from earlier parliamentary quotations. Reply status does not imply support for a legal ban.
 
 This repository is the home for the entire Proxy Society project: the website, research, contact leads, PhD planning and prepared writing.
 
