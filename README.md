@@ -1,5 +1,7 @@
 # Proxy Society
 
+Legislation: [13 November status check](research/chickens-no-cages/legislative-update-2026-11-13.md) confirms 970 SE’s first reading is complete, with amendments due 26 November at 17:15 Estonian time. The nine replies retain their 11 November review date.
+
 **AI acts for us now. What is polite?**
 
 Proxy Society is an independent research and design initiative studying the social rules of AI agents acting on behalf of humans. The first focus is AI agent etiquette: delegation, disclosure, authority, attention asymmetry, relationship meaning and human handoff.
