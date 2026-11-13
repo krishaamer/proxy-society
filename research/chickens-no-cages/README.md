@@ -1,6 +1,8 @@
 # Chickens, No Cages: public evidence and outreach
 
-**Current legislative check: 13 November 2026.** [970 SE has completed its first reading; amendments are due 26 November at 17:15 Estonian time](legislative-update-2026-11-13.md). Both 970 SE and 828 SE are listed at the second-reading stage. [Structured source record](legislation-2026-11-13.json). Nine replies remain reviewed as of 11 November; Gmail was unavailable for a new check.
+- [Ten replies: current reviewed excerpts, 13 November](replies-2026-11-13.json) · [Source review](replies-update-2026-11-13.md) · [Earlier nine-reply snapshot](replies-2026-11-11.json)
+
+**Current legislative check: 13 November 2026.** [970 SE has completed its first reading; amendments are due 26 November at 17:15 Estonian time](legislative-update-2026-11-13.md). Both 970 SE and 828 SE are listed at the second-reading stage. [Structured source record](legislation-2026-11-13.json). Ten replies are now reviewed as of 13 November; the fresh native-browser check is documented in the current reply record.
 
 - [Nine replies: current reviewed excerpts and source notes, 11 November 2026](replies-2026-11-11.json) · [Current editorial record](../../writing/chickens-no-cages/2026-11-11-replies.md) · [Five replies, 9 November](replies-2026-11-09.json) · [First three replies, 6 November](replies-2026-11-06.json)
 
