@@ -1,6 +1,6 @@
 # Proxy Society research
 
-- [Chickens, No Cages: ten replies reviewed 13 November, including Reili Rand](chickens-no-cages/replies-update-2026-11-13.md) · [Current excerpts](chickens-no-cages/replies-2026-11-13.json)
+- [Chickens, No Cages: mailbox and legislation rechecked 15 November; ten respondents unchanged](chickens-no-cages/replies-update-2026-11-15.md) · [Current excerpts](chickens-no-cages/replies-2026-11-15.json)
 
 - [Chickens, No Cages: first reading completed and amendment deadline, checked 13 November](chickens-no-cages/legislative-update-2026-11-13.md) · [Structured source record](chickens-no-cages/legislation-2026-11-13.json)
 

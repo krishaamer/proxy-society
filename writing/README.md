@@ -1,6 +1,6 @@
 # Proxy Society prepared writing
 
-- [Chickens, No Cages: ten replies and current review wording in 38 editions, 13 November](chickens-no-cages/2026-11-13-replies.md)
+- [Chickens, No Cages: current mailbox-review dates in 38 editions, 15 November](chickens-no-cages/2026-11-15-replies.md) · [Earlier ten-reply update, 13 November](chickens-no-cages/2026-11-13-replies.md)
 
 - [Chickens, No Cages: first-reading status and amendment deadline in 38 editions, 13 November](chickens-no-cages/2026-11-13-legislation.md)
 

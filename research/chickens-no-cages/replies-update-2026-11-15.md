@@ -1,0 +1,15 @@
+# Mailbox and legislation review — 15 November 2026
+
+The verified total remains **ten distinct parliamentary respondents**. A fresh authenticated Gmail review found one routine acknowledgment in an existing respondent’s conversation and no additional respondent or substantive policy statement since the 13 November review. The full campaign search returned eleven incoming messages across those same ten conversations. Counting messages would overstate the number of respondents.
+
+Searches covered all mail, including Spam and Trash, and excluded Sent and Drafts. Bill-specific, recipient-domain and parliamentary-sender searches since the previous review returned the same two recent messages: the already published 12 November response and the later acknowledgment. The new acknowledgment was read in its full conversation; its reply reference matches the previously sent website thank-you. It is not added to the public excerpts. Raw correspondence and operational evidence remain private.
+
+The [current structured reply snapshot](replies-2026-11-15.json) retains all ten published excerpts and original correspondence dates exactly. No new quote, political position, vote or AI-use assessment is inferred. The [13 November snapshot](replies-2026-11-13.json) remains available as the previous review.
+
+Both official bill pages were checked again on 15 November. **970 SE** remains at the second-reading stage, with its first reading completed; amendments are due **26 November 2026 at 17:15 Estonian time**. Urmas Kruuse remains committee rapporteur. **828 SE** is separately at the second-reading stage with its first reading completed. These are current status labels, not evidence of a completed second reading or adoption. [970 SE official source](https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/), [828 SE official source](https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/).
+
+The [structured legislative snapshot](legislation-2026-11-15.json) records the renewed check. Existing legislative wording, source links and the dated historical chronology are retained. Proposed commencement and transition provisions were not re-audited in this mailbox refresh.
+
+The [dated writing record](../../writing/chickens-no-cages/2026-11-15-replies.md) advances only the reply-review dates in 38 language editions. Original reply dates, excerpts, respondent count, publication scope and publication-policy date are unchanged. Preparation, validation, merge and live publication are separate states; release evidence is recorded after each is observed.
+
+Local validation passed: production build (799 pages), source audit (101 contacts, ten respondents), lint (zero errors; four existing warnings) and route/image/security smoke checks. Rendered checks covered all 38 project pages and 38 rights pages: 380 exact reply cards, updated review dates, unchanged legislation and unchanged publication-policy wording/date. CI, merge and production checks are recorded separately.
