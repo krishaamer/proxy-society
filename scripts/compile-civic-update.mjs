@@ -4,7 +4,7 @@ import fs from "node:fs";
 import {registry} from "./language-registry.mjs";
 
 const directory = "writing/chickens-no-cages/2026-11-05-localization";
-const replyDirectory = "writing/chickens-no-cages/2026-11-13-localization";
+const replyDirectory = "writing/chickens-no-cages/2026-11-15-localization";
 const legislationDirectory = "writing/chickens-no-cages/2026-11-13-legislation-localization";
 const legislationFields = ["legislation", "billStatus"];
 const locales = registry.languagePlan.map(([code])=>code).filter(code=>registry.activeLocales.includes(code));

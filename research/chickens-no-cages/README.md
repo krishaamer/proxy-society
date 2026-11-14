@@ -1,8 +1,8 @@
 # Chickens, No Cages: public evidence and outreach
 
-- [Ten replies: current reviewed excerpts, 13 November](replies-2026-11-13.json) · [Source review](replies-update-2026-11-13.md) · [Earlier nine-reply snapshot](replies-2026-11-11.json)
+- [Ten replies: current reviewed excerpts, 15 November](replies-2026-11-15.json) · [Source review](replies-update-2026-11-15.md) · [Previous ten-reply snapshot](replies-2026-11-13.json)
 
-**Current legislative check: 13 November 2026.** [970 SE has completed its first reading; amendments are due 26 November at 17:15 Estonian time](legislative-update-2026-11-13.md). Both 970 SE and 828 SE are listed at the second-reading stage. [Structured source record](legislation-2026-11-13.json). Ten replies are now reviewed as of 13 November; the fresh native-browser check is documented in the current reply record.
+**Current legislative check: 15 November 2026.** [970 SE has completed its first reading; amendments remain due 26 November at 17:15 Estonian time](replies-update-2026-11-15.md). Both 970 SE and 828 SE are listed at the second-reading stage. [Structured source record](legislation-2026-11-15.json). A fresh Gmail connector check confirms the same ten respondents; a later routine acknowledgment is excluded from the count.
 
 - [Nine replies: current reviewed excerpts and source notes, 11 November 2026](replies-2026-11-11.json) · [Current editorial record](../../writing/chickens-no-cages/2026-11-11-replies.md) · [Five replies, 9 November](replies-2026-11-09.json) · [First three replies, 6 November](replies-2026-11-06.json)
 
@@ -74,4 +74,4 @@ Public availability alone is not reuse permission. The public website must not q
 
 ## Current evidence gaps
 
-The 13 November check establishes the current bill stage and amendment deadline. The precise first-reading sitting date and individual voting records were not recovered in this check. A new Gmail refresh is pending restored access. Earlier preparation and delivery states above remain dated historical records; use the 5 November send and 11 November reply records for the later campaign state.
+The 15 November check reconfirms the current bill stage and amendment deadline. The precise first-reading sitting date and individual voting records were not established in this check. Gmail access was restored and the mailbox was refreshed. Earlier preparation and delivery states above remain dated historical records; use the 5 November send and current reply records for the later campaign state.

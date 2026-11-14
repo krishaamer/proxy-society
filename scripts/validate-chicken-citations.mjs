@@ -11,7 +11,7 @@ assert(offset>=0,"typed member array exists");
 const members=JSON.parse(source.slice(offset+marker.length).trim().replace(/;\s*$/,""));
 const audit=JSON.parse(readFileSync("research/chickens-no-cages/official-2026-speech-audit.json","utf8"));
 const campaign=JSON.parse(readFileSync("research/chickens-no-cages/outreach-2026-11-05.json","utf8"));
-const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-13.json","utf8"));
+const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-15.json","utf8"));
 const replyByName=new Map(replies.replies.map(reply=>[reply.name,reply]));
 assert.equal(replyByName.size,replies.replies.length,"one counted reply per distinct member");
 assert.equal(new Set(replies.replies.map(reply=>reply.id)).size,replies.replies.length,"unique public reply anchors");

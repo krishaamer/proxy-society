@@ -1,6 +1,6 @@
 # Proxy Society
 
-Legislation: [13 November status check](research/chickens-no-cages/legislative-update-2026-11-13.md) confirms 970 SE’s first reading is complete, with amendments due 26 November at 17:15 Estonian time. The nine replies retain their 11 November review date.
+Legislation and mailbox: [15 November status check](research/chickens-no-cages/replies-update-2026-11-15.md) reconfirms 970 SE’s first reading is complete, with amendments due 26 November at 17:15 Estonian time. The total remains ten respondents, with original excerpts and reply dates preserved.
 
 **AI acts for us now. What is polite?**
 
@@ -8,7 +8,7 @@ Proxy Society is an independent research and design initiative studying the soci
 
 ## Project workspace
 
-Chickens, No Cages: [ten replies reviewed on 13 November](writing/chickens-no-cages/2026-11-13-replies.md), including Reili Rand’s 12 November response, following the 101 verified sends. Original Estonian excerpts and the reply counter are maintained separately from earlier parliamentary quotations. Reply status does not imply support for a legal ban.
+Chickens, No Cages: [ten respondents rechecked on 15 November](writing/chickens-no-cages/2026-11-15-replies.md), including Reili Rand’s 12 November response, following the 101 verified sends. Original Estonian excerpts and the reply counter are maintained separately from earlier parliamentary quotations. Reply status does not imply support for a legal ban.
 
 This repository is the home for the entire Proxy Society project: the website, research, contact leads, PhD planning and prepared writing.
 
