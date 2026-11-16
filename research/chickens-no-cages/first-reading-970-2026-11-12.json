@@ -1,0 +1,128 @@
+{
+  "verifiedAt": "2026-11-16",
+  "bill": "970 SE",
+  "sittingDate": "2026-11-11",
+  "eventDate": "2026-11-12",
+  "timeZone": "Europe/Tallinn",
+  "debateStart": "2026-11-12T06:11:29+02:00",
+  "debateEnd": "2026-11-12T06:58:12+02:00",
+  "sourceUrl": "https://stenogrammid.riigikogu.ee/et/202611111400#PKP-1377963",
+  "apiSource": "https://stenogrammid.riigikogu.ee/api/meeting/202611111400",
+  "sourceSha256": "999037037c587fbbd66452ad30e73cca56da9f1253cea8e4dae65e06564f694c",
+  "agendaItemId": 1377963,
+  "closingVideoUrl": "https://www.youtube.com/watch?v=__dB3-rS_yI&t=16556",
+  "procedure": {
+    "firstReadingCompleted": true,
+    "plenaryVoteHeld": false,
+    "committeeRecommendationReportedBy": "Urmas Kruuse",
+    "committeeRecommendationReportedAsConsensus": true,
+    "rejectionMotionRecorded": false,
+    "chair": "Toomas Kivimägi",
+    "references": [
+      {
+        "speechId": 46779468,
+        "speaker": "Urmas Kruuse",
+        "startTimeEstonia": "2026-11-12T06:17:30.495"
+      },
+      {
+        "speechId": 46779469,
+        "speaker": "Aseesimees Toomas Kivimägi",
+        "startTimeEstonia": "2026-11-12T06:57:52.555"
+      }
+    ]
+  },
+  "summaryClaims": [
+    {
+      "field": "firstReadingMaran",
+      "attribution": "Tiit Maran argued for a binding ban, welfare protection and a predictable transition framework.",
+      "references": [
+        {
+          "speechId": 46779472,
+          "speaker": "Tiit Maran",
+          "startTimeEstonia": "2026-11-12T06:12:17.62"
+        },
+        {
+          "speechId": 46779473,
+          "speaker": "Tiit Maran",
+          "startTimeEstonia": "2026-11-12T06:53:10.904"
+        }
+      ]
+    },
+    {
+      "field": "firstReadingKruuse",
+      "attribution": "Urmas Kruuse defended a voluntary transition and discussed investment costs, prices and EU competition.",
+      "references": [
+        {
+          "speechId": 46779468,
+          "speaker": "Urmas Kruuse",
+          "startTimeEstonia": "2026-11-12T06:17:30.495"
+        },
+        {
+          "speechId": 46779514,
+          "speaker": "Urmas Kruuse",
+          "startTimeEstonia": "2026-11-12T06:25:49.225"
+        },
+        {
+          "speechId": 46779461,
+          "speaker": "Urmas Kruuse",
+          "startTimeEstonia": "2026-11-12T06:32:34.165"
+        },
+        {
+          "speechId": 46779484,
+          "speaker": "Urmas Kruuse",
+          "startTimeEstonia": "2026-11-12T06:35:59.305"
+        }
+      ]
+    },
+    {
+      "field": "firstReadingLegalFramework",
+      "attribution": "Riina Sikkut asked why common rules should not also apply to new producers. Tanel Kiik argued that legislation would protect investment and prevent unfair competitive advantages.",
+      "references": [
+        {
+          "speechId": 46779495,
+          "speaker": "Riina Sikkut",
+          "startTimeEstonia": "2026-11-12T06:29:37.17"
+        },
+        {
+          "speechId": 46779471,
+          "speaker": "Tanel Kiik",
+          "startTimeEstonia": "2026-11-12T06:31:29.907"
+        }
+      ]
+    },
+    {
+      "field": "firstReadingDelays",
+      "attribution": "Questions from Reili Rand, Helmen Kütt, Anti Allas and Helir-Valdor Seeder concerned delays to 828 SE or the risk of renewed delay. Questions are not votes.",
+      "references": [
+        {
+          "speechId": 46779491,
+          "speaker": "Reili Rand",
+          "startTimeEstonia": "2026-11-12T06:19:50.926"
+        },
+        {
+          "speechId": 46779489,
+          "speaker": "Helmen Kütt",
+          "startTimeEstonia": "2026-11-12T06:21:45.44"
+        },
+        {
+          "speechId": 46779476,
+          "speaker": "Anti Allas",
+          "startTimeEstonia": "2026-11-12T06:23:58.129"
+        },
+        {
+          "speechId": 46779506,
+          "speaker": "Helir-Valdor Seeder",
+          "startTimeEstonia": "2026-11-12T06:50:26.249"
+        }
+      ]
+    }
+  ],
+  "amendmentDeadlineLocal": "2026-11-26T17:15:00+02:00",
+  "limits": [
+    "Committee consensus refers to recommending completion of the first reading, not adoption of the ban.",
+    "No individual plenary voting tally exists for this step.",
+    "The summary attributes statements and questions; it does not independently verify factual claims made by speakers.",
+    "Existing reviewed email replies and their review date are not changed."
+  ],
+  "writingRecord": "../../writing/chickens-no-cages/2026-11-16-first-reading.md"
+}

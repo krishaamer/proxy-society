@@ -1,6 +1,6 @@
 # Proxy Society
 
-Legislation and mailbox: [15 November status check](research/chickens-no-cages/replies-update-2026-11-15.md) reconfirms 970 SE’s first reading is complete, with amendments due 26 November at 17:15 Estonian time. The total remains ten respondents, with original excerpts and reply dates preserved.
+Legislation: [first-reading outcome and transcript summary, checked 16 November](research/chickens-no-cages/first-reading-2026-11-12.md). 970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. Amendments remain due 26 November at 17:15 Estonian time. [Mailbox reviewed 15 November](research/chickens-no-cages/replies-update-2026-11-15.md): ten respondents, with original excerpts and reply dates preserved.
 
 **AI acts for us now. What is polite?**
 

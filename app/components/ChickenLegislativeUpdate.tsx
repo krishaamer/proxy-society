@@ -1,14 +1,16 @@
 import {getCatalog} from "../localization/catalogs";
 import {localizedTree,translatedObject} from "../localization/render";
 import {sourceLocale, type ActiveLocale} from "../localization/locales";
+import { chickenCampaignCopy } from "../chicken-campaign-copy";
 import {
   chickenLegislationChecked, chickenLegislativeDevelopments,
-  chickenLegislativeSources, chickenLatestCopy, chickenProcessParticipants
+  chickenLegislativeSources, chickenLatestCopy, chickenProcessParticipants, chickenFirstReading
 } from "../chicken-legislation";
 import styles from "./ChickenOutreachTracker.module.css";
 
 export default function ChickenLegislativeUpdate({ locale }: { locale: ActiveLocale }) {
   const t = translatedObject(chickenLatestCopy[sourceLocale(locale)],getCatalog(locale,"civic"));
+  const reading = translatedObject(chickenCampaignCopy[sourceLocale(locale)],getCatalog(locale,"civic"));
   return localizedTree((
     <section className={styles.issuePanel} aria-labelledby="latest-legislation-heading" id="latest-legislation">
       <div className={styles.subhead}>
@@ -16,6 +18,26 @@ export default function ChickenLegislativeUpdate({ locale }: { locale: ActiveLoc
         <h2 id="latest-legislation-heading" style={{ fontSize: "clamp(28px, 3vw, 43px)", fontWeight: 660, letterSpacing: "-.04em", lineHeight: 1.02, margin: "0 0 10px" }}>{t.heading}</h2>
         <p>{t.dates} <a href={chickenLegislativeSources.proposal} target="_blank" rel="noopener noreferrer">{t.source}</a></p>
       </div>
+      <article className={`${styles.researchRecord} ${styles.firstReading}`} id="first-reading" aria-labelledby="first-reading-heading">
+        <p className={styles.researchSubject}><time dateTime={chickenFirstReading.eventDate}>{chickenFirstReading.eventDate}</time></p>
+        <h3 id="first-reading-heading">{reading.firstReadingTitle}</h3>
+        <p className={styles.readingOutcome}>{reading.firstReadingOutcome}</p>
+        <p>{reading.firstReadingTiming}</p>
+        <p>{reading.firstReadingProcedure}</p>
+        <p>{reading.firstReadingMeaning}</p>
+        <h4>{reading.firstReadingDebateTitle}</h4>
+        <ul>
+          <li>{reading.firstReadingMaran}</li>
+          <li>{reading.firstReadingKruuse}</li>
+          <li>{reading.firstReadingLegalFramework}</li>
+          <li>{reading.firstReadingDelays}</li>
+        </ul>
+        <p>{reading.firstReadingNext}</p>
+        <div className={styles.researchLinks}>
+          <a href={chickenFirstReading.sourceUrl} target="_blank" rel="noopener noreferrer">{reading.firstReadingTranscript}</a>
+          <a href={chickenFirstReading.closingVideoUrl} target="_blank" rel="noopener noreferrer">{reading.firstReadingVideo}</a>
+        </div>
+      </article>
       {chickenLegislativeDevelopments.map((event) => (
         <article className={styles.researchRecord} key={event.id}>
           <p className={styles.researchSubject}>

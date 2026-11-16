@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [Chickens, No Cages: first-reading outcome and attributed transcript summary, checked 16 November](chickens-no-cages/first-reading-2026-11-12.md) · [Speech references](chickens-no-cages/first-reading-970-2026-11-12.json)
+
 - [Chickens, No Cages: mailbox and legislation rechecked 15 November; ten respondents unchanged](chickens-no-cages/replies-update-2026-11-15.md) · [Current excerpts](chickens-no-cages/replies-2026-11-15.json)
 
 - [Chickens, No Cages: first reading completed and amendment deadline, checked 13 November](chickens-no-cages/legislative-update-2026-11-13.md) · [Structured source record](chickens-no-cages/legislation-2026-11-13.json)

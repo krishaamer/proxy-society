@@ -12,6 +12,20 @@ const members=JSON.parse(source.slice(offset+marker.length).trim().replace(/;\s*
 const audit=JSON.parse(readFileSync("research/chickens-no-cages/official-2026-speech-audit.json","utf8"));
 const campaign=JSON.parse(readFileSync("research/chickens-no-cages/outreach-2026-11-05.json","utf8"));
 const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-15.json","utf8"));
+const firstReading=JSON.parse(readFileSync("research/chickens-no-cages/first-reading-970-2026-11-12.json","utf8"));
+assert.equal(firstReading.bill,"970 SE","first-reading record belongs to the correct bill");
+assert.equal(firstReading.sittingDate,"2026-11-11","scheduled sitting date retained");
+assert.equal(firstReading.eventDate,"2026-11-12","overnight debate has its actual event date");
+assert(firstReading.debateStart.startsWith(firstReading.eventDate)&&firstReading.debateEnd.startsWith(firstReading.eventDate),"debate timestamps match actual event date");
+assert(Date.parse(firstReading.debateStart)<Date.parse(firstReading.debateEnd),"ordered debate window");
+assert.equal(firstReading.procedure.plenaryVoteHeld,false,"procedural completion is not a plenary voting result");
+assert.equal(new URL(firstReading.sourceUrl).hostname,"stenogrammid.riigikogu.ee","official transcript source");
+assert.equal(new URL(firstReading.sourceUrl).hash,"#PKP-"+firstReading.agendaItemId,"specific agenda item linked");
+assert(/^[a-f0-9]{64}$/.test(firstReading.sourceSha256),"preserved source retrieval hash");
+assert.equal(firstReading.summaryClaims.length,4,"four attributed debate-summary points");
+for(const claim of [firstReading.procedure,...firstReading.summaryClaims]){
+ assert(claim.references.length>0&&claim.references.every(ref=>Number.isInteger(ref.speechId)&&ref.speechId>0&&ref.speaker&&ref.startTimeEstonia.startsWith(firstReading.eventDate)),"named and dated speech references for each claim");
+}
 const replyByName=new Map(replies.replies.map(reply=>[reply.name,reply]));
 assert.equal(replyByName.size,replies.replies.length,"one counted reply per distinct member");
 assert.equal(new Set(replies.replies.map(reply=>reply.id)).size,replies.replies.length,"unique public reply anchors");
