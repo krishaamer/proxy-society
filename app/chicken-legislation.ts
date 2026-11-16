@@ -1,8 +1,10 @@
 import type { CivicLocale } from "./chicken-locales";
 import { chickenCampaignCopy } from "./chicken-campaign-copy";
+import firstReading from "../research/chickens-no-cages/first-reading-970-2026-11-12.json";
 
 type Localized = Record<CivicLocale, string>;
-export const chickenLegislationChecked = "2026-11-15";
+export const chickenLegislationChecked = "2026-11-16";
+export const chickenFirstReading = firstReading;
 export const chickenLegislativeSources = {
   bill828: "https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/",
   bill970: "https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/",

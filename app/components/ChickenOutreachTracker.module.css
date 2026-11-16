@@ -789,6 +789,36 @@
   color: var(--cyan);
   font: 700 10px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
 }
+.firstReading { scroll-margin-top: 100px; }
+.firstReading h3 {
+  margin: 0 0 14px;
+  font-size: clamp(23px, 2.5vw, 32px);
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+.firstReading > p:not(.researchSubject),
+.firstReading li {
+  max-width: 82ch;
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+.firstReading > p.readingOutcome {
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 650;
+}
+.firstReading h4 { margin-top: 26px; }
+.firstReading ul { margin: 0 0 20px; padding-inline-start: 22px; }
+.firstReading li { padding-inline-start: 4px; }
+.firstReading .researchLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  max-width: 100%;
+  font-size: 12px;
+}
 @media (max-width: 680px) {
   .researchRecord { padding: 15px; }
   .researchRecord blockquote { font-size: 15px; }

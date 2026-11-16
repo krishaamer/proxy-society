@@ -15,7 +15,20 @@ export const chickenCampaignCopy = {
     "replySource": "Email reply",
     "readReply": "Read reply",
     "publicationScope": "The register documents public debate about laying-hen cages using parliamentary records and attributed public statements. Unrelated speech is labeled as such and does not establish a view on cages. Verified contact status is separate from policy positions. We publish reviewed excerpts from ten replies to our 5 November inquiry, with names and original dates. The inquiry explained publication, including comments about AI, and invited background-only markings; none was marked. Full mail threads, drafts, personal contact details and sensitive personal information are excluded. Only individually licensed portraits are shown. This is an independent public-interest record, not an official parliamentary service, political ranking or endorsement.",
-    "publicationUpdated": "Publication practices updated 13 November 2026"
+    "publicationUpdated": "Publication practices updated 13 November 2026",
+    "firstReadingTitle": "970 SE: how the first reading ended",
+    "firstReadingOutcome": "The first reading was completed without a plenary vote.",
+    "firstReadingTiming": "The 11 November sitting continued overnight. The debate took place on 12 November 2026, 06:11–06:58 (Estonian time).",
+    "firstReadingProcedure": "Urmas Kruuse reported that the Rural Affairs Committee had agreed by consensus to recommend completing the first reading. No parliamentary group moved to reject 970 SE, and chair Toomas Kivimägi declared the reading completed.",
+    "firstReadingMeaning": "There is no individual voting tally for this stage. Continuing proceedings does not establish a majority for adopting the ban.",
+    "firstReadingDebateTitle": "Transcript summary",
+    "firstReadingMaran": "Tiit Maran argued that a legal ban would protect hens and give producers a common, predictable framework for the transition.",
+    "firstReadingKruuse": "Urmas Kruuse defended producers’ voluntary transition to cage-free housing by 2035, citing investment costs, consumer prices and fair competition across the EU.",
+    "firstReadingLegalFramework": "Riina Sikkut asked why common rules should not also apply to new producers. Tanel Kiik argued that legislation would protect investment and prevent unfair competitive advantages.",
+    "firstReadingDelays": "Questions from Reili Rand, Helmen Kütt, Anti Allas and Helir-Valdor Seeder concerned the stalled progress of the earlier 828 SE bill and the risk of 970 SE meeting the same fate.",
+    "firstReadingNext": "The bill is at the second-reading stage. Amendments are due 26 November 2026 at 17:15 (Estonian time).",
+    "firstReadingTranscript": "Read the full transcript ↗",
+    "firstReadingVideo": "Watch the closing announcement ↗"
   },
   "et": {
     "status": "101 kirja saadetud / 2026-11-05",
@@ -32,7 +45,20 @@ export const chickenCampaignCopy = {
     "replySource": "Vastus e-kirjaga",
     "readReply": "Loe vastust",
     "publicationScope": "Register dokumenteerib munakanade puurispidamise avalikku arutelu, kasutades parlamendi dokumente ja konkreetsetele isikutele omistatud avalikke sõnavõtte. Asjassepuutumatud sõnavõtud on sellisena märgistatud ega tõenda seisukohta puurispidamise suhtes. Kontakti võtmise kontrollitud andmed hoitakse poliitilistest seisukohtadest lahus. Avaldame läbivaadatud väljavõtteid kümnest vastusest meie 5. novembri pöördumisele koos nimede ja algsete kuupäevadega. Pöördumises selgitati avaldamist, sealhulgas tehisintellekti puudutavate kommentaaride avaldamist, ning pakuti võimalust märkida sisu ainult taustainfoks; ükski neist vastustest ei kandnud sellist märget. Täielikke kirjavahetusahelaid, mustandeid, isiklikke kontaktandmeid ja tundlikku isikuinfot ei avaldata. Näidatakse ainult eraldi litsentsitud portreefotosid. See on sõltumatu avalikes huvides peetav register, mitte ametlik parlamenditeenus, poliitiline edetabel ega toetusavaldus.",
-    "publicationUpdated": "Avaldamistavad ajakohastatud 13. novembril 2026"
+    "publicationUpdated": "Avaldamistavad ajakohastatud 13. novembril 2026",
+    "firstReadingTitle": "970 SE esimese lugemise käik",
+    "firstReadingOutcome": "Esimene lugemine lõpetati täiskogu hääletuseta.",
+    "firstReadingTiming": "11. novembri istung jätkus ööl vastu 12. novembrit. Eelnõu arutati 12. novembril 2026 kell 06.11–06.58 Eesti aja järgi.",
+    "firstReadingProcedure": "Urmas Kruuse sõnul oli maaelukomisjon üksmeelselt soovitanud esimese lugemise lõpetada. Ükski fraktsioon ei teinud 970 SE tagasilükkamise ettepanekut ning istungi juhataja Toomas Kivimägi kuulutas lugemise lõppenuks.",
+    "firstReadingMeaning": "Selle etapi kohta ei ole saadikute nimelist hääletustulemust. Menetluse jätkumine ei kinnita, et keelu seadustamiseks oleks häälteenamus olemas.",
+    "firstReadingDebateTitle": "Stenogrammi kokkuvõte",
+    "firstReadingMaran": "Tiit Maran põhjendas seadusega kehtestatud keelu vajadust kanade heaoluga ning tootjatele ühiste ja kindlate üleminekureeglite loomisega.",
+    "firstReadingKruuse": "Urmas Kruuse kaitses tootjate vabatahtlikku üleminekut puurivabale pidamisele 2035. aastaks ning rõhutas investeeringukulusid, tarbijahindu ja võrdseid konkurentsitingimusi Euroopa Liidus.",
+    "firstReadingLegalFramework": "Riina Sikkut küsis, miks ei võiks ühised reeglid kehtida ka uutele tootjatele. Tanel Kiik leidis, et seadus annaks investeerimiskindlust ja väldiks ebaõiglasi konkurentsieeliseid.",
+    "firstReadingDelays": "Reili Ranna, Helmen Küti, Anti Allase ja Helir-Valdor Seedri küsimused puudutasid varasema 828 SE menetluse takerdumist ning ohtu, et 970 SE menetlus jääb samamoodi seisma.",
+    "firstReadingNext": "Eelnõu on teise lugemise etapis. Muudatusettepanekute tähtaeg on 26. november 2026 kell 17.15 Eesti aja järgi.",
+    "firstReadingTranscript": "Loe kogu stenogrammi ↗",
+    "firstReadingVideo": "Vaata lugemise lõpetamise teadet ↗"
   },
   "zh-TW": {
     "status": "101 封信件已寄出／2026-11-05",
@@ -49,6 +75,19 @@ export const chickenCampaignCopy = {
     "replySource": "電子郵件回覆",
     "readReply": "閱讀回覆",
     "publicationScope": "本紀錄以國會紀錄及有明確歸屬的公開發言，記錄蛋雞籠飼的公共討論。與籠飼無關的發言會明確標示，不能據此確立對籠飼的立場。已核實的聯絡狀態與政策立場分開呈現。我們公開十封回覆中經過審閱的節錄。這些回覆針對我們 11 月 5 日的詢問，附有姓名與原始日期。詢問信說明了公開安排，包括關於 AI 的評論，並請收信人標註僅供背景參考的內容；十封回覆均未作此標註。完整郵件往來、草稿、個人聯絡資料與敏感個人資訊不予公開。僅展示每張均有使用授權的肖像照片。本資料為獨立的公共利益紀錄，不是官方國會服務、政治排名或背書。",
-    "publicationUpdated": "公開方式於 2026 年 11 月 13 日更新"
+    "publicationUpdated": "公開方式於 2026 年 11 月 13 日更新",
+    "firstReadingTitle": "970 SE：一讀如何結束",
+    "firstReadingOutcome": "一讀在未經院會表決的情況下結束。",
+    "firstReadingTiming": "11月11日的會議持續到隔天清晨。該法案於2026年11月12日06:11–06:58進行討論（愛沙尼亞時間）。",
+    "firstReadingProcedure": "Urmas Kruuse 報告指出，農村事務委員會已透過共識決定建議結束一讀。沒有任何黨團提出否決 970 SE 的動議，主持會議的 Toomas Kivimägi 隨後宣布一讀結束。",
+    "firstReadingMeaning": "這個階段沒有個別議員的表決紀錄。繼續審議並不能證明已有多數議員支持通過禁令。",
+    "firstReadingDebateTitle": "議事紀錄摘要",
+    "firstReadingMaran": "Tiit Maran 主張，以法律確立禁令既能保護母雞，也能為生產者的轉型提供共同且可預期的架構。",
+    "firstReadingKruuse": "Urmas Kruuse 為生產者自願在2035年前完成無籠飼養轉型的方案辯護，並提到投資成本、消費者價格及歐盟範圍內的公平競爭。",
+    "firstReadingLegalFramework": "Riina Sikkut 問道，為何共同規則不應同樣適用於新進業者。Tanel Kiik 主張，立法能保障投資，並避免不公平的競爭優勢。",
+    "firstReadingDelays": "Reili Rand、Helmen Kütt、Anti Allas 與 Helir-Valdor Seeder 的問題涉及先前 828 SE 法案的審議停滯，以及 970 SE 可能面臨相同情況的風險。",
+    "firstReadingNext": "法案目前處於二讀階段。修正提案的提交期限為2026年11月26日17:15（愛沙尼亞時間）。",
+    "firstReadingTranscript": "閱讀完整議事紀錄 ↗",
+    "firstReadingVideo": "觀看宣布一讀結束的片段 ↗"
   }
 } as const;
