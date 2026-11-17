@@ -12,7 +12,7 @@
 
 Dear Heather Dubbeldam,
 
-I wanted to ask your team about Park(ing) Day Toronto and what a temporary space can teach us about the things people want to do together.
+I found this address on Dubbeldam’s Park(ing) Day page, which describes how four temporary parking spaces outside the studio became a permanent parkette. I’d like to ask what the temporary version taught your team.
 
 I built World Cleanup Day’s website, live map and invitation generator, while local teams organised their own events. I’m interested in that connection between a digital tool and people actually coming together, and I’m now developing a PhD proposal called Proxy Society about AI taking part on our behalf.
 
@@ -41,6 +41,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://dubbeldam.ca/projects/parking-day/) — Current official project page names Dubbeldam as Toronto organiser, describes permanent four-space parkette and publishes hello@parkingdaytoronto.ca for activation enquiries. **Review limit:** Shared coordinator route; request routing/critique, no assumed future event, grant, installation permission or slot.
 
 No movement-scale outcome attributed to website delivery; no public-space installation or observations completed. Coordinate shared event route; one initial enquiry only.
+
+**Opening sources:** [Relevant published work](https://dubbeldam.ca/projects/parking-day/) · [Published contact route](https://dubbeldam.ca/projects/parking-day/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/heather_dubbeldam.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/heather_dubbeldam.md) · [Current edition](README.md).
 

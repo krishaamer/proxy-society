@@ -12,7 +12,7 @@
 
 Dear Professor Harwood,
 
-I’m working on a PhD idea and wanted to ask you about it. Your work on IBM seems relevant because it connects buildings with the systems that organise what happens inside them.
+I found your contact on the Daniels site while looking for work on buildings and computing. The publisher’s description of The Interface, especially its account of how IBM changed design practice, made me want to ask you about a PhD idea.
 
 I build websites for cultural institutions, and I also work on tools that help people make data-access requests. With those requests, a website may offer no way forward even though there is another route through the organisation. It has made me interested in how people find the person who can actually help.
 
@@ -43,6 +43,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd) — Programme recommends prospective-supervisor email; no prior commitment required for committee admission. **Review limit:** This is not a confirmation of research fit, admission or supervision.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Profile/bibliographic description reviewed; no full-book reading or prior relationship assumed. Appropriate first ask is historical counterexample and doctoral fit.
+
+**Opening sources:** [Relevant published work](https://www.upress.umn.edu/9781452932842/the-interface/) · [Published contact route](https://www.daniels.utoronto.ca/people/core-faculty/john-harwood) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/john_harwood.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/john_harwood.md) · [Current edition](README.md).
 

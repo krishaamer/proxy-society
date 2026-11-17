@@ -12,9 +12,11 @@
 
 Dear Adam Nicklin,
 
+I found you through PUBLIC WORK’s Bentway project page, where the spaces between the columns become civic rooms. That’s close to a question I’m working on about where people stop along a public route.
+
 I’m working on Swimmable Cities, a prototype for finding places to swim, and WiFi.ee, a public connectivity directory. Both raise a question for me about how a map describes a place when much of its value is in what happens after you arrive.
 
-The Bentway’s rooms and routes seem a useful way to think about this. A route can get someone through the space, but it doesn’t tell us much about where they might pause or find a reason to talk to someone.
+A route can get someone through the space, but it doesn’t tell us much about where they might pause or find a reason to talk to someone.
 
 I’m hoping to take this into a PhD based on Proxy Society, looking at what changes when AI can act for people who aren’t there. I’d like to compare how a small service point affects movement and informal use depending on where it sits along a public route. Another part of Proxy Society asks how shared places can keep serving their public purpose as the software used to run them changes.
 
@@ -42,6 +44,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://publicwork.ca/projects/the-bentway?category=all) — Project credits PUBLIC WORK as design team lead, names Adam Nicklin on team and multiple collaborators. **Review limit:** No sole authorship, all-phase completion, site access or current programme permission inferred.
 
 No measured encounter dataset or current Toronto field study exists. World Cleanup movement outcomes not attributed to website.
+
+**Opening sources:** [Relevant published work](https://publicwork.ca/projects/the-bentway?category=all) · [Published contact route](https://publicwork.ca/contact) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/adam_nicklin.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/adam_nicklin.md) · [Current edition](README.md).
 

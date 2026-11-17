@@ -12,9 +12,9 @@
 
 Dear Professor Becker,
 
-I’m developing a project called MISSING that reads a company’s public information and suggests work it might be overlooking. Your work on Sidewalk Toronto makes me want to question the starting point: whose idea of a better organisation is the system using?
+Your lab lists this address for enquiries, and your paper with Curtis McCord on Sidewalk Toronto made me want to write. The way it asks who gets to define a project’s purpose connects directly to my work on MISSING.
 
-A suggestion could make sense to management and still miss something important to the people expected to carry it out. I’d like to study how they could correct the suggestion, disagree about its purpose, or decide that nothing should change. Elsewhere in Proxy Society, I’m writing about when sending an AI changes the meaning of an action, especially when someone expects a person.
+I’m developing a project called MISSING that reads a company’s public information and suggests work it might be overlooking. A suggestion could make sense to management and still miss something important to the people expected to carry it out. I’d like to study how they could correct the suggestion, disagree about its purpose, or decide that nothing should change. Elsewhere in Proxy Society, I’m writing about when sending an AI changes the meaning of an action, especially when someone expects a person.
 
 I’m hoping to develop this through Proxy Society into a PhD. There may also be an architectural question here, around who gets to define a new service in a shared building and who ends up looking after it.
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://justsustainabilitydesign.org/lab/) — Prospective PhD section directs applicants to Information programme and asks them to review programme information before reaching out. **Review limit:** General programme/funding language is not an individual offer; current applicant eligibility unknown.
 
 MISSING diagnosis is described separately from proposed purpose-setting/authorisation study; no participants/findings claimed.
+
+**Opening sources:** [Relevant published work](https://arxiv.org/abs/1906.02266) · [Published contact route](https://justsustainabilitydesign.org/contact/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/christoph_becker.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/christoph_becker.md) · [Current edition](README.md).
 

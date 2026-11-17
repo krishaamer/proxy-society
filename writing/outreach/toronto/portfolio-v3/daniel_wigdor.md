@@ -12,7 +12,7 @@
 
 Dear Professor Wigdor,
 
-I’m working on a PhD idea about AI doing things for us, and your work on input errors and recovery costs seems very relevant.
+The 2021 paper you co-authored on input errors and recovery time led me to your U of T contact page. I’m developing a PhD idea about the effort it takes to put an AI’s mistake right.
 
 I’ve been building workflows for data-access requests and travel disruptions, where an agent needs to preserve the choice the person actually made. Getting through the form is only part of that. If it chooses the wrong remedy, someone then has to explain the mistake and find a way back.
 
@@ -41,6 +41,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://media.utoronto.ca/bluebook/daniel-wigdor/) — Current institutional page publishes Professor, St. George CS and daniel@dgp.toronto.edu. **Review limit:** Academic professional route, not a reply or available place; error-study DOI retained from earlier primary publication check.
 
 No private travel details, legal outcomes or measured general recovery findings are included. New civic mock-up/study is proposed.
+
+**Opening sources:** [Relevant published work](https://www.hbenko.com/publications/2021/False%20Positives%20vs.%20False%20Negatives_%20The%20Effects%20of%20Recovery%20Time%20and%20Cognitive%20Costs%20on%20Input%20Error%20Preference_Preprint.pdf) · [Published contact route](https://media.utoronto.ca/bluebook/daniel-wigdor/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/daniel_wigdor.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/daniel_wigdor.md) · [Current edition](README.md).
 

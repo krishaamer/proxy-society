@@ -12,7 +12,7 @@
 
 Dear Andrew Frontini,
 
-The decision to keep Albion’s existing library open during construction seems important to a question I’m trying to develop. People still needed that place while its replacement was being made.
+I found this contact form through Perkins&Will’s page on Albion Library. The decision to build beside the existing branch so it could stay open seems important to the question I’m developing.
 
 I’m a designer and developer, and my work includes the online exhibition 100 Objects from Finland and the public Wi-Fi directory WiFi.ee. I’ve been thinking about how making something easier to find or request connects to what people can actually do when they arrive.
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://perkinswill.com/project/albion-library/) — Project description confirms consultation avoided two-year closure through adjacent new-building approach. **Review limit:** Collaborative practice project; no site/operator permission or client introduction implied.
 
 Curators/producer retain collection authorship; sender’s online product contribution distinguished. Form text only, not email.
+
+**Opening sources:** [Relevant published work](https://perkinswill.com/project/albion-library/) · [Published contact route](https://perkinswill.com/person/andrew-frontini/#contact-form) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/andrew_frontini.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/andrew_frontini.md) · [Current edition](README.md).
 

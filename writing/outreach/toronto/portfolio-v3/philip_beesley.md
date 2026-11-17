@@ -12,7 +12,7 @@
 
 Dear Philip Beesley,
 
-I’m interested in Astrocyte and how someone entering a responsive space understands what it is doing. Could a change in movement or light also help them understand how to stop it?
+I found your Toronto studio’s contact page while looking into the Living Architecture Systems Group’s documentation of Astrocyte at EDIT 2017. I’m interested in how a responsive space might show people that they can stop or change what it does.
 
 In haam-pay I work on checking an AI’s proposed payment against what a person has allowed. I’d like to explore the physical side of that question in a PhD based on Proxy Society. A small model could compare a fixed counter with an element that responds when someone changes their mind. We could then ask whether people understand their control over it, or simply notice that something moved. Alongside this, I’m writing about what an AI should tell the people around it when it acts for someone who is elsewhere.
 
@@ -40,6 +40,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://livingarchitecturesystems.com/project/astrocyte/) — Historical Toronto2017 installation description confirms interactive light/kinetics/sound and collaborative credits. **Review limit:** Project description reviewed, not full visitor evaluation or current exhibit access.
 
 No robotic control integration or sensory prototype completed; collaborative Astrocyte authorship acknowledged by studio/team context.
+
+**Opening sources:** [Relevant published work](https://livingarchitecturesystems.com/wp-content/uploads/ActivityDescriptions.pdf) · [Published contact route](https://www.philipbeesleystudioinc.com/contact/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/philip_beesley.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/philip_beesley.md) · [Current edition](README.md).
 

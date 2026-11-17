@@ -1,6 +1,6 @@
 # Architecture research introduction
 
-Status: Prepared wording; unsent. Recorded: 8 October 2026.
+Status: Prepared wording; unsent. Recorded: 8 October 2026. Source-led opening guidance added 17 November 2026 as an independent drafting revision; the October pilot paragraphs are preserved.
 
 Audience: architects, architecture academics and possible PhD advisors. Recipient: not yet selected. Lead ID: not yet assigned.
 
@@ -15,6 +15,16 @@ I am developing an architecture research project within Proxy Society on what ch
 I am developing The Architecture of Presence within Proxy Society. It asks how AI agents acting on our behalf change thresholds, reception and rooms of deliberation, and what makes embodied co-presence worth choosing. The proposed research combines field observation, film, spatial mapping and prototypes. I am looking for advice on the architectural contribution and a suitable doctoral supervisory context.
 
 ## Tailoring the first ask
+
+### How to open a first contact
+
+Name the public route used to reach the person and the particular work that makes the enquiry relevant. A faculty profile may supply the address while a project record, authored passage or interview supplies the reason to write. Move from that detail into a question grounded in Kris’s actual work.
+
+A short quotation can help when its exact wording and attribution are checked and it sharpens the connection. Identify the interview, article or publication, and keep enough context to preserve the meaning. Describe publisher or studio copy as such. Do not imply a personal visit, event attendance, full-book reading or prior relationship from a public source. A quotation is optional; a specific project can give a clearer opening.
+
+The [36 Toronto opening records](../../research/phd-contact-map/toronto/outreach-hooks.md) document the contact sources, selected passages and interpretation limits behind the [current letters](toronto/portfolio-v3/README.md). Each letter keeps one relevant sentence on adjacent Proxy Society work and an answerable next step. These remain prepared drafts, not authentic past writing samples or delivered messages.
+
+### Choosing the question
 
 For a prospective supervisor, ask whether the bounded question fits their research, what spatial experiment would establish a doctoral contribution, and which programme or supervisory arrangement could support it.
 

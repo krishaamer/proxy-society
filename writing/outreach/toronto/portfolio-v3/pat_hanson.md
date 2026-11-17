@@ -12,7 +12,7 @@
 
 Dear Pat Hanson,
 
-I’m developing a PhD idea called Proxy Society about AI acting for people who aren’t there. Love Park Pavilion’s open edges seem a useful way to think about what this might change for people who do arrive.
+I found the studio contact on gh3’s website while looking at the Love Park Pavilion design. I’m developing a PhD idea called Proxy Society about AI acting for people who aren’t there, and the pavilion’s open arches around an enclosed café kiosk seem a useful starting point.
 
 My work on WiFi.ee and Swimmable Cities concerns access to public places and resources. I’d like to try a small model where a service point moves between an enclosed edge and an open passage, and see what happens to waiting, movement and the space left for people to stay. I’m also thinking about how shared intentions, such as keeping a park open to everyone, survive as more decisions pass through software.
 
@@ -40,6 +40,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.gh3.ca/work/love-park-pavilion) — Project page describes porous arched perimeter, credits landscape/pavilion separately and remains tagged In Progress. **Review limit:** Draft uses design reference, not current operation or completion claim.
 
 No public-accessibility audit, safe-water finding, completed installation or patron observation claimed.
+
+**Opening sources:** [Relevant published work](https://www.gh3.ca/work/love-park-pavilion) · [Published contact route](https://www.gh3.ca/contact) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/pat_hanson.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/pat_hanson.md) · [Current edition](README.md).
 

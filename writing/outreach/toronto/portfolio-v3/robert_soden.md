@@ -12,7 +12,7 @@
 
 A question for Professor Soden:
 
-The Toronto Water Atlas seems closely connected to something I’m exploring through Swimmable Cities: how a map might help people have a relationship with a place, and what it cannot tell us about being there.
+Professor Soden’s project page lists The Toronto Water Atlas: Staging Encounters With Nature Through Design. It connects with a question I’m exploring through Swimmable Cities: what can a map help someone notice about a place, and what still depends on being there?
 
 I built World Cleanup Day’s website, live map and invitation tools. The local teams organised the actual participation. My more recent work on AI has brought me back to that relationship between a shared tool and the people who make something happen.
 
@@ -44,6 +44,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://robertsoden.io/projects/) — Current page lists Toronto Water Atlas: Staging Encounters With Nature Through Design, 2026. **Review limit:** Project list and publication description reviewed; full paper not claimed read.
 
 Movement participation is not attributed to the website. No community consultation, pilot or applicant qualifications invented.
+
+**Opening sources:** [Relevant published work](https://robertsoden.io/projects/) · [Published contact route](https://robertsoden.io/students/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/robert_soden.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/robert_soden.md) · [Current edition](README.md).
 

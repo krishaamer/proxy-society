@@ -12,7 +12,7 @@
 
 Hi Professor Blas,
 
-I’m working on Proxy Society, about AI acting on our behalf, and there’s a situation I’d like to explore through a PhD.
+I found your 2014 interview with Ben Valentine on your website, where you distinguish “technical utility and political usefulness.” I’d like to bring that distinction into Proxy Society, a PhD proposal I’m developing about AI acting for people.
 
 An AI gives an institution a convincing account of someone. Then the person arrives and says it has got them wrong. Who does the institution believe, and can the person actually change what happens?
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.daniels.utoronto.ca/people/core-faculty/zach-blas) — Current Associate Professor, Visual Studies; zach.blas@daniels.utoronto.ca; named works and critical-computing practice reviewed. **Review limit:** Current primary public page reviewed; publication does not establish capacity, funding or a response.
 
 No full-work viewing/reading or existing installation authored by Kris assumed. Source-supported work summaries only.
+
+**Opening sources:** [Relevant published work](https://zachblas.info/wp-content/uploads/2014/07/Ben-Valentine_Weaponizing-Our-Faces-An-Interview-with-Zach-Blas_Vice_2014.pdf) · [Published contact route](https://www.daniels.utoronto.ca/people/core-faculty/zach-blas) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/zach_blas.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/zach_blas.md) · [Current edition](README.md).
 

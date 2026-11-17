@@ -12,9 +12,9 @@ Prepared 2026-11-17. **Unsent; for review.**
 
 Hi Maria,
 
-I’m a designer and developer, and I’m putting together a PhD proposal about AI agents acting for people. I thought you might be a good person to ask because your work with small robots connects the machines themselves to the spaces they work in.
+I found your contact on the Daniels site, then came across your TRXL conversation with Evan Troxel. Your ideal of “the construction worker who actually wields this tool” gets at a question I’m developing for a PhD: who should stay in control when AI acts for someone?
 
-One of my projects, haam-pay, is a prototype where someone can set limits on what an agent is allowed to spend. I’d like to understand how those limits could work in a building. If a robot is allowed to move a partition, how does someone else in the room know what it’s doing, or ask it to stop?
+I’m a designer and developer. One of my projects, haam-pay, is a prototype where someone can set limits on what an agent is allowed to spend. I’d like to understand how those limits could work in a building. If a robot is allowed to move a partition, how does someone else in the room know what it’s doing, or ask it to stop?
 
 I’m calling the project Proxy Society. The idea is to make it possible to send an agent to do something for you while keeping places welcoming for people who come themselves. I’m also writing Agent Etiquette, about what we owe each other when we let an AI speak or act for us.
 
@@ -34,7 +34,7 @@ https://proxysociety.org/architecture
 
 Dear Professor Harwood,
 
-I’m working on a PhD idea and wanted to ask you about it. Your work on IBM seems relevant because it connects buildings with the systems that organise what happens inside them.
+I found your contact on the Daniels site while looking for work on buildings and computing. The publisher’s description of The Interface, especially its account of how IBM changed design practice, made me want to ask you about a PhD idea.
 
 I build websites for cultural institutions, and I also work on tools that help people make data-access requests. With those requests, a website may offer no way forward even though there is another route through the organisation. It has made me interested in how people find the person who can actually help.
 
@@ -56,7 +56,7 @@ https://proxysociety.org/architecture
 
 Dear Professor Zimmerman,
 
-I wanted to ask your advice on a PhD idea. Your project The Costs of Architecture seems relevant to something I have been trying to understand through my own work.
+Your Daniels profile led me to the introduction to The Costs of Architecture in Grey Room, particularly your phrase “unseen and underpaid labor.” I’m trying to understand who still has to do the work when a service is described as automated.
 
 I worked on Repsal’s rehearsal-space booking service, where a request still needs a person to confirm it. That person also handles the questions a calendar cannot settle. I’ve been wondering what happens to that work when an AI starts making requests for people. I’m also developing a study around MISSING, where people would review an AI’s suggestions about work an organisation may be overlooking.
 
@@ -78,7 +78,7 @@ https://proxysociety.org/architecture
 
 Dear Professor Nejat,
 
-I’m working on a PhD proposal about AI agents acting for people, and I wanted to ask you about something that seems important for social robots.
+I found your U of T faculty contact while looking into the Pepper study with Shane Saunderson on persuasion and authority. I’m developing a PhD proposal and wanted to ask you about when a robot makes people feel they have to go along with it.
 
 In a payment prototype I’m building, people can tell an agent what it is allowed to do and change their mind before it acts. I’d like to understand what happens when the agent is physically there. A robot standing at the front of a queue might seem to have more authority than its instructions actually give it.
 
@@ -100,9 +100,9 @@ https://proxysociety.org/architecture
 
 Hi Sydney,
 
-I’m a designer and developer working on a PhD idea, and I wanted to ask you about libraries. You worked on North York Central Library, which seems like a useful place to think about how a service and a shared space fit together.
+I found your profile through Diamond Schmitt’s page on North York Central Library. The new staircase between the first two floors seems a useful starting point for a PhD question about what happens between arriving and using a service.
 
-For Repsal, I worked on making a rehearsal room easier to find and book. The booking still needs a person to confirm it, and there are all the practical things around actually using the room. That has made me interested in what happens after the online part is finished.
+I’m a designer and developer. For Repsal, I worked on making a rehearsal room easier to find and book. The booking still needs a person to confirm it, and there are all the practical things around actually using the room. That has made me interested in what happens after the online part is finished.
 
 With Proxy Society, I’m asking what changes when an AI can do that part for someone. A library could make collecting a book very quick, but people also go there to get help, spend time and find something they weren’t looking for. Another part of Proxy Society asks how public spaces help strangers start talking while still being comfortable places to be alone.
 
@@ -122,9 +122,9 @@ https://proxysociety.org/architecture
 
 Dear Professor Shim,
 
-I’m a designer and filmmaker developing a PhD idea about why we choose to be somewhere. I’m writing because your work brings the building, its materials and the landscape so close together.
+Your Daniels profile led me to your studio’s page on Integral House. A living space that is also a concert hall, opening towards the ravine, seems a good place to begin a question about why we choose to be somewhere.
 
-I worked on a digital archive for Segredos da Floresta in Príncipe, where plant records sit alongside films and photographs of people using and passing on their knowledge. A name in a database tells you something. Seeing the person and the place gives you another way to understand it.
+I’m a designer and filmmaker developing a PhD proposal. I worked on a digital archive for Segredos da Floresta in Príncipe, where plant records sit alongside films and photographs of people using and passing on their knowledge. A name in a database tells you something. Seeing the person and the place gives you another way to understand it.
 
 For Proxy Society, I’m thinking about what happens when we can send AI agents to do more things for us. I’d like to use film and architectural models to explore what we still want to experience ourselves, and how a building can make room for that. I’m also writing about how care for a forest or a public park can continue when nobody is there to argue for it.
 

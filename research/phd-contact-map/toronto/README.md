@@ -14,6 +14,8 @@ No Toronto trip, dates, attendance or meeting is assumed. Conversation clusters 
 
 [Current portfolio-based drafts, prepared 17 November](../../../writing/outreach/toronto/portfolio-v3/README.md). This page preserves the October research and original correspondence snapshot; November route checks are recorded with the new edition.
 
+[Contact sources and researched opening hooks](outreach-hooks.md) · [Hook JSON](outreach-hooks.json) · [Hook CSV](outreach-hooks.csv): independent 17 November supplement for all 36 current texts, including seven short attributed quotations. This does not replace the dated contact/degree snapshot or clear any recorded hold.
+
 This is the 13 October Toronto-focused research, wording and route snapshot. Earlier global and event records are cross-referenced where present. The [global map](../README.md) retains its historical 303-record counts.
 
 ## First conversations

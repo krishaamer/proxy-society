@@ -12,6 +12,8 @@
 
 Hi Professor Lehrer,
 
+I found your work on resident participation in high-rise public space through your York profile. I’m trying to understand who should shape an AI-assisted service in a residential building before any decisions get built into it.
+
 I built the World Cleanup Day website, live map and invitation generator. The activities themselves were organized locally. I’m interested in how a tool can support that local participation while leaving people room to decide what they want to do.
 
 I’m taking a related question into Proxy Society, a PhD idea about AI acting on our behalf. For example, an agent could arrange the use of a common room in a residential building. I’d like to understand what the residents themselves would want from that arrangement, including whether they want it at all. I’m also thinking about how shared decisions can account for people who use a place but are absent when those decisions are made.
@@ -40,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.yorku.ca/euc/faculty/ute-a-lehrer/) — Current Professor/Planning Program Coordinator; lehrer@yorku.ca; resident-participation/high-rise public-space work listed. **Review limit:** Current primary public page reviewed; publication does not establish capacity, funding or a response.
 
 No resident participation, measured civic outcomes or chapter reading claimed. Existing principal-supervisor evidence stays separate from present capacity.
+
+**Opening sources:** [Relevant published work](https://www.yorku.ca/euc/faculty/ute-a-lehrer/) · [Published contact route](https://www.yorku.ca/euc/faculty/ute-a-lehrer/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/ute_lehrer.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/ute_lehrer.md) · [Current edition](README.md).
 

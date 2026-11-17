@@ -12,9 +12,9 @@
 
 Dear Professor Shim,
 
-I’m a designer and filmmaker developing a PhD idea about why we choose to be somewhere. I’m writing because your work brings the building, its materials and the landscape so close together.
+Your Daniels profile led me to your studio’s page on Integral House. A living space that is also a concert hall, opening towards the ravine, seems a good place to begin a question about why we choose to be somewhere.
 
-I worked on a digital archive for Segredos da Floresta in Príncipe, where plant records sit alongside films and photographs of people using and passing on their knowledge. A name in a database tells you something. Seeing the person and the place gives you another way to understand it.
+I’m a designer and filmmaker developing a PhD proposal. I worked on a digital archive for Segredos da Floresta in Príncipe, where plant records sit alongside films and photographs of people using and passing on their knowledge. A name in a database tells you something. Seeing the person and the place gives you another way to understand it.
 
 For Proxy Society, I’m thinking about what happens when we can send AI agents to do more things for us. I’d like to use film and architectural models to explore what we still want to experience ourselves, and how a building can make room for that. I’m also writing about how care for a forest or a public park can continue when nobody is there to argue for it.
 
@@ -43,6 +43,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design) — Brigitte Shim is absent from the reviewed ALD core/affiliated doctoral faculty list. **Review limit:** Absence from one reviewed list does not prove ineligibility, but general Daniels core-faculty directory must not be equated with ALD primary-supervisor listing.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Prepare architectural critique or suitable doctoral referral. Do not present her as verified ALD PhD primary supervisor or claim available supervision.
+
+**Opening sources:** [Relevant published work](https://www.shim-sutcliffe.com/projects/the-integral-house/) · [Published contact route](https://www.daniels.utoronto.ca/people/core-faculty/brigitte-shim) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/brigitte_shim.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/brigitte_shim.md) · [Current edition](README.md).
 

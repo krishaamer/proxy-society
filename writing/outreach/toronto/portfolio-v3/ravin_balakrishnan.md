@@ -12,7 +12,7 @@
 
 Hi Professor Balakrishnan,
 
-Stargazer raises a question I’d like to explore: an AI might understand what someone is looking at or talking about, but when does that person actually give it permission to act?
+I found your contact on your DGP page, where Stargazer appears in the publication list. The camera robot’s response to gesture and speech made me want to ask how we make sure a system waits until someone has agreed to an action.
 
 I’m working on a payment-permission prototype where those steps are kept separate. I’d like to bring the question into a shared physical space as part of Proxy Society, which I’m developing into a PhD proposal.
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.dgp.utoronto.ca/~ravin/) — Current Professor and published ravin at dgp.toronto.edu; Stargazer and ASTEROIDS bibliography listed. **Review limit:** Current primary public page reviewed; publication does not establish capacity, funding or a response.
 
 No new HRI data, gesture-recognition expertise or specific doctoral capacity claimed. Alternate institutional ravin@cs.toronto.edu exists; existing DGP route retained.
+
+**Opening sources:** [Relevant published work](https://arxiv.org/abs/2303.03221) · [Published contact route](https://www.dgp.utoronto.ca/~ravin/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/ravin_balakrishnan.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/ravin_balakrishnan.md) · [Current edition](README.md).
 

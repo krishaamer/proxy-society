@@ -12,7 +12,7 @@
 
 Hello,
 
-I’m preparing a PhD proposal about AI agents and libraries, and I’d like to understand your research process before taking the idea further.
+I found this address on your Conducting Research at the Library page, which says new requests are paused but welcomes questions about the process. I’m preparing a PhD idea about AI agents and libraries and would like to understand that process before going further.
 
 I work on digital services, including a rehearsal-space booking system where a person still confirms the request and handles questions. For Proxy Society, I’m asking what a library needs to keep available when someone can send an agent to do a task for them. I’m also writing Agent Etiquette, about what we owe other people when we let an AI speak or act for us.
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://tpl.ca/policies-and-terms-of-use/research-participation-policy/) — Section5.2 prohibits observational research; research/site/participant access subject to review and agreement. **Review limit:** Published primary policy text reviewed through indexed extraction; direct retrieval intermittently challenged. Process evidence, not approval or legal advice.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.
+
+**Opening sources:** [Relevant published work](https://tpl.ca/about-the-library/business-with-the-library/research-participation/) · [Published contact route](https://tpl.ca/about-the-library/business-with-the-library/research-participation/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/referrals/tpl_research.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/tpl_research.md) · [Current edition](README.md).
 

@@ -12,7 +12,9 @@
 
 Hi Professor Hess,
 
-I work on WiFi.ee and a Swimmable Cities prototype, helping people find places they might want to use. That has led me to a question I’d like to develop through a PhD: what can a map tell us about whether someone can comfortably get there and stay?
+Your UTTRI profile led me to your work on pedestrian networks and streets as public space. I’m developing a PhD idea about what a map should tell us about whether a place can actually be reached and used comfortably.
+
+I work on WiFi.ee and a Swimmable Cities prototype, helping people find places they might want to use.
 
 Proxy Society adds another part to this. If an AI or robot can do an errand for someone, how do we make sure the building still works for people arriving themselves? I’d like to look at where people wait, where they can ask for help, and whether the new service gets in their way. I’m also developing a mapping idea around places where strangers can comfortably begin talking, including what makes it possible to stay without having to join in.
 
@@ -41,6 +43,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://schoolofcities.utoronto.ca/about-us/school-of-cities-india/school-of-cities-india-affiliated-faculty/) — Live separate university table corroborates paul.hess@utoronto.ca and Geography/Planning affiliation. **Review limit:** Does not verify the entire current departmental profile, principal-supervisor authorization or capacity.
 
 Keep verification hold despite second public institutional email corroboration. Draft work hook rests on dated/indexed primary profile; no sending readiness claim.
+
+**Opening sources:** [Relevant published work](https://uttri.utoronto.ca/people/paul-m-hess/) · [Published contact route](https://www.geography.utoronto.ca/people/directories/all-faculty/paul-hess) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/paul_hess.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/paul_hess.md) · [Current edition](README.md).
 

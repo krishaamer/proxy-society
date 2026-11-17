@@ -1,0 +1,1251 @@
+{
+  "metadata": {
+    "title": "Toronto — contact sources and researched opening hooks",
+    "prepared_on": "2026-11-17",
+    "timezone": "Asia/Taipei",
+    "status": "Research and prepared wording; all correspondence unsent; user review pending",
+    "scope": "33 named people and three separately counted institutional routes",
+    "research_source": "research/phd-contact-map/toronto/contacts.json",
+    "writing_source": "writing/outreach/toronto/portfolio-v3/drafts.json",
+    "record_count": 36,
+    "quote_count": 7,
+    "provenance": "Supplement to the October contact snapshot, based on primary project records, authored work, interviews and published professional contact routes reviewed on 17 November. Connections to Proxy Society are drafting assessments, not recipients’ attributed positions. Discovery wording describes this prepared research on Kris’s behalf; it does not establish earlier personal reading, attendance, a site visit or relationship.",
+    "limits": [
+      "Published contact sources do not establish delivery, interest, capacity or funding. Existing process and materials holds remain in the writing records.",
+      "A quotation is included only when its wording and attribution were verified; studio or publisher copy is described as such. Short excerpts and selected sections do not imply full-book reading or having listened to a complete interview.",
+      "Soden remains an admissions-discussion note, Frontini a contact-form text and TPL a process-only enquiry with its recorded hold.",
+      "Some primary routes retain JavaScript, human-verification or timeout limits, stated per source. Alternate sources do not clear those contact holds."
+    ]
+  },
+  "records": [
+    {
+      "id": "maria_yablonina",
+      "opening_paragraph": "I found your contact on the Daniels site, then came across your TRXL conversation with Evan Troxel. Your ideal of “the construction worker who actually wields this tool” gets at a question I’m developing for a PhD: who should stay in control when AI acts for someone?",
+      "discovery_sentence": "I found your contact on the Daniels site, then came across your TRXL conversation with Evan Troxel.",
+      "hook_type": "Attributed quotation",
+      "source": {
+        "url": "https://www.trxl.co/125/",
+        "title": "TRXL 125: Disrupting the Narrative, with Maria Yablonina",
+        "source_type": "Primary interview transcript",
+        "published_date": "2023-08-15",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "In the discussion around 56–57 minutes, Yablonina imagines machines as tools wielded by construction workers; the transcript labels her speech and presents this as her ideal, not a measured deployment result.",
+        "retrieval_limit": "Selected public source reviewed on 17 November; no prior relationship, full-book reading, attendance, reply or supervision commitment established."
+      },
+      "contact_discovery": {
+        "url": "https://www.daniels.utoronto.ca/people/core-faculty/maria-yablonina",
+        "description": "Current institutional profile publishes the selected professional email.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": {
+        "text": "the construction worker who actually wields this tool",
+        "speaker": "Maria Yablonina",
+        "attribution": "Maria Yablonina speaking to Evan Troxel, TRXL episode 125, around 56–57 minutes; surrounding statement begins with her ideal world.",
+        "source_url": "https://www.trxl.co/125/"
+      },
+      "connection": "Kris extends the question of who wields a fabrication tool to control of agents in shared buildings; Yablonina is not attributed a position on Proxy Society.",
+      "notes": "Drafting research prepared on Kris’s behalf; the opening describes these reviewed public sources, not an earlier personal encounter. Preserve the existing project case and first ask.",
+      "name": "Maria Yablonina",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/maria_yablonina.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "john_harwood",
+      "opening_paragraph": "I found your contact on the Daniels site while looking for work on buildings and computing. The publisher’s description of The Interface, especially its account of how IBM changed design practice, made me want to ask you about a PhD idea.",
+      "discovery_sentence": "I found your contact on the Daniels site while looking for work on buildings and computing.",
+      "hook_type": "Specific published work",
+      "source": {
+        "url": "https://www.upress.umn.edu/9781452932842/the-interface/",
+        "title": "The Interface: IBM and the Transformation of Corporate Design, 1945–1976",
+        "source_type": "Publisher description",
+        "published_date": "2011-11-15",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The publisher describes both designers shaping IBM and the inverse influence of computer and corporation on design practice; description and contents reviewed, not the full book.",
+        "retrieval_limit": "Selected public source reviewed on 17 November; no prior relationship, full-book reading, attendance, reply or supervision commitment established."
+      },
+      "contact_discovery": {
+        "url": "https://www.daniels.utoronto.ca/people/core-faculty/john-harwood",
+        "description": "Daniels faculty profile publishes the selected institutional email.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris proposes a historical question about how digital requests and institutional spaces allocate decisions; this is his extension of the described subject matter.",
+      "notes": "Drafting research prepared on Kris’s behalf; the opening describes these reviewed public sources, not an earlier personal encounter. Preserve the existing project case and first ask.",
+      "name": "John Harwood",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/john_harwood.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "claire_zimmerman",
+      "opening_paragraph": "Your Daniels profile led me to the introduction to The Costs of Architecture in Grey Room, particularly your phrase “unseen and underpaid labor.” I’m trying to understand who still has to do the work when a service is described as automated.",
+      "discovery_sentence": "Your Daniels profile led me to the introduction to The Costs of Architecture in Grey Room, particularly your phrase “unseen and underpaid labor.”",
+      "hook_type": "Attributed quotation",
+      "source": {
+        "url": "https://www.greyroom.org/media/files/grey71_pp006-013_zimmerman_finaled.pdf",
+        "title": "Editor’s Introduction: The Costs of Architecture, Grey Room 71, pages 6–13",
+        "source_type": "Authored journal article",
+        "published_date": "Spring 2018",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Published article page 10 uses the quoted phrase in discussing the cultural exploitation of labor within the larger stakes of cost analysis. The phrase and surrounding argument were checked in publisher HTML and PDF; PDF page index 4.",
+        "retrieval_limit": "Selected public source reviewed on 17 November; no prior relationship, full-book reading, attendance, reply or supervision commitment established."
+      },
+      "contact_discovery": {
+        "url": "https://www.daniels.utoronto.ca/people/core-faculty/claire-zimmerman",
+        "description": "Daniels profile publishes the institutional email and identifies The Costs of Architecture among current projects.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": {
+        "text": "unseen and underpaid labor",
+        "speaker": "Claire Zimmerman",
+        "attribution": "Authored introduction, Grey Room 71, Spring 2018, printed page 10; not a spoken interview.",
+        "source_url": "https://www.greyroom.org/media/files/grey71_pp006-013_zimmerman_finaled.pdf"
+      },
+      "connection": "The letter asks whether support and correction work around an AI service could become an architectural research question; it does not claim that Repsal workers are unpaid or that Zimmerman researched AI services.",
+      "notes": "Drafting research prepared on Kris’s behalf; the opening describes these reviewed public sources, not an earlier personal encounter. Preserve the existing project case and first ask.",
+      "name": "Claire Zimmerman",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/claire_zimmerman.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "goldie_nejat",
+      "opening_paragraph": "I found your U of T faculty contact while looking into the Pepper study with Shane Saunderson on persuasion and authority. I’m developing a PhD proposal and wanted to ask you about when a robot makes people feel they have to go along with it.",
+      "discovery_sentence": "I found your U of T faculty contact while looking into the Pepper study with Shane Saunderson on persuasion and authority.",
+      "hook_type": "Specific published work",
+      "source": {
+        "url": "https://news.engineering.utoronto.ca/humanoid-robots-that-behave-with-less-authority-are-more-persuasive/",
+        "title": "Humanoid robots that behave with less authority are more persuasive",
+        "source_type": "Institutional report on its researchers’ study",
+        "published_date": "2021-09-22",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "U of T’s report identifies Saunderson and Nejat as co-authors and describes comparing Pepper as experimenter versus peer helper. The opening references the study and asks a new question; it does not generalize its results to public buildings.",
+        "retrieval_limit": "Selected public source reviewed on 17 November; no prior relationship, full-book reading, attendance, reply or supervision commitment established."
+      },
+      "contact_discovery": {
+        "url": "https://www.mie.utoronto.ca/faculty_staff/nejat/",
+        "description": "Mechanical and Industrial Engineering faculty profile publishes the selected current university email.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris’s proposed spatial study concerns perceived permission to refuse, which is distinct from reproducing the reported persuasion experiment.",
+      "notes": "Drafting research prepared on Kris’s behalf; the opening describes these reviewed public sources, not an earlier personal encounter. Preserve the existing project case and first ask.",
+      "name": "Goldie Nejat",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/goldie_nejat.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "sydney_browne",
+      "opening_paragraph": "I found your profile through Diamond Schmitt’s page on North York Central Library. The new staircase between the first two floors seems a useful starting point for a PhD question about what happens between arriving and using a service.",
+      "discovery_sentence": "I found your profile through Diamond Schmitt’s page on North York Central Library.",
+      "hook_type": "Specific published work",
+      "source": {
+        "url": "https://dsai.ca/projects/north-york-central-library/",
+        "title": "North York Central Library",
+        "source_type": "Studio project record",
+        "published_date": "Completed 2019",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Project page credits Browne and describes a new grand staircase greeting visitors and connecting the first and second floors, alongside the restored seven-storey atrium. The featured testimonial is by Vickery Bowles, not Browne, and is not quoted as Browne’s speech.",
+        "retrieval_limit": "Selected public source reviewed on 17 November; no prior relationship, full-book reading, attendance, reply or supervision commitment established."
+      },
+      "contact_discovery": {
+        "url": "https://dsai.ca/people/sydney-browne/",
+        "description": "Project team link leads to Browne’s profile and published professional contact route.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris asks how an entrance can serve a quick transaction while inviting visitors further into library life; no site visit or outcome finding is claimed.",
+      "notes": "Drafting research prepared on Kris’s behalf; the opening describes these reviewed public sources, not an earlier personal encounter. Preserve the existing project case and first ask.",
+      "name": "Sydney Browne",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/sydney_browne.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "brigitte_shim",
+      "opening_paragraph": "Your Daniels profile led me to your studio’s page on Integral House. A living space that is also a concert hall, opening towards the ravine, seems a good place to begin a question about why we choose to be somewhere.",
+      "discovery_sentence": "Your Daniels profile led me to your studio’s page on Integral House.",
+      "hook_type": "Specific published work",
+      "source": {
+        "url": "https://www.shim-sutcliffe.com/projects/the-integral-house/",
+        "title": "The Integral House",
+        "source_type": "Studio project record",
+        "published_date": "2009",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Studio describes the main living space as a private concert hall/performance space, situated at Toronto’s urban/ravine threshold, with oak-clad fins framing landscape views. It is a jointly credited studio project, not a sole-authored statement by Shim.",
+        "retrieval_limit": "Selected public source reviewed on 17 November; no prior relationship, full-book reading, attendance, reply or supervision commitment established."
+      },
+      "contact_discovery": {
+        "url": "https://www.daniels.utoronto.ca/people/core-faculty/brigitte-shim",
+        "description": "Daniels faculty page publishes the selected institutional email and practice affiliation.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris links his film/archive experience to studying presence through film and architectural models; the connection is his assessment.",
+      "notes": "Drafting research prepared on Kris’s behalf; the opening describes these reviewed public sources, not an earlier personal encounter. Preserve the existing project case and first ask.",
+      "name": "Brigitte Shim",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/brigitte_shim.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "adam_nicklin",
+      "opening_paragraph": "I found you through PUBLIC WORK’s Bentway project page, where the spaces between the columns become civic rooms. That’s close to a question I’m working on about where people stop along a public route.",
+      "discovery_sentence": "I found you through PUBLIC WORK’s Bentway project page, where the spaces between the columns become civic rooms.",
+      "hook_type": "Project page and credited team",
+      "source": {
+        "url": "https://publicwork.ca/projects/the-bentway?category=all",
+        "title": "The Bentway — PUBLIC WORK",
+        "source_type": "Official practice project page",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "PUBLIC WORK is credited as design team lead; Adam Nicklin is named on its team. The page describes the expressway columns forming 55 civic rooms for varied uses and credits multiple collaborators.",
+        "retrieval_limit": "Undated practice account; collaborative design, not sole authorship or proof of current site access."
+      },
+      "contact_discovery": {
+        "url": "https://publicwork.ca/contact",
+        "description": "Official studio contact lists info@publicwork.ca, a shared general route.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris’s proposed service-point comparison asks how a route supports pausing, conversation and informal use; that connection is his interpretation.",
+      "notes": "Add as the opening, preserving the current first paragraph about Swimmable Cities and WiFi.ee immediately after it. The existing Bentway paragraph can be shortened to its route-versus-staying question to avoid repeating the project introduction.",
+      "name": "Adam Nicklin",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/adam_nicklin.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": []
+    },
+    {
+      "id": "alex_mihailidis",
+      "opening_paragraph": "RSI’s 2016 piece on HomeLab quotes you on testing technology “in a more realistic environment”, and your faculty page led me to this address. That’s the kind of setting I’d like to begin with.",
+      "discovery_sentence": "RSI’s 2016 piece on HomeLab quotes you on testing technology “in a more realistic environment”, and your faculty page led me to this address.",
+      "hook_type": "Attributed interview quotation in university report",
+      "source": {
+        "url": "https://rsi.utoronto.ca/news/hi-tech-senior-care-dr-alex-mihailidis-featured-global-news",
+        "title": "Hi-tech Senior Care: Dr. Alex Mihailidis Featured on Global News",
+        "source_type": "University news report quoting recipient in interview",
+        "published_date": "2016-04-28",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The RSI report explicitly attributes a HomeLab explanation to Mihailidis, including the phrase used in the opening. It explains simulated-home testing before work in the community.",
+        "retrieval_limit": "Historical 2016 report reviewed, not a viewing of the original Global News interview or evidence of today’s facility availability."
+      },
+      "contact_discovery": {
+        "url": "https://rsi.utoronto.ca/faculty/alex-mihailidis",
+        "description": "Current official RSI faculty profile publishes alex.mihailidis@utoronto.ca.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": {
+        "text": "in a more realistic environment",
+        "speaker": "Alex Mihailidis",
+        "attribution": "RSI report explicitly quotes Mihailidis explaining the simulated HomeLab house in a Global News interview.",
+        "source_url": "https://rsi.utoronto.ca/news/hi-tech-senior-care-dr-alex-mihailidis-featured-global-news"
+      },
+      "connection": "A realistic mockup connects to Kris’s proposed made-up-record and model-service-counter study; it does not imply clinical validation or use of HomeLab.",
+      "notes": "Replace current first paragraph. Keep the Keha paragraph and all held-route/CV/transcript requirements unchanged; the existing CareLab mention is not needed for the hook.",
+      "name": "Alex Mihailidis",
+      "kind": "Email",
+      "route_status": "Hold: preparation; first faculty approach requires factual CV and academic transcripts",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/alex_mihailidis.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": []
+    },
+    {
+      "id": "anastasia_kuzminykh",
+      "opening_paragraph": "I found your contact through the COoKIE Group site while looking at the work on conversational information architecture. The question of how people keep track without the visual cues of other interfaces connects to what I’d like to study.",
+      "discovery_sentence": "I found your contact through the COoKIE Group site while looking at the work on conversational information architecture.",
+      "hook_type": "Lab research description",
+      "source": {
+        "url": "https://www.cookie.group/",
+        "title": "COoKIE Group — Information Architecture for Conversational UI",
+        "source_type": "Official research-group website",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The group describes reduced control over information dynamics where conversational interfaces lack visual cues and spatial organisation, and studies perceived locations, structures and paths. Kuzminykh is identified as group head.",
+        "retrieval_limit": "Collective lab description, not a personal quotation or evidence that an architectural booking study has been conducted."
+      },
+      "contact_discovery": {
+        "url": "https://www.cookie.group/positions-contact",
+        "description": "Official all-enquiries route lists Prof. Anastasia Kuzminykh and anastasia.kuzminykh@utoronto.ca.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "The proposed booking case would test whether people can distinguish exploring options from authorising a reservation; this is Kris’s extension.",
+      "notes": "Insert before the existing Ziran/Green Filter paragraph, preserving that personal context. Remove the later generic sentence beginning Your conversational information-architecture work seems relevant; retain its concrete community-room scenario. Advertised Master’s thesis eligibility is not a PhD vacancy.",
+      "name": "Anastasia Kuzminykh",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/anastasia_kuzminykh.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": []
+    },
+    {
+      "id": "andrew_frontini",
+      "opening_paragraph": "I found this contact form through Perkins&Will’s page on Albion Library. The decision to build beside the existing branch so it could stay open seems important to the question I’m developing.",
+      "discovery_sentence": "I found this contact form through Perkins&Will’s page on Albion Library.",
+      "hook_type": "Collaborative project decision",
+      "source": {
+        "url": "https://perkinswill.com/project/albion-library/",
+        "title": "Albion Library — Perkins&Will",
+        "source_type": "Official practice project page",
+        "published_date": "2017 (project completion, not page publication)",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Community consultation showed a two-year closure would harm community wellbeing; an adjacent new building let the old facility stay open during construction. Frontini’s named profile features Albion and provides the contact form.",
+        "retrieval_limit": "Practice-authored project account, not Frontini’s personal speech or proof that he alone made the decision."
+      },
+      "contact_discovery": {
+        "url": "https://perkinswill.com/person/andrew-frontini/#contact-form",
+        "description": "Named official profile provides Say hello to Andrew form; no verified email substituted.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Continuity of access connects to Kris’s question about an efficient delegated collection service preserving the wider value of a library visit.",
+      "notes": "Replace the current first paragraph with this version. Keep the 100 Objects/WiFi.ee context and subsequent question. This remains a contact-form draft, with no submission performed.",
+      "name": "Andrew Frontini",
+      "kind": "Contact-form statement",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/andrew_frontini.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": [
+        {
+          "url": "https://perkinswill.com/person/andrew-frontini/",
+          "title": "Andrew Frontini — Perkins&Will",
+          "finding": "Named profile features Albion Library and the contact form; reviewed 17 November.",
+          "checked_on": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "anne_mcilroy",
+      "opening_paragraph": "I found your profile on Brook McIlroy’s site while looking at the Victoria University work. Your role in the campus master plan seems a useful place to begin asking how students’ and staff’s different priorities reach the drawing.",
+      "discovery_sentence": "I found your profile on Brook McIlroy’s site while looking at the Victoria University work.",
+      "hook_type": "Named master-plan role",
+      "source": {
+        "url": "https://www.brookmcilroy.com/people/anne-mcilroy",
+        "title": "Anne McIlroy — Brook McIlroy",
+        "source_type": "Official practice biography",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Biography identifies McIlroy as project principal for university master plans including Victoria University and records her public-consultation expertise and work with students and community stakeholders.",
+        "retrieval_limit": "Biography is practice-authored; it is not a personal quote or sole-authorship credit for the Integrated Learning Centre."
+      },
+      "contact_discovery": {
+        "url": "https://www.brookmcilroy.com/contact",
+        "description": "Official general practice address is info@brookmcilroy.com; biography footer also lists it.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Her documented campus-planning and consultation role connects to the proposed participatory definition of an AI-assisted service before a design fixes choices.",
+      "notes": "Insert before the existing Estonian Academy of Arts paragraph, which should be preserved. The following generic campus-planning sentence can be shortened to transition directly into the proposed service question. Do not claim she designed the learning centre alone.",
+      "name": "Anne McIlroy",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/anne_mcilroy.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": [
+        {
+          "url": "https://www.brookmcilroy.com/projects/vicu-learning-centre",
+          "title": "Victoria University Integrated Learning Centre",
+          "finding": "Official project lists public consultation and campus gateway/common-space work; reviewed 17 November.",
+          "checked_on": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "brady_peters",
+      "opening_paragraph": "Your Daniels profile led me to Computing the Environment and your work on architectural acoustics. I’m developing a PhD proposal about where an AI could speak for someone at a public counter without making the room harder for everyone else to use.",
+      "discovery_sentence": "Your Daniels profile led me to Computing the Environment and your work on architectural acoustics.",
+      "hook_type": "Faculty bibliography and research speciality",
+      "source": {
+        "url": "https://www.daniels.utoronto.ca/people/core-faculty/brady-peters",
+        "title": "Brady Peters — Daniels",
+        "source_type": "Official faculty profile",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Profile publishes the professional email, specialises in architectural acoustics and environmental simulation, and identifies Computing the Environment as a 2017 book.",
+        "retrieval_limit": "Profile and bibliographic description only; no full-book reading or specific claim from its contents is implied."
+      },
+      "contact_discovery": {
+        "url": "https://www.daniels.utoronto.ca/people/core-faculty/brady-peters",
+        "description": "Official faculty profile publishes brady.peters@daniels.utoronto.ca.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "His acoustics/design work grounds the proposed comparison of an open service counter and quieter neighbouring position; that experiment remains Kris’s proposal.",
+      "notes": "Replace current first paragraph, preserving its public-counter situation within this opening. The final paragraph’s generic relevance statement can be trimmed, keeping the existing answerable ask.",
+      "name": "Brady Peters",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/brady_peters.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": []
+    },
+    {
+      "id": "christoph_becker",
+      "opening_paragraph": "Your lab lists this address for enquiries, and your paper with Curtis McCord on Sidewalk Toronto made me want to write. The way it asks who gets to define a project’s purpose connects directly to my work on MISSING.",
+      "discovery_sentence": "Your lab lists this address for enquiries, and your paper with Curtis McCord on Sidewalk Toronto made me want to write.",
+      "hook_type": "Co-authored paper",
+      "source": {
+        "url": "https://arxiv.org/abs/1906.02266",
+        "title": "Sidewalk and Toronto: Critical Systems Heuristics and the Smart City",
+        "source_type": "Author-deposited research-paper abstract",
+        "published_date": "2019-06-05",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Curtis McCord and Christoph Becker examine Sidewalk Toronto using Critical Systems Heuristics and argue that residents are marginalised in determining project purposes.",
+        "retrieval_limit": "2019 historical analysis; the abstract was reviewed, not a claim that Sidewalk Toronto is ongoing today. Co-authorship is explicit."
+      },
+      "contact_discovery": {
+        "url": "https://justsustainabilitydesign.org/contact/",
+        "description": "Official lab contact page publishes christoph.becker@utoronto.ca for enquiries.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "The paper’s question of who determines purpose challenges whose priorities define useful organisational work in MISSING; this connection is Kris’s interpretation.",
+      "notes": "Replace current first paragraph but preserve its factual MISSING description as the next sentence or start of the following paragraph: I’m developing MISSING, which reads a company’s public information and suggests work it might be overlooking. Do not imply he endorses MISSING.",
+      "name": "Christoph Becker",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/christoph_becker.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": []
+    },
+    {
+      "id": "daniel_wigdor",
+      "opening_paragraph": "The 2021 paper you co-authored on input errors and recovery time led me to your U of T contact page. I’m developing a PhD idea about the effort it takes to put an AI’s mistake right.",
+      "discovery_sentence": "The 2021 paper you co-authored on input errors and recovery time led me to your U of T contact page.",
+      "hook_type": "Co-authored empirical paper",
+      "source": {
+        "url": "https://www.hbenko.com/publications/2021/False%20Positives%20vs.%20False%20Negatives_%20The%20Effects%20of%20Recovery%20Time%20and%20Cognitive%20Costs%20on%20Input%20Error%20Preference_Preprint.pdf",
+        "title": "False Positives vs. False Negatives: The Effects of Recovery Time and Cognitive Costs on Input Error Preference",
+        "source_type": "Co-author-hosted 2021 paper PDF",
+        "published_date": "2021 (UIST 2021)",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The author-hosted paper names Daniel Wigdor among eight authors. Its abstract describes tile-selection studies varying recovery costs and contextual demands, finding that recovery costs affect frustration and error preferences.",
+        "retrieval_limit": "Abstract and first-page methods summary reviewed; task-specific numerical findings are not transferred to a building or robot setting."
+      },
+      "contact_discovery": {
+        "url": "https://media.utoronto.ca/bluebook/daniel-wigdor/",
+        "description": "Official U of T Blue Book publishes daniel@dgp.toronto.edu; do not use historical employer email in paper.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris proposes extending the recovery-cost question beyond a screen to walking, queues and service handoffs; the paper does not establish that architectural finding.",
+      "notes": "Replace the current first paragraph. Keep the data-access/travel workflow context and concrete desk/queue discussion, shortening repeated scenario wording if necessary. Preserve the original first ask.",
+      "name": "Daniel Wigdor",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/daniel_wigdor.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": []
+    },
+    {
+      "id": "fanny_chevalier",
+      "opening_paragraph": "Your faculty site led me to the resource-allocation study you co-authored comparing group and individual framing. It made me wonder who an AI’s explanation should be written for when several people share a room.",
+      "discovery_sentence": "Your faculty site led me to the resource-allocation study you co-authored comparing group and individual framing.",
+      "hook_type": "Co-authored study linked from faculty website",
+      "source": {
+        "url": "https://arxiv.org/abs/2409.06688",
+        "title": "Designing Resource Allocation Tools to Promote Fair Allocation: Do Visualization and Information Framing Matter?",
+        "source_type": "Author-deposited research-paper abstract",
+        "published_date": "2024-09-10 (preprint; paper published CHI 2023)",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Chevalier co-authored the CHI 2023 study with Verma, Morais and Dragicevic. The abstract compares text/visualisation and individual/group framing in fictional monetary allocations; her faculty page lists the paper.",
+        "retrieval_limit": "Abstract and faculty bibliography reviewed. Findings concern fictional monetary allocation, not bookings or architectural fairness."
+      },
+      "contact_discovery": {
+        "url": "https://web.cs.toronto.edu/people/faculty-directory",
+        "description": "Current official faculty directory publishes fanny@cs.toronto.edu; faculty research site also has contact controls.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "The framing question is relevant to how affected room users understand or contest allocation; applying it to a shared room is Kris’s proposed extension.",
+      "notes": "Insert before the current Green Filter/Ziran paragraph, preserving that personal evidence. Replace the following generic Your work sentence with a short transition into the existing shared-room question to avoid restating the new hook.",
+      "name": "Fanny Chevalier",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/fanny_chevalier.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": [
+        {
+          "url": "https://www.cs.utoronto.ca/~fanny/",
+          "title": "Fanny Chevalier — faculty research website",
+          "finding": "CHI 2023 bibliography lists resource-allocation study and all four authors; reviewed 17 November.",
+          "checked_on": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "heather_dubbeldam",
+      "opening_paragraph": "I found this address on Dubbeldam’s Park(ing) Day page, which describes how four temporary parking spaces outside the studio became a permanent parkette. I’d like to ask what the temporary version taught your team.",
+      "discovery_sentence": "I found this address on Dubbeldam’s Park(ing) Day page, which describes how four temporary parking spaces outside the studio became a permanent parkette.",
+      "hook_type": "Practice project and published coordinator route",
+      "source": {
+        "url": "https://dubbeldam.ca/projects/parking-day/",
+        "title": "Park(ing) Day — Dubbeldam",
+        "source_type": "Official practice project page",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Dubbeldam identifies its team as Toronto organiser, describes temporary activations outside its studio and says the four boulevard parking spaces were permanently converted to a community parkette. The page publishes hello@parkingdaytoronto.ca.",
+        "retrieval_limit": "Collaborative team account; no quote attributed to Heather personally and no assumed future activation, access or invitation."
+      },
+      "contact_discovery": {
+        "url": "https://dubbeldam.ca/projects/parking-day/",
+        "description": "Official project page lists hello@parkingdaytoronto.ca for activation enquiries, a shared coordinator route.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "A temporary intervention becoming lasting public space provides a concrete starting point for Kris’s proposed model of a delegated service point and public use.",
+      "notes": "Replace the current first paragraph. Retain the World Cleanup Day context and the final routing request to Heather or a colleague. Do not imply correspondence goes to Heather personally.",
+      "name": "Heather Dubbeldam",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/heather_dubbeldam.md",
+      "status": "Research-backed draft opening; user review pending; not sent",
+      "supporting_sources": []
+    },
+    {
+      "id": "khai_truong",
+      "opening_paragraph": "I found your contact on your University of Toronto page, alongside your 2026 pre-consultation study. Your aim for systems to be “respectful of privacy, autonomy, and social context” connects to a question I’m working through in Keha.",
+      "discovery_sentence": "I found your contact on your University of Toronto page, alongside your 2026 pre-consultation study.",
+      "hook_type": "Self-authored research statement with a short quotation",
+      "source": {
+        "url": "https://www.cs.utoronto.ca/~khai/",
+        "title": "Khai N. Truong: university research and contact page",
+        "source_type": "Self-authored academic page",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The first-person research statement explicitly names privacy, autonomy and social context. The same page publishes his professional email and lists Li, Bakar, Kirik, Guo, Mariakakis and Truong, Digitizing the Pre-consultation Experience: Impacts and Design Recommendations, CHI 2026.",
+        "retrieval_limit": "Research statement, contact and publication listing reviewed live; no full-paper reading or outcomes assumed."
+      },
+      "contact_discovery": {
+        "url": "https://www.cs.utoronto.ca/~khai/",
+        "description": "Email is explicitly published on the same academic page; it is not inferred from a naming pattern.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": {
+        "text": "respectful of privacy, autonomy, and social context",
+        "speaker": "Khai N. Truong",
+        "attribution": "First-person research statement on his University of Toronto page, under Research interests",
+        "source_url": "https://www.cs.utoronto.ca/~khai/"
+      },
+      "connection": "Assessment: privacy and autonomy provide a specific starting point for the proposed staged study of correcting an AI account of personal needs.",
+      "notes": [
+        "Preserve the current first paragraph’s factual description of Keha by placing it after this opening or combining its observation/provenance sentence into the following paragraph.",
+        "The existing second paragraph’s generic opening about privacy and pre-consultation work can be trimmed after this source-led opening; preserve the actual correction question.",
+        "This quotes the recipient’s first-person website statement, not a claimed spoken remark or finding from the 2026 paper."
+      ],
+      "name": "Khai N. Truong",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/khai_truong.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "leila_farah",
+      "opening_paragraph": "I found your contact on TMU’s faculty page, where you say, “The more we know, the more informed our choices can be.” I’m wondering what happens to that learning when someone sends an AI to shop for them.",
+      "discovery_sentence": "I found your contact on TMU’s faculty page, where you say, “The more we know, the more informed our choices can be.”",
+      "hook_type": "Attributed institutional-profile quotation",
+      "source": {
+        "url": "https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/",
+        "title": "Leila Marie Farah: TMU faculty profile",
+        "source_type": "Institutional profile with direct quotations",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The profile explicitly attributes the quoted sentence to Farah in a passage about food networks, environmental impact and informed choices. It also lists community participation, markets and Mobs & Microbes, co-edited with Samantha L. Martin, 2023.",
+        "retrieval_limit": "Live institutional profile reviewed; the book itself was not read and the quotation is not a statement about AI shopping."
+      },
+      "contact_discovery": {
+        "url": "https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/",
+        "description": "The same faculty page publishes leila.farah@torontomu.ca.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": {
+        "text": "The more we know, the more informed our choices can be.",
+        "speaker": "Leila Marie Farah",
+        "attribution": "TMU faculty Spotlight passage explicitly attributes this sentence to Farah",
+        "source_url": "https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/"
+      },
+      "connection": "Assessment: the quotation connects Green Filter’s informed shopping decisions to the new question of what a market visit lets people learn and negotiate themselves.",
+      "notes": [
+        "Preserve the current opening’s first sentence about Green Filter as the next paragraph or combine it with the market discussion.",
+        "The existing opening’s second sentence repeats the new question and can be removed if replacing the opening.",
+        "Keep the AI-shopping connection explicitly Kris’s question; Farah’s quotation concerns food knowledge and choices."
+      ],
+      "name": "Leila Marie Farah",
+      "kind": "Email",
+      "route_status": "Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/leila_farah.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "lisa_landrum",
+      "opening_paragraph": "Your TMU research page led me to Theatres of Architectural Imagination and your contact details. I’m developing Proxy Society as a possible PhD at TMU, and would like to ask about using a staged encounter and film to explore someone taking over from their AI.",
+      "discovery_sentence": "Your TMU research page led me to Theatres of Architectural Imagination and your contact details.",
+      "hook_type": "Specific published research work, paraphrased",
+      "source": {
+        "url": "https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/",
+        "title": "Lisa Landrum: TMU profile and research highlights",
+        "source_type": "Institutional faculty profile and bibliography",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The profile highlights Theatres of Architectural Imagination and describes research across architectural imagination, agency, theatre and democracy. Its bibliography credits the 2023 book to editors Lisa Landrum and Sam Ridgway.",
+        "retrieval_limit": "Profile and bibliography reviewed live; no claim of reading the full book, attending the symposium or prior relationship."
+      },
+      "contact_discovery": {
+        "url": "https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/",
+        "description": "The same profile publishes lisa.landrum@torontomu.ca.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Assessment: architectural performance provides a concrete source for the proposed staged encounter and film method.",
+      "notes": [
+        "Keep the current opening’s introduction to Proxy Society and its possible PhD framing elsewhere in the letter; the replacement opening does not reproduce those details.",
+        "Preserve the next paragraph’s factual reference to the Príncipe documentary archive. Its sentence about using a staged scene and film can be shortened because the opening now states that method.",
+        "The generic sentence about architectural agency/performance before the final ask may now be redundant; keep the final ask unchanged.",
+        "Do not alter the existing TMU materials/process hold."
+      ],
+      "name": "Lisa Landrum",
+      "kind": "Email",
+      "route_status": "Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/lisa_landrum.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "marianne_mckenna",
+      "opening_paragraph": "KPMB’s account of the Massey Hall renewal led me to your profile and the studio’s contact details. Moving equipment handling away from the front door gives me a concrete question about what should meet an audience when they arrive.",
+      "discovery_sentence": "KPMB’s account of the Massey Hall renewal led me to your profile and the studio’s contact details.",
+      "hook_type": "Specific studio project",
+      "source": {
+        "url": "https://www.kpmb.com/project/massey-hall-renovation-and-expansion/",
+        "title": "Allied Music Centre/Massey Hall Renovation and Expansion",
+        "source_type": "Official studio project record",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Official project account describes suspended barrier-free walkways and a loading dock replacing equipment movement through the front door.",
+        "retrieval_limit": "Published project account reviewed; shared studio contact route retained. No site visit, individual mailbox or independent statement by McKenna assumed."
+      },
+      "contact_discovery": {
+        "url": "https://www.kpmb.com/person/marianne-mckenna/",
+        "description": "The page footer publishes info@kpmb.com, the shared studio route used by this draft; it is not McKenna’s personal mailbox.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Assessment: the source gives a concrete reason to ask about the spatial experience of arriving at a performance, while the project account supports the practical circulation question.",
+      "notes": [
+        "Studio project used instead of an ambiguously attributed profile pull quote. The shared office route is retained."
+      ],
+      "supporting_sources": [
+        {
+          "url": "https://www.kpmb.com/person/marianne-mckenna/",
+          "title": "Marianne McKenna: KPMB profile",
+          "checked_on": "2026-11-17",
+          "finding": "Named profile identifies her role in the Massey Hall renewal and the studio footer supplies the shared contact route."
+        }
+      ],
+      "name": "Marianne McKenna",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/marianne_mckenna.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "matti_siemiatycki",
+      "opening_paragraph": "I found your contact in U of T’s Blue Book, and U of T Magazine’s “Strange Bedfellows” article gave me a more specific reason to write. I’d like to ask how responsibility is shared when an AI service is added to a building used by several organisations.",
+      "discovery_sentence": "I found your contact in U of T’s Blue Book, and U of T Magazine’s “Strange Bedfellows” article gave me a more specific reason to write.",
+      "hook_type": "Specific institutional research feature, paraphrased",
+      "source": {
+        "url": "https://magazine.utoronto.ca/research-ideas/culture-society/strange-bedfellows-creative-mixed-use-buildings-matti-siemiatycki/",
+        "title": "Strange Bedfellows",
+        "source_type": "University research magazine article",
+        "published_date": "2020-01-23",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The 23 January 2020 article by Cynthia Macdonald discusses Siemiatycki’s research on creative mixed-use buildings combining private housing with schools, theatres and social services, including the practical complexity of these partnerships.",
+        "retrieval_limit": "Full accessible article reviewed live. It is a historical feature; its past interim-director title and projected building openings are not treated as current. The AI-responsibility question is Kris’s extension."
+      },
+      "contact_discovery": {
+        "url": "https://media.utoronto.ca/bluebook/matthew-siemiatycki/",
+        "description": "The current university expert profile publishes matti.siemiatycki@utoronto.ca; research-contact suitability and capacity remain unconfirmed.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Assessment: multiple organisations sharing a building is a stronger concrete starting case for following the ownership of a new service than a general mention of infrastructure research.",
+      "notes": [
+        "Preserve the current first paragraph about MISSING as the next paragraph; the opening introduces the source, not a substitute claim about Kris’s work.",
+        "Could trim the generic sentence “Your infrastructure research seems very relevant” while keeping the actual case/supervision question.",
+        "No direct quote is needed here; the article’s concrete mixed-use subject fits better than quoting an isolated general sentence."
+      ],
+      "name": "Matti Siemiatycki",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/matti_siemiatycki.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "pat_hanson",
+      "opening_paragraph": "I found the studio contact on gh3’s website while looking at the Love Park Pavilion design. I’m developing a PhD idea called Proxy Society about AI acting for people who aren’t there, and the pavilion’s open arches around an enclosed café kiosk seem a useful starting point.",
+      "discovery_sentence": "I found the studio contact on gh3’s website while looking at the Love Park Pavilion design.",
+      "hook_type": "Specific official project design, paraphrased",
+      "source": {
+        "url": "https://www.gh3.ca/work/love-park-pavilion",
+        "title": "Love Park Pavilion",
+        "source_type": "Official studio project description",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The design description explains three curved arched sides forming a porous perimeter and a circular all-season enclosure containing a single-occupancy washroom and café kiosk. The gh3 project team lists Pat Hanson, Raymond Chow, Jeffrey Deng and Nicholas Callies. Landscape is credited to Claude Cormier + Associés.",
+        "retrieval_limit": "Official project description reviewed live. It remains tagged In Progress, so the opening says design and does not imply a visit, completion or current café operation."
+      },
+      "contact_discovery": {
+        "url": "https://www.gh3.ca/contact",
+        "description": "Official studio contact page publishes info@gh3.ca for general inquiries; this is a shared studio route rather than a personal address for Pat Hanson.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Assessment: an enclosed service inside open circulation makes the proposed service-point comparison concrete.",
+      "notes": [
+        "Preserve the current opening’s introduction to Proxy Society and the PhD idea elsewhere; it is omitted from the source-led replacement opening.",
+        "Keep the draft focused on the pavilion design, not an asserted current operational state."
+      ],
+      "name": "Pat Hanson",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/pat_hanson.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "paul_floerke",
+      "opening_paragraph": "Your TMU profile led me to the rooftop-extensions catalogue you co-authored and your contact details. I’m developing a PhD idea about adding an AI-assisted service to an existing building, and would like to ask how a small, removable change could become a useful experiment.",
+      "discovery_sentence": "Your TMU profile led me to the rooftop-extensions catalogue you co-authored and your contact details.",
+      "hook_type": "Specific publication listed on an institutional profile",
+      "source": {
+        "url": "https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/",
+        "title": "Paul Floerke: TMU faculty profile",
+        "source_type": "Institutional faculty profile with direct quotation",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The named profile presents Floerke’s aim to make students independent and aware of the context of the problems they are trying to solve. It lists research through design and the co-authored 2014 Catalogue of Typologies: Rooftop Extensions.",
+        "retrieval_limit": "Live faculty profile and quotation reviewed; the full typology book was not read. The quotation concerns teaching, so it is not evidence of an available PhD place or agreement."
+      },
+      "contact_discovery": {
+        "url": "https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/",
+        "description": "The same profile publishes paul.floerke@torontomu.ca.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Assessment: the co-authored rooftop-extensions catalogue and the profile’s research-through-design focus give a concrete reason to ask how a small addition to an existing building could become a contextual design experiment; no full-book reading or available PhD place is claimed.",
+      "notes": [
+        "The profile’s rooftop-extensions catalogue and research-through-design work are used as the hook; no full-book reading is claimed. Teaching quotation omitted."
+      ],
+      "name": "Paul Floerke",
+      "kind": "Email",
+      "route_status": "Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/paul_floerke.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "paul_hess",
+      "opening_paragraph": "Your UTTRI profile led me to your work on pedestrian networks and streets as public space. I’m developing a PhD idea about what a map should tell us about whether a place can actually be reached and used comfortably.",
+      "discovery_sentence": "Your UTTRI profile led me to your work on pedestrian networks and streets as public space.",
+      "hook_type": "Specific institutional research profile, paraphrased",
+      "source": {
+        "url": "https://uttri.utoronto.ca/people/paul-m-hess/",
+        "title": "Paul M. Hess: University of Toronto Transportation Research Institute",
+        "source_type": "Institutional research profile",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The accessible UTTRI profile describes pedestrian network connectivity, pedestrian environments, streets as public space and equity implications of street-design models.",
+        "retrieval_limit": "Live UTTRI page reviewed for research only; it retains an older Associate Professor title and alternate email. The current department directory still returns human verification, so its retrieval hold is unresolved."
+      },
+      "contact_discovery": {
+        "url": "https://www.geography.utoronto.ca/people/directories/all-faculty/paul-hess",
+        "description": "This remains the selected directory route with an unresolved human-verification hold. UTTRI publishes the alternate hess@geog.utoronto.ca, which should not silently replace the selected current-directory address.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Assessment: network connectivity and street equity connect directly to the gap between finding a place on a map and being able to reach and use it.",
+      "notes": [
+        "Preserve the first sentence of the current opening naming WiFi.ee and Swimmable Cities in the next paragraph or combine it into the new second sentence.",
+        "This opener states how the research was found, while contact provenance and its unresolved hold stay in the supporting record; it does not pretend the blocked directory was fully reviewed.",
+        "Avoid repeating the older UTTRI rank as current."
+      ],
+      "name": "Paul Hess",
+      "kind": "Email",
+      "route_status": "Hold — verification: current department route is primary-indexed; full profile retrieval blocked",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/paul_hess.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "philip_beesley",
+      "opening_paragraph": "I found your Toronto studio’s contact page while looking into the Living Architecture Systems Group’s documentation of Astrocyte at EDIT 2017. I’m interested in how a responsive space might show people that they can stop or change what it does.",
+      "discovery_sentence": "I found your Toronto studio’s contact page while looking into the Living Architecture Systems Group’s documentation of Astrocyte at EDIT 2017.",
+      "hook_type": "Specific historical primary project documentation, paraphrased",
+      "source": {
+        "url": "https://livingarchitecturesystems.com/wp-content/uploads/ActivityDescriptions.pdf",
+        "title": "Living Architecture Systems Group: Activity Descriptions 2016–2019",
+        "source_type": "Official research-group project dossier",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The dossier’s Astrocyte entry on PDF page 6 dates the Toronto testbed to 28 September–8 October 2017 at the Unilever Detergent Factory, and describes interactive light, kinetics and spatial sound developed with 4DSOUND.",
+        "retrieval_limit": "The ordinary Astrocyte project page timed out twice. The official activity PDF was opened and its Astrocyte entry reviewed instead. The documentation does not establish an existing user-stop control; that is the proposed question."
+      },
+      "contact_discovery": {
+        "url": "https://www.philipbeesleystudioinc.com/contact/",
+        "description": "The official contact page publishes info@philipbeesleystudioinc.com for all inquiries at the Toronto studio. It is shared, not a personal mailbox or an academic-supervision route.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Assessment: a documented responsive installation gives a specific starting point for asking whether physical responses can also communicate human control.",
+      "notes": [
+        "No personal factual context is lost by replacing the original opening.",
+        "Keep Astrocyte explicitly historical; do not imply current exhibition access or a personal visit.",
+        "Do not frame the group’s technical description as Beesley’s own spoken quotation."
+      ],
+      "name": "Philip Beesley",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/philip_beesley.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "ravin_balakrishnan",
+      "opening_paragraph": "I found your contact on your DGP page, where Stargazer appears in the publication list. The camera robot’s response to gesture and speech made me want to ask how we make sure a system waits until someone has agreed to an action.",
+      "discovery_sentence": "I found your contact on your DGP page, where Stargazer appears in the publication list.",
+      "hook_type": "Co-authored paper abstract, paraphrased",
+      "source": {
+        "url": "https://arxiv.org/abs/2303.03221",
+        "title": "Stargazer: An Interactive Camera Robot for Capturing How-To Videos Based on Subtle Instructor Cues",
+        "source_type": "Author preprint abstract",
+        "published_date": "2023-03-06",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The 6 March 2023 preprint lists Balakrishnan among ten co-authors. Its abstract describes a camera robot whose behaviour is adjusted through instructors’ gesture and speech cues. His DGP publication list also lists the CHI 2023 paper.",
+        "retrieval_limit": "The author list and abstract were reviewed live; no full-paper claim or result about consent or delegated building access is made."
+      },
+      "contact_discovery": {
+        "url": "https://www.dgp.utoronto.ca/~ravin/",
+        "description": "The academic page publishes ravin at dgp.toronto.edu and lists Stargazer as its first refereed paper; the address is explicitly published in at-form.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Assessment: the paper supports the cue-reading reference, while the difference between recognising a cue and having permission to act is Kris’s proposed extension.",
+      "notes": [
+        "No unique personal fact is lost by replacing the existing opening.",
+        "Keep the current example and final question; the source-led opening now identifies why this person is being asked.",
+        "Do not attribute the collaborative paper to Balakrishnan alone or claim that it already studies consent."
+      ],
+      "supporting_sources": [
+        {
+          "url": "https://www.dgp.utoronto.ca/~ravin/",
+          "title": "Ravin Balakrishnan: DGP profile and publications",
+          "checked_on": "2026-11-17",
+          "finding": "Lists Stargazer under CHI 2023 refereed papers and publishes the contact address."
+        }
+      ],
+      "name": "Ravin Balakrishnan",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/ravin_balakrishnan.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "robert_soden",
+      "opening_paragraph": "Professor Soden’s project page lists The Toronto Water Atlas: Staging Encounters With Nature Through Design. It connects with a question I’m exploring through Swimmable Cities: what can a map help someone notice about a place, and what still depends on being there?",
+      "discovery_sentence": "Professor Soden’s project page lists The Toronto Water Atlas: Staging Encounters With Nature Through Design.",
+      "hook_type": "Project-list lead for a held admissions discussion",
+      "source": {
+        "url": "https://robertsoden.io/projects/",
+        "title": "Projects | Robert Soden",
+        "source_type": "Recipient’s own project/publication list",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Lists the 2026 CHI paper The Toronto Water Atlas: Staging Encounters With Nature Through Design, with Soden as a co-author, under climate data/governance work.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://robertsoden.io/students/",
+        "description": "Prospective students are directed to formal CS or School of the Environment graduate programmes; the explicit email collaboration invitation applies to existing UofT students. This remains a held discussion note, not a cold email.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris’s inference: a map designed to prompt encounters with nature is relevant to Swimmable Cities and to what is gained by going somewhere oneself.",
+      "notes": "Replace existing first body paragraph, retaining salutation A question for Professor Soden and all admissions-discussion holds. No full-paper reading is implied; do not introduce I found your email or send this directly.",
+      "supporting_sources": [
+        {
+          "url": "https://robertsoden.io/students/",
+          "finding": "Formal prospective-student route and existing-student limitation reviewed live.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Robert Soden",
+      "kind": "Admissions discussion statement",
+      "route_status": "Hold: prospective-student process; use as admissions-discussion note",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/robert_soden.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "ted_watson",
+      "opening_paragraph": "Your MJMA profile brought me to Western North York Community Centre, especially the way its social lobby opens onto the promenade. I’d like to ask what happens to that connection if an AI service is introduced there.",
+      "discovery_sentence": "Your MJMA profile brought me to Western North York Community Centre, especially the way its social lobby opens onto the promenade.",
+      "hook_type": "Profile-to-project hook",
+      "source": {
+        "url": "https://www.mjma.ca/community/western-north-york-community-centre",
+        "title": "Western North York Community Centre | MJMA",
+        "source_type": "Official practice project description",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The project pairs grade-level interior rooms, including the social-heart lobby, with outdoor rooms on the promenade; sliding doors make indoors and outdoors continuous. Watson’s official biography explicitly says he led this project.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://www.mjma.ca/contact",
+        "description": "info@mjma.ca is the published general-information mailbox, a shared office route rather than Watson’s personal mailbox.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris’s inference: a service for absent people may affect continuity between circulation, staying and conversation.",
+      "notes": "Preserve the existing first paragraph about Repsal by moving it after this new opening. Existing paragraph 3 repeats the project reference: keep its proposed comparison but remove the repeated introductory project sentence if needed. A shared-office cover line may request forwarding to Ted.",
+      "supporting_sources": [
+        {
+          "url": "https://www.mjma.ca/ted-watson",
+          "finding": "Profile identifies Western North York leadership and attention to in-between spaces.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        },
+        {
+          "url": "https://www.mjma.ca/contact",
+          "finding": "General route info@mjma.ca reviewed; partnerships route is separate.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Ted Watson",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/ted_watson.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "tovi_grossman",
+      "opening_paragraph": "I found ASTEROIDS in the publications on your website. The way someone teaching a model-making session can physically reposition a remote participant’s robot seems a useful starting point for asking when an AI should give control back.",
+      "discovery_sentence": "I found ASTEROIDS in the publications on your website.",
+      "hook_type": "Co-authored research project hook",
+      "source": {
+        "url": "https://www.dgp.toronto.edu/~jiannanli/resources/2022-chi-asteroids.pdf",
+        "title": "ASTEROIDS: Exploring Swarms of Mini-Telepresence Robots for Physical Skill Demonstration",
+        "source_type": "Co-authored primary research paper, CHI 2022",
+        "published_date": "2022",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Grossman is a co-author. Figure 1 and introduction describe remote audience robots, physical repositioning by demonstrators and tangible tokens controlling presentation flow. The evaluated architectural model-making tutorials used human telepresence, not autonomous AI delegates.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://www.tovigrossman.com/",
+        "description": "Own research website publishes tovi@dgp.toronto.edu and lists the ASTEROIDS paper. The special researcher form is not a PhD-admissions shortcut.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris’s extension: the physical means of local control could inform a separate AI-delegation study; this is not an ASTEROIDS finding.",
+      "notes": "Replace existing first body paragraph. Existing haam-pay and PhD context remain. Keep human telepresence distinct from the proposed AI extension.",
+      "supporting_sources": [
+        {
+          "url": "https://www.tovigrossman.com/",
+          "finding": "Email and ASTEROIDS publication listing reviewed live.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Tovi Grossman",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/tovi_grossman.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "ute_lehrer",
+      "opening_paragraph": "I found your work on resident participation in high-rise public space through your York profile. I’m trying to understand who should shape an AI-assisted service in a residential building before any decisions get built into it.",
+      "discovery_sentence": "I found your work on resident participation in high-rise public space through your York profile.",
+      "hook_type": "University profile and named co-authored publication",
+      "source": {
+        "url": "https://www.yorku.ca/euc/faculty/ute-a-lehrer/",
+        "title": "Ute A Lehrer | York University EUC",
+        "source_type": "Institutional faculty profile/publication list",
+        "published_date": "2021-09-13",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Lists March and Lehrer’s 2019 article Verticality, Public Space and the Role of Resident Participation in Revitalizing Suburban High-rise Buildings; also lists the 2022–2025 project on high-rise living, public space and COVID-19.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://www.yorku.ca/euc/faculty/ute-a-lehrer/",
+        "description": "Published professional address lehrer@yorku.ca on the same faculty profile.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris’s inference: resident participation is relevant to deciding whether and how a shared-building AI service should exist.",
+      "notes": "Preserve the current first paragraph about World Cleanup Day after this opening. No claim of having read the full 2019 article. The current first ask about residents remains.",
+      "supporting_sources": [],
+      "name": "Ute A Lehrer",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/ute_lehrer.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "wes_wilson",
+      "opening_paragraph": "Teeple’s page on the Schwartz Reisman Innovation Centre led me to your work, especially its exhibition lobby and spaces for public engagement. I’m developing a PhD idea about what happens in such places when AI agents start acting for people who aren’t there.",
+      "discovery_sentence": "Teeple’s page on the Schwartz Reisman Innovation Centre led me to your work, especially its exhibition lobby and spaces for public engagement.",
+      "hook_type": "Official project and team attribution",
+      "source": {
+        "url": "https://teeplearch.com/portfolio/university-of-toronto-schwartz-reisman-innovation-centre/",
+        "title": "University of Toronto Schwartz Reisman Innovation Centre | Teeple Architects",
+        "source_type": "Official practice project page",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Describes public-engagement/shared spaces on the lower floors, including an exhibition lobby. Credits Weiss/Manfredi as Design Architect and Teeple as Architect of Record. Wilson’s team profile identifies the project among those he has led.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://teeplearch.com/contact/",
+        "description": "ca@teeplearch.com is a shared Canadian practice route, published for the Toronto office; not a direct personal address.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris’s inference: public-engagement areas offer a spatial reference for making delegated AI activity understandable at arrival.",
+      "notes": "Replace existing opening. Do not imply Wilson was sole designer, that public-engagement spaces guarantee unrestricted public entry, or that the building already has an AI receptionist. Website status fields are inconsistent, so no construction/occupancy claim added.",
+      "supporting_sources": [
+        {
+          "url": "https://teeplearch.com/team/wes-wilson/",
+          "finding": "Profile attributes project leadership to Wilson; rank field may lag newer partnership news.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        },
+        {
+          "url": "https://teeplearch.com/contact/",
+          "finding": "Canadian office shared contact route verified live.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Wes Wilson",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/wes_wilson.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "will_elsworthy",
+      "opening_paragraph": "I came across your Robarts work in Azure’s feature, where you said, “At Robarts, the human scale is quite refined.” I’m wondering how an AI-assisted service could fit into that kind of room without disturbing it.",
+      "discovery_sentence": "I came across your Robarts work in Azure’s feature, where you said, “At Robarts, the human scale is quite refined.”",
+      "hook_type": "Attributed interview quotation in a project feature",
+      "source": {
+        "url": "https://www.azuremagazine.com/article/superkul-updates-torontos-brutalist-robarts-library-with-a-cozy-reading-room/",
+        "title": "Superkül Updates Toronto’s Brutalist Robarts Library with a Cozy Reading Room",
+        "source_type": "Primary attributed interview quotation reported by Simon Lewsen in Azure",
+        "published_date": "2024-01-10",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The feature quotes Elsworthy on the building’s human scale and identifies him as the lead designer/project manager. Official practice biography independently says he oversaw the fourth- and fifth-floor Robarts renovations.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://www.superkul.ca/contact/",
+        "description": "umlaut@superkul.ca is the official general mailbox; request routing to Will rather than treating it as personal.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": {
+        "text": "At Robarts, the human scale is quite refined",
+        "speaker": "Will Elsworthy",
+        "attribution": "Simon Lewsen’s Azure feature directly attributes this sentence to Will Elsworthy, described as lead designer and project manager; article paragraph following discussion of tactile details.",
+        "source_url": "https://www.azuremagazine.com/article/superkul-updates-torontos-brutalist-robarts-library-with-a-cozy-reading-room/"
+      },
+      "connection": "Kris’s inference: a new AI-assisted service should be tested against the room’s existing scale, quiet and other uses.",
+      "notes": "Replace existing first body paragraph. The quoted sentence is nine words, copied exactly from the attributed quotation. It is a 2024 feature, not a personal visit, lecture attendance or prior relationship.",
+      "supporting_sources": [
+        {
+          "url": "https://www.superkul.ca/practice/",
+          "finding": "Current biography confirms Elsworthy’s Robarts role.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        },
+        {
+          "url": "https://www.superkul.ca/projects/robarts-library-4th-floor-reading-room/",
+          "finding": "Official project describes quiet/semi-private/enclosed spaces, acoustic mitigation and bookable consultation rooms; links to the Azure article.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        },
+        {
+          "url": "https://www.superkul.ca/contact/",
+          "finding": "General mailbox verified live.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Will Elsworthy",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/will_elsworthy.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "zach_blas",
+      "opening_paragraph": "I found your 2014 interview with Ben Valentine on your website, where you distinguish “technical utility and political usefulness.” I’d like to bring that distinction into Proxy Society, a PhD proposal I’m developing about AI acting for people.",
+      "discovery_sentence": "I found your 2014 interview with Ben Valentine on your website, where you distinguish “technical utility and political usefulness.”",
+      "hook_type": "Attributed historical interview quotation",
+      "source": {
+        "url": "https://zachblas.info/wp-content/uploads/2014/07/Ben-Valentine_Weaponizing-Our-Faces-An-Interview-with-Zach-Blas_Vice_2014.pdf",
+        "title": "Weaponizing Our Faces: An Interview with Zach Blas",
+        "source_type": "Primary interview by Ben Valentine, VICE; PDF hosted on recipient’s own website",
+        "published_date": "2014-07-10",
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Blas discusses Facial Weaponization Suite, the masks’ limited technical applicability, collective experience and political pedagogy, and explicitly distinguishes technical utility from political usefulness.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://www.daniels.utoronto.ca/people/core-faculty/zach-blas",
+        "description": "University profile publishes zach.blas@daniels.utoronto.ca; current institutional route, separately verified from the older interview.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": {
+        "text": "technical utility and political usefulness",
+        "speaker": "Zach Blas",
+        "attribution": "In Ben Valentine’s 2014 VICE interview, the answer attributed to Blas on the sixth PDF page (zero-based index 5) distinguishes these terms and cautions against equating a technical success with a political one.",
+        "source_url": "https://zachblas.info/wp-content/uploads/2014/07/Ben-Valentine_Weaponizing-Our-Faces-An-Interview-with-Zach-Blas_Vice_2014.pdf"
+      },
+      "connection": "Kris’s inference: a system working as designed does not by itself settle who has power to represent or correct a person.",
+      "notes": "Replace existing first paragraph but retain the project name Proxy Society, either by ending this opening with based on Proxy Society or adding it to the following scenario paragraph. The five-word quotation is exact; the interview is explicitly dated 2014 and does not establish current role or views on this proposed study.",
+      "supporting_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/people/core-faculty/zach-blas",
+          "finding": "Current institutional email, installation/film practice, Facial Weaponization Suite and CULTUS confirmed live.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Zach Blas",
+      "kind": "Email",
+      "route_status": "Published professional route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/zach_blas.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "daniels_researchstream",
+      "opening_paragraph": "Your graduate admissions page led me to this address, and the ALD guidance asks applicants to name three preferred core-faculty supervisors. I’m preparing a proposal that crosses architecture and interaction design, and would appreciate advice on those choices.",
+      "discovery_sentence": "Your graduate admissions page led me to this address, and the ALD guidance asks applicants to name three preferred core-faculty supervisors.",
+      "hook_type": "Published institutional process route",
+      "source": {
+        "url": "https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd",
+        "title": "Doctor of Philosophy in Architecture, Landscape, and Design | Daniels",
+        "source_type": "Official programme admissions guidance",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Supervisor Preference section asks applicants for three preferred Primary Supervisors from the core list; faculty alignment is required. Advance email contact is recommended, but a prior commitment is not required and admissions are committee-decided.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://www.daniels.utoronto.ca/admissions/graduate",
+        "description": "Graduate admissions page publishes researchstream@daniels.utoronto.ca specifically for MScF, PhD ALD and PhD For.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Process fit: clarify the three choices for an architecture-led idea needing robotics or interaction-design input.",
+      "notes": "Replace the existing first body paragraph. Preserve the actual cross-field supervision question, current proposal status and no-application/no-eligibility-claim boundaries.",
+      "supporting_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/admissions/graduate",
+          "finding": "Researchstream mailbox and programme scope verified live.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Daniels ALD PhD research-stream enquiry",
+      "kind": "Email",
+      "route_status": "Published programme enquiry route; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/daniels_researchstream.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "tpl_research",
+      "opening_paragraph": "I found this address on your Conducting Research at the Library page, which says new requests are paused but welcomes questions about the process. I’m preparing a PhD idea about AI agents and libraries and would like to understand that process before going further.",
+      "discovery_sentence": "I found this address on your Conducting Research at the Library page, which says new requests are paused but welcomes questions about the process.",
+      "hook_type": "Institutional process enquiry under an explicit intake hold",
+      "source": {
+        "url": "https://tpl.ca/about-the-library/business-with-the-library/research-participation/",
+        "title": "Conducting Research at the Library | Toronto Public Library",
+        "source_type": "Official library research-process page, retrieved through indexed primary text",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "Indexed primary page says new research requests are not being accepted and directs process questions to research@tpl.ca. The associated policy section 5.2 prohibits observational research; no reopening or workshop approval has been verified.",
+        "retrieval_limit": "Direct page opening on 17 November returns a JavaScript verification challenge. Search-indexed primary page text crawled approximately two weeks earlier was reviewed on 17 November; it still shows the pause. Current reopening remains unconfirmed."
+      },
+      "contact_discovery": {
+        "url": "https://tpl.ca/about-the-library/business-with-the-library/research-participation/",
+        "description": "research@tpl.ca is explicitly the process-question route during the intake pause. This does not authorize a project request or recruitment.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Process fit: the enquiry asks how to proceed with a proposed off-site mock-up, not to obtain project access during the pause.",
+      "notes": "Replace existing first body paragraph. Keep the hold and process-only scope. Later pause wording may be shortened to avoid duplication, but retain the observational-research boundary. No quotation used because direct live retrieval remains challenged.",
+      "supporting_sources": [
+        {
+          "url": "https://tpl.ca/about-the-library/business-with-the-library/research-participation/faqs-for-researchers/",
+          "finding": "Indexed official FAQs also show intake pause and process email; do not guarantee current intake.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        },
+        {
+          "url": "https://tpl.ca/policies-and-terms-of-use/research-participation-policy/",
+          "finding": "Indexed primary policy section 5.2 expressly prohibits observational research.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Toronto Public Library research-process enquiry",
+      "kind": "Email",
+      "route_status": "Hold — published project-intake pause; current reopening unconfirmed; process question only",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/tpl_research.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    },
+    {
+      "id": "toronto_society_architects",
+      "opening_paragraph": "I found the TSA through your Future-Ready Design Guide overview, with its attention to early housing decisions and stewardship. I’m a designer and developer looking for someone who could help me think through a PhD idea about shared spaces.",
+      "discovery_sentence": "I found the TSA through your Future-Ready Design Guide overview, with its attention to early housing decisions and stewardship.",
+      "hook_type": "Professional-society resource leading to a focused referral request",
+      "source": {
+        "url": "https://torontosocietyofarchitects.ca/future-ready-design-guide/",
+        "title": "Future-Ready Design Guide and Resources | TSA",
+        "source_type": "Official professional-society resource overview",
+        "published_date": null,
+        "checked_on": "2026-11-17",
+        "evidence_summary": "The guide overview concerns early-stage design for multi-unit housing in the Greater Golden Horseshoe. It discusses design decisions that anticipate future needs and lists a recorded webinar spanning stewardship and liveability. It does not establish a proxy-agent programme or doctoral supervision.",
+        "retrieval_limit": "Primary page text opened and reviewed on 17 November 2026; no personal meeting, visit, reading of a full book, response or agreement established."
+      },
+      "contact_discovery": {
+        "url": "https://torontosocietyofarchitects.ca/contact-us/",
+        "description": "The official contact page publishes tsa@torontosocietyofarchitects.ca as the shared society mailbox.",
+        "checked_on": "2026-11-17"
+      },
+      "quote": null,
+      "connection": "Kris’s inference: the society’s concern with lasting design decisions suggests a network where someone may critique a temporary intervention in a shared space.",
+      "notes": "Replace existing first body paragraph. The overview is the researched entry point; no claim to have read the entire guide, watched a webinar or attended a TSA event. Keep the focused referral ask.",
+      "supporting_sources": [
+        {
+          "url": "https://torontosocietyofarchitects.ca/contact-us/",
+          "finding": "Shared society mailbox verified live.",
+          "title": "Supporting primary source",
+          "checked_on": "2026-11-17"
+        }
+      ],
+      "name": "Toronto Society of Architects referral enquiry",
+      "kind": "Email",
+      "route_status": "Published shared society mailbox; human review before use",
+      "draft_path": "writing/outreach/toronto/portfolio-v3/toronto_society_architects.md",
+      "status": "Research-backed draft opening; user review pending; not sent"
+    }
+  ]
+}

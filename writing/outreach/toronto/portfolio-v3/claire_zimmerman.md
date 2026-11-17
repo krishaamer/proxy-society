@@ -12,7 +12,7 @@
 
 Dear Professor Zimmerman,
 
-I wanted to ask your advice on a PhD idea. Your project The Costs of Architecture seems relevant to something I have been trying to understand through my own work.
+Your Daniels profile led me to the introduction to The Costs of Architecture in Grey Room, particularly your phrase “unseen and underpaid labor.” I’m trying to understand who still has to do the work when a service is described as automated.
 
 I worked on Repsal’s rehearsal-space booking service, where a request still needs a person to confirm it. That person also handles the questions a calendar cannot settle. I’ve been wondering what happens to that work when an AI starts making requests for people. I’m also developing a study around MISSING, where people would review an AI’s suggestions about work an organisation may be overlooking.
 
@@ -43,6 +43,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd) — Materials due December 11, 2026; letters December 18, both 11:59 p.m. EST. Prior supervisor email recommended, commitment unnecessary. **Review limit:** Application requirements are not user eligibility, available place or funding award.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Use current individual Professor title. Costs/labour hook is published current research, not a claim to have read a completed book or evaluated Kris’s MISSING prototype.
+
+**Opening sources:** [Relevant published work](https://www.greyroom.org/media/files/grey71_pp006-013_zimmerman_finaled.pdf) · [Published contact route](https://www.daniels.utoronto.ca/people/core-faculty/claire-zimmerman) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/claire_zimmerman.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/claire_zimmerman.md) · [Current edition](README.md).
 

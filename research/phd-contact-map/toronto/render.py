@@ -137,6 +137,7 @@ def render(data):
         '[Canonical JSON](contacts.json) · [People CSV](contacts.csv) · [Referral CSV](referrals.csv) · [Source audit](sources.md) · [Conversation and programme notes](conversation-notes.md) · [Prepared writing](../../../writing/outreach/toronto/README.md).', '',
         data['metadata']['scope'], '', data['metadata']['travel_status'], '',
         '[Current portfolio-based drafts, prepared 17 November](../../../writing/outreach/toronto/portfolio-v3/README.md). This page preserves the October research and original correspondence snapshot; November route checks are recorded with the new edition.', '',
+        '[Contact sources and researched opening hooks](outreach-hooks.md) · [Hook JSON](outreach-hooks.json) · [Hook CSV](outreach-hooks.csv): independent 17 November supplement for all 36 current texts, including seven short attributed quotations. This does not replace the dated contact/degree snapshot or clear any recorded hold.', '',
         'This is the 13 October Toronto-focused research, wording and route snapshot. Earlier global and event records are cross-referenced where present. The [global map](../README.md) retains its historical 303-record counts.', '',
         '## First conversations', '',
         'Priority and possible contribution are assessments. Academic employment, graduate teaching and a programme listing do not establish individual supervision approval, capacity or funding.', '',

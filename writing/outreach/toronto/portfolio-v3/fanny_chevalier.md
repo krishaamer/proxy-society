@@ -12,9 +12,11 @@
 
 Hi Professor Chevalier,
 
+Your faculty site led me to the resource-allocation study you co-authored comparing group and individual framing. It made me wonder who an AI’s explanation should be written for when several people share a room.
+
 I worked on Green Filter, a research project about shopping decisions and sustainability. In the later Ziran product, I’ve been trying to show which information is verified and which parts come from an AI inference. I want people to have enough context to disagree with the recommendation.
 
-Your work on how information and framing affect resource-allocation decisions seems relevant to a question I’d like to take further. If an AI reserves a shared room for someone, how should the other people using that room understand the decision and question it?
+If an AI reserves a shared room for someone, how should the other people using that room understand the decision and question it?
 
 I’m developing this through Proxy Society, with the aim of doing a PhD. I’d like to compare how the information is shown, and where people encounter it in the room. I’m asking a related question in MISSING, where people would review an AI’s account of work their organisation may be overlooking.
 
@@ -43,6 +45,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.cs.utoronto.ca/~fanny/) — Current Associate Professor of CS/Statistics; visualization research and work bibliography reviewed. **Review limit:** Current primary public page reviewed; publication does not establish capacity, funding or a response.
 
 No raw health data or new fairness result claimed; no requirement inferred from ranking/statistics appointment.
+
+**Opening sources:** [Relevant published work](https://arxiv.org/abs/2409.06688) · [Published contact route](https://web.cs.toronto.edu/people/faculty-directory) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/fanny_chevalier.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/fanny_chevalier.md) · [Current edition](README.md).
 

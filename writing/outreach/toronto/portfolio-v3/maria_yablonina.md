@@ -12,9 +12,9 @@
 
 Hi Maria,
 
-I’m a designer and developer, and I’m putting together a PhD proposal about AI agents acting for people. I thought you might be a good person to ask because your work with small robots connects the machines themselves to the spaces they work in.
+I found your contact on the Daniels site, then came across your TRXL conversation with Evan Troxel. Your ideal of “the construction worker who actually wields this tool” gets at a question I’m developing for a PhD: who should stay in control when AI acts for someone?
 
-One of my projects, haam-pay, is a prototype where someone can set limits on what an agent is allowed to spend. I’d like to understand how those limits could work in a building. If a robot is allowed to move a partition, how does someone else in the room know what it’s doing, or ask it to stop?
+I’m a designer and developer. One of my projects, haam-pay, is a prototype where someone can set limits on what an agent is allowed to spend. I’d like to understand how those limits could work in a building. If a robot is allowed to move a partition, how does someone else in the room know what it’s doing, or ask it to stop?
 
 I’m calling the project Proxy Society. The idea is to make it possible to send an agent to do something for you while keeping places welcoming for people who come themselves. I’m also writing Agent Etiquette, about what we owe each other when we let an AI speak or act for us.
 
@@ -44,6 +44,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd) — Three core-faculty primary-supervisor preferences; advance contact recommended but prior commitment not required; admissions committee selects. **Review limit:** Formal application process differs from first enquiry; no user qualification assessment or application prepared.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Architectural/fabrication robotics is evidenced; proposed delegated civic action is Kris’s extension. Do not imply an existing social/service-robotics project or claim hardware experience.
+
+**Opening sources:** [Relevant published work](https://www.trxl.co/125/) · [Published contact route](https://www.daniels.utoronto.ca/people/core-faculty/maria-yablonina) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/maria_yablonina.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/maria_yablonina.md) · [Current edition](README.md).
 

@@ -12,7 +12,7 @@
 
 Dear Will Elsworthy,
 
-I’m interested in your Robarts reading-room work because of the different ways it makes room for quiet study and conversation.
+I came across your Robarts work in Azure’s feature, where you said, “At Robarts, the human scale is quite refined.” I’m wondering how an AI-assisted service could fit into that kind of room without disturbing it.
 
 I’ve been working on the booking service for Repsal, a rehearsal space where people can see availability and send a request, with a coordinator still handling confirmation and exceptions. I’m now asking what changes if an AI can make the request for someone, and hoping to develop it into a PhD based on Proxy Society. I’m also writing about how places such as libraries can keep their public purpose as more decisions about access pass through software.
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.superkul.ca/practice/) — Current practice page lists Will Elsworthy as Principal. **Review limit:** Role and project description are not doctoral authority, available capacity or access permission.
 
 No acoustic research or reading-room study completed. Repsal graphic design by Otto Donner; sender’s service/implementation role kept distinct.
+
+**Opening sources:** [Relevant published work](https://www.azuremagazine.com/article/superkul-updates-torontos-brutalist-robarts-library-with-a-cozy-reading-room/) · [Published contact route](https://www.superkul.ca/contact/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/will_elsworthy.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/will_elsworthy.md) · [Current edition](README.md).
 

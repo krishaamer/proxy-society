@@ -8,7 +8,7 @@ Recipient route/process checks were made on 17 November; per-source retrieval li
 
 **No CV, transcript, drawing, model, study packet or other attachment is included.** Six named holds and one institutional hold remain recorded. Robotics doctoral-enquiry guidance additionally recommends a current CV for Nejat; this is general preparation advice, not a verified personal requirement.
 
-[Six priority drafts](priority-six.md) · [All 36 texts](all-drafts.md) · [CSV](drafts.csv) · [Canonical JSON](drafts.json) · [Approach strategy](../portfolio-approaches.md) · [October research](../../../../research/phd-contact-map/toronto/README.md).
+[Six priority drafts](priority-six.md) · [All 36 texts](all-drafts.md) · [CSV](drafts.csv) · [Canonical JSON](drafts.json) · [Opening sources and quotations](../../../../research/phd-contact-map/toronto/outreach-hooks.md) · [Approach strategy](../portfolio-approaches.md) · [October research](../../../../research/phd-contact-map/toronto/README.md).
 
 ## Priority review order
 
@@ -78,7 +78,7 @@ Recipient route/process checks were made on 17 November; per-source retrieval li
 
 This is the current review copy. The wording has not been approved by Kris. The October and earlier November drafts remain historical alternatives. This revision changes wording and presentation; source facts and route checks remain separately dated. The form and admissions-discussion texts remain separate channels rather than email substitutes.
 
-Each text includes one short sentence about adjacent Proxy Society work, chosen for the recipient. The propositions and proposed studies are not presented as completed findings. Local project records include pending work. Their source snapshots are recorded in JSON; this edition does not approve, publish or modify those project implementations. Raw correspondence, participant information and private applicant materials stay outside public artifacts.
+The openings identify a reviewed public source and a specific reason to write. Seven use short attributed quotations; other openings use concrete projects, publications or process guidance. Source evidence, contact routes, dates and interpretation limits are in the opening-source supplement. Each text also includes one short sentence about adjacent Proxy Society work, chosen for the recipient. The propositions and proposed studies are not presented as completed findings. Local project records include pending work. Their source snapshots are recorded in JSON; this edition does not approve, publish or modify those project implementations. Raw correspondence, participant information and private applicant materials stay outside public artifacts.
 
 Edit drafts.json, then regenerate or check:
 

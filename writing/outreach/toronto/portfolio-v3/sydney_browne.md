@@ -12,9 +12,9 @@
 
 Hi Sydney,
 
-I’m a designer and developer working on a PhD idea, and I wanted to ask you about libraries. You worked on North York Central Library, which seems like a useful place to think about how a service and a shared space fit together.
+I found your profile through Diamond Schmitt’s page on North York Central Library. The new staircase between the first two floors seems a useful starting point for a PhD question about what happens between arriving and using a service.
 
-For Repsal, I worked on making a rehearsal room easier to find and book. The booking still needs a person to confirm it, and there are all the practical things around actually using the room. That has made me interested in what happens after the online part is finished.
+I’m a designer and developer. For Repsal, I worked on making a rehearsal room easier to find and book. The booking still needs a person to confirm it, and there are all the practical things around actually using the room. That has made me interested in what happens after the online part is finished.
 
 With Proxy Society, I’m asking what changes when an AI can do that part for someone. A library could make collecting a book very quick, but people also go there to get help, spend time and find something they weren’t looking for. Another part of Proxy Society asks how public spaces help strangers start talking while still being comfortable places to be alone.
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://dsai.ca/projects/north-york-central-library/) — North York Central Library project credits Browne; public atrium/stair, reading spaces, meeting rooms and Creation Loft provide specific design hook. **Review limit:** Narrative says completed 2019 while project table says 2021. Avoid asserting one completion date. Site/operator permission and authorship by one person not inferred.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Practice critique/referral route, not verified doctoral supervision. No special enquiry restriction found on reviewed public profile/project pages.
+
+**Opening sources:** [Relevant published work](https://dsai.ca/projects/north-york-central-library/) · [Published contact route](https://dsai.ca/people/sydney-browne/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/sydney_browne.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/sydney_browne.md) · [Current edition](README.md).
 

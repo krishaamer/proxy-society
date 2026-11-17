@@ -12,9 +12,11 @@
 
 Dear Anne McIlroy,
 
+I found your profile on Brook McIlroy’s site while looking at the Victoria University work. Your role in the campus master plan seems a useful place to begin asking how students’ and staff’s different priorities reach the drawing.
+
 Working on the Estonian Academy of Arts platform has made me interested in how an institution decides what its public interface should make possible. Different departments and visitors can have quite different ideas about what matters.
 
-Your campus-planning work seems relevant to a PhD question I’m developing as part of Proxy Society. I’d like to understand how an AI-assisted service could be shaped by the people who use the building. Before drawing it, how would we find out what students and staff actually want, including where they disagree? I’m exploring a related question through MISSING, where people would discuss what work an organisation needs and could disagree with the AI’s suggestions.
+I’m developing this as a PhD idea through Proxy Society. I’d like to understand how an AI-assisted service could be shaped by the people who use the building. Before drawing it, how would we find out what students and staff actually want, including where they disagree? I’m exploring a related question through MISSING, where people would discuss what work an organisation needs and could disagree with the AI’s suggestions.
 
 Could we talk about how you work through that disagreement before it becomes fixed in a plan?
 
@@ -40,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.brookmcilroy.com/projects/vicu-learning-centre) — Published design connects gateway, student common, public consultation and academic/administration programme. **Review limit:** No completion status confirmed; Anne’s master-planning connection is not sole authorship of this building.
 
 EKA visual identity belongs to Stuudio Stuudio; sender’s platform/interface role distinct. No campus consultation or diagnosis performed.
+
+**Opening sources:** [Relevant published work](https://www.brookmcilroy.com/people/anne-mcilroy) · [Published contact route](https://www.brookmcilroy.com/contact) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/anne_mcilroy.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/anne_mcilroy.md) · [Current edition](README.md).
 

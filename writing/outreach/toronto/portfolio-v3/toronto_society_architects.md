@@ -12,7 +12,7 @@
 
 Hello,
 
-I’m a designer and developer putting together a PhD idea, and I wondered if the TSA could help me find someone to talk to.
+I found the TSA through your Future-Ready Design Guide overview, with its attention to early housing decisions and stewardship. I’m a designer and developer looking for someone who could help me think through a PhD idea about shared spaces.
 
 I’ve worked on cultural websites and on World Cleanup Day’s map and invitation tools. A lot of that work has been about helping people find something and take part. I’m now interested in what happens to the place itself when an AI can do some of the organising or visiting for us.
 
@@ -41,6 +41,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://torontosocietyofarchitects.ca/contact-us/) — Publishes tsa@torontosocietyofarchitects.ca for general contact. **Review limit:** Shared society route; no introduction or participation promised.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.
+
+**Opening sources:** [Relevant published work](https://torontosocietyofarchitects.ca/future-ready-design-guide/) · [Published contact route](https://torontosocietyofarchitects.ca/contact-us/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/referrals/toronto_society_architects.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/toronto_society_architects.md) · [Current edition](README.md).
 

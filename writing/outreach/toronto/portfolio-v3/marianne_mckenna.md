@@ -12,11 +12,13 @@
 
 Dear Marianne McKenna,
 
+KPMB’s account of the Massey Hall renewal led me to your profile and the studio’s contact details. Moving equipment handling away from the front door gives me a concrete question about what should meet an audience when they arrive.
+
 I designed and built Viirus Theatre’s public interface, helping people find a performance and understand how to attend it: https://www.haam.co/en/case-studies/viirus.
 
 I’m now exploring a related question through Proxy Society, which I hope to develop into a PhD. If an AI can make arrangements for us, what should still be part of coming to the theatre ourselves?
 
-The Massey Hall renewal seems a useful reference because of the changes around loading and audience circulation. I’d like to compare where an automated service meets the audience and whether it helps someone join the life of the building or sends them through a separate process. In MISSING, I’m also exploring how people could question AI suggestions about what work an organisation needs and who should look after it.
+I’d like to compare where an automated service meets the audience and whether it helps someone join the life of the building or sends them through a separate process. In MISSING, I’m also exploring how people could question AI suggestions about what work an organisation needs and who should look after it.
 
 I’d appreciate your thoughts on what a study of this should preserve about arriving for a performance.
 
@@ -42,6 +44,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.kpmb.com/project/massey-hall-renovation-and-expansion/) — Project page credits KPMB architecture/interiors and GBCA heritage consultancy. **Review limit:** Design reference, not claim of sole authorship or venue cooperation.
 
 No Viirus AI deployment or measured ticket-revenue/efficiency result claimed. Arrival sequence/model remains proposed.
+
+**Opening sources:** [Relevant published work](https://www.kpmb.com/project/massey-hall-renovation-and-expansion/) · [Published contact route](https://www.kpmb.com/person/marianne-mckenna/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/marianne_mckenna.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/marianne_mckenna.md) · [Current edition](README.md).
 

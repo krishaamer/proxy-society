@@ -12,9 +12,11 @@
 
 Hi Professor Farah,
 
-I worked on Green Filter, a research project about helping people make shopping decisions that fit their values. I’m now wondering what happens to the visit itself when an AI can collect things for someone.
+I found your contact on TMU’s faculty page, where you say, “The more we know, the more informed our choices can be.” I’m wondering what happens to that learning when someone sends an AI to shop for them.
 
-Your work on market halls seems a good place to ask this. A visit can be where someone learns from a vendor, changes their mind or meets another person. I’d like to understand how a market could make delegation useful while keeping those possibilities open. I’m also thinking about how shared places can keep their public purpose when the people using them want quite different things.
+I worked on Green Filter, a research project about helping people make shopping decisions that fit their values.
+
+A market visit can be where someone learns from a vendor, changes their mind or meets another person. I’d like to understand how a market could make delegation useful while keeping those possibilities open. I’m also thinking about how shared places can keep their public purpose when the people using them want quite different things.
 
 I’m developing the idea into a PhD proposal based on Proxy Society. Would you be interested in discussing how to begin that research with the people using a market, and whether it could fit TMU?
 
@@ -41,6 +43,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/) — Farah listed for market halls/community participation; CV+brief required for first communication. **Review limit:** Current primary public page reviewed; publication does not establish capacity, funding or a response.
 
 Preparation hold retained for actual CV+brief. No full book reading, market study or medical finding claimed.
+
+**Opening sources:** [Relevant published work](https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/) · [Published contact route](https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/leila_farah.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/leila_farah.md) · [Current edition](README.md).
 

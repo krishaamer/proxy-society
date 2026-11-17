@@ -12,9 +12,11 @@
 
 Hi Professor Kuzminykh,
 
+I found your contact through the COoKIE Group site while looking at the work on conversational information architecture. The question of how people keep track without the visual cues of other interfaces connects to what I’d like to study.
+
 I’m working on Ziran, a shopping decision tool that grew out of my Green Filter research. It helps someone consider a purchase, but the decision to buy remains with them.
 
-Your conversational information-architecture work seems relevant to what I’d like to study next. If someone talks to an AI about using a community room, how do they know when they are exploring possibilities and when a booking has actually been made? Could a visible record they can change or cancel help? I’m asking a similar question in MISSING, where I’d like people inside an organisation to challenge an AI’s ideas about work that needs doing.
+If someone talks to an AI about using a community room, how do they know when they are exploring possibilities and when a booking has actually been made? Could a visible record they can change or cancel help? I’m asking a similar question in MISSING, where I’d like people inside an organisation to challenge an AI’s ideas about work that needs doing.
 
 I’m developing this idea as a possible PhD, as part of my Proxy Society research. Would you be interested in talking about how to test whether people understand what they have agreed to?
 
@@ -40,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.cookie.group/positions-contact) — Current all-enquiries route names Prof. Kuzminykh and anastasia.kuzminykh@utoronto.ca. **Review limit:** Advertised position is an enrolled Master of Information thesis opening, not a verified PhD vacancy.
 
 No claim of applying to the advertised master’s opening or existing doctoral place. Current capacity remains a question.
+
+**Opening sources:** [Relevant published work](https://www.cookie.group/) · [Published contact route](https://www.cookie.group/positions-contact) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/anastasia_kuzminykh.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/anastasia_kuzminykh.md) · [Current edition](README.md).
 

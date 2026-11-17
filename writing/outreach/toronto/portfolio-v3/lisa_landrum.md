@@ -12,13 +12,13 @@
 
 Hi Professor Landrum,
 
-I’d like to ask you about an idea for a PhD at TMU. I’m developing Proxy Society, which asks what happens when AI can go through parts of everyday life for us, and what we still want to be there for ourselves.
+Your TMU research page led me to Theatres of Architectural Imagination and your contact details. I’m developing Proxy Society as a possible PhD at TMU, and would like to ask about using a staged encounter and film to explore someone taking over from their AI.
 
-I work on software and cultural projects, including presenting a documentary archive from Príncipe. I’m interested in using a staged scene and film to work through this question.
+I work on software and cultural projects, including presenting a documentary archive from Príncipe.
 
 Someone has sent an AI to arrange the use of a room. They arrive halfway through, disagree with what it is saying, and want to take over. I’d like to explore how the room, the entrance and the positions of the people affect whether that is possible. In Agent Etiquette, I’m also writing about when asking an AI to act for us changes what the action means to someone else.
 
-Your work on architectural agency and performance seems a good place to begin. Would this be something you’d be interested in discussing as a possible research direction?
+Would this be something you’d be interested in discussing as a possible research direction?
 
 Best,
 Kris Haamer
@@ -43,6 +43,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/) — Landrum listed; first communication requires CV and brief description of proposed research. **Review limit:** Current primary public page reviewed; publication does not establish capacity, funding or a response.
 
 Preparation hold remains: pair with factual CV and brief before first supervisor enquiry. No attachment or materials already prepared claimed.
+
+**Opening sources:** [Relevant published work](https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/) · [Published contact route](https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/lisa_landrum.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/lisa_landrum.md) · [Current edition](README.md).
 

@@ -12,7 +12,7 @@
 
 Dear Wes Wilson,
 
-I’m developing a PhD idea about buildings where AI agents can do things on behalf of people. The public spaces at the Schwartz Reisman Innovation Centre seem a useful reference for thinking about how people enter a place built around this technology.
+Teeple’s page on the Schwartz Reisman Innovation Centre led me to your work, especially its exhibition lobby and spaces for public engagement. I’m developing a PhD idea about what happens in such places when AI agents start acting for people who aren’t there.
 
 My own work has been in software. In haam-pay I separate an agent’s proposal from permission to act on it, and MISSING looks at responsibilities an organisation might be overlooking. I’m trying to bring some of those questions into architecture through Proxy Society. Another part of Proxy Society asks how a library or park can keep its public purpose clear as the systems running it change.
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://teeplearch.com/portfolio/university-of-toronto-schwartz-reisman-innovation-centre/) — Published project used as threshold design reference with separate architect-of-record/design-architect credit. **Review limit:** Earlier status metadata conflicts; no current completion/operation claim or expertise in tenant AI research inferred.
 
 No real institution responsibility diagnosis or architectural experiment has been performed; drawings would be prepared later.
+
+**Opening sources:** [Relevant published work](https://teeplearch.com/portfolio/university-of-toronto-schwartz-reisman-innovation-centre/) · [Published contact route](https://teeplearch.com/contact/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/wes_wilson.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/wes_wilson.md) · [Current edition](README.md).
 

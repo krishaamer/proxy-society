@@ -12,7 +12,7 @@
 
 Hi Professor Grossman,
 
-I’m interested in ASTEROIDS because it gives someone a way to take part in a physical demonstration from elsewhere. What if they then let an AI do part of the task for them?
+I found ASTEROIDS in the publications on your website. The way someone teaching a model-making session can physically reposition a remote participant’s robot seems a useful starting point for asking when an AI should give control back.
 
 In my haam-pay prototype, an agent has to check what it is allowed to do before a payment can happen. I’d like to explore a similar question around a physical model: what can the AI do, and how can the people there take over? The wider work also asks when letting an AI speak for us changes what a conversation means to the other person.
 
@@ -40,6 +40,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.tovigrossman.com/) — Current Professor; tovi@dgp.toronto.edu published; current doctoral students listed. **Review limit:** Form invitation applies specifically to postdoc/undergraduate RA/visiting graduate opportunities; no such role or access assumed.
 
 Email is doctoral/methods fit enquiry, not attempt to bypass stated form for listed positions. Paper description reviewed; no complete reading claim.
+
+**Opening sources:** [Relevant published work](https://www.dgp.toronto.edu/~jiannanli/resources/2022-chi-asteroids.pdf) · [Published contact route](https://www.tovigrossman.com/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/tovi_grossman.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/tovi_grossman.md) · [Current edition](README.md).
 

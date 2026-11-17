@@ -12,9 +12,9 @@ Prepared 2026-11-17. **Unsent; for review.**
 
 Hi Maria,
 
-I’m a designer and developer, and I’m putting together a PhD proposal about AI agents acting for people. I thought you might be a good person to ask because your work with small robots connects the machines themselves to the spaces they work in.
+I found your contact on the Daniels site, then came across your TRXL conversation with Evan Troxel. Your ideal of “the construction worker who actually wields this tool” gets at a question I’m developing for a PhD: who should stay in control when AI acts for someone?
 
-One of my projects, haam-pay, is a prototype where someone can set limits on what an agent is allowed to spend. I’d like to understand how those limits could work in a building. If a robot is allowed to move a partition, how does someone else in the room know what it’s doing, or ask it to stop?
+I’m a designer and developer. One of my projects, haam-pay, is a prototype where someone can set limits on what an agent is allowed to spend. I’d like to understand how those limits could work in a building. If a robot is allowed to move a partition, how does someone else in the room know what it’s doing, or ask it to stop?
 
 I’m calling the project Proxy Society. The idea is to make it possible to send an agent to do something for you while keeping places welcoming for people who come themselves. I’m also writing Agent Etiquette, about what we owe each other when we let an AI speak or act for us.
 
@@ -34,7 +34,7 @@ https://proxysociety.org/architecture
 
 Dear Professor Harwood,
 
-I’m working on a PhD idea and wanted to ask you about it. Your work on IBM seems relevant because it connects buildings with the systems that organise what happens inside them.
+I found your contact on the Daniels site while looking for work on buildings and computing. The publisher’s description of The Interface, especially its account of how IBM changed design practice, made me want to ask you about a PhD idea.
 
 I build websites for cultural institutions, and I also work on tools that help people make data-access requests. With those requests, a website may offer no way forward even though there is another route through the organisation. It has made me interested in how people find the person who can actually help.
 
@@ -56,7 +56,7 @@ https://proxysociety.org/architecture
 
 Dear Professor Zimmerman,
 
-I wanted to ask your advice on a PhD idea. Your project The Costs of Architecture seems relevant to something I have been trying to understand through my own work.
+Your Daniels profile led me to the introduction to The Costs of Architecture in Grey Room, particularly your phrase “unseen and underpaid labor.” I’m trying to understand who still has to do the work when a service is described as automated.
 
 I worked on Repsal’s rehearsal-space booking service, where a request still needs a person to confirm it. That person also handles the questions a calendar cannot settle. I’ve been wondering what happens to that work when an AI starts making requests for people. I’m also developing a study around MISSING, where people would review an AI’s suggestions about work an organisation may be overlooking.
 
@@ -78,7 +78,7 @@ https://proxysociety.org/architecture
 
 Dear Professor Nejat,
 
-I’m working on a PhD proposal about AI agents acting for people, and I wanted to ask you about something that seems important for social robots.
+I found your U of T faculty contact while looking into the Pepper study with Shane Saunderson on persuasion and authority. I’m developing a PhD proposal and wanted to ask you about when a robot makes people feel they have to go along with it.
 
 In a payment prototype I’m building, people can tell an agent what it is allowed to do and change their mind before it acts. I’d like to understand what happens when the agent is physically there. A robot standing at the front of a queue might seem to have more authority than its instructions actually give it.
 
@@ -100,9 +100,9 @@ https://proxysociety.org/architecture
 
 Hi Sydney,
 
-I’m a designer and developer working on a PhD idea, and I wanted to ask you about libraries. You worked on North York Central Library, which seems like a useful place to think about how a service and a shared space fit together.
+I found your profile through Diamond Schmitt’s page on North York Central Library. The new staircase between the first two floors seems a useful starting point for a PhD question about what happens between arriving and using a service.
 
-For Repsal, I worked on making a rehearsal room easier to find and book. The booking still needs a person to confirm it, and there are all the practical things around actually using the room. That has made me interested in what happens after the online part is finished.
+I’m a designer and developer. For Repsal, I worked on making a rehearsal room easier to find and book. The booking still needs a person to confirm it, and there are all the practical things around actually using the room. That has made me interested in what happens after the online part is finished.
 
 With Proxy Society, I’m asking what changes when an AI can do that part for someone. A library could make collecting a book very quick, but people also go there to get help, spend time and find something they weren’t looking for. Another part of Proxy Society asks how public spaces help strangers start talking while still being comfortable places to be alone.
 
@@ -122,9 +122,9 @@ https://proxysociety.org/architecture
 
 Dear Professor Shim,
 
-I’m a designer and filmmaker developing a PhD idea about why we choose to be somewhere. I’m writing because your work brings the building, its materials and the landscape so close together.
+Your Daniels profile led me to your studio’s page on Integral House. A living space that is also a concert hall, opening towards the ravine, seems a good place to begin a question about why we choose to be somewhere.
 
-I worked on a digital archive for Segredos da Floresta in Príncipe, where plant records sit alongside films and photographs of people using and passing on their knowledge. A name in a database tells you something. Seeing the person and the place gives you another way to understand it.
+I’m a designer and filmmaker developing a PhD proposal. I worked on a digital archive for Segredos da Floresta in Príncipe, where plant records sit alongside films and photographs of people using and passing on their knowledge. A name in a database tells you something. Seeing the person and the place gives you another way to understand it.
 
 For Proxy Society, I’m thinking about what happens when we can send AI agents to do more things for us. I’d like to use film and architectural models to explore what we still want to experience ourselves, and how a building can make room for that. I’m also writing about how care for a forest or a public park can continue when nobody is there to argue for it.
 
@@ -144,9 +144,11 @@ https://proxysociety.org/architecture
 
 Dear Adam Nicklin,
 
+I found you through PUBLIC WORK’s Bentway project page, where the spaces between the columns become civic rooms. That’s close to a question I’m working on about where people stop along a public route.
+
 I’m working on Swimmable Cities, a prototype for finding places to swim, and WiFi.ee, a public connectivity directory. Both raise a question for me about how a map describes a place when much of its value is in what happens after you arrive.
 
-The Bentway’s rooms and routes seem a useful way to think about this. A route can get someone through the space, but it doesn’t tell us much about where they might pause or find a reason to talk to someone.
+A route can get someone through the space, but it doesn’t tell us much about where they might pause or find a reason to talk to someone.
 
 I’m hoping to take this into a PhD based on Proxy Society, looking at what changes when AI can act for people who aren’t there. I’d like to compare how a small service point affects movement and informal use depending on where it sits along a public route. Another part of Proxy Society asks how shared places can keep serving their public purpose as the software used to run them changes.
 
@@ -168,7 +170,7 @@ https://proxysociety.org/architecture
 
 Dear Professor Mihailidis,
 
-I’m interested in your HomeLab and CareLab because I’d like to understand assistance in the setting where someone actually uses it.
+RSI’s 2016 piece on HomeLab quotes you on testing technology “in a more realistic environment”, and your faculty page led me to this address. That’s the kind of setting I’d like to begin with.
 
 In Keha, a personal health-record project I’m working on, I keep the original observations separate from calculations and interpretation. It has led me to a question for Proxy Society: when an AI explains someone’s needs to another person, how can they check the explanation and take over if it gets them wrong?
 
@@ -190,9 +192,11 @@ https://proxysociety.org/architecture
 
 Hi Professor Kuzminykh,
 
+I found your contact through the COoKIE Group site while looking at the work on conversational information architecture. The question of how people keep track without the visual cues of other interfaces connects to what I’d like to study.
+
 I’m working on Ziran, a shopping decision tool that grew out of my Green Filter research. It helps someone consider a purchase, but the decision to buy remains with them.
 
-Your conversational information-architecture work seems relevant to what I’d like to study next. If someone talks to an AI about using a community room, how do they know when they are exploring possibilities and when a booking has actually been made? Could a visible record they can change or cancel help? I’m asking a similar question in MISSING, where I’d like people inside an organisation to challenge an AI’s ideas about work that needs doing.
+If someone talks to an AI about using a community room, how do they know when they are exploring possibilities and when a booking has actually been made? Could a visible record they can change or cancel help? I’m asking a similar question in MISSING, where I’d like people inside an organisation to challenge an AI’s ideas about work that needs doing.
 
 I’m developing this idea as a possible PhD, as part of my Proxy Society research. Would you be interested in talking about how to test whether people understand what they have agreed to?
 
@@ -211,7 +215,7 @@ https://proxysociety.org/architecture
 
 Dear Andrew Frontini,
 
-The decision to keep Albion’s existing library open during construction seems important to a question I’m trying to develop. People still needed that place while its replacement was being made.
+I found this contact form through Perkins&Will’s page on Albion Library. The decision to build beside the existing branch so it could stay open seems important to the question I’m developing.
 
 I’m a designer and developer, and my work includes the online exhibition 100 Objects from Finland and the public Wi-Fi directory WiFi.ee. I’ve been thinking about how making something easier to find or request connects to what people can actually do when they arrive.
 
@@ -233,9 +237,11 @@ https://proxysociety.org/architecture
 
 Dear Anne McIlroy,
 
+I found your profile on Brook McIlroy’s site while looking at the Victoria University work. Your role in the campus master plan seems a useful place to begin asking how students’ and staff’s different priorities reach the drawing.
+
 Working on the Estonian Academy of Arts platform has made me interested in how an institution decides what its public interface should make possible. Different departments and visitors can have quite different ideas about what matters.
 
-Your campus-planning work seems relevant to a PhD question I’m developing as part of Proxy Society. I’d like to understand how an AI-assisted service could be shaped by the people who use the building. Before drawing it, how would we find out what students and staff actually want, including where they disagree? I’m exploring a related question through MISSING, where people would discuss what work an organisation needs and could disagree with the AI’s suggestions.
+I’m developing this as a PhD idea through Proxy Society. I’d like to understand how an AI-assisted service could be shaped by the people who use the building. Before drawing it, how would we find out what students and staff actually want, including where they disagree? I’m exploring a related question through MISSING, where people would discuss what work an organisation needs and could disagree with the AI’s suggestions.
 
 Could we talk about how you work through that disagreement before it becomes fixed in a plan?
 
@@ -253,11 +259,11 @@ https://proxysociety.org/architecture
 
 Hi Professor Peters,
 
-I’m putting together a PhD proposal and wanted to ask you about sound. If an AI starts speaking for someone at a public counter, everyone nearby has to share that conversation too. Where could it happen without making the room harder to use?
+Your Daniels profile led me to Computing the Environment and your work on architectural acoustics. I’m developing a PhD proposal about where an AI could speak for someone at a public counter without making the room harder for everyone else to use.
 
 I’ve designed interfaces for Viirus Theatre, helping people find a performance and get to the tickets. Proxy Society takes some of those questions about access into the building itself. I’d like to compare an open counter with a quieter place beside it, keeping the same exchange in both. In Agent Etiquette, I’m also asking when using an AI to save our own time leaves somebody else with more work.
 
-Your work with acoustics and architectural design seems very relevant here. Would you have time for a short conversation about what I should listen for, and how to make this into a useful design experiment?
+Would you have time for a short conversation about what I should listen for, and how to make this into a useful design experiment?
 
 Best,
 Kris Haamer
@@ -274,9 +280,9 @@ https://proxysociety.org/architecture
 
 Dear Professor Becker,
 
-I’m developing a project called MISSING that reads a company’s public information and suggests work it might be overlooking. Your work on Sidewalk Toronto makes me want to question the starting point: whose idea of a better organisation is the system using?
+Your lab lists this address for enquiries, and your paper with Curtis McCord on Sidewalk Toronto made me want to write. The way it asks who gets to define a project’s purpose connects directly to my work on MISSING.
 
-A suggestion could make sense to management and still miss something important to the people expected to carry it out. I’d like to study how they could correct the suggestion, disagree about its purpose, or decide that nothing should change. Elsewhere in Proxy Society, I’m writing about when sending an AI changes the meaning of an action, especially when someone expects a person.
+I’m developing a project called MISSING that reads a company’s public information and suggests work it might be overlooking. A suggestion could make sense to management and still miss something important to the people expected to carry it out. I’d like to study how they could correct the suggestion, disagree about its purpose, or decide that nothing should change. Elsewhere in Proxy Society, I’m writing about when sending an AI changes the meaning of an action, especially when someone expects a person.
 
 I’m hoping to develop this through Proxy Society into a PhD. There may also be an architectural question here, around who gets to define a new service in a shared building and who ends up looking after it.
 
@@ -296,7 +302,7 @@ https://proxysociety.org/architecture
 
 Dear Professor Wigdor,
 
-I’m working on a PhD idea about AI doing things for us, and your work on input errors and recovery costs seems very relevant.
+The 2021 paper you co-authored on input errors and recovery time led me to your U of T contact page. I’m developing a PhD idea about the effort it takes to put an AI’s mistake right.
 
 I’ve been building workflows for data-access requests and travel disruptions, where an agent needs to preserve the choice the person actually made. Getting through the form is only part of that. If it chooses the wrong remedy, someone then has to explain the mistake and find a way back.
 
@@ -318,9 +324,11 @@ https://proxysociety.org/architecture
 
 Hi Professor Chevalier,
 
+Your faculty site led me to the resource-allocation study you co-authored comparing group and individual framing. It made me wonder who an AI’s explanation should be written for when several people share a room.
+
 I worked on Green Filter, a research project about shopping decisions and sustainability. In the later Ziran product, I’ve been trying to show which information is verified and which parts come from an AI inference. I want people to have enough context to disagree with the recommendation.
 
-Your work on how information and framing affect resource-allocation decisions seems relevant to a question I’d like to take further. If an AI reserves a shared room for someone, how should the other people using that room understand the decision and question it?
+If an AI reserves a shared room for someone, how should the other people using that room understand the decision and question it?
 
 I’m developing this through Proxy Society, with the aim of doing a PhD. I’d like to compare how the information is shown, and where people encounter it in the room. I’m asking a related question in MISSING, where people would review an AI’s account of work their organisation may be overlooking.
 
@@ -341,7 +349,7 @@ https://proxysociety.org/architecture
 
 Dear Heather Dubbeldam,
 
-I wanted to ask your team about Park(ing) Day Toronto and what a temporary space can teach us about the things people want to do together.
+I found this address on Dubbeldam’s Park(ing) Day page, which describes how four temporary parking spaces outside the studio became a permanent parkette. I’d like to ask what the temporary version taught your team.
 
 I built World Cleanup Day’s website, live map and invitation generator, while local teams organised their own events. I’m interested in that connection between a digital tool and people actually coming together, and I’m now developing a PhD proposal called Proxy Society about AI taking part on our behalf.
 
@@ -363,9 +371,11 @@ https://proxysociety.org/architecture
 
 Hi Professor Truong,
 
+I found your contact on your University of Toronto page, alongside your 2026 pre-consultation study. Your aim for systems to be “respectful of privacy, autonomy, and social context” connects to a question I’m working through in Keha.
+
 I’m working on Keha, a personal-data project that keeps the original observations separate from calculations and interpretation. I want it to remain possible to go back and see where an account of someone came from.
 
-Your work on privacy and the pre-consultation experience seems relevant to the next question I’d like to explore. If an AI summarizes someone’s needs before they speak to a person, how do they get a chance to correct it, especially when the subject is sensitive?
+If an AI summarizes someone’s needs before they speak to a person, how do they get a chance to correct it, especially when the subject is sensitive?
 
 For a PhD proposal based on Proxy Society, I’d like to try this in a staged service-desk setting. Someone could review the account privately or discuss it at the counter, with a person available to help. I’d be interested in what makes correction feel possible and comfortable. I’m also writing about the work an AI can pass on to another person when it seems to be making life easier for its owner.
 
@@ -388,9 +398,11 @@ https://proxysociety.org/architecture
 
 Hi Professor Farah,
 
-I worked on Green Filter, a research project about helping people make shopping decisions that fit their values. I’m now wondering what happens to the visit itself when an AI can collect things for someone.
+I found your contact on TMU’s faculty page, where you say, “The more we know, the more informed our choices can be.” I’m wondering what happens to that learning when someone sends an AI to shop for them.
 
-Your work on market halls seems a good place to ask this. A visit can be where someone learns from a vendor, changes their mind or meets another person. I’d like to understand how a market could make delegation useful while keeping those possibilities open. I’m also thinking about how shared places can keep their public purpose when the people using them want quite different things.
+I worked on Green Filter, a research project about helping people make shopping decisions that fit their values.
+
+A market visit can be where someone learns from a vendor, changes their mind or meets another person. I’d like to understand how a market could make delegation useful while keeping those possibilities open. I’m also thinking about how shared places can keep their public purpose when the people using them want quite different things.
 
 I’m developing the idea into a PhD proposal based on Proxy Society. Would you be interested in discussing how to begin that research with the people using a market, and whether it could fit TMU?
 
@@ -411,13 +423,13 @@ https://proxysociety.org/architecture
 
 Hi Professor Landrum,
 
-I’d like to ask you about an idea for a PhD at TMU. I’m developing Proxy Society, which asks what happens when AI can go through parts of everyday life for us, and what we still want to be there for ourselves.
+Your TMU research page led me to Theatres of Architectural Imagination and your contact details. I’m developing Proxy Society as a possible PhD at TMU, and would like to ask about using a staged encounter and film to explore someone taking over from their AI.
 
-I work on software and cultural projects, including presenting a documentary archive from Príncipe. I’m interested in using a staged scene and film to work through this question.
+I work on software and cultural projects, including presenting a documentary archive from Príncipe.
 
 Someone has sent an AI to arrange the use of a room. They arrive halfway through, disagree with what it is saying, and want to take over. I’d like to explore how the room, the entrance and the positions of the people affect whether that is possible. In Agent Etiquette, I’m also writing about when asking an AI to act for us changes what the action means to someone else.
 
-Your work on architectural agency and performance seems a good place to begin. Would this be something you’d be interested in discussing as a possible research direction?
+Would this be something you’d be interested in discussing as a possible research direction?
 
 Best,
 Kris Haamer
@@ -434,11 +446,13 @@ https://proxysociety.org/architecture
 
 Dear Marianne McKenna,
 
+KPMB’s account of the Massey Hall renewal led me to your profile and the studio’s contact details. Moving equipment handling away from the front door gives me a concrete question about what should meet an audience when they arrive.
+
 I designed and built Viirus Theatre’s public interface, helping people find a performance and understand how to attend it: https://www.haam.co/en/case-studies/viirus.
 
 I’m now exploring a related question through Proxy Society, which I hope to develop into a PhD. If an AI can make arrangements for us, what should still be part of coming to the theatre ourselves?
 
-The Massey Hall renewal seems a useful reference because of the changes around loading and audience circulation. I’d like to compare where an automated service meets the audience and whether it helps someone join the life of the building or sends them through a separate process. In MISSING, I’m also exploring how people could question AI suggestions about what work an organisation needs and who should look after it.
+I’d like to compare where an automated service meets the audience and whether it helps someone join the life of the building or sends them through a separate process. In MISSING, I’m also exploring how people could question AI suggestions about what work an organisation needs and who should look after it.
 
 I’d appreciate your thoughts on what a study of this should preserve about arriving for a performance.
 
@@ -456,11 +470,13 @@ https://proxysociety.org/architecture
 
 Hi Professor Siemiatycki,
 
+I found your contact in U of T’s Blue Book, and U of T Magazine’s “Strange Bedfellows” article gave me a more specific reason to write. I’d like to ask how responsibility is shared when an AI service is added to a building used by several organisations.
+
 I’m developing MISSING, which uses public information to suggest work an organization may need. People inside the organization still have to decide whether those suggestions make sense and who could take responsibility for them.
 
 I’d like to ask a related question through a PhD: if an AI service becomes part of a public building, whose job is it when something goes wrong? I want to follow one proposed service through the building and understand where the responsibilities fall, including the extra work people may inherit. Another part of Proxy Society asks how public goals, such as keeping parks accessible, can survive changes in the systems used to carry them out.
 
-Your infrastructure research seems very relevant. Could you suggest a useful case to begin with, and whether this could be developed within Planning? The project is part of Proxy Society, my research on AI acting on people’s behalf.
+Could you suggest a useful case to begin with, and whether this could be developed within Planning? The project is part of Proxy Society, my research on AI acting on people’s behalf.
 
 Best,
 Kris Haamer
@@ -477,7 +493,7 @@ https://proxysociety.org/architecture
 
 Dear Pat Hanson,
 
-I’m developing a PhD idea called Proxy Society about AI acting for people who aren’t there. Love Park Pavilion’s open edges seem a useful way to think about what this might change for people who do arrive.
+I found the studio contact on gh3’s website while looking at the Love Park Pavilion design. I’m developing a PhD idea called Proxy Society about AI acting for people who aren’t there, and the pavilion’s open arches around an enclosed café kiosk seem a useful starting point.
 
 My work on WiFi.ee and Swimmable Cities concerns access to public places and resources. I’d like to try a small model where a service point moves between an enclosed edge and an open passage, and see what happens to waiting, movement and the space left for people to stay. I’m also thinking about how shared intentions, such as keeping a park open to everyone, survive as more decisions pass through software.
 
@@ -499,7 +515,7 @@ https://proxysociety.org/architecture
 
 Hi Professor Floerke,
 
-I’m interested in TMU’s Architecture PhD and your work on adapting existing buildings.
+Your TMU profile led me to the rooftop-extensions catalogue you co-authored and your contact details. I’m developing a PhD idea about adding an AI-assisted service to an existing building, and would like to ask how a small, removable change could become a useful experiment.
 
 I work on WiFi.ee, a public-connectivity directory, and am developing Proxy Society around AI acting on our behalf. I’d like to start with a small, removable change to a reception area. How would people know what a machine is doing there, and where could they stop it or ask someone for help? I’m also writing about how a building can keep commitments such as public access while people change how it is used.
 
@@ -522,7 +538,9 @@ https://proxysociety.org/architecture
 
 Hi Professor Hess,
 
-I work on WiFi.ee and a Swimmable Cities prototype, helping people find places they might want to use. That has led me to a question I’d like to develop through a PhD: what can a map tell us about whether someone can comfortably get there and stay?
+Your UTTRI profile led me to your work on pedestrian networks and streets as public space. I’m developing a PhD idea about what a map should tell us about whether a place can actually be reached and used comfortably.
+
+I work on WiFi.ee and a Swimmable Cities prototype, helping people find places they might want to use.
 
 Proxy Society adds another part to this. If an AI or robot can do an errand for someone, how do we make sure the building still works for people arriving themselves? I’d like to look at where people wait, where they can ask for help, and whether the new service gets in their way. I’m also developing a mapping idea around places where strangers can comfortably begin talking, including what makes it possible to stay without having to join in.
 
@@ -543,7 +561,7 @@ https://proxysociety.org/architecture
 
 Dear Philip Beesley,
 
-I’m interested in Astrocyte and how someone entering a responsive space understands what it is doing. Could a change in movement or light also help them understand how to stop it?
+I found your Toronto studio’s contact page while looking into the Living Architecture Systems Group’s documentation of Astrocyte at EDIT 2017. I’m interested in how a responsive space might show people that they can stop or change what it does.
 
 In haam-pay I work on checking an AI’s proposed payment against what a person has allowed. I’d like to explore the physical side of that question in a PhD based on Proxy Society. A small model could compare a fixed counter with an element that responds when someone changes their mind. We could then ask whether people understand their control over it, or simply notice that something moved. Alongside this, I’m writing about what an AI should tell the people around it when it acts for someone who is elsewhere.
 
@@ -563,7 +581,7 @@ https://proxysociety.org/architecture
 
 Hi Professor Balakrishnan,
 
-Stargazer raises a question I’d like to explore: an AI might understand what someone is looking at or talking about, but when does that person actually give it permission to act?
+I found your contact on your DGP page, where Stargazer appears in the publication list. The camera robot’s response to gesture and speech made me want to ask how we make sure a system waits until someone has agreed to an action.
 
 I’m working on a payment-permission prototype where those steps are kept separate. I’d like to bring the question into a shared physical space as part of Proxy Society, which I’m developing into a PhD proposal.
 
@@ -588,7 +606,7 @@ https://proxysociety.org/architecture
 
 A question for Professor Soden:
 
-The Toronto Water Atlas seems closely connected to something I’m exploring through Swimmable Cities: how a map might help people have a relationship with a place, and what it cannot tell us about being there.
+Professor Soden’s project page lists The Toronto Water Atlas: Staging Encounters With Nature Through Design. It connects with a question I’m exploring through Swimmable Cities: what can a map help someone notice about a place, and what still depends on being there?
 
 I built World Cleanup Day’s website, live map and invitation tools. The local teams organised the actual participation. My more recent work on AI has brought me back to that relationship between a shared tool and the people who make something happen.
 
@@ -612,11 +630,13 @@ https://proxysociety.org/architecture
 
 Dear Ted Watson,
 
+Your MJMA profile brought me to Western North York Community Centre, especially the way its social lobby opens onto the promenade. I’d like to ask what happens to that connection if an AI service is introduced there.
+
 I work on digital services, including a booking system for the Repsal rehearsal space. A booking can tell someone that a room is available, but there are still questions about access, equipment and what they want to do there that need a person.
 
 I’m developing a PhD proposal called Proxy Society about what happens when AI can take care of some of these arrangements for us. I’d like to understand how a building could support that while remaining somewhere people want to come and spend time. I’m also exploring how a space can make it easier for strangers to start a conversation while leaving people comfortable being there alone.
 
-Your Western North York Community Centre work seems relevant, particularly the relationship between the promenade, the rooms and outdoor activity. I’d like to draw a small comparison of where an agent-assisted service could sit and what it might interrupt.
+I’d like to draw a small comparison of where an agent-assisted service could sit and what it might interrupt.
 
 Could you help me think through where that kind of service should meet the social spaces of a community centre?
 
@@ -634,7 +654,7 @@ https://proxysociety.org/architecture
 
 Hi Professor Grossman,
 
-I’m interested in ASTEROIDS because it gives someone a way to take part in a physical demonstration from elsewhere. What if they then let an AI do part of the task for them?
+I found ASTEROIDS in the publications on your website. The way someone teaching a model-making session can physically reposition a remote participant’s robot seems a useful starting point for asking when an AI should give control back.
 
 In my haam-pay prototype, an agent has to check what it is allowed to do before a payment can happen. I’d like to explore a similar question around a physical model: what can the AI do, and how can the people there take over? The wider work also asks when letting an AI speak for us changes what a conversation means to the other person.
 
@@ -654,6 +674,8 @@ https://proxysociety.org/architecture
 **Subject:** Who gets to decide what improves a shared space?
 
 Hi Professor Lehrer,
+
+I found your work on resident participation in high-rise public space through your York profile. I’m trying to understand who should shape an AI-assisted service in a residential building before any decisions get built into it.
 
 I built the World Cleanup Day website, live map and invitation generator. The activities themselves were organized locally. I’m interested in how a tool can support that local participation while leaving people room to decide what they want to do.
 
@@ -676,7 +698,7 @@ https://proxysociety.org/architecture
 
 Dear Wes Wilson,
 
-I’m developing a PhD idea about buildings where AI agents can do things on behalf of people. The public spaces at the Schwartz Reisman Innovation Centre seem a useful reference for thinking about how people enter a place built around this technology.
+Teeple’s page on the Schwartz Reisman Innovation Centre led me to your work, especially its exhibition lobby and spaces for public engagement. I’m developing a PhD idea about what happens in such places when AI agents start acting for people who aren’t there.
 
 My own work has been in software. In haam-pay I separate an agent’s proposal from permission to act on it, and MISSING looks at responsibilities an organisation might be overlooking. I’m trying to bring some of those questions into architecture through Proxy Society. Another part of Proxy Society asks how a library or park can keep its public purpose clear as the systems running it change.
 
@@ -698,7 +720,7 @@ https://proxysociety.org/architecture
 
 Dear Will Elsworthy,
 
-I’m interested in your Robarts reading-room work because of the different ways it makes room for quiet study and conversation.
+I came across your Robarts work in Azure’s feature, where you said, “At Robarts, the human scale is quite refined.” I’m wondering how an AI-assisted service could fit into that kind of room without disturbing it.
 
 I’ve been working on the booking service for Repsal, a rehearsal space where people can see availability and send a request, with a coordinator still handling confirmation and exceptions. I’m now asking what changes if an AI can make the request for someone, and hoping to develop it into a PhD based on Proxy Society. I’m also writing about how places such as libraries can keep their public purpose as more decisions about access pass through software.
 
@@ -720,7 +742,7 @@ https://proxysociety.org/architecture
 
 Hi Professor Blas,
 
-I’m working on Proxy Society, about AI acting on our behalf, and there’s a situation I’d like to explore through a PhD.
+I found your 2014 interview with Ben Valentine on your website, where you distinguish “technical utility and political usefulness.” I’d like to bring that distinction into Proxy Society, a PhD proposal I’m developing about AI acting for people.
 
 An AI gives an institution a convincing account of someone. Then the person arrives and says it has got them wrong. Who does the institution believe, and can the person actually change what happens?
 
@@ -743,7 +765,7 @@ https://proxysociety.org/architecture
 
 Hello,
 
-I’m preparing a PhD proposal and would appreciate some advice on the supervision choices.
+Your graduate admissions page led me to this address, and the ALD guidance asks applicants to name three preferred core-faculty supervisors. I’m preparing a proposal that crosses architecture and interaction design, and would appreciate advice on those choices.
 
 I’m a designer and developer. My work includes cultural websites, Green Filter research on shopping decisions, and a prototype that lets people control what an AI agent is allowed to spend. I’d like to develop this into a study of how agents and people share buildings.
 
@@ -767,7 +789,7 @@ https://proxysociety.org/architecture
 
 Hello,
 
-I’m preparing a PhD proposal about AI agents and libraries, and I’d like to understand your research process before taking the idea further.
+I found this address on your Conducting Research at the Library page, which says new requests are paused but welcomes questions about the process. I’m preparing a PhD idea about AI agents and libraries and would like to understand that process before going further.
 
 I work on digital services, including a rehearsal-space booking system where a person still confirms the request and handles questions. For Proxy Society, I’m asking what a library needs to keep available when someone can send an agent to do a task for them. I’m also writing Agent Etiquette, about what we owe other people when we let an AI speak or act for us.
 
@@ -789,7 +811,7 @@ https://proxysociety.org/architecture
 
 Hello,
 
-I’m a designer and developer putting together a PhD idea, and I wondered if the TSA could help me find someone to talk to.
+I found the TSA through your Future-Ready Design Guide overview, with its attention to early housing decisions and stewardship. I’m a designer and developer looking for someone who could help me think through a PhD idea about shared spaces.
 
 I’ve worked on cultural websites and on World Cleanup Day’s map and invitation tools. A lot of that work has been about helping people find something and take part. I’m now interested in what happens to the place itself when an AI can do some of the organising or visiting for us.
 

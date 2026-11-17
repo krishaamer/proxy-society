@@ -12,7 +12,7 @@
 
 Hi Professor Floerke,
 
-I’m interested in TMU’s Architecture PhD and your work on adapting existing buildings.
+Your TMU profile led me to the rooftop-extensions catalogue you co-authored and your contact details. I’m developing a PhD idea about adding an AI-assisted service to an existing building, and would like to ask how a small, removable change could become a useful experiment.
 
 I work on WiFi.ee, a public-connectivity directory, and am developing Proxy Society around AI acting on our behalf. I’d like to start with a small, removable change to a reception area. How would people know what a machine is doing there, and where could they stop it or ask someone for help? I’m also writing about how a building can keep commitments such as public access while people change how it is used.
 
@@ -41,6 +41,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/) — Floerke listed; first communication requires CV and research brief. **Review limit:** Current primary public page reviewed; publication does not establish capacity, funding or a response.
 
 Preparation hold remains for factual CV+brief; no built addition, construction expertise or completed design study attributed to Kris.
+
+**Opening sources:** [Relevant published work](https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/) · [Published contact route](https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/paul_floerke.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/paul_floerke.md) · [Current edition](README.md).
 

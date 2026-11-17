@@ -12,7 +12,7 @@
 
 Dear Professor Nejat,
 
-I’m working on a PhD proposal about AI agents acting for people, and I wanted to ask you about something that seems important for social robots.
+I found your U of T faculty contact while looking into the Pepper study with Shane Saunderson on persuasion and authority. I’m developing a PhD proposal and wanted to ask you about when a robot makes people feel they have to go along with it.
 
 In a payment prototype I’m building, people can tell an agent what it is allowed to do and change their mind before it acts. I’d like to understand what happens when the agent is physically there. A robot standing at the front of a queue might seem to have more authority than its instructions actually give it.
 
@@ -45,6 +45,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://robotics.utoronto.ca/news/thinking-about-robotics-grad-studies-at-u-of-t-heres-what-you-need-to-know-to-apply/) — Official Robotics Institute grad-enquiry guide advises short personalized first email with up-to-date CV; Robotics Institute is not degree-granting. **Review limit:** General institutional guidance, not a Nejat-specific instruction; no CV prepared or attached. Use degree-granting MIE route for formal doctoral application.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Methods/critique enquiry can be prepared now. Before a doctoral-supervision approach, pair with factual CV following official robotics outreach guidance; do not claim attachment already exists. No Nejat-specific CV/transcript first-email rule found in reviewed MIE/lab pages.
+
+**Opening sources:** [Relevant published work](https://news.engineering.utoronto.ca/humanoid-robots-that-behave-with-less-authority-are-more-persuasive/) · [Published contact route](https://www.mie.utoronto.ca/faculty_staff/nejat/) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/goldie_nejat.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/goldie_nejat.md) · [Current edition](README.md).
 

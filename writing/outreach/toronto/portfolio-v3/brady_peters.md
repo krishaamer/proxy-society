@@ -12,11 +12,11 @@
 
 Hi Professor Peters,
 
-I’m putting together a PhD proposal and wanted to ask you about sound. If an AI starts speaking for someone at a public counter, everyone nearby has to share that conversation too. Where could it happen without making the room harder to use?
+Your Daniels profile led me to Computing the Environment and your work on architectural acoustics. I’m developing a PhD proposal about where an AI could speak for someone at a public counter without making the room harder for everyone else to use.
 
 I’ve designed interfaces for Viirus Theatre, helping people find a performance and get to the tickets. Proxy Society takes some of those questions about access into the building itself. I’d like to compare an open counter with a quieter place beside it, keeping the same exchange in both. In Agent Etiquette, I’m also asking when using an AI to save our own time leaves somebody else with more work.
 
-Your work with acoustics and architectural design seems very relevant here. Would you have time for a short conversation about what I should listen for, and how to make this into a useful design experiment?
+Would you have time for a short conversation about what I should listen for, and how to make this into a useful design experiment?
 
 Best,
 Kris Haamer
@@ -40,6 +40,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.daniels.utoronto.ca/people/core-faculty/brady-peters) — Current Associate Professor/Associate Dean, Programs; brady.peters@daniels.utoronto.ca; acoustics/simulation/fabrication interests. **Review limit:** Current primary public page reviewed; publication does not establish capacity, funding or a response.
 
 Role and email checked live; bibliography/profile reviewed, not full books. No existing acoustic study or prototype claimed.
+
+**Opening sources:** [Relevant published work](https://www.daniels.utoronto.ca/people/core-faculty/brady-peters) · [Published contact route](https://www.daniels.utoronto.ca/people/core-faculty/brady-peters) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/brady_peters.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/brady_peters.md) · [Current edition](README.md).
 

@@ -12,11 +12,13 @@
 
 Dear Ted Watson,
 
+Your MJMA profile brought me to Western North York Community Centre, especially the way its social lobby opens onto the promenade. I’d like to ask what happens to that connection if an AI service is introduced there.
+
 I work on digital services, including a booking system for the Repsal rehearsal space. A booking can tell someone that a room is available, but there are still questions about access, equipment and what they want to do there that need a person.
 
 I’m developing a PhD proposal called Proxy Society about what happens when AI can take care of some of these arrangements for us. I’d like to understand how a building could support that while remaining somewhere people want to come and spend time. I’m also exploring how a space can make it easier for strangers to start a conversation while leaving people comfortable being there alone.
 
-Your Western North York Community Centre work seems relevant, particularly the relationship between the promenade, the rooms and outdoor activity. I’d like to draw a small comparison of where an agent-assisted service could sit and what it might interrupt.
+I’d like to draw a small comparison of where an agent-assisted service could sit and what it might interrupt.
 
 Could you help me think through where that kind of service should meet the social spaces of a community centre?
 
@@ -42,6 +44,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.mjma.ca/ted-watson) — Current Partner biography identifies in-between spaces and leadership of Western North York Community Centre. **Review limit:** Published practice contribution, not doctoral supervision authority.
 
 Repsal graphic design by Otto Donner; no built swimming project, water-safety validation or centre study claimed.
+
+**Opening sources:** [Relevant published work](https://www.mjma.ca/community/western-north-york-community-centre) · [Published contact route](https://www.mjma.ca/contact) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/ted_watson.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/ted_watson.md) · [Current edition](README.md).
 

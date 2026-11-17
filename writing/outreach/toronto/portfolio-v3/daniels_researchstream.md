@@ -12,7 +12,7 @@
 
 Hello,
 
-I’m preparing a PhD proposal and would appreciate some advice on the supervision choices.
+Your graduate admissions page led me to this address, and the ALD guidance asks applicants to name three preferred core-faculty supervisors. I’m preparing a proposal that crosses architecture and interaction design, and would appreciate advice on those choices.
 
 I’m a designer and developer. My work includes cultural websites, Green Filter research on shopping decisions, and a prototype that lets people control what an AI agent is allowed to spend. I’d like to develop this into a study of how agents and people share buildings.
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd) — Core-faculty preference process, cross-field proposal areas and committee admission described. **Review limit:** No eligibility assessment, individual capacity or funding established.
 
 Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.
+
+**Opening sources:** [Relevant published work](https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd) · [Published contact route](https://www.daniels.utoronto.ca/admissions/graduate) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/referrals/daniels_researchstream.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/daniels_researchstream.md) · [Current edition](README.md).
 

@@ -12,7 +12,7 @@
 
 Dear Professor Mihailidis,
 
-I’m interested in your HomeLab and CareLab because I’d like to understand assistance in the setting where someone actually uses it.
+RSI’s 2016 piece on HomeLab quotes you on testing technology “in a more realistic environment”, and your faculty page led me to this address. That’s the kind of setting I’d like to begin with.
 
 In Keha, a personal health-record project I’m working on, I keep the original observations separate from calculations and interpretation. It has led me to a question for Proxy Society: when an AI explains someone’s needs to another person, how can they check the explanation and take over if it gets them wrong?
 
@@ -42,6 +42,8 @@ Independent correspondence revision using the current private voice guide, archi
 - [Source](https://rsi.utoronto.ca/finding-supervisor) — Initial outreach guidance requires academic transcripts and updated CV; international applicants must identify supervisor before application. **Review limit:** Draft held until factual CV/transcripts paired privately; no qualification assessment or attachments prepared.
 
 No clinical trial, diagnosis, therapeutic efficacy or real health records included; materials hold preserved.
+
+**Opening sources:** [Relevant published work](https://rsi.utoronto.ca/news/hi-tech-senior-care-dr-alex-mihailidis-featured-global-news) · [Published contact route](https://rsi.utoronto.ca/faculty/alex-mihailidis) · [Evidence, quotation attribution and limits](../../../../research/phd-contact-map/toronto/outreach-hooks.md).
 
 [Recipient research](../../../../research/phd-contact-map/toronto/profiles/alex_mihailidis.md) · [Previous wording](../../../../writing/outreach/toronto/portfolio-v2/alex_mihailidis.md) · [Current edition](README.md).
 
