@@ -16,7 +16,7 @@ I’m a designer and developer, and I’m putting together a PhD proposal about 
 
 One of my projects, haam-pay, is a prototype where someone can set limits on what an agent is allowed to spend. I’d like to understand how those limits could work in a building. If a robot is allowed to move a partition, how does someone else in the room know what it’s doing, or ask it to stop?
 
-I’m calling the project Proxy Society. The idea is to make it possible to send an agent to do something for you while keeping places welcoming for people who come themselves.
+I’m calling the project Proxy Society. The idea is to make it possible to send an agent to do something for you while keeping places welcoming for people who come themselves. I’m also writing Agent Etiquette, about what we owe each other when we let an AI speak or act for us.
 
 Would you be open to talking about whether this could fit your research at Daniels?
 

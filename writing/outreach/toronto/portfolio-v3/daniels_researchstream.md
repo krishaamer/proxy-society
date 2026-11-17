@@ -16,7 +16,7 @@ I’m preparing a PhD proposal and would appreciate some advice on the supervisi
 
 I’m a designer and developer. My work includes cultural websites, Green Filter research on shopping decisions, and a prototype that lets people control what an AI agent is allowed to spend. I’d like to develop this into a study of how agents and people share buildings.
 
-The project is called Proxy Society. I’m interested in places such as libraries, where someone might send an agent to collect something but still want to come themselves, ask for help or spend time there. I’d like to explore that through architectural models and working prototypes.
+The project is called Proxy Society. I’m interested in places such as libraries, where someone might send an agent to collect something but still want to come themselves, ask for help or spend time there. I’d like to explore that through architectural models and working prototypes. The wider work also considers how AI should identify itself when speaking for someone, and when the conversation needs to come back to that person.
 
 Could you advise how to choose the core-faculty preferences for a project that also needs input from robotics or interaction design?
 

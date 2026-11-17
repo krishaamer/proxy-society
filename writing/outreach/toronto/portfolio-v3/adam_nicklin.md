@@ -16,7 +16,7 @@ I’m working on Swimmable Cities, a prototype for finding places to swim, and W
 
 The Bentway’s rooms and routes seem a useful way to think about this. A route can get someone through the space, but it doesn’t tell us much about where they might pause or find a reason to talk to someone.
 
-I’m hoping to take this into a PhD based on Proxy Society, looking at what changes when AI can act for people who aren’t there. I’d like to compare how a small service point affects movement and informal use depending on where it sits along a public route.
+I’m hoping to take this into a PhD based on Proxy Society, looking at what changes when AI can act for people who aren’t there. I’d like to compare how a small service point affects movement and informal use depending on where it sits along a public route. Another part of Proxy Society asks how shared places can keep serving their public purpose as the software used to run them changes.
 
 Would you be open to talking about what I might be missing, and which part would be worth studying on the ground?
 

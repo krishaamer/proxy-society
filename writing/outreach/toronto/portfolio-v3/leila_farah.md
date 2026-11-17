@@ -14,7 +14,7 @@ Hi Professor Farah,
 
 I worked on Green Filter, a research project about helping people make shopping decisions that fit their values. I’m now wondering what happens to the visit itself when an AI can collect things for someone.
 
-Your work on market halls seems a good place to ask this. A visit can be where someone learns from a vendor, changes their mind or meets another person. I’d like to understand how a market could make delegation useful while keeping those possibilities open.
+Your work on market halls seems a good place to ask this. A visit can be where someone learns from a vendor, changes their mind or meets another person. I’d like to understand how a market could make delegation useful while keeping those possibilities open. I’m also thinking about how shared places can keep their public purpose when the people using them want quite different things.
 
 I’m developing the idea into a PhD proposal based on Proxy Society. Would you be interested in discussing how to begin that research with the people using a market, and whether it could fit TMU?
 

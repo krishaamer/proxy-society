@@ -14,7 +14,7 @@ Hi Professor Grossman,
 
 I’m interested in ASTEROIDS because it gives someone a way to take part in a physical demonstration from elsewhere. What if they then let an AI do part of the task for them?
 
-In my haam-pay prototype, an agent has to check what it is allowed to do before a payment can happen. I’d like to explore a similar question around a physical model: what can the AI do, and how can the people there take over?
+In my haam-pay prototype, an agent has to check what it is allowed to do before a payment can happen. I’d like to explore a similar question around a physical model: what can the AI do, and how can the people there take over? The wider work also asks when letting an AI speak for us changes what a conversation means to the other person.
 
 I’m preparing a PhD proposal based on Proxy Society. Would you be open to a short conversation about a first experiment with a remote participant and the group around the model?
 

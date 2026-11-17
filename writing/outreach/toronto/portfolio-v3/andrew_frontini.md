@@ -16,7 +16,7 @@ The decision to keep Albion’s existing library open during construction seems 
 
 I’m a designer and developer, and my work includes the online exhibition 100 Objects from Finland and the public Wi-Fi directory WiFi.ee. I’ve been thinking about how making something easier to find or request connects to what people can actually do when they arrive.
 
-I’m now developing a PhD proposal through Proxy Society about AI acting for someone who isn’t there. A library seems a useful place to ask what people might lose if collection becomes easier but the visit disappears, including the chance to ask for help or spend time in a shared room.
+I’m now developing a PhD proposal through Proxy Society about AI acting for someone who isn’t there. A library seems a useful place to ask what people might lose if collection becomes easier but the visit disappears, including the chance to ask for help or spend time in a shared room. I’m also writing about how shared commitments, such as keeping knowledge accessible to everyone, can survive changes in the systems used to deliver them.
 
 Could you or someone from the Albion team share your thoughts on what I should pay attention to in that journey?
 

@@ -16,7 +16,7 @@ I’m working on Proxy Society, about AI acting on our behalf, and there’s a s
 
 An AI gives an institution a convincing account of someone. Then the person arrives and says it has got them wrong. Who does the institution believe, and can the person actually change what happens?
 
-In my own AI-assisted writing and job-application workflows, I’ve been trying to keep generated descriptions from becoming facts about me. I’d like to bring that problem into a room, perhaps through a staged encounter and film.
+In my own AI-assisted writing and job-application workflows, I’ve been trying to keep generated descriptions from becoming facts about me. I’d like to bring that problem into a room, perhaps through a staged encounter and film. In another part of Proxy Society, I’m asking how people could challenge an AI’s account of what an organisation needs and whose interests it serves.
 
 Your Facial Weaponization Suite and CULTUS make me think this needs a much harder look at who gets recognized and on whose terms. Could we talk about what the scene would need to question, and whether it could be a starting point for doctoral work at Daniels?
 

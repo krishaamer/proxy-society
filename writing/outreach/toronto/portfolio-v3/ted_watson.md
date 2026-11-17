@@ -14,7 +14,7 @@ Dear Ted Watson,
 
 I work on digital services, including a booking system for the Repsal rehearsal space. A booking can tell someone that a room is available, but there are still questions about access, equipment and what they want to do there that need a person.
 
-I’m developing a PhD proposal called Proxy Society about what happens when AI can take care of some of these arrangements for us. I’d like to understand how a building could support that while remaining somewhere people want to come and spend time.
+I’m developing a PhD proposal called Proxy Society about what happens when AI can take care of some of these arrangements for us. I’d like to understand how a building could support that while remaining somewhere people want to come and spend time. I’m also exploring how a space can make it easier for strangers to start a conversation while leaving people comfortable being there alone.
 
 Your Western North York Community Centre work seems relevant, particularly the relationship between the promenade, the rooms and outdoor activity. I’d like to draw a small comparison of where an agent-assisted service could sit and what it might interrupt.
 

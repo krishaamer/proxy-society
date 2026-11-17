@@ -14,7 +14,7 @@ Dear Pat Hanson,
 
 I’m developing a PhD idea called Proxy Society about AI acting for people who aren’t there. Love Park Pavilion’s open edges seem a useful way to think about what this might change for people who do arrive.
 
-My work on WiFi.ee and Swimmable Cities concerns access to public places and resources. I’d like to try a small model where a service point moves between an enclosed edge and an open passage, and see what happens to waiting, movement and the space left for people to stay.
+My work on WiFi.ee and Swimmable Cities concerns access to public places and resources. I’d like to try a small model where a service point moves between an enclosed edge and an open passage, and see what happens to waiting, movement and the space left for people to stay. I’m also thinking about how shared intentions, such as keeping a park open to everyone, survive as more decisions pass through software.
 
 Could you share your thoughts on where such a service could sit without taking over the space around it?
 

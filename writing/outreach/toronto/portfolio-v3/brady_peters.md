@@ -14,7 +14,7 @@ Hi Professor Peters,
 
 I’m putting together a PhD proposal and wanted to ask you about sound. If an AI starts speaking for someone at a public counter, everyone nearby has to share that conversation too. Where could it happen without making the room harder to use?
 
-I’ve designed interfaces for Viirus Theatre, helping people find a performance and get to the tickets. Proxy Society takes some of those questions about access into the building itself. I’d like to compare an open counter with a quieter place beside it, keeping the same exchange in both.
+I’ve designed interfaces for Viirus Theatre, helping people find a performance and get to the tickets. Proxy Society takes some of those questions about access into the building itself. I’d like to compare an open counter with a quieter place beside it, keeping the same exchange in both. In Agent Etiquette, I’m also asking when using an AI to save our own time leaves somebody else with more work.
 
 Your work with acoustics and architectural design seems very relevant here. Would you have time for a short conversation about what I should listen for, and how to make this into a useful design experiment?
 

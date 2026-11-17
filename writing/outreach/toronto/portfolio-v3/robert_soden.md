@@ -16,7 +16,7 @@ The Toronto Water Atlas seems closely connected to something I’m exploring thr
 
 I built World Cleanup Day’s website, live map and invitation tools. The local teams organised the actual participation. My more recent work on AI has brought me back to that relationship between a shared tool and the people who make something happen.
 
-For a PhD based on Proxy Society, I’m interested in what changes when someone sends an agent to arrange a task or take part for them. I’d want to understand the help and conversation around the task as well.
+For a PhD based on Proxy Society, I’m interested in what changes when someone sends an agent to arrange a task or take part for them. I’d want to understand the help and conversation around the task as well. A related part of Proxy Society asks how communities can keep long-term commitments to shared places alive when the tools and people responsible change.
 
 I’d like to ask how a community could help define what the tool should do before we begin measuring whether it works.
 

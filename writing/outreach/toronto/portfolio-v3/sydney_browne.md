@@ -16,7 +16,7 @@ I’m a designer and developer working on a PhD idea, and I wanted to ask you ab
 
 For Repsal, I worked on making a rehearsal room easier to find and book. The booking still needs a person to confirm it, and there are all the practical things around actually using the room. That has made me interested in what happens after the online part is finished.
 
-With Proxy Society, I’m asking what changes when an AI can do that part for someone. A library could make collecting a book very quick, but people also go there to get help, spend time and find something they weren’t looking for.
+With Proxy Society, I’m asking what changes when an AI can do that part for someone. A library could make collecting a book very quick, but people also go there to get help, spend time and find something they weren’t looking for. Another part of Proxy Society asks how public spaces help strangers start talking while still being comfortable places to be alone.
 
 How do you decide what should happen at the entrance and what should bring people further into the library?
 

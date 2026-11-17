@@ -14,7 +14,7 @@ Dear Anne McIlroy,
 
 Working on the Estonian Academy of Arts platform has made me interested in how an institution decides what its public interface should make possible. Different departments and visitors can have quite different ideas about what matters.
 
-Your campus-planning work seems relevant to a PhD question I’m developing as part of Proxy Society. I’d like to understand how an AI-assisted service could be shaped by the people who use the building. Before drawing it, how would we find out what students and staff actually want, including where they disagree?
+Your campus-planning work seems relevant to a PhD question I’m developing as part of Proxy Society. I’d like to understand how an AI-assisted service could be shaped by the people who use the building. Before drawing it, how would we find out what students and staff actually want, including where they disagree? I’m exploring a related question through MISSING, where people would discuss what work an organisation needs and could disagree with the AI’s suggestions.
 
 Could we talk about how you work through that disagreement before it becomes fixed in a plan?
 

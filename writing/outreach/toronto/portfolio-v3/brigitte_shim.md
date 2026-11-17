@@ -16,7 +16,7 @@ I’m a designer and filmmaker developing a PhD idea about why we choose to be s
 
 I worked on a digital archive for Segredos da Floresta in Príncipe, where plant records sit alongside films and photographs of people using and passing on their knowledge. A name in a database tells you something. Seeing the person and the place gives you another way to understand it.
 
-For Proxy Society, I’m thinking about what happens when we can send AI agents to do more things for us. I’d like to use film and architectural models to explore what we still want to experience ourselves, and how a building can make room for that.
+For Proxy Society, I’m thinking about what happens when we can send AI agents to do more things for us. I’d like to use film and architectural models to explore what we still want to experience ourselves, and how a building can make room for that. I’m also writing about how care for a forest or a public park can continue when nobody is there to argue for it.
 
 Would you be open to a conversation about how this could become an architectural research project?
 

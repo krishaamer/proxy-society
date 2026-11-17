@@ -14,7 +14,7 @@ Dear Professor Zimmerman,
 
 I wanted to ask your advice on a PhD idea. Your project The Costs of Architecture seems relevant to something I have been trying to understand through my own work.
 
-I worked on Repsal’s rehearsal-space booking service, where a request still needs a person to confirm it. That person also handles the questions a calendar cannot settle. I’ve been wondering what happens to that work when an AI starts making requests for people.
+I worked on Repsal’s rehearsal-space booking service, where a request still needs a person to confirm it. That person also handles the questions a calendar cannot settle. I’ve been wondering what happens to that work when an AI starts making requests for people. I’m also developing a study around MISSING, where people would review an AI’s suggestions about work an organisation may be overlooking.
 
 For Proxy Society, I’d like to look at this in a building. Someone still has to check a request, explain a mistake or help the person who gets stuck. I’m interested in where that work happens and whether the design makes it easier to see.
 

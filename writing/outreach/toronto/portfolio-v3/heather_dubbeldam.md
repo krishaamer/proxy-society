@@ -16,7 +16,7 @@ I wanted to ask your team about Park(ing) Day Toronto and what a temporary space
 
 I built World Cleanup Day’s website, live map and invitation generator, while local teams organised their own events. I’m interested in that connection between a digital tool and people actually coming together, and I’m now developing a PhD proposal called Proxy Society about AI taking part on our behalf.
 
-I’d like to try a small public-space model where an agent handles a task for someone who is absent, while people can still arrive, talk and stay. Perhaps moving the service point into or away from a seating area would tell us something about who feels welcome and what gets interrupted.
+I’d like to try a small public-space model where an agent handles a task for someone who is absent, while people can still arrive, talk and stay. Perhaps moving the service point into or away from a seating area would tell us something about who feels welcome and what gets interrupted. Another part of Proxy Society asks how shared places can keep serving the people who use them when decisions are increasingly made through software.
 
 Could your team put me in touch with Heather or a colleague who might help me think through what a temporary installation could teach us?
 

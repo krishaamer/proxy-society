@@ -16,7 +16,7 @@ I’m working on a PhD proposal about AI agents acting for people, and I wanted 
 
 In a payment prototype I’m building, people can tell an agent what it is allowed to do and change their mind before it acts. I’d like to understand what happens when the agent is physically there. A robot standing at the front of a queue might seem to have more authority than its instructions actually give it.
 
-This is part of Proxy Society. I’m thinking about a small study in which the robot has the same task but waits in different places. I’d want to understand whether people feel they can refuse or ask a staff member for help.
+This is part of Proxy Society. I’m thinking about a small study in which the robot has the same task but waits in different places. I’d want to understand whether people feel they can refuse or ask a staff member for help. I’m also writing about the social side of delegation in Agent Etiquette, especially when an AI saves our time by taking up somebody else’s.
 
 How would you begin studying whether people feel free to say no to the robot?
 

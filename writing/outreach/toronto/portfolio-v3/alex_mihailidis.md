@@ -16,7 +16,7 @@ I’m interested in your HomeLab and CareLab because I’d like to understand as
 
 In Keha, a personal health-record project I’m working on, I keep the original observations separate from calculations and interpretation. It has led me to a question for Proxy Society: when an AI explains someone’s needs to another person, how can they check the explanation and take over if it gets them wrong?
 
-I’m looking at this as a possible PhD direction. I’d start with made-up records and a model of a service counter, where people could try different ways of getting help or correcting what the agent says. I’d want their account of what felt helpful to shape the work.
+I’m looking at this as a possible PhD direction. I’d start with made-up records and a model of a service counter, where people could try different ways of getting help or correcting what the agent says. I’d want their account of what felt helpful to shape the work. I’m also writing about whether handing a task to an AI creates more work for the person receiving it.
 
 Would you have time to discuss how people could help design that study, and whether it fits Rehabilitation Sciences or would make more sense with an architecture supervisor?
 

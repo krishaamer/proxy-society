@@ -16,7 +16,7 @@ I’m a designer and developer putting together a PhD idea, and I wondered if th
 
 I’ve worked on cultural websites and on World Cleanup Day’s map and invitation tools. A lot of that work has been about helping people find something and take part. I’m now interested in what happens to the place itself when an AI can do some of the organising or visiting for us.
 
-I’m calling the project Proxy Society. I’d like to try a small, temporary change to a community-space entrance and see whether it makes life easier while leaving people somewhere to meet and stay. I’m looking for an architect or researcher who could help me think through the idea.
+I’m calling the project Proxy Society. I’d like to try a small, temporary change to a community-space entrance and see whether it makes life easier while leaving people somewhere to meet and stay. I’m looking for an architect or researcher who could help me think through the idea. Another part of Proxy Society asks how the public purpose of a place can guide the decisions that people increasingly leave to software.
 
 Is there someone in your network you think would be interested in talking about this?
 

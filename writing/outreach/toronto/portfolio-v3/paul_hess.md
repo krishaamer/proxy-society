@@ -14,7 +14,7 @@ Hi Professor Hess,
 
 I work on WiFi.ee and a Swimmable Cities prototype, helping people find places they might want to use. That has led me to a question I’d like to develop through a PhD: what can a map tell us about whether someone can comfortably get there and stay?
 
-Proxy Society adds another part to this. If an AI or robot can do an errand for someone, how do we make sure the building still works for people arriving themselves? I’d like to look at where people wait, where they can ask for help, and whether the new service gets in their way.
+Proxy Society adds another part to this. If an AI or robot can do an errand for someone, how do we make sure the building still works for people arriving themselves? I’d like to look at where people wait, where they can ask for help, and whether the new service gets in their way. I’m also developing a mapping idea around places where strangers can comfortably begin talking, including what makes it possible to stay without having to join in.
 
 Your work on streets as public space and pedestrian equity seems important to getting this right. Could I ask your thoughts on what I should look for when comparing a place’s advertised access with the experience of using it?
 

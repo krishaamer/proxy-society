@@ -14,7 +14,7 @@ Hi Professor Kuzminykh,
 
 I’m working on Ziran, a shopping decision tool that grew out of my Green Filter research. It helps someone consider a purchase, but the decision to buy remains with them.
 
-Your conversational information-architecture work seems relevant to what I’d like to study next. If someone talks to an AI about using a community room, how do they know when they are exploring possibilities and when a booking has actually been made? Could a visible record they can change or cancel help?
+Your conversational information-architecture work seems relevant to what I’d like to study next. If someone talks to an AI about using a community room, how do they know when they are exploring possibilities and when a booking has actually been made? Could a visible record they can change or cancel help? I’m asking a similar question in MISSING, where I’d like people inside an organisation to challenge an AI’s ideas about work that needs doing.
 
 I’m developing this idea as a possible PhD, as part of my Proxy Society research. Would you be interested in talking about how to test whether people understand what they have agreed to?
 

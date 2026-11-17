@@ -14,7 +14,7 @@ Dear Wes Wilson,
 
 I’m developing a PhD idea about buildings where AI agents can do things on behalf of people. The public spaces at the Schwartz Reisman Innovation Centre seem a useful reference for thinking about how people enter a place built around this technology.
 
-My own work has been in software. In haam-pay I separate an agent’s proposal from permission to act on it, and MISSING looks at responsibilities an organisation might be overlooking. I’m trying to bring some of those questions into architecture through Proxy Society.
+My own work has been in software. In haam-pay I separate an agent’s proposal from permission to act on it, and MISSING looks at responsibilities an organisation might be overlooking. I’m trying to bring some of those questions into architecture through Proxy Society. Another part of Proxy Society asks how a library or park can keep its public purpose clear as the systems running it change.
 
 For example, if someone’s agent arrives at a reception and its instruction is unclear, where does the conversation happen? Who can stop it, and how would the person know who made the decision? I’d like to compare an open help desk with a handoff to a back office.
 

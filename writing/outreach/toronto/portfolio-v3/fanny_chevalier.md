@@ -16,7 +16,7 @@ I worked on Green Filter, a research project about shopping decisions and sustai
 
 Your work on how information and framing affect resource-allocation decisions seems relevant to a question I’d like to take further. If an AI reserves a shared room for someone, how should the other people using that room understand the decision and question it?
 
-I’m developing this through Proxy Society, with the aim of doing a PhD. I’d like to compare how the information is shown, and where people encounter it in the room.
+I’m developing this through Proxy Society, with the aim of doing a PhD. I’d like to compare how the information is shown, and where people encounter it in the room. I’m asking a related question in MISSING, where people would review an AI’s account of work their organisation may be overlooking.
 
 Would you be open to discussing how I could study whether people understand the decision, rather than assuming that accepting it means they understand it?
 

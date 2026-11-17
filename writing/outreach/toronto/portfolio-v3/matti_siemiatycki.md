@@ -14,7 +14,7 @@ Hi Professor Siemiatycki,
 
 I’m developing MISSING, which uses public information to suggest work an organization may need. People inside the organization still have to decide whether those suggestions make sense and who could take responsibility for them.
 
-I’d like to ask a related question through a PhD: if an AI service becomes part of a public building, whose job is it when something goes wrong? I want to follow one proposed service through the building and understand where the responsibilities fall, including the extra work people may inherit.
+I’d like to ask a related question through a PhD: if an AI service becomes part of a public building, whose job is it when something goes wrong? I want to follow one proposed service through the building and understand where the responsibilities fall, including the extra work people may inherit. Another part of Proxy Society asks how public goals, such as keeping parks accessible, can survive changes in the systems used to carry them out.
 
 Your infrastructure research seems very relevant. Could you suggest a useful case to begin with, and whether this could be developed within Planning? The project is part of Proxy Society, my research on AI acting on people’s behalf.
 

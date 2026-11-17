@@ -14,7 +14,7 @@ Dear Professor Becker,
 
 I’m developing a project called MISSING that reads a company’s public information and suggests work it might be overlooking. Your work on Sidewalk Toronto makes me want to question the starting point: whose idea of a better organisation is the system using?
 
-A suggestion could make sense to management and still miss something important to the people expected to carry it out. I’d like to study how they could correct the suggestion, disagree about its purpose, or decide that nothing should change.
+A suggestion could make sense to management and still miss something important to the people expected to carry it out. I’d like to study how they could correct the suggestion, disagree about its purpose, or decide that nothing should change. Elsewhere in Proxy Society, I’m writing about when sending an AI changes the meaning of an action, especially when someone expects a person.
 
 I’m hoping to develop this through Proxy Society into a PhD. There may also be an architectural question here, around who gets to define a new service in a shared building and who ends up looking after it.
 

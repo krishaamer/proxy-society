@@ -14,7 +14,7 @@ Dear Philip Beesley,
 
 I’m interested in Astrocyte and how someone entering a responsive space understands what it is doing. Could a change in movement or light also help them understand how to stop it?
 
-In haam-pay I work on checking an AI’s proposed payment against what a person has allowed. I’d like to explore the physical side of that question in a PhD based on Proxy Society. A small model could compare a fixed counter with an element that responds when someone changes their mind. We could then ask whether people understand their control over it, or simply notice that something moved.
+In haam-pay I work on checking an AI’s proposed payment against what a person has allowed. I’d like to explore the physical side of that question in a PhD based on Proxy Society. A small model could compare a fixed counter with an element that responds when someone changes their mind. We could then ask whether people understand their control over it, or simply notice that something moved. Alongside this, I’m writing about what an AI should tell the people around it when it acts for someone who is elsewhere.
 
 Would you or a Toronto studio colleague be interested in discussing how we could try that with a small physical model?
 

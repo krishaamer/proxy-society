@@ -14,7 +14,7 @@ Dear Will Elsworthy,
 
 I’m interested in your Robarts reading-room work because of the different ways it makes room for quiet study and conversation.
 
-I’ve been working on the booking service for Repsal, a rehearsal space where people can see availability and send a request, with a coordinator still handling confirmation and exceptions. I’m now asking what changes if an AI can make the request for someone, and hoping to develop it into a PhD based on Proxy Society.
+I’ve been working on the booking service for Repsal, a rehearsal space where people can see availability and send a request, with a coordinator still handling confirmation and exceptions. I’m now asking what changes if an AI can make the request for someone, and hoping to develop it into a PhD based on Proxy Society. I’m also writing about how places such as libraries can keep their public purpose as more decisions about access pass through software.
 
 The question I’d like to try in a reading-room model is quite small: where should that conversation happen? A desk outside the quiet area and an enclosed consultation space inside it might make very different demands on people studying nearby. I’d want to test that without assuming the service is useful just because it completes the booking.
 

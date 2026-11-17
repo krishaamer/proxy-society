@@ -14,7 +14,7 @@ Hello,
 
 I’m preparing a PhD proposal about AI agents and libraries, and I’d like to understand your research process before taking the idea further.
 
-I work on digital services, including a rehearsal-space booking system where a person still confirms the request and handles questions. For Proxy Society, I’m asking what a library needs to keep available when someone can send an agent to do a task for them.
+I work on digital services, including a rehearsal-space booking system where a person still confirms the request and handles questions. For Proxy Society, I’m asking what a library needs to keep available when someone can send an agent to do a task for them. I’m also writing Agent Etiquette, about what we owe other people when we let an AI speak or act for us.
 
 I’m thinking about a small workshop using a model service desk, away from a library branch, where volunteers could try different arrangements and explain what would help them. Your published guidance describes a pause in new research requests and rules out observational research.
 

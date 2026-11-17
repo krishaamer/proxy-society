@@ -16,7 +16,7 @@ I’d like to ask you about an idea for a PhD at TMU. I’m developing Proxy Soc
 
 I work on software and cultural projects, including presenting a documentary archive from Príncipe. I’m interested in using a staged scene and film to work through this question.
 
-Someone has sent an AI to arrange the use of a room. They arrive halfway through, disagree with what it is saying, and want to take over. I’d like to explore how the room, the entrance and the positions of the people affect whether that is possible.
+Someone has sent an AI to arrange the use of a room. They arrive halfway through, disagree with what it is saying, and want to take over. I’d like to explore how the room, the entrance and the positions of the people affect whether that is possible. In Agent Etiquette, I’m also writing about when asking an AI to act for us changes what the action means to someone else.
 
 Your work on architectural agency and performance seems a good place to begin. Would this be something you’d be interested in discussing as a possible research direction?
 

@@ -14,7 +14,7 @@ Hi Professor Lehrer,
 
 I built the World Cleanup Day website, live map and invitation generator. The activities themselves were organized locally. I’m interested in how a tool can support that local participation while leaving people room to decide what they want to do.
 
-I’m taking a related question into Proxy Society, a PhD idea about AI acting on our behalf. For example, an agent could arrange the use of a common room in a residential building. I’d like to understand what the residents themselves would want from that arrangement, including whether they want it at all.
+I’m taking a related question into Proxy Society, a PhD idea about AI acting on our behalf. For example, an agent could arrange the use of a common room in a residential building. I’d like to understand what the residents themselves would want from that arrangement, including whether they want it at all. I’m also thinking about how shared decisions can account for people who use a place but are absent when those decisions are made.
 
 Your work on resident participation and shared space seems very relevant. Would you have time to talk about how to involve residents in shaping the research question? I’m also interested in whether Environmental Studies could be the right home for this work. The building and the relationships around it both matter to me.
 

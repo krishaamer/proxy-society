@@ -16,7 +16,7 @@ I’m working on a PhD idea and wanted to ask you about it. Your work on IBM see
 
 I build websites for cultural institutions, and I also work on tools that help people make data-access requests. With those requests, a website may offer no way forward even though there is another route through the organisation. It has made me interested in how people find the person who can actually help.
 
-For Proxy Society, I’d like to take that question into architecture. When an AI makes a request for someone, where does the decision happen? Can the person understand it, question it, or come in and deal with someone themselves?
+For Proxy Society, I’d like to take that question into architecture. When an AI makes a request for someone, where does the decision happen? Can the person understand it, question it, or come in and deal with someone themselves? I’m also writing about how shared intentions, such as keeping a library public, survive changes in the people and systems carrying them out.
 
 Is there a historical example you think would be a useful place to begin?
 

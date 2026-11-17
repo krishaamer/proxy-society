@@ -16,7 +16,7 @@ Stargazer raises a question I’d like to explore: an AI might understand what s
 
 I’m working on a payment-permission prototype where those steps are kept separate. I’d like to bring the question into a shared physical space as part of Proxy Society, which I’m developing into a PhD proposal.
 
-For example, at a service counter, someone mentions an item and a robot moves to collect it. The system may have understood the words perfectly, even though the person was still asking a question. I’d like to compare ways of making that next step clear, while keeping it easy to change your mind or ask staff for help.
+For example, at a service counter, someone mentions an item and a robot moves to collect it. The system may have understood the words perfectly, even though the person was still asking a question. I’d like to compare ways of making that next step clear, while keeping it easy to change your mind or ask staff for help. I’m also developing a study around MISSING, where people would decide whether an AI’s suggestions describe work their organisation actually needs.
 
 Could I ask your thoughts on an experiment that would distinguish misunderstanding a cue from acting before someone has agreed?
 

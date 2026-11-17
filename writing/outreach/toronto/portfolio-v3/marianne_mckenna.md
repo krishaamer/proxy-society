@@ -16,7 +16,7 @@ I designed and built Viirus Theatre’s public interface, helping people find a 
 
 I’m now exploring a related question through Proxy Society, which I hope to develop into a PhD. If an AI can make arrangements for us, what should still be part of coming to the theatre ourselves?
 
-The Massey Hall renewal seems a useful reference because of the changes around loading and audience circulation. I’d like to compare where an automated service meets the audience and whether it helps someone join the life of the building or sends them through a separate process.
+The Massey Hall renewal seems a useful reference because of the changes around loading and audience circulation. I’d like to compare where an automated service meets the audience and whether it helps someone join the life of the building or sends them through a separate process. In MISSING, I’m also exploring how people could question AI suggestions about what work an organisation needs and who should look after it.
 
 I’d appreciate your thoughts on what a study of this should preserve about arriving for a performance.
 

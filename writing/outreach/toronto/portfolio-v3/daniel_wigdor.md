@@ -16,7 +16,7 @@ I’m working on a PhD idea about AI doing things for us, and your work on input
 
 I’ve been building workflows for data-access requests and travel disruptions, where an agent needs to preserve the choice the person actually made. Getting through the form is only part of that. If it chooses the wrong remedy, someone then has to explain the mistake and find a way back.
 
-For Proxy Society, I’d like to look at what this means in a public building. Imagine correcting an agent at the desk where the problem happened, or being sent to another terminal and joining another queue. I think the layout could make a considerable difference to whether people can recover.
+For Proxy Society, I’d like to look at what this means in a public building. Imagine correcting an agent at the desk where the problem happened, or being sent to another terminal and joining another queue. I think the layout could make a considerable difference to whether people can recover. Another part of Proxy Society asks how people can keep long-held preferences, such as privacy, in place across many separate requests.
 
 Could we talk about how to study the effort of putting things right, including the part that happens away from the screen?
 

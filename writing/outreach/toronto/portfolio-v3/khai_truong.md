@@ -16,7 +16,7 @@ I’m working on Keha, a personal-data project that keeps the original observati
 
 Your work on privacy and the pre-consultation experience seems relevant to the next question I’d like to explore. If an AI summarizes someone’s needs before they speak to a person, how do they get a chance to correct it, especially when the subject is sensitive?
 
-For a PhD proposal based on Proxy Society, I’d like to try this in a staged service-desk setting. Someone could review the account privately or discuss it at the counter, with a person available to help. I’d be interested in what makes correction feel possible and comfortable.
+For a PhD proposal based on Proxy Society, I’d like to try this in a staged service-desk setting. Someone could review the account privately or discuss it at the counter, with a person available to help. I’d be interested in what makes correction feel possible and comfortable. I’m also writing about the work an AI can pass on to another person when it seems to be making life easier for its owner.
 
 Would you have time to talk about how to study that from the person’s point of view?
 

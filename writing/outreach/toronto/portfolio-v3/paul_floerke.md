@@ -14,7 +14,7 @@ Hi Professor Floerke,
 
 I’m interested in TMU’s Architecture PhD and your work on adapting existing buildings.
 
-I work on WiFi.ee, a public-connectivity directory, and am developing Proxy Society around AI acting on our behalf. I’d like to start with a small, removable change to a reception area. How would people know what a machine is doing there, and where could they stop it or ask someone for help?
+I work on WiFi.ee, a public-connectivity directory, and am developing Proxy Society around AI acting on our behalf. I’d like to start with a small, removable change to a reception area. How would people know what a machine is doing there, and where could they stop it or ask someone for help? I’m also writing about how a building can keep commitments such as public access while people change how it is used.
 
 I’m hoping to learn through making and changing the design. Would you have time to talk about how to develop that into a research project, and what would make an experiment like this useful?
 
