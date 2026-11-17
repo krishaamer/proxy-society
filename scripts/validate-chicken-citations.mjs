@@ -11,8 +11,28 @@ assert(offset>=0,"typed member array exists");
 const members=JSON.parse(source.slice(offset+marker.length).trim().replace(/;\s*$/,""));
 const audit=JSON.parse(readFileSync("research/chickens-no-cages/official-2026-speech-audit.json","utf8"));
 const campaign=JSON.parse(readFileSync("research/chickens-no-cages/outreach-2026-11-05.json","utf8"));
-const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-15.json","utf8"));
+const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-17.json","utf8"));
 const firstReading=JSON.parse(readFileSync("research/chickens-no-cages/first-reading-970-2026-11-12.json","utf8"));
+const previousReplies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-15.json","utf8"));
+assert.deepEqual(replies.replies.slice(0,previousReplies.replies.length),previousReplies.replies,"earlier published excerpts and original dates preserved");
+assert.equal(replies.replies.length,11,"eleven separately verified respondents on 17 November");
+const coverage=JSON.parse(readFileSync("research/chickens-no-cages/public-responses-2026-11-17.json","utf8"));
+const coverageCopy=JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-17-coverage-localization/en.json","utf8"));
+const coverageSources=new Map(coverage.sources.map(source=>[source.id,source]));
+assert.equal(coverage.items.length,6,"six attributed public-source summaries");
+assert.equal(new Set(coverage.items.map(item=>item.id)).size,6,"unique source-card anchors");
+for(const item of coverage.items){
+ assert(coverageSources.has(item.sourceId),"source exists for each public summary");
+ assert(coverageCopy[item.titleKey]&&coverageCopy[item.bodyKey],"each summary has reviewed writing");
+ assert(["official","media","ngo","producer"].includes(item.kind),"source role is explicit");
+ assert(item.date===null||/^\d{4}-\d{2}-\d{2}$/.test(item.date),"source publication date is valid");
+ if(item.date===null)assert(item.dateNote,"unknown publication date is explained, not inferred from an event");
+}
+for(const source of coverage.sources){
+ assert.equal(new URL(source.url).protocol,"https:","HTTPS public source");
+ assert(/^[a-f0-9]{64}$/.test(source.sha256??source.webExtractSha256),"retrieval evidence hash retained");
+}
+assert.equal(coverage.companyResponseReview.newResponseToFirstReadingVerified,false,"older producer statements are not labeled as a new reaction");
 assert.equal(firstReading.bill,"970 SE","first-reading record belongs to the correct bill");
 assert.equal(firstReading.sittingDate,"2026-11-11","scheduled sitting date retained");
 assert.equal(firstReading.eventDate,"2026-11-12","overnight debate has its actual event date");

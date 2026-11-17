@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [Chickens, No Cages: eleven verified respondents and public reporting reviewed 17 November](chickens-no-cages/replies-update-2026-11-17.md) · [Official, media, nonprofit and producer sources](chickens-no-cages/public-responses-2026-11-17.md)
+
 - [Chickens, No Cages: first-reading outcome and attributed transcript summary, checked 16 November](chickens-no-cages/first-reading-2026-11-12.md) · [Speech references](chickens-no-cages/first-reading-970-2026-11-12.json)
 
 - [Chickens, No Cages: mailbox and legislation rechecked 15 November; ten respondents unchanged](chickens-no-cages/replies-update-2026-11-15.md) · [Current excerpts](chickens-no-cages/replies-2026-11-15.json)

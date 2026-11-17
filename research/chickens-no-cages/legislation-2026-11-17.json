@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-11-17",
+  "dateConvention": "Both bill pages were retrieved afresh on 17 November. The actual overnight first-reading debate date remains 12 November, established by the separately reviewed full transcript. No second-reading event was present in either retrieved proceedings record.",
+  "bills": [
+    {
+      "number": "970 SE",
+      "source": "https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/",
+      "phase": "Teine lugemine",
+      "status": "Esimene lugemine lõpetatud",
+      "amendmentDeadlineLocal": "2026-11-26T17:15:00+02:00",
+      "timeZone": "Europe/Tallinn",
+      "committeeRapporteur": "Urmas Kruuse",
+      "interpretation": "First reading complete; pending at second-reading stage. The phase label does not establish that a second reading has taken place or that the bill has been adopted."
+    },
+    {
+      "number": "828 SE",
+      "source": "https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/",
+      "phase": "Teine lugemine",
+      "status": "Esimene lugemine lõpetatud",
+      "interpretation": "Separate pending bill, still at the second-reading stage. No new second-reading event is established."
+    }
+  ],
+  "replyCoverage": "A fresh authenticated Gmail review on 17 November verified eleven distinct respondents, including Riina Sikkut’s 16 November reply. The routine acknowledgment and two unrelated commercial messages are excluded.",
+  "previousSnapshot": "legislation-2026-11-16.json",
+  "firstReadingRecord": "first-reading-970-2026-11-12.json"
+}

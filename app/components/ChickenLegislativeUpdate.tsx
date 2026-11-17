@@ -2,6 +2,7 @@ import {getCatalog} from "../localization/catalogs";
 import {localizedTree,translatedObject} from "../localization/render";
 import {sourceLocale, type ActiveLocale} from "../localization/locales";
 import { chickenCampaignCopy } from "../chicken-campaign-copy";
+import ChickenPublicCoverage from "./ChickenPublicCoverage";
 import {
   chickenLegislationChecked, chickenLegislativeDevelopments,
   chickenLegislativeSources, chickenLatestCopy, chickenProcessParticipants, chickenFirstReading
@@ -38,6 +39,7 @@ export default function ChickenLegislativeUpdate({ locale }: { locale: ActiveLoc
           <a href={chickenFirstReading.closingVideoUrl} target="_blank" rel="noopener noreferrer">{reading.firstReadingVideo}</a>
         </div>
       </article>
+      <ChickenPublicCoverage locale={locale} />
       {chickenLegislativeDevelopments.map((event) => (
         <article className={styles.researchRecord} key={event.id}>
           <p className={styles.researchSubject}>

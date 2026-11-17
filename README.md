@@ -1,6 +1,8 @@
 # Proxy Society
 
-Legislation: [first-reading outcome and transcript summary, checked 16 November](research/chickens-no-cages/first-reading-2026-11-12.md). 970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. Amendments remain due 26 November at 17:15 Estonian time. [Mailbox reviewed 15 November](research/chickens-no-cages/replies-update-2026-11-15.md): ten respondents, with original excerpts and reply dates preserved.
+Latest data: [eleven verified respondents, reviewed 17 November](research/chickens-no-cages/replies-update-2026-11-17.md), including Riina Sikkut’s 16 November reply. [Official coverage, media, animal-welfare organisations and producer statements](research/chickens-no-cages/public-responses-2026-11-17.md). Both bill records and the 101-member roster rechecked 17 November.
+
+Legislation: [first-reading outcome and transcript summary, checked 16 November](research/chickens-no-cages/first-reading-2026-11-12.md). 970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. Amendments remain due 26 November at 17:15 Estonian time. [Mailbox reviewed 17 November](research/chickens-no-cages/replies-update-2026-11-17.md): eleven respondents, with original excerpts and reply dates preserved.
 
 **AI acts for us now. What is polite?**
 
@@ -8,7 +10,7 @@ Proxy Society is an independent research and design initiative studying the soci
 
 ## Project workspace
 
-Chickens, No Cages: [ten respondents rechecked on 15 November](writing/chickens-no-cages/2026-11-15-replies.md), including Reili Rand’s 12 November response, following the 101 verified sends. Original Estonian excerpts and the reply counter are maintained separately from earlier parliamentary quotations. Reply status does not imply support for a legal ban.
+Chickens, No Cages: [eleven respondents checked on 17 November](writing/chickens-no-cages/2026-11-17-update.md), including Riina Sikkut’s 16 November response, following the 101 verified sends. Original Estonian excerpts and the reply counter are maintained separately from earlier parliamentary quotations. Reply status does not imply support for a legal ban.
 
 This repository is the home for the entire Proxy Society project: the website, research, contact leads, PhD planning and prepared writing.
 

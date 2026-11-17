@@ -2585,9 +2585,9 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "contacted",
+      "status": "replied",
       "contactedAt": "2026-11-05",
-      "repliedAt": null
+      "repliedAt": "2026-11-16"
     },
     "parliamentarySource": {
       "officialRoster": "https://api.riigikogu.ee/api/plenary-members?lang=ET",
