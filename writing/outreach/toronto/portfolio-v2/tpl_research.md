@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-11-17; Toronto portfolio 2. **Delivery:** Not sent.
 
+**Earlier wording:** [current review draft](../portfolio-v3/tpl_research.md).
+
 **To / channel:** research@tpl.ca
 
 **Route status:** Hold — published project-intake pause; current reopening unconfirmed; process question only

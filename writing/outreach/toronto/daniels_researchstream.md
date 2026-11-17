@@ -2,7 +2,7 @@
 
 **Status:** Unsent; human review required. Prepared 2026-10-13; version 1. **Delivery:** Not sent.
 
-**Earlier October wording:** [current portfolio-based draft](portfolio-v2/daniels_researchstream.md).
+**Earlier October wording:** [current portfolio-based draft](portfolio-v3/daniels_researchstream.md).
 
 **To / channel:** researchstream@daniels.utoronto.ca
 

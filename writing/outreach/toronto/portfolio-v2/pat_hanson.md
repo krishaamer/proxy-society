@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-11-17; Toronto portfolio 2. **Delivery:** Not sent.
 
+**Earlier wording:** [current review draft](../portfolio-v3/pat_hanson.md).
+
 **To / channel:** info@gh3.ca
 
 **Route status:** Published professional route; human review before use

@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-11-17; Toronto portfolio 2. **Delivery:** Not sent.
 
+**Earlier wording:** [current review draft](../portfolio-v3/daniels_researchstream.md).
+
 **To / channel:** researchstream@daniels.utoronto.ca
 
 **Route status:** Published programme enquiry route; human review before use

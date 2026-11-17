@@ -2,7 +2,7 @@
 
 **Status:** Unsent; human review required. Prepared 2026-10-13; version 1. **Delivery:** Not sent.
 
-**Earlier October wording:** [current portfolio-based draft](portfolio-v2/brady_peters.md).
+**Earlier October wording:** [current portfolio-based draft](portfolio-v3/brady_peters.md).
 
 **To / channel:** brady.peters@daniels.utoronto.ca
 

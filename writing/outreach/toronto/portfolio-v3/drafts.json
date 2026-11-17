@@ -1,0 +1,1960 @@
+{
+  "metadata": {
+    "title": "Toronto — revised correspondence, version 3",
+    "prepared_on": "2026-11-17",
+    "timezone": "Asia/Taipei",
+    "status": "Unsent; human review required",
+    "scope": "33 named Toronto people and 3 separately counted institutional routes; six priority emails first",
+    "research_source": "research/phd-contact-map/toronto/contacts.json",
+    "research_snapshot_date": "2026-10-13",
+    "current_route_check_date": "2026-11-17",
+    "brief_source_revision": "8b621c9effe179a9f91463c32e10b6183004d13b",
+    "provenance": "Independent correspondence revision using the current private voice guide, archive-based correspondence addendum and a user-approved professional email as style references. No private source wording or facts copied. Project facts and 17 November route/process checks carried forward from version 2; all new studies, drawings and hardware experiments remain proposed. User review pending; nothing sent.",
+    "priority_ids": [
+      "maria_yablonina",
+      "john_harwood",
+      "claire_zimmerman",
+      "goldie_nejat",
+      "sydney_browne",
+      "brigitte_shim"
+    ],
+    "source_snapshots": [
+      {
+        "path": "app/projects-data.ts",
+        "sha256": "23337739904548908d9bf79500914430f37d1d1af1bd4b2490fa234e28dfab01",
+        "status": "Local working copy reviewed; pending source changes and live publication are not implied"
+      },
+      {
+        "path": "writing/outreach/toronto/portfolio-approaches.md",
+        "sha256": "714c4fcfbff0675164d5f95e7e94c85ed5d820dcdcad3c71ffcaa92b43b1a8fc",
+        "status": "Local working copy reviewed; pending source changes and live publication are not implied"
+      },
+      {
+        "path": "writing/proposals/architecture-of-delegated-presence.md",
+        "sha256": "bfcf7337ceb61dd66f41680d80f06ae9deee60f60eff00292c133e5ff3b65f1e",
+        "status": "Local working copy reviewed; pending source changes and live publication are not implied"
+      },
+      {
+        "path": "writing/propositions/missing-work.md",
+        "sha256": "f1d71cdc02702d18de97ed28aa48f10d090dd8f2d2114adfd76031bada46474c",
+        "status": "Local working copy reviewed; pending source changes and live publication are not implied"
+      }
+    ],
+    "counts": {
+      "named_people": 33,
+      "institutional_referrals": 3,
+      "prepared_texts": 36,
+      "emails": 34,
+      "form_statements": 1,
+      "admissions_discussion_notes": 1,
+      "named_holds": 6,
+      "institutional_holds": 1
+    },
+    "edition": "Current review copy",
+    "supersedes": "writing/outreach/toronto/portfolio-v2/README.md",
+    "voice_reference_fingerprints": [
+      {
+        "label": "Current correspondence guide including November 10 correction",
+        "sha256": "8901ddddf9eb6181eeca916041fbbf98d636dcaa30273e515dbfe9ee820f66c9",
+        "privacy": "Private drafting reference; text not reproduced"
+      },
+      {
+        "label": "Archive-based correspondence addendum",
+        "sha256": "f5cd49a6508487de53117c9544145ccf3ebed287683ca451f8d99b469c1f5eb6",
+        "privacy": "Private drafting reference; text not reproduced"
+      },
+      {
+        "label": "User-approved professional email example",
+        "sha256": "439a7b25945b0573044f01d97c23fa64fed0dc7b6c0b3c227fc387761f613fc1",
+        "privacy": "Private drafting reference; text not reproduced"
+      }
+    ],
+    "editorial_changes": [
+      "Letters rewritten individually around a concrete human question",
+      "No fixed length or paragraph template",
+      "Ordinary greetings and closes; no invented familiarity, reading or experiences",
+      "No em dashes or announced pitch lists in correspondence",
+      "Reading copies start with the letters; supporting checks stay in the source records"
+    ]
+  },
+  "records": [
+    {
+      "id": "maria_yablonina",
+      "kind": "Email",
+      "subject": "PhD idea about robots and shared spaces",
+      "salutation": "Hi Maria,",
+      "body": "Hi Maria,\n\nI’m a designer and developer, and I’m putting together a PhD proposal about AI agents acting for people. I thought you might be a good person to ask because your work with small robots connects the machines themselves to the spaces they work in.\n\nOne of my projects, haam-pay, is a prototype where someone can set limits on what an agent is allowed to spend. I’d like to understand how those limits could work in a building. If a robot is allowed to move a partition, how does someone else in the room know what it’s doing, or ask it to stop?\n\nI’m calling the project Proxy Society. The idea is to make it possible to send an agent to do something for you while keeping places welcoming for people who come themselves.\n\nWould you be open to talking about whether this could fit your research at Daniels?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 153,
+      "portfolio_basis": [
+        "haam-pay permission evaluator/testnet prototype; no robotic integration claimed",
+        "Architecture of Delegated Presence; proposed spatial experiment"
+      ],
+      "first_ask": "Would you be open to talking about whether this could fit your research at Daniels?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Architectural/fabrication robotics is evidenced; proposed delegated civic action is Kris’s extension. Do not imply an existing social/service-robotics project or claim hardware experience.",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/people/core-faculty/maria-yablonina",
+          "finding": "Current Assistant Professor; institutional email published. Designing [with] Machines treats robotic hardware development as part of architectural design/output.",
+          "review_limit": "Primary public page opened and reviewed on 17 November; no response, capacity, funding or project acceptance established."
+        },
+        {
+          "url": "https://www.mariayablonina.com/mobile-robotic-fabrication-system",
+          "finding": "Mobile filament-fabrication project describes semi-autonomous wall-climbing robots using existing surfaces; explicitly ITECH summer 2015.",
+          "review_limit": "Historical project summary reviewed; not current service-robot deployment or full evaluation results. Personal site email differs; prefer current institutional route."
+        },
+        {
+          "url": "https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design",
+          "finding": "Explicit ALD PhD core listing under Building Science/Computation.",
+          "review_limit": "Core listing establishes doctoral programme connection, not willingness or capacity; programme ranks can lag individual profiles."
+        },
+        {
+          "url": "https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd",
+          "finding": "Three core-faculty primary-supervisor preferences; advance contact recommended but prior commitment not required; admissions committee selects.",
+          "review_limit": "Formal application process differs from first enquiry; no user qualification assessment or application prepared."
+        }
+      ],
+      "email": "maria.yablonina@daniels.utoronto.ca",
+      "name": "Maria Yablonina",
+      "institution": "University of Toronto, Daniels Faculty",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://www.daniels.utoronto.ca/people/core-faculty/maria-yablonina",
+      "supervision_evidence": "Explicitly listed among ALD PhD core faculty in Building Science/Computation. Current Assistant Professor role confirmed on personal faculty profile. No individual capacity or funding commitment.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/maria_yablonina.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/maria_yablonina.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_uoft_robots",
+        "toronto_ald_programme"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/maria_yablonina.md",
+      "original_draft_path": "writing/outreach/toronto/maria_yablonina.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "john_harwood",
+      "kind": "Email",
+      "subject": "A PhD question about interfaces and buildings",
+      "salutation": "Dear Professor Harwood,",
+      "body": "Dear Professor Harwood,\n\nI’m working on a PhD idea and wanted to ask you about it. Your work on IBM seems relevant because it connects buildings with the systems that organise what happens inside them.\n\nI build websites for cultural institutions, and I also work on tools that help people make data-access requests. With those requests, a website may offer no way forward even though there is another route through the organisation. It has made me interested in how people find the person who can actually help.\n\nFor Proxy Society, I’d like to take that question into architecture. When an AI makes a request for someone, where does the decision happen? Can the person understand it, question it, or come in and deal with someone themselves?\n\nIs there a historical example you think would be a useful place to begin?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 143,
+      "portfolio_basis": [
+        "Institutional/public information interfaces; HAAM GDPR rights workflows",
+        "No general legal outcome or historical finding claimed"
+      ],
+      "first_ask": "Is there a historical example you think would be a useful place to begin?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Profile/bibliographic description reviewed; no full-book reading or prior relationship assumed. Appropriate first ask is historical counterexample and doctoral fit.",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/people/core-faculty/john-harwood",
+          "finding": "Current Associate Professor and email; architectural history crosses architecture, design, technology and business. Profile identifies The Interface: IBM and the Transformation of Corporate Design.",
+          "review_limit": "Primary public page opened and reviewed on 17 November; no response, capacity, funding or project acceptance established."
+        },
+        {
+          "url": "https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design",
+          "finding": "Explicit ALD core faculty listing under Architectural History and Theory.",
+          "review_limit": "Connection not individual capacity or funding; current programme director is Zimmerman."
+        },
+        {
+          "url": "https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd",
+          "finding": "Programme recommends prospective-supervisor email; no prior commitment required for committee admission.",
+          "review_limit": "This is not a confirmation of research fit, admission or supervision."
+        }
+      ],
+      "email": "John.Harwood@daniels.utoronto.ca",
+      "name": "John Harwood",
+      "institution": "University of Toronto Daniels Faculty",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.daniels.utoronto.ca/people/core-faculty/john-harwood",
+      "supervision_evidence": "Explicitly ALD PhD core faculty in architectural history/theory. Current programme direction belongs to Zimmerman, not Harwood’s historical directorship. No capacity commitment.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/john_harwood.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/john_harwood.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "daniels_ald_framing",
+        "toronto_ald_programme"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/john_harwood.md",
+      "original_draft_path": "writing/outreach/toronto/john_harwood.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "claire_zimmerman",
+      "kind": "Email",
+      "subject": "PhD research on the work around automation",
+      "salutation": "Dear Professor Zimmerman,",
+      "body": "Dear Professor Zimmerman,\n\nI wanted to ask your advice on a PhD idea. Your project The Costs of Architecture seems relevant to something I have been trying to understand through my own work.\n\nI worked on Repsal’s rehearsal-space booking service, where a request still needs a person to confirm it. That person also handles the questions a calendar cannot settle. I’ve been wondering what happens to that work when an AI starts making requests for people.\n\nFor Proxy Society, I’d like to look at this in a building. Someone still has to check a request, explain a mistake or help the person who gets stuck. I’m interested in where that work happens and whether the design makes it easier to see.\n\nDo you think this is something worth exploring through the ALD PhD?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 136,
+      "portfolio_basis": [
+        "Repsal rehearsal-space booking and human confirmation; no measured staffing/efficiency result claimed",
+        "Proposed architectural study of checking, help and responsibility around automated services"
+      ],
+      "first_ask": "Do you think this is something worth exploring through the ALD PhD?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Use current individual Professor title. Costs/labour hook is published current research, not a claim to have read a completed book or evaluated Kris’s MISSING prototype.",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/people/core-faculty/claire-zimmerman",
+          "finding": "Current Professor and ALD PhD director; email published. Current projects include The Costs of Architecture and industrial architecture; biography lists doctoral advisory history.",
+          "review_limit": "Primary public page opened and reviewed on 17 November; no response, capacity, funding or project acceptance established."
+        },
+        {
+          "url": "https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design",
+          "finding": "Core programme director listing and November 23 virtual information session, 9–10 a.m. EST, with Zimmerman.",
+          "review_limit": "Role rank in programme list says Associate Professor while individual page says Professor; use individual profile. Event registration/attendance not arranged; recheck event before action."
+        },
+        {
+          "url": "https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd",
+          "finding": "Materials due December 11, 2026; letters December 18, both 11:59 p.m. EST. Prior supervisor email recommended, commitment unnecessary.",
+          "review_limit": "Application requirements are not user eligibility, available place or funding award."
+        }
+      ],
+      "email": "claire.zimmerman@daniels.utoronto.ca",
+      "name": "Claire Zimmerman",
+      "institution": "University of Toronto Daniels Faculty",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.daniels.utoronto.ca/people/core-faculty/claire-zimmerman",
+      "supervision_evidence": "Current ALD programme director and core doctoral faculty; profile records eleven primary-adviser dissertation committees. Actual current capacity/funding not established.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/claire_zimmerman.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/claire_zimmerman.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "daniels_ald_framing",
+        "toronto_ald_programme"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/claire_zimmerman.md",
+      "original_draft_path": "writing/outreach/toronto/claire_zimmerman.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "goldie_nejat",
+      "kind": "Email",
+      "subject": "A question about saying no to a robot",
+      "salutation": "Dear Professor Nejat,",
+      "body": "Dear Professor Nejat,\n\nI’m working on a PhD proposal about AI agents acting for people, and I wanted to ask you about something that seems important for social robots.\n\nIn a payment prototype I’m building, people can tell an agent what it is allowed to do and change their mind before it acts. I’d like to understand what happens when the agent is physically there. A robot standing at the front of a queue might seem to have more authority than its instructions actually give it.\n\nThis is part of Proxy Society. I’m thinking about a small study in which the robot has the same task but waits in different places. I’d want to understand whether people feel they can refuse or ask a staff member for help.\n\nHow would you begin studying whether people feel free to say no to the robot?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 146,
+      "portfolio_basis": [
+        "haam-pay software permission prototype; no robotics implementation claimed",
+        "Filed Green Filter MA research separate from post-thesis product work"
+      ],
+      "first_ask": "How would you begin studying whether people feel free to say no to the robot?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Methods/critique enquiry can be prepared now. Before a doctoral-supervision approach, pair with factual CV following official robotics outreach guidance; do not claim attachment already exists. No Nejat-specific CV/transcript first-email rule found in reviewed MIE/lab pages.",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.mie.utoronto.ca/faculty_staff/nejat/",
+          "finding": "Current Professor, Canada Research Chair in Robots for Society and ASBLab founder/director; goldie.nejat@utoronto.ca published.",
+          "review_limit": "Primary public page opened and reviewed on 17 November; no response, capacity, funding or project acceptance established."
+        },
+        {
+          "url": "https://asblab.mie.utoronto.ca/",
+          "finding": "Lab highlights Saunderson/Nejat 2021 formal/real-authority persuasion paper and work in socially assistive HRI.",
+          "review_limit": "Lab bibliography/project summary reviewed; no full-paper reading or new empirical results claimed."
+        },
+        {
+          "url": "https://asblab.mie.utoronto.ca/contact-us.html",
+          "finding": "Lab contact page identifies director but still publishes nejat@mie.utoronto.ca.",
+          "review_limit": "Prefer current MIE faculty profile email; alternative route not independently tested."
+        },
+        {
+          "url": "https://www.mie.utoronto.ca/programs/graduate/phd/",
+          "finding": "Direct prospective-supervisor enquiry encouraged; admission needs secured supervisor and funding. Formal application includes CV and academic records.",
+          "review_limit": "No individual place or funding inferred. Reviewed MIE page did not impose a specific first-email attachment requirement."
+        },
+        {
+          "url": "https://robotics.utoronto.ca/news/thinking-about-robotics-grad-studies-at-u-of-t-heres-what-you-need-to-know-to-apply/",
+          "finding": "Official Robotics Institute grad-enquiry guide advises short personalized first email with up-to-date CV; Robotics Institute is not degree-granting.",
+          "review_limit": "General institutional guidance, not a Nejat-specific instruction; no CV prepared or attached. Use degree-granting MIE route for formal doctoral application."
+        }
+      ],
+      "email": "goldie.nejat@utoronto.ca",
+      "name": "Goldie Nejat",
+      "institution": "University of Toronto, Mechanical & Industrial Engineering / ASBLab",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://www.mie.utoronto.ca/faculty_staff/nejat/",
+      "supervision_evidence": "Current MIE core Professor and lab director; MIE offers research PhD with secured-supervisor/funding requirement. No specific acceptance or capacity statement found.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/goldie_nejat.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/goldie_nejat.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_uoft_robots"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/goldie_nejat.md",
+      "original_draft_path": "writing/outreach/toronto/goldie_nejat.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "sydney_browne",
+      "kind": "Email",
+      "subject": "A question about the library visit",
+      "salutation": "Hi Sydney,",
+      "body": "Hi Sydney,\n\nI’m a designer and developer working on a PhD idea, and I wanted to ask you about libraries. You worked on North York Central Library, which seems like a useful place to think about how a service and a shared space fit together.\n\nFor Repsal, I worked on making a rehearsal room easier to find and book. The booking still needs a person to confirm it, and there are all the practical things around actually using the room. That has made me interested in what happens after the online part is finished.\n\nWith Proxy Society, I’m asking what changes when an AI can do that part for someone. A library could make collecting a book very quick, but people also go there to get help, spend time and find something they weren’t looking for.\n\nHow do you decide what should happen at the entrance and what should bring people further into the library?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 158,
+      "portfolio_basis": [
+        "Viirus public interface/frontend/calendar/ticket paths; no AI or revenue claim",
+        "Repsal booking/interface/operational handoff; graphic design credit remains Otto Donner"
+      ],
+      "first_ask": "How do you decide what should happen at the entrance and what should bring people further into the library?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Practice critique/referral route, not verified doctoral supervision. No special enquiry restriction found on reviewed public profile/project pages.",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://dsai.ca/people/sydney-browne/",
+          "finding": "Current Principal; academic/cultural institutional and library programming work. Public HTML200 email-protection markup decoded to sbrowne@dsai.ca.",
+          "review_limit": "Web text obscured mailbox; direct public HTML read completed via approved read-only network access. No private source or delivery test."
+        },
+        {
+          "url": "https://dsai.ca/projects/north-york-central-library/",
+          "finding": "North York Central Library project credits Browne; public atrium/stair, reading spaces, meeting rooms and Creation Loft provide specific design hook.",
+          "review_limit": "Narrative says completed 2019 while project table says 2021. Avoid asserting one completion date. Site/operator permission and authorship by one person not inferred."
+        }
+      ],
+      "email": "sbrowne@dsai.ca",
+      "name": "Sydney Browne",
+      "institution": "Diamond Schmitt",
+      "route_scope": "Named public professional email on Sydney Browne’s official practice biography",
+      "contact_url": "https://dsai.ca/people/sydney-browne/",
+      "supervision_evidence": "No doctoral supervision appointment or authority established in this practice research. Proposed contribution is architectural critique, research-method advice or a referral; degree home, capacity and funding need separate academic verification.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/sydney_browne.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/sydney_browne.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "toronto_library_practice"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/sydney_browne.md",
+      "original_draft_path": "writing/outreach/toronto/sydney_browne.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "brigitte_shim",
+      "kind": "Email",
+      "subject": "Thinking about what makes a place worth visiting",
+      "salutation": "Dear Professor Shim,",
+      "body": "Dear Professor Shim,\n\nI’m a designer and filmmaker developing a PhD idea about why we choose to be somewhere. I’m writing because your work brings the building, its materials and the landscape so close together.\n\nI worked on a digital archive for Segredos da Floresta in Príncipe, where plant records sit alongside films and photographs of people using and passing on their knowledge. A name in a database tells you something. Seeing the person and the place gives you another way to understand it.\n\nFor Proxy Society, I’m thinking about what happens when we can send AI agents to do more things for us. I’d like to use film and architectural models to explore what we still want to experience ourselves, and how a building can make room for that.\n\nWould you be open to a conversation about how this could become an architectural research project?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 149,
+      "portfolio_basis": [
+        "Segredos website/information architecture/media presentation; research/community authorship separately credited",
+        "Swimmable Cities prototype/archived urban proposal; no safety validation or completed architectural fieldwork"
+      ],
+      "first_ask": "Would you be open to a conversation about how this could become an architectural research project?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Prepare architectural critique or suitable doctoral referral. Do not present her as verified ALD PhD primary supervisor or claim available supervision.",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/people/core-faculty/brigitte-shim",
+          "finding": "Current Professor; institutional email and Shim–Sutcliffe principal role; work connects architecture, landscape, interiors and industrial design.",
+          "review_limit": "Older dated jury/award paragraphs remain in bio; avoid treating historical roles as current."
+        },
+        {
+          "url": "https://www.shim-sutcliffe.com/projects/the-integral-house/",
+          "finding": "Integral House (Toronto, 2009) links architecture, music/performance and ravine landscape; oak fins shape entry and landscape views.",
+          "review_limit": "Private collaboratively designed project used as design reference, not site-access request, sole authorship or current venue availability."
+        },
+        {
+          "url": "https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design",
+          "finding": "Brigitte Shim is absent from the reviewed ALD core/affiliated doctoral faculty list.",
+          "review_limit": "Absence from one reviewed list does not prove ineligibility, but general Daniels core-faculty directory must not be equated with ALD primary-supervisor listing."
+        }
+      ],
+      "email": "brigitte.shim@daniels.utoronto.ca",
+      "name": "Brigitte Shim",
+      "institution": "University of Toronto Daniels; Shim-Sutcliffe Architects",
+      "route_scope": "Named published professional academic email on Daniels core-faculty page",
+      "contact_url": "https://www.daniels.utoronto.ca/people/core-faculty/brigitte-shim",
+      "supervision_evidence": "Daniels official core-faculty page identifies Shim as Professor and reports thesis/design studio teaching. This is not the ALD PhD core supervisor list and does not establish doctoral supervisor membership, admission capacity or funding. Proposed first ask is design critique and doctoral-method referral.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/brigitte_shim.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/brigitte_shim.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/brigitte_shim.md",
+      "original_draft_path": "writing/outreach/toronto/brigitte_shim.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "adam_nicklin",
+      "kind": "Email",
+      "subject": "What disappears when we map a city as places to get to?",
+      "salutation": "Dear Adam Nicklin,",
+      "body": "Dear Adam Nicklin,\n\nI’m working on Swimmable Cities, a prototype for finding places to swim, and WiFi.ee, a public connectivity directory. Both raise a question for me about how a map describes a place when much of its value is in what happens after you arrive.\n\nThe Bentway’s rooms and routes seem a useful way to think about this. A route can get someone through the space, but it doesn’t tell us much about where they might pause or find a reason to talk to someone.\n\nI’m hoping to take this into a PhD based on Proxy Society, looking at what changes when AI can act for people who aren’t there. I’d like to compare how a small service point affects movement and informal use depending on where it sits along a public route.\n\nWould you be open to talking about what I might be missing, and which part would be worth studying on the ground?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 160,
+      "portfolio_basis": [
+        "WiFi.ee public infrastructure",
+        "Swimmable Cities prototype",
+        "World Cleanup Day map/invitation delivery"
+      ],
+      "first_ask": "Would you be open to talking about what I might be missing, and which part would be worth studying on the ground?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://publicwork.ca/contact",
+          "finding": "Current official contact publishes info@publicwork.ca and Toronto studio.",
+          "review_limit": "Shared general route; separate hiring text not relevant to research critique."
+        },
+        {
+          "url": "https://publicwork.ca/projects/the-bentway?category=all",
+          "finding": "Project credits PUBLIC WORK as design team lead, names Adam Nicklin on team and multiple collaborators.",
+          "review_limit": "No sole authorship, all-phase completion, site access or current programme permission inferred."
+        }
+      ],
+      "source_notes": "No measured encounter dataset or current Toronto field study exists. World Cleanup movement outcomes not attributed to website.",
+      "email": "info@publicwork.ca",
+      "name": "Adam Nicklin",
+      "institution": "PUBLIC WORK",
+      "route_scope": "Shared practice office email; request routing to the named architect, not a personal mailbox",
+      "contact_url": "https://publicwork.ca/contact",
+      "supervision_evidence": "No doctoral supervision appointment or authority established in this practice research. Proposed contribution is architectural critique, research-method advice or a referral; degree home, capacity and funding need separate academic verification.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/adam_nicklin.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/adam_nicklin.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/adam_nicklin.md",
+      "original_draft_path": "writing/outreach/toronto/adam_nicklin.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "alex_mihailidis",
+      "kind": "Email",
+      "subject": "Keeping a person’s own account in an assistive system",
+      "salutation": "Dear Professor Mihailidis,",
+      "body": "Dear Professor Mihailidis,\n\nI’m interested in your HomeLab and CareLab because I’d like to understand assistance in the setting where someone actually uses it.\n\nIn Keha, a personal health-record project I’m working on, I keep the original observations separate from calculations and interpretation. It has led me to a question for Proxy Society: when an AI explains someone’s needs to another person, how can they check the explanation and take over if it gets them wrong?\n\nI’m looking at this as a possible PhD direction. I’d start with made-up records and a model of a service counter, where people could try different ways of getting help or correcting what the agent says. I’d want their account of what felt helpful to shape the work.\n\nWould you have time to discuss how people could help design that study, and whether it fits Rehabilitation Sciences or would make more sense with an architecture supervisor?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 156,
+      "portfolio_basis": [
+        "Keha provenance-first personal data product",
+        "Proxy Society proposed spatial-assistance study"
+      ],
+      "first_ask": "Would you have time to discuss how people could help design that study, and whether it fits Rehabilitation Sciences or would make more sense with an architecture supervisor?",
+      "route_status": "Hold: preparation; first faculty approach requires factual CV and academic transcripts",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://rsi.utoronto.ca/faculty/alex-mihailidis",
+          "finding": "Current RSI faculty page publishes alex.mihailidis@utoronto.ca, Professor and Accepting Students: Yes.",
+          "review_limit": "Invitation to inquire, not individual capacity or funding commitment."
+        },
+        {
+          "url": "https://rsi.utoronto.ca/finding-supervisor",
+          "finding": "Initial outreach guidance requires academic transcripts and updated CV; international applicants must identify supervisor before application.",
+          "review_limit": "Draft held until factual CV/transcripts paired privately; no qualification assessment or attachments prepared."
+        }
+      ],
+      "source_notes": "No clinical trial, diagnosis, therapeutic efficacy or real health records included; materials hold preserved.",
+      "email": "alex.mihailidis@utoronto.ca",
+      "name": "Alex Mihailidis",
+      "institution": "University of Toronto, Occupational Science & Occupational Therapy / Rehabilitation Sciences Institute / IATSL",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://rsi.utoronto.ca/faculty/alex-mihailidis",
+      "supervision_evidence": "RSI lists Mihailidis as PhD faculty and Accepting Students: Yes. First supervisor outreach asks for academic transcripts and updated CV/resume; current materials unprepared. International applicants require supervisor confirmation before submission. No current project acceptance, funding or capacity commitment.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/alex_mihailidis.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/alex_mihailidis.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_uoft_robots"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/alex_mihailidis.md",
+      "original_draft_path": "writing/outreach/toronto/alex_mihailidis.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "anastasia_kuzminykh",
+      "kind": "Email",
+      "subject": "Knowing what an AI conversation has agreed to",
+      "salutation": "Hi Professor Kuzminykh,",
+      "body": "Hi Professor Kuzminykh,\n\nI’m working on Ziran, a shopping decision tool that grew out of my Green Filter research. It helps someone consider a purchase, but the decision to buy remains with them.\n\nYour conversational information-architecture work seems relevant to what I’d like to study next. If someone talks to an AI about using a community room, how do they know when they are exploring possibilities and when a booking has actually been made? Could a visible record they can change or cancel help?\n\nI’m developing this idea as a possible PhD, as part of my Proxy Society research. Would you be interested in talking about how to test whether people understand what they have agreed to?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 123,
+      "portfolio_basis": [
+        "Green Filter filed thesis/evaluated prototypes separate from Ziran post-thesis product; app/projects-data.ts decision support stops before autonomous purchase."
+      ],
+      "first_ask": "Would you be interested in talking about how to test whether people understand what they have agreed to?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.cookie.group/positions-contact",
+          "finding": "Current all-enquiries route names Prof. Kuzminykh and anastasia.kuzminykh@utoronto.ca.",
+          "review_limit": "Advertised position is an enrolled Master of Information thesis opening, not a verified PhD vacancy."
+        }
+      ],
+      "source_notes": "No claim of applying to the advertised master’s opening or existing doctoral place. Current capacity remains a question.",
+      "email": "anastasia.kuzminykh@utoronto.ca",
+      "name": "Anastasia Kuzminykh",
+      "institution": "University of Toronto, Faculty of Information / COoKIE Group",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://www.cookie.group/positions-contact",
+      "supervision_evidence": "COoKIE lists current Information PhD researchers; iSchool permits enquiries to faculty absent from its non-comprehensive 2027–28 list. Advertised lab opening is an enrolled-MI thesis, not PhD vacancy.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/anastasia_kuzminykh.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/anastasia_kuzminykh.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_ischool"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/anastasia_kuzminykh.md",
+      "original_draft_path": "writing/outreach/toronto/anastasia_kuzminykh.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "andrew_frontini",
+      "kind": "Contact-form statement",
+      "subject": "A question about Albion and the reasons people visit a library",
+      "salutation": "Dear Andrew Frontini,",
+      "body": "Dear Andrew Frontini,\n\nThe decision to keep Albion’s existing library open during construction seems important to a question I’m trying to develop. People still needed that place while its replacement was being made.\n\nI’m a designer and developer, and my work includes the online exhibition 100 Objects from Finland and the public Wi-Fi directory WiFi.ee. I’ve been thinking about how making something easier to find or request connects to what people can actually do when they arrive.\n\nI’m now developing a PhD proposal through Proxy Society about AI acting for someone who isn’t there. A library seems a useful place to ask what people might lose if collection becomes easier but the visit disappears, including the chance to ask for help or spend time in a shared room.\n\nCould you or someone from the Albion team share your thoughts on what I should pay attention to in that journey?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 153,
+      "portfolio_basis": [
+        "100 Objects from Finland digital exhibition delivery",
+        "WiFi.ee public connectivity infrastructure"
+      ],
+      "first_ask": "Could you or someone from the Albion team share your thoughts on what I should pay attention to in that journey?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://perkinswill.com/person/andrew-frontini/",
+          "finding": "Current named profile contains Say hello to Andrew form; title Principal, Design Director Ontario.",
+          "review_limit": "No verified professional email published; sender fields/select and JavaScript anti-spam require human review. No form submitted."
+        },
+        {
+          "url": "https://perkinswill.com/project/albion-library/",
+          "finding": "Project description confirms consultation avoided two-year closure through adjacent new-building approach.",
+          "review_limit": "Collaborative practice project; no site/operator permission or client introduction implied."
+        }
+      ],
+      "source_notes": "Curators/producer retain collection authorship; sender’s online product contribution distinguished. Form text only, not email.",
+      "email": "",
+      "name": "Andrew Frontini",
+      "institution": "Perkins&Will",
+      "route_scope": "Public Say hello to Andrew form on his official profile; human review and accurate sender details needed before submission",
+      "contact_url": "https://perkinswill.com/person/andrew-frontini/#contact-form",
+      "supervision_evidence": "Official bio reports visiting-critic activity at architecture schools. This does not establish a current doctoral supervisor appointment or capacity; inquiry is for design critique and a doctoral-method referral.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/andrew_frontini.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/andrew_frontini.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "toronto_library_practice"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/andrew_frontini.md",
+      "original_draft_path": "writing/outreach/toronto/andrew_frontini.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "anne_mcilroy",
+      "kind": "Email",
+      "subject": "Whose needs become the brief for a shared building?",
+      "salutation": "Dear Anne McIlroy,",
+      "body": "Dear Anne McIlroy,\n\nWorking on the Estonian Academy of Arts platform has made me interested in how an institution decides what its public interface should make possible. Different departments and visitors can have quite different ideas about what matters.\n\nYour campus-planning work seems relevant to a PhD question I’m developing as part of Proxy Society. I’d like to understand how an AI-assisted service could be shaped by the people who use the building. Before drawing it, how would we find out what students and staff actually want, including where they disagree?\n\nCould we talk about how you work through that disagreement before it becomes fixed in a plan?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 112,
+      "portfolio_basis": [
+        "EKA institutional platform implementation",
+        "MISSING organisational diagnosis / proposed authorisation study"
+      ],
+      "first_ask": "Could we talk about how you work through that disagreement before it becomes fixed in a plan?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.brookmcilroy.com/contact",
+          "finding": "Current General mailbox info@brookmcilroy.com and Toronto office published.",
+          "review_limit": "Shared practice route, not personal mailbox."
+        },
+        {
+          "url": "https://www.brookmcilroy.com/projects/vicu-learning-centre",
+          "finding": "Published design connects gateway, student common, public consultation and academic/administration programme.",
+          "review_limit": "No completion status confirmed; Anne’s master-planning connection is not sole authorship of this building."
+        }
+      ],
+      "source_notes": "EKA visual identity belongs to Stuudio Stuudio; sender’s platform/interface role distinct. No campus consultation or diagnosis performed.",
+      "email": "info@brookmcilroy.com",
+      "name": "Anne McIlroy",
+      "institution": "Brook McIlroy",
+      "route_scope": "Shared practice office email; request routing to the named architect, not a personal mailbox",
+      "contact_url": "https://www.brookmcilroy.com/contact",
+      "supervision_evidence": "No doctoral supervision appointment or authority established in this practice research. Proposed contribution is architectural critique, research-method advice or a referral; degree home, capacity and funding need separate academic verification.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/anne_mcilroy.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/anne_mcilroy.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/anne_mcilroy.md",
+      "original_draft_path": "writing/outreach/toronto/anne_mcilroy.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "brady_peters",
+      "kind": "Email",
+      "subject": "A question about sound in shared spaces",
+      "salutation": "Hi Professor Peters,",
+      "body": "Hi Professor Peters,\n\nI’m putting together a PhD proposal and wanted to ask you about sound. If an AI starts speaking for someone at a public counter, everyone nearby has to share that conversation too. Where could it happen without making the room harder to use?\n\nI’ve designed interfaces for Viirus Theatre, helping people find a performance and get to the tickets. Proxy Society takes some of those questions about access into the building itself. I’d like to compare an open counter with a quieter place beside it, keeping the same exchange in both.\n\nYour work with acoustics and architectural design seems very relevant here. Would you have time for a short conversation about what I should listen for, and how to make this into a useful design experiment?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 135,
+      "portfolio_basis": [
+        "Viirus cultural interface delivery; app/projects-data.ts My Voice is writing/representation, not acoustic evidence."
+      ],
+      "first_ask": "Would you have time for a short conversation about what I should listen for, and how to make this into a useful design experiment?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/people/core-faculty/brady-peters",
+          "finding": "Current Associate Professor/Associate Dean, Programs; brady.peters@daniels.utoronto.ca; acoustics/simulation/fabrication interests.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "Role and email checked live; bibliography/profile reviewed, not full books. No existing acoustic study or prototype claimed.",
+      "email": "brady.peters@daniels.utoronto.ca",
+      "name": "Brady Peters",
+      "institution": "University of Toronto Daniels Faculty",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.daniels.utoronto.ca/people/core-faculty/brady-peters",
+      "supervision_evidence": "Explicit ALD PhD core faculty under Building Science/Computation. Current profile Associate Professor supersedes older programme Assistant Professor wording. No funded opening verified.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/brady_peters.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/brady_peters.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "toronto_ald_programme"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/brady_peters.md",
+      "original_draft_path": "writing/outreach/toronto/brady_peters.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "christoph_becker",
+      "kind": "Email",
+      "subject": "Who decides what work is missing?",
+      "salutation": "Dear Professor Becker,",
+      "body": "Dear Professor Becker,\n\nI’m developing a project called MISSING that reads a company’s public information and suggests work it might be overlooking. Your work on Sidewalk Toronto makes me want to question the starting point: whose idea of a better organisation is the system using?\n\nA suggestion could make sense to management and still miss something important to the people expected to carry it out. I’d like to study how they could correct the suggestion, disagree about its purpose, or decide that nothing should change.\n\nI’m hoping to develop this through Proxy Society into a PhD. There may also be an architectural question here, around who gets to define a new service in a shared building and who ends up looking after it.\n\nWould you be open to talking about how to involve the people affected in defining that purpose, and whether this could become an Information PhD project?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 153,
+      "portfolio_basis": [
+        "MISSING diagnosis product",
+        "MISSING proposed qualitative pilot",
+        "Humanity’s Backlog questions about useful work"
+      ],
+      "first_ask": "Would you be open to talking about how to involve the people affected in defining that purpose, and whether this could become an Information PhD project?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://justsustainabilitydesign.org/contact/",
+          "finding": "Lab publishes christoph.becker@utoronto.ca for collaboration enquiries.",
+          "review_limit": "Shared published research invitation does not establish capacity, funding or endorsement."
+        },
+        {
+          "url": "https://justsustainabilitydesign.org/lab/",
+          "finding": "Prospective PhD section directs applicants to Information programme and asks them to review programme information before reaching out.",
+          "review_limit": "General programme/funding language is not an individual offer; current applicant eligibility unknown."
+        }
+      ],
+      "source_notes": "MISSING diagnosis is described separately from proposed purpose-setting/authorisation study; no participants/findings claimed.",
+      "email": "christoph.becker@utoronto.ca",
+      "name": "Christoph Becker",
+      "institution": "University of Toronto, Faculty of Information and School of the Environment / Just Sustainability Design Lab",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://justsustainabilitydesign.org/contact/",
+      "supervision_evidence": "Lab invites specific prospective PhD enquiries after admissions review and lists Information doctoral researchers. Becker absent from non-comprehensive 2027–28 iSchool named list; individual availability/funding must be confirmed.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/christoph_becker.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/christoph_becker.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_ischool"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/christoph_becker.md",
+      "original_draft_path": "writing/outreach/toronto/christoph_becker.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "daniel_wigdor",
+      "kind": "Email",
+      "subject": "What does it take to undo an agent’s mistake?",
+      "salutation": "Dear Professor Wigdor,",
+      "body": "Dear Professor Wigdor,\n\nI’m working on a PhD idea about AI doing things for us, and your work on input errors and recovery costs seems very relevant.\n\nI’ve been building workflows for data-access requests and travel disruptions, where an agent needs to preserve the choice the person actually made. Getting through the form is only part of that. If it chooses the wrong remedy, someone then has to explain the mistake and find a way back.\n\nFor Proxy Society, I’d like to look at what this means in a public building. Imagine correcting an agent at the desk where the problem happened, or being sent to another terminal and joining another queue. I think the layout could make a considerable difference to whether people can recover.\n\nCould we talk about how to study the effort of putting things right, including the part that happens away from the screen?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 152,
+      "portfolio_basis": [
+        "HAAM GDPR",
+        "FI306 rights / recovery workflow"
+      ],
+      "first_ask": "Could we talk about how to study the effort of putting things right, including the part that happens away from the screen?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://media.utoronto.ca/bluebook/daniel-wigdor/",
+          "finding": "Current institutional page publishes Professor, St. George CS and daniel@dgp.toronto.edu.",
+          "review_limit": "Academic professional route, not a reply or available place; error-study DOI retained from earlier primary publication check."
+        }
+      ],
+      "source_notes": "No private travel details, legal outcomes or measured general recovery findings are included. New civic mock-up/study is proposed.",
+      "email": "daniel@dgp.toronto.edu",
+      "name": "Daniel Wigdor",
+      "institution": "University of Toronto, Computer Science / Dynamic Graphics Project",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://media.utoronto.ca/bluebook/daniel-wigdor/",
+      "supervision_evidence": "Current doctoral students listed and focused research enquiries invited on own profile; institutional source confirms Professor/St. George. CS research doctorate exists; current capacity/funding unknown.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/daniel_wigdor.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/daniel_wigdor.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_dgp"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/daniel_wigdor.md",
+      "original_draft_path": "writing/outreach/toronto/daniel_wigdor.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "fanny_chevalier",
+      "kind": "Email",
+      "subject": "Helping people judge an AI recommendation",
+      "salutation": "Hi Professor Chevalier,",
+      "body": "Hi Professor Chevalier,\n\nI worked on Green Filter, a research project about shopping decisions and sustainability. In the later Ziran product, I’ve been trying to show which information is verified and which parts come from an AI inference. I want people to have enough context to disagree with the recommendation.\n\nYour work on how information and framing affect resource-allocation decisions seems relevant to a question I’d like to take further. If an AI reserves a shared room for someone, how should the other people using that room understand the decision and question it?\n\nI’m developing this through Proxy Society, with the aim of doing a PhD. I’d like to compare how the information is shown, and where people encounter it in the room.\n\nWould you be open to discussing how I could study whether people understand the decision, rather than assuming that accepting it means they understand it?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 154,
+      "portfolio_basis": [
+        "Green Filter filed thesis vs later product; app/projects-data.ts Ziran/Keha provenance layers; synthetic examples only."
+      ],
+      "first_ask": "Would you be open to discussing how I could study whether people understand the decision, rather than assuming that accepting it means they understand it?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://web.cs.toronto.edu/people/faculty-directory",
+          "finding": "Current institutional directory publishes Associate Professor and fanny@cs.toronto.edu.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        },
+        {
+          "url": "https://www.cs.utoronto.ca/~fanny/",
+          "finding": "Current Associate Professor of CS/Statistics; visualization research and work bibliography reviewed.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "No raw health data or new fairness result claimed; no requirement inferred from ranking/statistics appointment.",
+      "email": "fanny@cs.toronto.edu",
+      "name": "Fanny Chevalier",
+      "institution": "University of Toronto, Computer Science and Statistics / Dynamic Graphics Project",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://www.cs.utoronto.ca/~fanny/",
+      "supervision_evidence": "Current PhD advisees explicitly listed; CS research doctorate available. Statistics appointment not treated as proof of a separately secured doctoral home or available slot.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/fanny_chevalier.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/fanny_chevalier.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_dgp"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/fanny_chevalier.md",
+      "original_draft_path": "writing/outreach/toronto/fanny_chevalier.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "heather_dubbeldam",
+      "kind": "Email",
+      "subject": "Trying an idea in public before giving it permanent space",
+      "salutation": "Dear Heather Dubbeldam,",
+      "body": "Dear Heather Dubbeldam,\n\nI wanted to ask your team about Park(ing) Day Toronto and what a temporary space can teach us about the things people want to do together.\n\nI built World Cleanup Day’s website, live map and invitation generator, while local teams organised their own events. I’m interested in that connection between a digital tool and people actually coming together, and I’m now developing a PhD proposal called Proxy Society about AI taking part on our behalf.\n\nI’d like to try a small public-space model where an agent handles a task for someone who is absent, while people can still arrive, talk and stay. Perhaps moving the service point into or away from a seating area would tell us something about who feels welcome and what gets interrupted.\n\nCould your team put me in touch with Heather or a colleague who might help me think through what a temporary installation could teach us?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 158,
+      "portfolio_basis": [
+        "World Cleanup Day website/live map/invitation generator delivery",
+        "Swimmable Cities / proposed social-permeability field method"
+      ],
+      "first_ask": "Could your team put me in touch with Heather or a colleague who might help me think through what a temporary installation could teach us?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://dubbeldam.ca/projects/parking-day/",
+          "finding": "Current official project page names Dubbeldam as Toronto organiser, describes permanent four-space parkette and publishes hello@parkingdaytoronto.ca for activation enquiries.",
+          "review_limit": "Shared coordinator route; request routing/critique, no assumed future event, grant, installation permission or slot."
+        }
+      ],
+      "source_notes": "No movement-scale outcome attributed to website delivery; no public-space installation or observations completed. Coordinate shared event route; one initial enquiry only.",
+      "email": "hello@parkingdaytoronto.ca",
+      "name": "Heather Dubbeldam",
+      "institution": "Dubbeldam Architecture + Design",
+      "route_scope": "Shared Park(ing) Day Toronto activation-inquiry mailbox; request routing to Heather Dubbeldam or the appropriate prototyping colleague",
+      "contact_url": "https://dubbeldam.ca/projects/parking-day/",
+      "supervision_evidence": "No doctoral supervision appointment or authority established in this practice research. Proposed contribution is architectural critique, research-method advice or a referral; degree home, capacity and funding need separate academic verification.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/heather_dubbeldam.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/heather_dubbeldam.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/heather_dubbeldam.md",
+      "original_draft_path": "writing/outreach/toronto/heather_dubbeldam.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "khai_truong",
+      "kind": "Email",
+      "subject": "Letting someone correct what an AI says about them",
+      "salutation": "Hi Professor Truong,",
+      "body": "Hi Professor Truong,\n\nI’m working on Keha, a personal-data project that keeps the original observations separate from calculations and interpretation. I want it to remain possible to go back and see where an account of someone came from.\n\nYour work on privacy and the pre-consultation experience seems relevant to the next question I’d like to explore. If an AI summarizes someone’s needs before they speak to a person, how do they get a chance to correct it, especially when the subject is sensitive?\n\nFor a PhD proposal based on Proxy Society, I’d like to try this in a staged service-desk setting. Someone could review the account privately or discuss it at the counter, with a person available to help. I’d be interested in what makes correction feel possible and comfortable.\n\nWould you have time to talk about how to study that from the person’s point of view?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 153,
+      "portfolio_basis": [
+        "app/projects-data.ts Keha and HAAM GDPR provenance/negative-intent rules; synthetic non-clinical request and new study proposal."
+      ],
+      "first_ask": "Would you have time to talk about how to study that from the person’s point of view?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.cs.utoronto.ca/~khai/",
+          "finding": "Current Professor; khai@cs.toronto.edu rendered obfuscated by inserted images but explicit components published; privacy/autonomy and 2026 pre-consultation paper listed.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "No clinical validation, medical advice, participant data or real health-record disclosure proposed.",
+      "email": "khai@cs.toronto.edu",
+      "name": "Khai N. Truong",
+      "institution": "University of Toronto, Computer Science",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://www.cs.utoronto.ca/~khai/",
+      "supervision_evidence": "Current profile explicitly lists PhD students; research CS PhD route verified. No personal capacity, funding or cross-faculty arrangement confirmed.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/khai_truong.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/khai_truong.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_dgp"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/khai_truong.md",
+      "original_draft_path": "writing/outreach/toronto/khai_truong.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "leila_farah",
+      "kind": "Email",
+      "subject": "Shopping, markets and what an agent might miss",
+      "salutation": "Hi Professor Farah,",
+      "body": "Hi Professor Farah,\n\nI worked on Green Filter, a research project about helping people make shopping decisions that fit their values. I’m now wondering what happens to the visit itself when an AI can collect things for someone.\n\nYour work on market halls seems a good place to ask this. A visit can be where someone learns from a vendor, changes their mind or meets another person. I’d like to understand how a market could make delegation useful while keeping those possibilities open.\n\nI’m developing the idea into a PhD proposal based on Proxy Society. Would you be interested in discussing how to begin that research with the people using a market, and whether it could fit TMU?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 124,
+      "portfolio_basis": [
+        "Green Filter filed thesis/evaluated prototypes versus later Ziran product; app/projects-data.ts distinguishes those stages."
+      ],
+      "first_ask": "Would you be interested in discussing how to begin that research with the people using a market, and whether it could fit TMU?",
+      "route_status": "Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/",
+          "finding": "Current profile publishes leila.farah@torontomu.ca and Mobs & Microbes bibliography.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        },
+        {
+          "url": "https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/",
+          "finding": "Farah listed for market halls/community participation; CV+brief required for first communication.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "Preparation hold retained for actual CV+brief. No full book reading, market study or medical finding claimed.",
+      "email": "leila.farah@torontomu.ca",
+      "name": "Leila Marie Farah",
+      "institution": "Toronto Metropolitan University, Department of Architectural Science",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/",
+      "supervision_evidence": "Explicit current Architecture PhD supervisor list names Farah for market halls, community participation and inclusive design; no capacity or award commitment.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/leila_farah.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/leila_farah.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "tmu_design_supervisors"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/leila_farah.md",
+      "original_draft_path": "writing/outreach/toronto/leila_farah.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "lisa_landrum",
+      "kind": "Email",
+      "subject": "A PhD idea about arriving and taking over from an AI",
+      "salutation": "Hi Professor Landrum,",
+      "body": "Hi Professor Landrum,\n\nI’d like to ask you about an idea for a PhD at TMU. I’m developing Proxy Society, which asks what happens when AI can go through parts of everyday life for us, and what we still want to be there for ourselves.\n\nI work on software and cultural projects, including presenting a documentary archive from Príncipe. I’m interested in using a staged scene and film to work through this question.\n\nSomeone has sent an AI to arrange the use of a room. They arrive halfway through, disagree with what it is saying, and want to take over. I’d like to explore how the room, the entrance and the positions of the people affect whether that is possible.\n\nYour work on architectural agency and performance seems a good place to begin. Would this be something you’d be interested in discussing as a possible research direction?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 153,
+      "portfolio_basis": [
+        "Public HAAM Segredos case: website/information architecture/documentary presentation, not ownership of community knowledge or research coordination; app/projects-data.ts representation cases."
+      ],
+      "first_ask": "Would this be something you’d be interested in discussing as a possible research direction?",
+      "route_status": "Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/",
+          "finding": "Current Professor/Architect; lisa.landrum@torontomu.ca; agency/performance interests and cited chapter listed.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        },
+        {
+          "url": "https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/",
+          "finding": "Landrum listed; first communication requires CV and brief description of proposed research.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "Preparation hold remains: pair with factual CV and brief before first supervisor enquiry. No attachment or materials already prepared claimed.",
+      "email": "lisa.landrum@torontomu.ca",
+      "name": "Lisa Landrum",
+      "institution": "Toronto Metropolitan University, Department of Architectural Science",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/",
+      "supervision_evidence": "Current Architecture PhD supervisor list names Landrum; former doctoral leadership at Manitoba is historical supplementary evidence. Listing does not establish available capacity.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/lisa_landrum.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/lisa_landrum.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "tmu_design_supervisors"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/lisa_landrum.md",
+      "original_draft_path": "writing/outreach/toronto/lisa_landrum.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "marianne_mckenna",
+      "kind": "Email",
+      "subject": "What should remain part of arriving at a theatre?",
+      "salutation": "Dear Marianne McKenna,",
+      "body": "Dear Marianne McKenna,\n\nI designed and built Viirus Theatre’s public interface, helping people find a performance and understand how to attend it: https://www.haam.co/en/case-studies/viirus.\n\nI’m now exploring a related question through Proxy Society, which I hope to develop into a PhD. If an AI can make arrangements for us, what should still be part of coming to the theatre ourselves?\n\nThe Massey Hall renewal seems a useful reference because of the changes around loading and audience circulation. I’d like to compare where an automated service meets the audience and whether it helps someone join the life of the building or sends them through a separate process.\n\nI’d appreciate your thoughts on what a study of this should preserve about arriving for a performance.\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 126,
+      "portfolio_basis": [
+        "Viirus Theatre frontend/cultural discovery/ticket paths/accessibility delivery"
+      ],
+      "first_ask": "I’d appreciate your thoughts on what a study of this should preserve about arriving for a performance.",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.kpmb.com/person/marianne-mckenna/",
+          "finding": "Current official profile names Founding Partner and publishes info@kpmb.com in Toronto office footer; identifies Massey Hall leadership.",
+          "review_limit": "Shared office route; no personal mailbox or PhD authority inferred."
+        },
+        {
+          "url": "https://www.kpmb.com/project/massey-hall-renovation-and-expansion/",
+          "finding": "Project page credits KPMB architecture/interiors and GBCA heritage consultancy.",
+          "review_limit": "Design reference, not claim of sole authorship or venue cooperation."
+        }
+      ],
+      "source_notes": "No Viirus AI deployment or measured ticket-revenue/efficiency result claimed. Arrival sequence/model remains proposed.",
+      "email": "info@kpmb.com",
+      "name": "Marianne McKenna",
+      "institution": "KPMB Architects",
+      "route_scope": "Shared practice office email; request routing to the named architect, not a personal mailbox",
+      "contact_url": "https://www.kpmb.com/person/marianne-mckenna/",
+      "supervision_evidence": "Current practice bio reports a past visiting professorship at Yale and mentoring/advisory work. No current doctoral supervisor authority, programme membership, capacity or funding established; contribution proposed is design critique/referral.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/marianne_mckenna.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/marianne_mckenna.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/marianne_mckenna.md",
+      "original_draft_path": "writing/outreach/toronto/marianne_mckenna.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "matti_siemiatycki",
+      "kind": "Email",
+      "subject": "Who would look after an AI service in a public building?",
+      "salutation": "Hi Professor Siemiatycki,",
+      "body": "Hi Professor Siemiatycki,\n\nI’m developing MISSING, which uses public information to suggest work an organization may need. People inside the organization still have to decide whether those suggestions make sense and who could take responsibility for them.\n\nI’d like to ask a related question through a PhD: if an AI service becomes part of a public building, whose job is it when something goes wrong? I want to follow one proposed service through the building and understand where the responsibilities fall, including the extra work people may inherit.\n\nYour infrastructure research seems very relevant. Could you suggest a useful case to begin with, and whether this could be developed within Planning? The project is part of Proxy Society, my research on AI acting on people’s behalf.\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 132,
+      "portfolio_basis": [
+        "app/projects-data.ts WiFi.ee and current local MISSING framing; diagnosis product distinct from proposed authorization study."
+      ],
+      "first_ask": "Could you suggest a useful case to begin with, and whether this could be developed within Planning?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://media.utoronto.ca/bluebook/matthew-siemiatycki/",
+          "finding": "Current Professor, Geography/Planning, St. George; matti.siemiatycki@utoronto.ca; infrastructure/partnership expertise listed.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "No actual institution responsibility mapping, accepted mandate, implemented authorization workflow or capacity commitment claimed.",
+      "email": "matti.siemiatycki@utoronto.ca",
+      "name": "Matti Siemiatycki",
+      "institution": "University of Toronto, Department of Geography and Planning / Infrastructure Institute",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://media.utoronto.ca/bluebook/matthew-siemiatycki/",
+      "supervision_evidence": "ALD affiliated faculty listing; current Professor Geography/Planning and Institute director documented. Planning PhD expects applicant-secured supervisor; exact current named authorization and capacity not established.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/matti_siemiatycki.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/matti_siemiatycki.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "utoronto_planning_contacts"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/matti_siemiatycki.md",
+      "original_draft_path": "writing/outreach/toronto/matti_siemiatycki.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "pat_hanson",
+      "kind": "Email",
+      "subject": "A service point in a place people can simply stay",
+      "salutation": "Dear Pat Hanson,",
+      "body": "Dear Pat Hanson,\n\nI’m developing a PhD idea called Proxy Society about AI acting for people who aren’t there. Love Park Pavilion’s open edges seem a useful way to think about what this might change for people who do arrive.\n\nMy work on WiFi.ee and Swimmable Cities concerns access to public places and resources. I’d like to try a small model where a service point moves between an enclosed edge and an open passage, and see what happens to waiting, movement and the space left for people to stay.\n\nCould you share your thoughts on where such a service could sit without taking over the space around it?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 112,
+      "portfolio_basis": [
+        "WiFi.ee public connectivity and uncertainty",
+        "Swimmable Cities prototype / public-space proposal"
+      ],
+      "first_ask": "Could you share your thoughts on where such a service could sit without taking over the space around it?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.gh3.ca/contact",
+          "finding": "Current General Inquiries route info@gh3.ca and Toronto office published.",
+          "review_limit": "Shared practice routing only; no project access or personal response established."
+        },
+        {
+          "url": "https://www.gh3.ca/work/love-park-pavilion",
+          "finding": "Project page describes porous arched perimeter, credits landscape/pavilion separately and remains tagged In Progress.",
+          "review_limit": "Draft uses design reference, not current operation or completion claim."
+        }
+      ],
+      "source_notes": "No public-accessibility audit, safe-water finding, completed installation or patron observation claimed.",
+      "email": "info@gh3.ca",
+      "name": "Pat Hanson",
+      "institution": "gh3*",
+      "route_scope": "Shared practice office email; request routing to the named architect, not a personal mailbox",
+      "contact_url": "https://www.gh3.ca/contact",
+      "supervision_evidence": "Official profile reports prior teaching at Toronto and Waterloo and current advisory/design-review work. No current doctoral programme membership, supervisor appointment, capacity or funding established; proposed role is design critique/referral.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/pat_hanson.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/pat_hanson.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/pat_hanson.md",
+      "original_draft_path": "writing/outreach/toronto/pat_hanson.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "paul_floerke",
+      "kind": "Email",
+      "subject": "Could a small building adaptation become a PhD project?",
+      "salutation": "Hi Professor Floerke,",
+      "body": "Hi Professor Floerke,\n\nI’m interested in TMU’s Architecture PhD and your work on adapting existing buildings.\n\nI work on WiFi.ee, a public-connectivity directory, and am developing Proxy Society around AI acting on our behalf. I’d like to start with a small, removable change to a reception area. How would people know what a machine is doing there, and where could they stop it or ask someone for help?\n\nI’m hoping to learn through making and changing the design. Would you have time to talk about how to develop that into a research project, and what would make an experiment like this useful?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 108,
+      "portfolio_basis": [
+        "app/projects-data.ts WiFi.ee public connectivity product and explicit known/unknown conditions. Architectural additions are proposed."
+      ],
+      "first_ask": "Would you have time to talk about how to develop that into a research project, and what would make an experiment like this useful?",
+      "route_status": "Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/",
+          "finding": "Current Interim Chair/Professor; paul.floerke@torontomu.ca; construction, design research and typology publication listed.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        },
+        {
+          "url": "https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/",
+          "finding": "Floerke listed; first communication requires CV and research brief.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "Preparation hold remains for factual CV+brief; no built addition, construction expertise or completed design study attributed to Kris.",
+      "email": "paul.floerke@torontomu.ca",
+      "name": "Paul Floerke",
+      "institution": "Toronto Metropolitan University, Department of Architectural Science",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/",
+      "supervision_evidence": "Explicit current Architecture PhD supervisor list; current profile Interim Department Chair/Professor. No supervision agreement or funding established.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/paul_floerke.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/paul_floerke.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "tmu_design_supervisors"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/paul_floerke.md",
+      "original_draft_path": "writing/outreach/toronto/paul_floerke.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "paul_hess",
+      "kind": "Email",
+      "subject": "Finding a place and being able to use it",
+      "salutation": "Hi Professor Hess,",
+      "body": "Hi Professor Hess,\n\nI work on WiFi.ee and a Swimmable Cities prototype, helping people find places they might want to use. That has led me to a question I’d like to develop through a PhD: what can a map tell us about whether someone can comfortably get there and stay?\n\nProxy Society adds another part to this. If an AI or robot can do an errand for someone, how do we make sure the building still works for people arriving themselves? I’d like to look at where people wait, where they can ask for help, and whether the new service gets in their way.\n\nYour work on streets as public space and pedestrian equity seems important to getting this right. Could I ask your thoughts on what I should look for when comparing a place’s advertised access with the experience of using it?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 149,
+      "portfolio_basis": [
+        "app/projects-data.ts WiFi.ee and Swimmable Cities; no measured accessibility audit or water-safety claim."
+      ],
+      "first_ask": "Could I ask your thoughts on what I should look for when comparing a place’s advertised access with the experience of using it?",
+      "route_status": "Hold — verification: current department route is primary-indexed; full profile retrieval blocked",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.geography.utoronto.ca/people/directories/all-faculty/paul-hess",
+          "finding": "Full page remains human-verification screen; indexed primary profile still publishes paul.hess@utoronto.ca and public-space interests.",
+          "review_limit": "Live full profile not retrieved; existing verification hold preserved."
+        },
+        {
+          "url": "https://schoolofcities.utoronto.ca/about-us/school-of-cities-india/school-of-cities-india-affiliated-faculty/",
+          "finding": "Live separate university table corroborates paul.hess@utoronto.ca and Geography/Planning affiliation.",
+          "review_limit": "Does not verify the entire current departmental profile, principal-supervisor authorization or capacity."
+        }
+      ],
+      "source_notes": "Keep verification hold despite second public institutional email corroboration. Draft work hook rests on dated/indexed primary profile; no sending readiness claim.",
+      "email": "paul.hess@utoronto.ca",
+      "name": "Paul Hess",
+      "institution": "University of Toronto, Department of Geography and Planning",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.geography.utoronto.ca/people/directories/all-faculty/paul-hess",
+      "supervision_evidence": "ALD PhD affiliated faculty list explicitly includes Hess; graduate programme exists in Planning and he teaches/researches planning. Exact current principal-supervisor eligibility in Planning/ALD and capacity require confirmation.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/paul_hess.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/paul_hess.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "utoronto_planning_contacts"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/paul_hess.md",
+      "original_draft_path": "writing/outreach/toronto/paul_hess.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "philip_beesley",
+      "kind": "Email",
+      "subject": "When a responsive space needs to say “stop”",
+      "salutation": "Dear Philip Beesley,",
+      "body": "Dear Philip Beesley,\n\nI’m interested in Astrocyte and how someone entering a responsive space understands what it is doing. Could a change in movement or light also help them understand how to stop it?\n\nIn haam-pay I work on checking an AI’s proposed payment against what a person has allowed. I’d like to explore the physical side of that question in a PhD based on Proxy Society. A small model could compare a fixed counter with an element that responds when someone changes their mind. We could then ask whether people understand their control over it, or simply notice that something moved.\n\nWould you or a Toronto studio colleague be interested in discussing how we could try that with a small physical model?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 127,
+      "portfolio_basis": [
+        "haam-pay permission evaluator prototype",
+        "Proxy Society architectural presence / proposed sensory study"
+      ],
+      "first_ask": "Would you or a Toronto studio colleague be interested in discussing how we could try that with a small physical model?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.philipbeesleystudioinc.com/contact/",
+          "finding": "Current studio page publishes info@philipbeesleystudioinc.com for all enquiries and Toronto 11 Dublin Street address.",
+          "review_limit": "Shared Toronto studio route; Waterloo emeritus affiliation remains separate, no active principal supervision or funding assumed."
+        },
+        {
+          "url": "https://livingarchitecturesystems.com/project/astrocyte/",
+          "finding": "Historical Toronto2017 installation description confirms interactive light/kinetics/sound and collaborative credits.",
+          "review_limit": "Project description reviewed, not full visitor evaluation or current exhibit access."
+        }
+      ],
+      "source_notes": "No robotic control integration or sensory prototype completed; collaborative Astrocyte authorship acknowledged by studio/team context.",
+      "email": "info@philipbeesleystudioinc.com",
+      "name": "Philip Beesley",
+      "institution": "Philip Beesley Studio / Living Architecture Systems Group; University of Waterloo emeritus affiliation",
+      "route_scope": "Shared Toronto studio email; request routing to Beesley for prototype critique",
+      "contact_url": "https://www.philipbeesleystudioinc.com/contact/",
+      "supervision_evidence": "University Professor Emeritus at Waterloo. Primary-supervisor eligibility and any continuing supervision require confirmation with a degree-granting home; first Toronto ask is design/prototype critique or referral.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/philip_beesley.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/philip_beesley.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/philip_beesley.md",
+      "original_draft_path": "writing/outreach/toronto/philip_beesley.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "ravin_balakrishnan",
+      "kind": "Email",
+      "subject": "When does a gesture give an AI permission?",
+      "salutation": "Hi Professor Balakrishnan,",
+      "body": "Hi Professor Balakrishnan,\n\nStargazer raises a question I’d like to explore: an AI might understand what someone is looking at or talking about, but when does that person actually give it permission to act?\n\nI’m working on a payment-permission prototype where those steps are kept separate. I’d like to bring the question into a shared physical space as part of Proxy Society, which I’m developing into a PhD proposal.\n\nFor example, at a service counter, someone mentions an item and a robot moves to collect it. The system may have understood the words perfectly, even though the person was still asking a question. I’d like to compare ways of making that next step clear, while keeping it easy to change your mind or ask staff for help.\n\nCould I ask your thoughts on an experiment that would distinguish misunderstanding a cue from acting before someone has agreed?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 153,
+      "portfolio_basis": [
+        "app/projects-data.ts haam-pay and HAAM Jobs; proposals not live irreversible actions or measured error results."
+      ],
+      "first_ask": "Could I ask your thoughts on an experiment that would distinguish misunderstanding a cue from acting before someone has agreed?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.dgp.utoronto.ca/~ravin/",
+          "finding": "Current Professor and published ravin at dgp.toronto.edu; Stargazer and ASTEROIDS bibliography listed.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "No new HRI data, gesture-recognition expertise or specific doctoral capacity claimed. Alternate institutional ravin@cs.toronto.edu exists; existing DGP route retained.",
+      "email": "ravin@dgp.toronto.edu",
+      "name": "Ravin Balakrishnan",
+      "institution": "University of Toronto, Computer Science / Dynamic Graphics Project",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://www.dgp.utoronto.ca/~ravin/",
+      "supervision_evidence": "Professor with graduate/doctoral work shown on DGP profile; CS PhD route verified. Former department chair role is historical; admission/capacity unknown.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/ravin_balakrishnan.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/ravin_balakrishnan.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_dgp"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/ravin_balakrishnan.md",
+      "original_draft_path": "writing/outreach/toronto/ravin_balakrishnan.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "robert_soden",
+      "kind": "Admissions discussion statement",
+      "subject": "Maps, participation and the work around them",
+      "salutation": "A question for Professor Soden:",
+      "body": "A question for Professor Soden:\n\nThe Toronto Water Atlas seems closely connected to something I’m exploring through Swimmable Cities: how a map might help people have a relationship with a place, and what it cannot tell us about being there.\n\nI built World Cleanup Day’s website, live map and invitation tools. The local teams organised the actual participation. My more recent work on AI has brought me back to that relationship between a shared tool and the people who make something happen.\n\nFor a PhD based on Proxy Society, I’m interested in what changes when someone sends an agent to arrange a task or take part for them. I’d want to understand the help and conversation around the task as well.\n\nI’d like to ask how a community could help define what the tool should do before we begin measuring whether it works.\n\nThat is the question I would bring to a discussion of possible CS or Environment research directions.\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 164,
+      "portfolio_basis": [
+        "World Cleanup Day website/map/invitation delivery",
+        "Swimmable Cities prototype / archived urban proposal",
+        "MISSING / Humanity’s Backlog proposed participatory research"
+      ],
+      "first_ask": "I’d like to ask how a community could help define what the tool should do before we begin measuring whether it works.",
+      "route_status": "Hold: prospective-student process; use as admissions-discussion note",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://robertsoden.io/students/",
+          "finding": "Prospectives directed to CS or School of Environment graduate programmes; direct email collaboration instruction explicitly for existing UofT students.",
+          "review_limit": "Preserve admissions-discussion hold; no cold-admissions email or application statement prepared."
+        },
+        {
+          "url": "https://robertsoden.io/projects/",
+          "finding": "Current page lists Toronto Water Atlas: Staging Encounters With Nature Through Design, 2026.",
+          "review_limit": "Project list and publication description reviewed; full paper not claimed read."
+        }
+      ],
+      "source_notes": "Movement participation is not attributed to the website. No community consultation, pilot or applicant qualifications invented.",
+      "email": "soden@cs.toronto.edu",
+      "name": "Robert Soden",
+      "institution": "University of Toronto, Computer Science and School of the Environment / Toronto Climate Observatory",
+      "route_scope": "Named professional email published; formal prospective-student process takes precedence",
+      "contact_url": "https://robertsoden.io/",
+      "supervision_evidence": "Current CS PhD students and frequent co-supervision listed. Own prospective-student page directs applicants to formal CS/Environment graduate programmes; Environment label does not establish a standalone PhD home.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/robert_soden.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/robert_soden.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_cs_community"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/robert_soden.md",
+      "original_draft_path": "writing/outreach/toronto/robert_soden.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "ted_watson",
+      "kind": "Email",
+      "subject": "Booking the activity and being there",
+      "salutation": "Dear Ted Watson,",
+      "body": "Dear Ted Watson,\n\nI work on digital services, including a booking system for the Repsal rehearsal space. A booking can tell someone that a room is available, but there are still questions about access, equipment and what they want to do there that need a person.\n\nI’m developing a PhD proposal called Proxy Society about what happens when AI can take care of some of these arrangements for us. I’d like to understand how a building could support that while remaining somewhere people want to come and spend time.\n\nYour Western North York Community Centre work seems relevant, particularly the relationship between the promenade, the rooms and outdoor activity. I’d like to draw a small comparison of where an agent-assisted service could sit and what it might interrupt.\n\nCould you help me think through where that kind of service should meet the social spaces of a community centre?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 152,
+      "portfolio_basis": [
+        "Repsal booking/interface/operational handoff",
+        "Swimmable Cities discovery prototype and urban proposal"
+      ],
+      "first_ask": "Could you help me think through where that kind of service should meet the social spaces of a community centre?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.mjma.ca/contact",
+          "finding": "Current practice page publishes info@mjma.ca for general questions and other enquiries; partnerships/business route separately marketing@mjma.ca.",
+          "review_limit": "Shared office routing, not personal Ted Watson mailbox; no project/collaboration access agreed."
+        },
+        {
+          "url": "https://www.mjma.ca/ted-watson",
+          "finding": "Current Partner biography identifies in-between spaces and leadership of Western North York Community Centre.",
+          "review_limit": "Published practice contribution, not doctoral supervision authority."
+        }
+      ],
+      "source_notes": "Repsal graphic design by Otto Donner; no built swimming project, water-safety validation or centre study claimed.",
+      "email": "info@mjma.ca",
+      "name": "Ted Watson",
+      "institution": "MJMA Architecture & Design",
+      "route_scope": "Shared practice office email; request routing to the named architect, not a personal mailbox",
+      "contact_url": "https://www.mjma.ca/contact",
+      "supervision_evidence": "No doctoral supervision appointment or authority established in this practice research. Proposed contribution is architectural critique, research-method advice or a referral; degree home, capacity and funding need separate academic verification.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/ted_watson.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/ted_watson.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "toronto_library_practice"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/ted_watson.md",
+      "original_draft_path": "writing/outreach/toronto/ted_watson.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "tovi_grossman",
+      "kind": "Email",
+      "subject": "Remote participation and knowing when to stop",
+      "salutation": "Hi Professor Grossman,",
+      "body": "Hi Professor Grossman,\n\nI’m interested in ASTEROIDS because it gives someone a way to take part in a physical demonstration from elsewhere. What if they then let an AI do part of the task for them?\n\nIn my haam-pay prototype, an agent has to check what it is allowed to do before a payment can happen. I’d like to explore a similar question around a physical model: what can the AI do, and how can the people there take over?\n\nI’m preparing a PhD proposal based on Proxy Society. Would you be open to a short conversation about a first experiment with a remote participant and the group around the model?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 117,
+      "portfolio_basis": [
+        "app/projects-data.ts haam-pay permission evaluator/testnet prototype; no existing tangible robot or workshop study."
+      ],
+      "first_ask": "Would you be open to a short conversation about a first experiment with a remote participant and the group around the model?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.tovigrossman.com/",
+          "finding": "Current Professor; tovi@dgp.toronto.edu published; current doctoral students listed.",
+          "review_limit": "Form invitation applies specifically to postdoc/undergraduate RA/visiting graduate opportunities; no such role or access assumed."
+        }
+      ],
+      "source_notes": "Email is doctoral/methods fit enquiry, not attempt to bypass stated form for listed positions. Paper description reviewed; no complete reading claim.",
+      "email": "tovi@dgp.toronto.edu",
+      "name": "Tovi Grossman",
+      "institution": "University of Toronto, Computer Science / Dynamic Graphics Project",
+      "route_scope": "Named published professional email",
+      "contact_url": "https://www.tovigrossman.com/",
+      "supervision_evidence": "Current PhD students listed on research profile; current full Professor rank corroborated by DGP promotion notice. Research CS PhD exists; personal capacity/funding unknown.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/tovi_grossman.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/tovi_grossman.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "torm_dgp"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/tovi_grossman.md",
+      "original_draft_path": "writing/outreach/toronto/tovi_grossman.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "ute_lehrer",
+      "kind": "Email",
+      "subject": "Who gets to decide what improves a shared space?",
+      "salutation": "Hi Professor Lehrer,",
+      "body": "Hi Professor Lehrer,\n\nI built the World Cleanup Day website, live map and invitation generator. The activities themselves were organized locally. I’m interested in how a tool can support that local participation while leaving people room to decide what they want to do.\n\nI’m taking a related question into Proxy Society, a PhD idea about AI acting on our behalf. For example, an agent could arrange the use of a common room in a residential building. I’d like to understand what the residents themselves would want from that arrangement, including whether they want it at all.\n\nYour work on resident participation and shared space seems very relevant. Would you have time to talk about how to involve residents in shaping the research question? I’m also interested in whether Environmental Studies could be the right home for this work. The building and the relationships around it both matter to me.\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 155,
+      "portfolio_basis": [
+        "Public HAAM World Cleanup Day case: site/map/invitation delivery2018–21, not leadership or movement outcome attribution; current shared-space research proposal."
+      ],
+      "first_ask": "Would you have time to talk about how to involve residents in shaping the research question?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.yorku.ca/euc/faculty/ute-a-lehrer/",
+          "finding": "Current Professor/Planning Program Coordinator; lehrer@yorku.ca; resident-participation/high-rise public-space work listed.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "No resident participation, measured civic outcomes or chapter reading claimed. Existing principal-supervisor evidence stays separate from present capacity.",
+      "email": "lehrer@yorku.ca",
+      "name": "Ute A Lehrer",
+      "institution": "York University, Faculty of Environmental and Urban Change",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.yorku.ca/euc/faculty/ute-a-lehrer/",
+      "supervision_evidence": "Current Environmental Studies graduate faculty listing explicitly permits principal and co-supervision of doctoral dissertations. Actual capacity/funding and applicant acceptance unknown.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/ute_lehrer.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/ute_lehrer.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/ute_lehrer.md",
+      "original_draft_path": "writing/outreach/toronto/ute_lehrer.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "wes_wilson",
+      "kind": "Email",
+      "subject": "Who can help when a building’s automated service gets it wrong?",
+      "salutation": "Dear Wes Wilson,",
+      "body": "Dear Wes Wilson,\n\nI’m developing a PhD idea about buildings where AI agents can do things on behalf of people. The public spaces at the Schwartz Reisman Innovation Centre seem a useful reference for thinking about how people enter a place built around this technology.\n\nMy own work has been in software. In haam-pay I separate an agent’s proposal from permission to act on it, and MISSING looks at responsibilities an organisation might be overlooking. I’m trying to bring some of those questions into architecture through Proxy Society.\n\nFor example, if someone’s agent arrives at a reception and its instruction is unclear, where does the conversation happen? Who can stop it, and how would the person know who made the decision? I’d like to compare an open help desk with a handoff to a back office.\n\nWould you be open to a conversation about where to begin with the plan, so that those decisions are understandable to someone entering the building?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 165,
+      "portfolio_basis": [
+        "MISSING organisational diagnosis",
+        "haam-pay permission evaluation prototype"
+      ],
+      "first_ask": "Would you be open to a conversation about where to begin with the plan, so that those decisions are understandable to someone entering the building?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://teeplearch.com/contact/",
+          "finding": "Current Toronto contact is ca@teeplearch.com at shared Canadian practice office.",
+          "review_limit": "Named routing request only; no personal mailbox, site access or relationship assumed."
+        },
+        {
+          "url": "https://teeplearch.com/portfolio/university-of-toronto-schwartz-reisman-innovation-centre/",
+          "finding": "Published project used as threshold design reference with separate architect-of-record/design-architect credit.",
+          "review_limit": "Earlier status metadata conflicts; no current completion/operation claim or expertise in tenant AI research inferred."
+        }
+      ],
+      "source_notes": "No real institution responsibility diagnosis or architectural experiment has been performed; drawings would be prepared later.",
+      "email": "ca@teeplearch.com",
+      "name": "Wes Wilson",
+      "institution": "Teeple Architects",
+      "route_scope": "Shared practice office email; request routing to the named architect, not a personal mailbox",
+      "contact_url": "https://teeplearch.com/contact/",
+      "supervision_evidence": "No doctoral supervision appointment or authority established in this practice research. Proposed contribution is architectural critique, research-method advice or a referral; degree home, capacity and funding need separate academic verification.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/wes_wilson.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/wes_wilson.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/wes_wilson.md",
+      "original_draft_path": "writing/outreach/toronto/wes_wilson.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "will_elsworthy",
+      "kind": "Email",
+      "subject": "Where would you put an AI conversation in a reading room?",
+      "salutation": "Dear Will Elsworthy,",
+      "body": "Dear Will Elsworthy,\n\nI’m interested in your Robarts reading-room work because of the different ways it makes room for quiet study and conversation.\n\nI’ve been working on the booking service for Repsal, a rehearsal space where people can see availability and send a request, with a coordinator still handling confirmation and exceptions. I’m now asking what changes if an AI can make the request for someone, and hoping to develop it into a PhD based on Proxy Society.\n\nThe question I’d like to try in a reading-room model is quite small: where should that conversation happen? A desk outside the quiet area and an enclosed consultation space inside it might make very different demands on people studying nearby. I’d want to test that without assuming the service is useful just because it completes the booking.\n\nWould you have time for a short conversation about where to begin, particularly how to notice when the service starts disturbing the room?\n\nBest,\nKris Haamer\nhttps://proxysociety.org/architecture",
+      "body_word_count": 162,
+      "portfolio_basis": [
+        "Repsal booking/service/operational handoff",
+        "Proxy Society proposed reading-room spatial study"
+      ],
+      "first_ask": "Would you have time for a short conversation about where to begin, particularly how to notice when the service starts disturbing the room?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.superkul.ca/contact/",
+          "finding": "Current official General mailbox umlaut@superkul.ca and Toronto office published.",
+          "review_limit": "Shared office route, not personal mailbox."
+        },
+        {
+          "url": "https://www.superkul.ca/practice/",
+          "finding": "Current practice page lists Will Elsworthy as Principal.",
+          "review_limit": "Role and project description are not doctoral authority, available capacity or access permission."
+        }
+      ],
+      "source_notes": "No acoustic research or reading-room study completed. Repsal graphic design by Otto Donner; sender’s service/implementation role kept distinct.",
+      "email": "umlaut@superkul.ca",
+      "name": "Will Elsworthy",
+      "institution": "Superkül",
+      "route_scope": "Shared practice office email; request routing to the named architect, not a personal mailbox",
+      "contact_url": "https://www.superkul.ca/contact/",
+      "supervision_evidence": "No doctoral supervision appointment or authority established in this practice research. Proposed contribution is architectural critique, research-method advice or a referral; degree home, capacity and funding need separate academic verification.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/will_elsworthy.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/will_elsworthy.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "toronto_library_practice"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/will_elsworthy.md",
+      "original_draft_path": "writing/outreach/toronto/will_elsworthy.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "zach_blas",
+      "kind": "Email",
+      "subject": "When an AI speaks for someone who then disagrees",
+      "salutation": "Hi Professor Blas,",
+      "body": "Hi Professor Blas,\n\nI’m working on Proxy Society, about AI acting on our behalf, and there’s a situation I’d like to explore through a PhD.\n\nAn AI gives an institution a convincing account of someone. Then the person arrives and says it has got them wrong. Who does the institution believe, and can the person actually change what happens?\n\nIn my own AI-assisted writing and job-application workflows, I’ve been trying to keep generated descriptions from becoming facts about me. I’d like to bring that problem into a room, perhaps through a staged encounter and film.\n\nYour Facial Weaponization Suite and CULTUS make me think this needs a much harder look at who gets recognized and on whose terms. Could we talk about what the scene would need to question, and whether it could be a starting point for doctoral work at Daniels?\n\nBest,\nKris Haamer\nProxy Society\nhttps://proxysociety.org/architecture",
+      "body_word_count": 148,
+      "portfolio_basis": [
+        "app/projects-data.ts HAAM Jobs and My Voice; documented representation/correction boundaries, not generated persona as biography."
+      ],
+      "first_ask": "Could we talk about what the scene would need to question, and whether it could be a starting point for doctoral work at Daniels?",
+      "route_status": "Published professional route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "route_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/people/core-faculty/zach-blas",
+          "finding": "Current Associate Professor, Visual Studies; zach.blas@daniels.utoronto.ca; named works and critical-computing practice reviewed.",
+          "review_limit": "Current primary public page reviewed; publication does not establish capacity, funding or a response."
+        }
+      ],
+      "source_notes": "No full-work viewing/reading or existing installation authored by Kris assumed. Source-supported work summaries only.",
+      "email": "zach.blas@daniels.utoronto.ca",
+      "name": "Zach Blas",
+      "institution": "University of Toronto Daniels Faculty / Cinema Studies Institute",
+      "route_scope": "Named published university professional email",
+      "contact_url": "https://www.daniels.utoronto.ca/people/core-faculty/zach-blas",
+      "supervision_evidence": "Explicit ALD PhD core faculty in Visual Studies; current faculty appointment documented. No individual capacity or acceptance established.",
+      "record_type": "Named person",
+      "research_path": "research/phd-contact-map/toronto/profiles/zach_blas.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/zach_blas.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "toronto_ald_programme"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/zach_blas.md",
+      "original_draft_path": "writing/outreach/toronto/zach_blas.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "daniels_researchstream",
+      "kind": "Email",
+      "subject": "Question about ALD PhD supervision",
+      "salutation": "Hello,",
+      "body": "Hello,\n\nI’m preparing a PhD proposal and would appreciate some advice on the supervision choices.\n\nI’m a designer and developer. My work includes cultural websites, Green Filter research on shopping decisions, and a prototype that lets people control what an AI agent is allowed to spend. I’d like to develop this into a study of how agents and people share buildings.\n\nThe project is called Proxy Society. I’m interested in places such as libraries, where someone might send an agent to collect something but still want to come themselves, ask for help or spend time there. I’d like to explore that through architectural models and working prototypes.\n\nCould you advise how to choose the core-faculty preferences for a project that also needs input from robotics or interaction design?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 131,
+      "portfolio_basis": [
+        "Cultural/institutional interface delivery; filed Green Filter research; haam-pay prototype",
+        "Cross-field spatial research remains proposed"
+      ],
+      "first_ask": "Could you advise how to choose the core-faculty preferences for a project that also needs input from robotics or interaction design?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.",
+      "route_sources": [
+        {
+          "url": "https://www.daniels.utoronto.ca/admissions/graduate",
+          "finding": "Publishes researchstream@daniels.utoronto.ca for ALD PhD enquiries.",
+          "review_limit": "Programme office, not a named supervisor or admission guarantee."
+        },
+        {
+          "url": "https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd",
+          "finding": "Core-faculty preference process, cross-field proposal areas and committee admission described.",
+          "review_limit": "No eligibility assessment, individual capacity or funding established."
+        }
+      ],
+      "route_status": "Published programme enquiry route; human review before use",
+      "route_checked_on": "2026-11-17",
+      "email": "researchstream@daniels.utoronto.ca",
+      "name": "Daniels ALD PhD research-stream enquiry",
+      "institution": "University of Toronto, Daniels Faculty",
+      "route_scope": "Published research-stream admissions mailbox; programme clarification, not a completed application",
+      "contact_url": "https://www.daniels.utoronto.ca/admissions/graduate",
+      "supervision_evidence": "Official ALD doctorate route; enquiry office is not a named supervisor. Admission is committee-selected, with supervision assigned after admission; individual capacity and applicant eligibility remain unconfirmed.",
+      "record_type": "Institutional referral",
+      "research_path": "research/phd-contact-map/toronto/referrals/daniels_researchstream.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/daniels_researchstream.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "toronto_ald_programme"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/daniels_researchstream.md",
+      "original_draft_path": "writing/outreach/toronto/daniels_researchstream.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "tpl_research",
+      "kind": "Email",
+      "subject": "Question about your research process",
+      "salutation": "Hello,",
+      "body": "Hello,\n\nI’m preparing a PhD proposal about AI agents and libraries, and I’d like to understand your research process before taking the idea further.\n\nI work on digital services, including a rehearsal-space booking system where a person still confirms the request and handles questions. For Proxy Society, I’m asking what a library needs to keep available when someone can send an agent to do a task for them.\n\nI’m thinking about a small workshop using a model service desk, away from a library branch, where volunteers could try different arrangements and explain what would help them. Your published guidance describes a pause in new research requests and rules out observational research.\n\nCould you confirm whether new requests are being accepted, and who I should ask about whether this kind of workshop would fit your process?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 138,
+      "portfolio_basis": [
+        "Repsal booking/interface/operational handoff; no efficiency findings asserted",
+        "Future off-site workshop; no TPL partnership or permissions established"
+      ],
+      "first_ask": "Could you confirm whether new requests are being accepted, and who I should ask about whether this kind of workshop would fit your process?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.",
+      "route_sources": [
+        {
+          "url": "https://tpl.ca/about-the-library/business-with-the-library/research-participation/",
+          "finding": "Official page indexed within the preceding two weeks publishes research@tpl.ca for process questions and says new research requests are not accepted. Reopening remains unconfirmed.",
+          "review_limit": "Primary indexed text reviewed 17 November. Direct page retrieval intermittently returns a challenge/short page; no fully current reopening or project access established."
+        },
+        {
+          "url": "https://tpl.ca/policies-and-terms-of-use/research-participation-policy/",
+          "finding": "Section5.2 prohibits observational research; research/site/participant access subject to review and agreement.",
+          "review_limit": "Published primary policy text reviewed through indexed extraction; direct retrieval intermittently challenged. Process evidence, not approval or legal advice."
+        }
+      ],
+      "route_status": "Hold — published project-intake pause; current reopening unconfirmed; process question only",
+      "route_checked_on": "2026-11-17",
+      "email": "research@tpl.ca",
+      "name": "Toronto Public Library research-process enquiry",
+      "institution": "Toronto Public Library",
+      "route_scope": "Published research-process mailbox; process question only during intake pause",
+      "contact_url": "https://tpl.ca/about-the-library/business-with-the-library/research-participation/",
+      "supervision_evidence": "Library research-process route, not academic supervision or funding. FAQ says TPL does not provide research funding. Current project intake closed; no collaboration, access or future reopening established.",
+      "record_type": "Institutional referral",
+      "research_path": "research/phd-contact-map/toronto/referrals/tpl_research.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/tpl_research.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [
+        "toronto_library_practice"
+      ],
+      "path": "writing/outreach/toronto/portfolio-v3/tpl_research.md",
+      "original_draft_path": "writing/outreach/toronto/tpl_research.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    },
+    {
+      "id": "toronto_society_architects",
+      "kind": "Email",
+      "subject": "Looking for a conversation about AI and public space",
+      "salutation": "Hello,",
+      "body": "Hello,\n\nI’m a designer and developer putting together a PhD idea, and I wondered if the TSA could help me find someone to talk to.\n\nI’ve worked on cultural websites and on World Cleanup Day’s map and invitation tools. A lot of that work has been about helping people find something and take part. I’m now interested in what happens to the place itself when an AI can do some of the organising or visiting for us.\n\nI’m calling the project Proxy Society. I’d like to try a small, temporary change to a community-space entrance and see whether it makes life easier while leaving people somewhere to meet and stay. I’m looking for an architect or researcher who could help me think through the idea.\n\nIs there someone in your network you think would be interested in talking about this?\n\nBest,\nKris\nhttps://proxysociety.org/architecture",
+      "body_word_count": 143,
+      "portfolio_basis": [
+        "World Cleanup Day website/live map/invitation tools, not movement leadership or website-caused participation",
+        "Cultural interface delivery; reversible spatial experiment proposed"
+      ],
+      "first_ask": "Is there someone in your network you think would be interested in talking about this?",
+      "source_notes": "Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.",
+      "route_sources": [
+        {
+          "url": "https://torontosocietyofarchitects.ca/contact-us/",
+          "finding": "Publishes tsa@torontosocietyofarchitects.ca for general contact.",
+          "review_limit": "Shared society route; no introduction or participation promised."
+        }
+      ],
+      "route_status": "Published shared society mailbox; human review before use",
+      "route_checked_on": "2026-11-17",
+      "email": "tsa@torontosocietyofarchitects.ca",
+      "name": "Toronto Society of Architects referral enquiry",
+      "institution": "Toronto Society of Architects",
+      "route_scope": "Shared professional-society mailbox; one focused referral request",
+      "contact_url": "https://torontosocietyofarchitects.ca/contact-us/",
+      "supervision_evidence": "Professional/public network; no degree-granting authority, named doctoral supervisor or available place established.",
+      "record_type": "Institutional referral",
+      "research_path": "research/phd-contact-map/toronto/referrals/toronto_society_architects.md",
+      "earlier_draft_path": "writing/outreach/toronto/portfolio-v2/toronto_society_architects.md",
+      "prepared_on": "2026-11-17",
+      "version": "Toronto portfolio 3",
+      "status": "Unsent; human review required",
+      "delivery_status": "Not sent",
+      "attachments": [],
+      "existing_relationship": "Unknown",
+      "response": "",
+      "coordination_groups": [],
+      "path": "writing/outreach/toronto/portfolio-v3/toronto_society_architects.md",
+      "original_draft_path": "writing/outreach/toronto/toronto_society_architects.md",
+      "author": "Kris Haamer",
+      "editorial_status": "Assistant-drafted revision for Kris to review; informed by private voice references, not an authentic writing sample"
+    }
+  ],
+  "coordination_groups": [
+    {
+      "id": "daniels_ald_framing",
+      "people": [
+        "claire_zimmerman",
+        "john_harwood"
+      ],
+      "instruction": "Choose one first history/labour/technology framing discussion. A later programme-office question is separate; do not send parallel generic supervision requests."
+    },
+    {
+      "id": "tmu_design_supervisors",
+      "people": [
+        "lisa_landrum",
+        "paul_floerke",
+        "leila_farah"
+      ],
+      "instruction": "Choose the most developed performance, construction or market-hall case; pair with factual CV plus brief as instructed. Do not simultaneously ask all three to agree to supervise."
+    },
+    {
+      "id": "utoronto_planning_contacts",
+      "people": [
+        "paul_hess",
+        "matti_siemiatycki"
+      ],
+      "instruction": "Hess supports publicness/pedestrian equity, Siemiatycki governance/costs. Choose the ready research question and verify actual Planning supervisor authorization/deadline separately."
+    },
+    {
+      "id": "torm_dgp",
+      "people": [
+        "tovi_grossman",
+        "fanny_chevalier",
+        "ravin_balakrishnan",
+        "khai_truong",
+        "daniel_wigdor"
+      ],
+      "instruction": "These overlapping Toronto CS/HCI contacts are alternatives for distinct questions. Select the most appropriate first person; do not send all versions as a batch or imply another member has agreed to collaborate."
+    },
+    {
+      "id": "torm_ischool",
+      "people": [
+        "anastasia_kuzminykh",
+        "christoph_becker"
+      ],
+      "instruction": "Same Information doctoral home with different methods. Choose an initial route based on communication versus purpose-setting; current 2027–28 capacity needs confirmation for both."
+    },
+    {
+      "id": "torm_uoft_robots",
+      "people": [
+        "goldie_nejat",
+        "alex_mihailidis",
+        "maria_yablonina"
+      ],
+      "instruction": "Three distinct degree homes: MIE robotics, RSI assistive environments, Daniels ALD architecture. Compare programme fit first; no cross-faculty co-supervision or facility access presumed."
+    },
+    {
+      "id": "torm_cs_community",
+      "people": [
+        "robert_soden"
+      ],
+      "instruction": "Preserve Soden text as an admissions-discussion research-fit note. Do not treat his email invitation for existing U of T students as authorization for a cold prospective-supervision email."
+    },
+    {
+      "id": "toronto_ald_programme",
+      "people": [
+        "claire_zimmerman",
+        "john_harwood",
+        "brady_peters",
+        "zach_blas",
+        "maria_yablonina",
+        "daniels_researchstream"
+      ],
+      "instruction": "Choose one specific initial research-fit question before listing supervisor preferences. The office can clarify cross-field/eligibility questions; three preferences from the official core list are an application requirement, not a reason for generic simultaneous outreach. Core/affiliated/practice faculty distinctions remain explicit."
+    },
+    {
+      "id": "toronto_library_practice",
+      "people": [
+        "ted_watson",
+        "andrew_frontini",
+        "sydney_browne",
+        "will_elsworthy",
+        "tpl_research"
+      ],
+      "instruction": "Architectural critique can use published library designs as references. TPL project intake is paused and observational research is prohibited; its draft is a process-only enquiry. Practice introductions do not authorize a client/site study or recruitment."
+    }
+  ]
+}

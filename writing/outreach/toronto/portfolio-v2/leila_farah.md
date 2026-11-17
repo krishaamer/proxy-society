@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-11-17; Toronto portfolio 2. **Delivery:** Not sent.
 
+**Earlier wording:** [current review draft](../portfolio-v3/leila_farah.md).
+
 **To / channel:** leila.farah@torontomu.ca
 
 **Route status:** Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication

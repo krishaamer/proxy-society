@@ -1,6 +1,8 @@
 # Toronto — six priority portfolio drafts
 
-Prepared **2026-11-17, Asia/Taipei**. Current portfolio-based version for **33 named people and three separately counted institutional routes**. All **36 texts are unsent**: 34 email drafts, one contact-form statement and one held admissions-discussion note.
+**Earlier wording.** The [revised letters](../portfolio-v3/README.md) are the current review copy.
+
+Prepared **2026-11-17, Asia/Taipei**. Earlier portfolio-based version for **33 named people and three separately counted institutional routes**. All **36 texts are unsent**: 34 email drafts, one contact-form statement and one held admissions-discussion note.
 
 Independent correspondence revision based on the portfolio-approach strategy, reviewed local work records and public recipient/portfolio sources. New drawings, models, studies and robotic prototypes remain proposed. No website copy changed, attachments included, messages sent, admission established or advisor commitment assumed.
 
@@ -11,6 +13,8 @@ Recipient route/process checks were made on 17 November; per-source retrieval li
 [Six priority drafts](priority-six.md) · [All 36 texts](all-drafts.md) · [CSV](drafts.csv) · [Canonical JSON](drafts.json) · [Approach strategy](../portfolio-approaches.md) · [October research](../../../../research/phd-contact-map/toronto/README.md).
 
 ## Maria Yablonina
+
+**Earlier wording:** [current review draft](../portfolio-v3/maria_yablonina.md).
 
 **To / channel:** maria.yablonina@daniels.utoronto.ca
 
@@ -37,6 +41,8 @@ https://proxysociety.org/architecture
 
 ## John Harwood
 
+**Earlier wording:** [current review draft](../portfolio-v3/john_harwood.md).
+
 **To / channel:** John.Harwood@daniels.utoronto.ca
 
 **Route status:** Published professional route; human review before use
@@ -61,6 +67,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](john_harwood.md).
 
 ## Claire Zimmerman
+
+**Earlier wording:** [current review draft](../portfolio-v3/claire_zimmerman.md).
 
 **To / channel:** claire.zimmerman@daniels.utoronto.ca
 
@@ -87,6 +95,8 @@ https://proxysociety.org/architecture
 
 ## Goldie Nejat
 
+**Earlier wording:** [current review draft](../portfolio-v3/goldie_nejat.md).
+
 **To / channel:** goldie.nejat@utoronto.ca
 
 **Route status:** Published professional route; human review before use
@@ -112,6 +122,8 @@ https://proxysociety.org/architecture
 
 ## Sydney Browne
 
+**Earlier wording:** [current review draft](../portfolio-v3/sydney_browne.md).
+
 **To / channel:** sbrowne@dsai.ca
 
 **Route status:** Published professional route; human review before use
@@ -136,6 +148,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](sydney_browne.md).
 
 ## Brigitte Shim
+
+**Earlier wording:** [current review draft](../portfolio-v3/brigitte_shim.md).
 
 **To / channel:** brigitte.shim@daniels.utoronto.ca
 

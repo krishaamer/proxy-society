@@ -136,7 +136,7 @@ def render(data):
         f"Published district, campus and office bases are recorded separately. Toronto means the City of Toronto, including Scarborough and North York; Mississauga, Waterloo, Hamilton and other nearby municipalities are outside this cohort. A published base does not establish present whereabouts.", '',
         '[Canonical JSON](contacts.json) · [People CSV](contacts.csv) · [Referral CSV](referrals.csv) · [Source audit](sources.md) · [Conversation and programme notes](conversation-notes.md) · [Prepared writing](../../../writing/outreach/toronto/README.md).', '',
         data['metadata']['scope'], '', data['metadata']['travel_status'], '',
-        '[Current portfolio-based drafts, prepared 17 November](../../../writing/outreach/toronto/portfolio-v2/README.md). This page preserves the October research and original correspondence snapshot; November route checks are recorded with the new edition.', '',
+        '[Current portfolio-based drafts, prepared 17 November](../../../writing/outreach/toronto/portfolio-v3/README.md). This page preserves the October research and original correspondence snapshot; November route checks are recorded with the new edition.', '',
         'This is the 13 October Toronto-focused research, wording and route snapshot. Earlier global and event records are cross-referenced where present. The [global map](../README.md) retains its historical 303-record counts.', '',
         '## First conversations', '',
         'Priority and possible contribution are assessments. Academic employment, graduate teaching and a programme listing do not establish individual supervision approval, capacity or funding.', '',
@@ -172,7 +172,7 @@ def render(data):
     writing = ['# Toronto — specific unsent correspondence', '',
         f"Prepared {date}, Asia/Taipei. **{c['named_people']} individual drafts and {c['institutional_referrals']} institutional referral drafts; {c['prepared_texts']} texts, all unsent.** Includes {text_summary}; no calls made or forms submitted.", '',
         data['metadata']['provenance'], '',
-        '**Earlier October wording.** Use the [17 November portfolio-based edition](portfolio-v2/README.md) for the current Toronto approach; the original texts below remain unsent historical alternatives.', '',
+        '**Earlier October wording.** Use the [17 November portfolio-based edition](portfolio-v3/README.md) for the current Toronto approach; the original texts below remain unsent historical alternatives.', '',
         '[Recipient research](../../../research/phd-contact-map/toronto/README.md) · [Conversation notes](../../../research/phd-contact-map/toronto/conversation-notes.md) · [Canonical source and full text](../../../research/phd-contact-map/toronto/contacts.json).', '',
         'The original October wording is retained here for comparison. Use the linked November portfolio edition for a current portfolio-based approach; select one question and one route per shared office and resolve recorded holds before use.', '',
         '| Recipient | Specific draft | Channel / status |', '| --- | --- | --- |']
@@ -209,7 +209,7 @@ def render(data):
         d = p['draft']
         draft = [f"# {d['kind']} — {p['name']}", '',
             f"**Status:** {d['status']}. Prepared {d['prepared_on']}; version 1. **Delivery:** Not sent.", '',
-            '**Earlier October wording:** [current portfolio-based draft](portfolio-v2/' + p['id'] + '.md).', '',
+            '**Earlier October wording:** [current portfolio-based draft](portfolio-v3/' + p['id'] + '.md).', '',
             '**To / channel:** ' + (p['email'] or p.get('telephone') or p['contact_url']), '',
             '**Route status:** ' + p['route_status'], '', '**Subject:** ' + d['subject'], '',
             '## Prepared text', '', d['body'], '', '## Provenance and use', '',

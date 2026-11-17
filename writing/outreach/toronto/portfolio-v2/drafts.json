@@ -49,7 +49,9 @@
       "admissions_discussion_notes": 1,
       "named_holds": 6,
       "institutional_holds": 1
-    }
+    },
+    "edition_status": "Earlier wording; replaced by version 3 for current review",
+    "superseded_by": "writing/outreach/toronto/portfolio-v3/README.md"
   },
   "records": [
     {

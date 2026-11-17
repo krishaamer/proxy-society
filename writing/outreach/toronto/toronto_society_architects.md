@@ -2,7 +2,7 @@
 
 **Status:** Unsent; human review required. Prepared 2026-10-13; version 1. **Delivery:** Not sent.
 
-**Earlier October wording:** [current portfolio-based draft](portfolio-v2/toronto_society_architects.md).
+**Earlier October wording:** [current portfolio-based draft](portfolio-v3/toronto_society_architects.md).
 
 **To / channel:** tsa@torontosocietyofarchitects.ca
 

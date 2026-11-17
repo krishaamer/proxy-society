@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-11-17; Toronto portfolio 2. **Delivery:** Not sent.
 
+**Earlier wording:** [current review draft](../portfolio-v3/paul_hess.md).
+
 **To / channel:** paul.hess@utoronto.ca
 
 **Route status:** Hold — verification: current department route is primary-indexed; full profile retrieval blocked

@@ -6,7 +6,7 @@
 
 **Working-copy boundary:** local MISSING framing and other pending website work were read as source material. This record does not publish, approve or modify those website changes. Product implementation descriptions are portfolio evidence, not a fresh runtime/deployment audit.
 
-[Prepared portfolio-based correspondence, version 2](portfolio-v2/README.md): 36 texts prepared 17 November, including the six priority emails. These implement the strategy below; no message has been sent.
+[Revised correspondence, version 3](portfolio-v3/README.md): 36 texts prepared 17 November, including the six priority emails. These implement the strategy below; no message has been sent.
 
 ## The introduction I would build
 

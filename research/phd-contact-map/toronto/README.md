@@ -12,7 +12,7 @@ Toronto: formal architecture and planning doctoral fit, human–robot interactio
 
 No Toronto trip, dates, attendance or meeting is assumed. Conversation clusters describe published office/campus bases.
 
-[Current portfolio-based drafts, prepared 17 November](../../../writing/outreach/toronto/portfolio-v2/README.md). This page preserves the October research and original correspondence snapshot; November route checks are recorded with the new edition.
+[Current portfolio-based drafts, prepared 17 November](../../../writing/outreach/toronto/portfolio-v3/README.md). This page preserves the October research and original correspondence snapshot; November route checks are recorded with the new edition.
 
 This is the 13 October Toronto-focused research, wording and route snapshot. Earlier global and event records are cross-referenced where present. The [global map](../README.md) retains its historical 303-record counts.
 

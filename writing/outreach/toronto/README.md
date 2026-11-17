@@ -4,7 +4,7 @@ Prepared 2026-10-13, Asia/Taipei. **33 individual drafts and 3 institutional ref
 
 Independent Toronto-focused correspondence based on Architecture of Delegated Presence (website source revision 8b621c9effe179a9f91463c32e10b6183004d13b), cited primary sources and the 13 October 2026 role/route check. No website text changed. No qualifications, attachments, trip, prior relationship, invitation, reply, admission or agreed supervision assumed.
 
-**Earlier October wording.** Use the [17 November portfolio-based edition](portfolio-v2/README.md) for the current Toronto approach; the original texts below remain unsent historical alternatives.
+**Earlier October wording.** Use the [17 November portfolio-based edition](portfolio-v3/README.md) for the current Toronto approach; the original texts below remain unsent historical alternatives.
 
 [Recipient research](../../../research/phd-contact-map/toronto/README.md) · [Conversation notes](../../../research/phd-contact-map/toronto/conversation-notes.md) · [Canonical source and full text](../../../research/phd-contact-map/toronto/contacts.json).
 

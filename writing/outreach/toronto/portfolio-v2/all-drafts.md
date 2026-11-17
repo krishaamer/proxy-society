@@ -1,6 +1,8 @@
 # Toronto — all portfolio drafts
 
-Prepared **2026-11-17, Asia/Taipei**. Current portfolio-based version for **33 named people and three separately counted institutional routes**. All **36 texts are unsent**: 34 email drafts, one contact-form statement and one held admissions-discussion note.
+**Earlier wording.** The [revised letters](../portfolio-v3/README.md) are the current review copy.
+
+Prepared **2026-11-17, Asia/Taipei**. Earlier portfolio-based version for **33 named people and three separately counted institutional routes**. All **36 texts are unsent**: 34 email drafts, one contact-form statement and one held admissions-discussion note.
 
 Independent correspondence revision based on the portfolio-approach strategy, reviewed local work records and public recipient/portfolio sources. New drawings, models, studies and robotic prototypes remain proposed. No website copy changed, attachments included, messages sent, admission established or advisor commitment assumed.
 
@@ -11,6 +13,8 @@ Recipient route/process checks were made on 17 November; per-source retrieval li
 [Six priority drafts](priority-six.md) · [All 36 texts](all-drafts.md) · [CSV](drafts.csv) · [Canonical JSON](drafts.json) · [Approach strategy](../portfolio-approaches.md) · [October research](../../../../research/phd-contact-map/toronto/README.md).
 
 ## Maria Yablonina
+
+**Earlier wording:** [current review draft](../portfolio-v3/maria_yablonina.md).
 
 **To / channel:** maria.yablonina@daniels.utoronto.ca
 
@@ -37,6 +41,8 @@ https://proxysociety.org/architecture
 
 ## John Harwood
 
+**Earlier wording:** [current review draft](../portfolio-v3/john_harwood.md).
+
 **To / channel:** John.Harwood@daniels.utoronto.ca
 
 **Route status:** Published professional route; human review before use
@@ -61,6 +67,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](john_harwood.md).
 
 ## Claire Zimmerman
+
+**Earlier wording:** [current review draft](../portfolio-v3/claire_zimmerman.md).
 
 **To / channel:** claire.zimmerman@daniels.utoronto.ca
 
@@ -87,6 +95,8 @@ https://proxysociety.org/architecture
 
 ## Goldie Nejat
 
+**Earlier wording:** [current review draft](../portfolio-v3/goldie_nejat.md).
+
 **To / channel:** goldie.nejat@utoronto.ca
 
 **Route status:** Published professional route; human review before use
@@ -111,6 +121,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](goldie_nejat.md).
 
 ## Sydney Browne
+
+**Earlier wording:** [current review draft](../portfolio-v3/sydney_browne.md).
 
 **To / channel:** sbrowne@dsai.ca
 
@@ -137,6 +149,8 @@ https://proxysociety.org/architecture
 
 ## Brigitte Shim
 
+**Earlier wording:** [current review draft](../portfolio-v3/brigitte_shim.md).
+
 **To / channel:** brigitte.shim@daniels.utoronto.ca
 
 **Route status:** Published professional route; human review before use
@@ -161,6 +175,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](brigitte_shim.md).
 
 ## Adam Nicklin
+
+**Earlier wording:** [current review draft](../portfolio-v3/adam_nicklin.md).
 
 **To / channel:** info@publicwork.ca
 
@@ -187,6 +203,8 @@ https://proxysociety.org/architecture
 
 ## Alex Mihailidis
 
+**Earlier wording:** [current review draft](../portfolio-v3/alex_mihailidis.md).
+
 **To / channel:** alex.mihailidis@utoronto.ca
 
 **Route status:** Hold: preparation; first faculty approach requires factual CV and academic transcripts
@@ -211,6 +229,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](alex_mihailidis.md).
 
 ## Anastasia Kuzminykh
+
+**Earlier wording:** [current review draft](../portfolio-v3/anastasia_kuzminykh.md).
 
 **To / channel:** anastasia.kuzminykh@utoronto.ca
 
@@ -237,6 +257,8 @@ https://proxysociety.org/architecture
 
 ## Andrew Frontini
 
+**Earlier wording:** [current review draft](../portfolio-v3/andrew_frontini.md).
+
 **To / channel:** https://perkinswill.com/person/andrew-frontini/#contact-form
 
 **Route status:** Published professional route; human review before use
@@ -261,6 +283,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](andrew_frontini.md).
 
 ## Anne McIlroy
+
+**Earlier wording:** [current review draft](../portfolio-v3/anne_mcilroy.md).
 
 **To / channel:** info@brookmcilroy.com
 
@@ -287,6 +311,8 @@ https://proxysociety.org/architecture
 
 ## Brady Peters
 
+**Earlier wording:** [current review draft](../portfolio-v3/brady_peters.md).
+
 **To / channel:** brady.peters@daniels.utoronto.ca
 
 **Route status:** Published professional route; human review before use
@@ -311,6 +337,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](brady_peters.md).
 
 ## Christoph Becker
+
+**Earlier wording:** [current review draft](../portfolio-v3/christoph_becker.md).
 
 **To / channel:** christoph.becker@utoronto.ca
 
@@ -337,6 +365,8 @@ https://proxysociety.org/architecture
 
 ## Daniel Wigdor
 
+**Earlier wording:** [current review draft](../portfolio-v3/daniel_wigdor.md).
+
 **To / channel:** daniel@dgp.toronto.edu
 
 **Route status:** Published professional route; human review before use
@@ -361,6 +391,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](daniel_wigdor.md).
 
 ## Fanny Chevalier
+
+**Earlier wording:** [current review draft](../portfolio-v3/fanny_chevalier.md).
 
 **To / channel:** fanny@cs.toronto.edu
 
@@ -387,6 +419,8 @@ https://proxysociety.org/architecture
 
 ## Heather Dubbeldam
 
+**Earlier wording:** [current review draft](../portfolio-v3/heather_dubbeldam.md).
+
 **To / channel:** hello@parkingdaytoronto.ca
 
 **Route status:** Published professional route; human review before use
@@ -411,6 +445,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](heather_dubbeldam.md).
 
 ## Khai N. Truong
+
+**Earlier wording:** [current review draft](../portfolio-v3/khai_truong.md).
 
 **To / channel:** khai@cs.toronto.edu
 
@@ -437,6 +473,8 @@ https://proxysociety.org/architecture
 
 ## Leila Marie Farah
 
+**Earlier wording:** [current review draft](../portfolio-v3/leila_farah.md).
+
 **To / channel:** leila.farah@torontomu.ca
 
 **Route status:** Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication
@@ -461,6 +499,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](leila_farah.md).
 
 ## Lisa Landrum
+
+**Earlier wording:** [current review draft](../portfolio-v3/lisa_landrum.md).
 
 **To / channel:** lisa.landrum@torontomu.ca
 
@@ -487,6 +527,8 @@ https://proxysociety.org/architecture
 
 ## Marianne McKenna
 
+**Earlier wording:** [current review draft](../portfolio-v3/marianne_mckenna.md).
+
 **To / channel:** info@kpmb.com
 
 **Route status:** Published professional route; human review before use
@@ -511,6 +553,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](marianne_mckenna.md).
 
 ## Matti Siemiatycki
+
+**Earlier wording:** [current review draft](../portfolio-v3/matti_siemiatycki.md).
 
 **To / channel:** matti.siemiatycki@utoronto.ca
 
@@ -537,6 +581,8 @@ https://proxysociety.org/architecture
 
 ## Pat Hanson
 
+**Earlier wording:** [current review draft](../portfolio-v3/pat_hanson.md).
+
 **To / channel:** info@gh3.ca
 
 **Route status:** Published professional route; human review before use
@@ -561,6 +607,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](pat_hanson.md).
 
 ## Paul Floerke
+
+**Earlier wording:** [current review draft](../portfolio-v3/paul_floerke.md).
 
 **To / channel:** paul.floerke@torontomu.ca
 
@@ -587,6 +635,8 @@ https://proxysociety.org/architecture
 
 ## Paul Hess
 
+**Earlier wording:** [current review draft](../portfolio-v3/paul_hess.md).
+
 **To / channel:** paul.hess@utoronto.ca
 
 **Route status:** Hold — verification: current department route is primary-indexed; full profile retrieval blocked
@@ -611,6 +661,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](paul_hess.md).
 
 ## Philip Beesley
+
+**Earlier wording:** [current review draft](../portfolio-v3/philip_beesley.md).
 
 **To / channel:** info@philipbeesleystudioinc.com
 
@@ -637,6 +689,8 @@ https://proxysociety.org/architecture
 
 ## Ravin Balakrishnan
 
+**Earlier wording:** [current review draft](../portfolio-v3/ravin_balakrishnan.md).
+
 **To / channel:** ravin@dgp.toronto.edu
 
 **Route status:** Published professional route; human review before use
@@ -661,6 +715,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](ravin_balakrishnan.md).
 
 ## Robert Soden
+
+**Earlier wording:** [current review draft](../portfolio-v3/robert_soden.md).
 
 **To / channel:** Reserved for an appropriate admissions discussion; published email is reference only: soden@cs.toronto.edu
 
@@ -687,6 +743,8 @@ https://proxysociety.org/architecture
 
 ## Ted Watson
 
+**Earlier wording:** [current review draft](../portfolio-v3/ted_watson.md).
+
 **To / channel:** info@mjma.ca
 
 **Route status:** Published professional route; human review before use
@@ -711,6 +769,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](ted_watson.md).
 
 ## Tovi Grossman
+
+**Earlier wording:** [current review draft](../portfolio-v3/tovi_grossman.md).
 
 **To / channel:** tovi@dgp.toronto.edu
 
@@ -737,6 +797,8 @@ https://proxysociety.org/architecture
 
 ## Ute A Lehrer
 
+**Earlier wording:** [current review draft](../portfolio-v3/ute_lehrer.md).
+
 **To / channel:** lehrer@yorku.ca
 
 **Route status:** Published professional route; human review before use
@@ -761,6 +823,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](ute_lehrer.md).
 
 ## Wes Wilson
+
+**Earlier wording:** [current review draft](../portfolio-v3/wes_wilson.md).
 
 **To / channel:** ca@teeplearch.com
 
@@ -787,6 +851,8 @@ https://proxysociety.org/architecture
 
 ## Will Elsworthy
 
+**Earlier wording:** [current review draft](../portfolio-v3/will_elsworthy.md).
+
 **To / channel:** umlaut@superkul.ca
 
 **Route status:** Published professional route; human review before use
@@ -811,6 +877,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](will_elsworthy.md).
 
 ## Zach Blas
+
+**Earlier wording:** [current review draft](../portfolio-v3/zach_blas.md).
 
 **To / channel:** zach.blas@daniels.utoronto.ca
 
@@ -837,6 +905,8 @@ https://proxysociety.org/architecture
 
 ## Daniels ALD PhD research-stream enquiry
 
+**Earlier wording:** [current review draft](../portfolio-v3/daniels_researchstream.md).
+
 **To / channel:** researchstream@daniels.utoronto.ca
 
 **Route status:** Published programme enquiry route; human review before use
@@ -862,6 +932,8 @@ https://proxysociety.org/architecture
 
 ## Toronto Public Library research-process enquiry
 
+**Earlier wording:** [current review draft](../portfolio-v3/tpl_research.md).
+
 **To / channel:** research@tpl.ca
 
 **Route status:** Hold — published project-intake pause; current reopening unconfirmed; process question only
@@ -886,6 +958,8 @@ https://proxysociety.org/architecture
 [Research, route checks and provenance](tpl_research.md).
 
 ## Toronto Society of Architects referral enquiry
+
+**Earlier wording:** [current review draft](../portfolio-v3/toronto_society_architects.md).
 
 **To / channel:** tsa@torontosocietyofarchitects.ca
 

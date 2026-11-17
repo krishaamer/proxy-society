@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-11-17; Toronto portfolio 2. **Delivery:** Not sent.
 
+**Earlier wording:** [current review draft](../portfolio-v3/toronto_society_architects.md).
+
 **To / channel:** tsa@torontosocietyofarchitects.ca
 
 **Route status:** Published shared society mailbox; human review before use

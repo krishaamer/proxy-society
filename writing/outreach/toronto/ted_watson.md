@@ -2,7 +2,7 @@
 
 **Status:** Unsent; human review required. Prepared 2026-10-13; version 1. **Delivery:** Not sent.
 
-**Earlier October wording:** [current portfolio-based draft](portfolio-v2/ted_watson.md).
+**Earlier October wording:** [current portfolio-based draft](portfolio-v3/ted_watson.md).
 
 **To / channel:** info@mjma.ca
 

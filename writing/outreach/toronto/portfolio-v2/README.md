@@ -1,6 +1,8 @@
 # Toronto — portfolio-based correspondence, version 2
 
-Prepared **2026-11-17, Asia/Taipei**. Current portfolio-based version for **33 named people and three separately counted institutional routes**. All **36 texts are unsent**: 34 email drafts, one contact-form statement and one held admissions-discussion note.
+**Earlier wording.** The [revised letters](../portfolio-v3/README.md) are the current review copy.
+
+Prepared **2026-11-17, Asia/Taipei**. Earlier portfolio-based version for **33 named people and three separately counted institutional routes**. All **36 texts are unsent**: 34 email drafts, one contact-form statement and one held admissions-discussion note.
 
 Independent correspondence revision based on the portfolio-approach strategy, reviewed local work records and public recipient/portfolio sources. New drawings, models, studies and robotic prototypes remain proposed. No website copy changed, attachments included, messages sent, admission established or advisor commitment assumed.
 
@@ -76,7 +78,7 @@ Recipient route/process checks were made on 17 November; per-source retrieval li
 
 ## Version and source boundaries
 
-This is the current prepared wording for a portfolio-based Toronto approach. October drafts remain historical alternatives; their research files and generated mirrors are unchanged. The form and admissions-discussion texts remain separate channels rather than email substitutes.
+This edition preserves the earlier wording; version 3 is the current review copy. October drafts remain historical alternatives; their research files and generated mirrors are unchanged. The form and admissions-discussion texts remain separate channels rather than email substitutes.
 
 Local project records include pending work. Their source snapshots are recorded in JSON; this edition does not approve, publish or modify those project implementations. Raw correspondence, participant information and private applicant materials stay outside public artifacts.
 

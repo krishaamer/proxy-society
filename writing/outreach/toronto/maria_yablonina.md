@@ -2,7 +2,7 @@
 
 **Status:** Unsent; human review required. Prepared 2026-10-13; version 1. **Delivery:** Not sent.
 
-**Earlier October wording:** [current portfolio-based draft](portfolio-v2/maria_yablonina.md).
+**Earlier October wording:** [current portfolio-based draft](portfolio-v3/maria_yablonina.md).
 
 **To / channel:** maria.yablonina@daniels.utoronto.ca
 

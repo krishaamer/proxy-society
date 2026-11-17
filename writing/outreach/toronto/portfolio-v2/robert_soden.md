@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-11-17; Toronto portfolio 2. **Delivery:** Not sent.
 
+**Earlier wording:** [current review draft](../portfolio-v3/robert_soden.md).
+
 **To / channel:** Reserved for an appropriate admissions discussion; published email is reference only: soden@cs.toronto.edu
 
 **Route status:** Hold: prospective-student process; use as admissions-discussion note
