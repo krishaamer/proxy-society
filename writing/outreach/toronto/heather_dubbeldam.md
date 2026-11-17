@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-10-13; version 1. **Delivery:** Not sent.
 
+**Earlier October wording:** [current portfolio-based draft](portfolio-v2/heather_dubbeldam.md).
+
 **To / channel:** hello@parkingdaytoronto.ca
 
 **Route status:** Published professional route; human review before use

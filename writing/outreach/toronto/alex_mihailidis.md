@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-10-13; version 1. **Delivery:** Not sent.
 
+**Earlier October wording:** [current portfolio-based draft](portfolio-v2/alex_mihailidis.md).
+
 **To / channel:** alex.mihailidis@utoronto.ca
 
 **Route status:** Hold: preparation; first faculty approach requires factual CV and academic transcripts

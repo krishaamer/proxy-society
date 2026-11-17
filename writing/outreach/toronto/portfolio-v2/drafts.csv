@@ -1,0 +1,505 @@
+id,name,record_type,institution,kind,email,contact_url,subject,body,body_word_count,first_ask,portfolio_basis,route_status,route_checked_on,route_scope,route_sources,source_notes,prepared_on,version,status,delivery_status,path,research_path,earlier_draft_path
+maria_yablonina,Maria Yablonina,Named person,"University of Toronto, Daniels Faculty",Email,maria.yablonina@daniels.utoronto.ca,https://www.daniels.utoronto.ca/people/core-faculty/maria-yablonina,When a machine’s permission has a physical boundary,"Dear Professor Yablonina,
+
+Your Designing [with] Machines treats robotic hardware as part of architectural design. I’m interested in bringing a software problem I have been working on into that physical design process.
+
+In haam-pay, my prototype separates an agent’s proposed payment from permission to execute it: allow, ask or deny, with limits and revocation. I’m developing Proxy Society into a PhD proposal about how those boundaries could become legible in buildings.
+
+A first spatial experiment could permit a small robot one adjustment to a community-room partition. I would compare two layouts for stopping it, clarifying an instruction and returning control to a person, while preserving ordinary access to the room. The hardware experiment would be new work.
+
+Would you be open to a short conversation about the smallest experiment in which the geometry changes what the robot is allowed to do, and whether it could support an ALD PhD?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",156,"Would you be open to a short conversation about the smallest experiment in which the geometry changes what the robot is allowed to do, and whether it could support an ALD PhD?",haam-pay permission evaluator/testnet prototype; no robotic integration claimed | Architecture of Delegated Presence; proposed spatial experiment,Published professional route; human review before use,2026-11-17,Named published professional email,https://www.daniels.utoronto.ca/people/core-faculty/maria-yablonina | https://www.mariayablonina.com/mobile-robotic-fabrication-system | https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design | https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Architectural/fabrication robotics is evidenced; proposed delegated civic action is Kris’s extension. Do not imply an existing social/service-robotics project or claim hardware experience.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/maria_yablonina.md,research/phd-contact-map/toronto/profiles/maria_yablonina.md,writing/outreach/toronto/maria_yablonina.md
+john_harwood,John Harwood,Named person,University of Toronto Daniels Faculty,Email,John.Harwood@daniels.utoronto.ca,https://www.daniels.utoronto.ca/people/core-faculty/john-harwood,From institutional interfaces to architectural authority,"Dear Professor Harwood,
+
+Your history of IBM’s corporate design in The Interface connects architecture, technology and institutional organization. That is close to a question emerging across my own interface work.
+
+I have built public information systems for cultural institutions and worked on data-access workflows where the product interface and the rights process expose different routes through an organization. A screen can appear to close a request while the institution retains another way to act on it.
+
+For Proxy Society, I’m developing a PhD proposal about AI representatives acting under limited, revocable mandates. I would compare a civic reception where authority and appeal are visible at the counter with one where decisions pass through a concealed back office. Historical research and drawings would examine what each interface permits people to understand and contest.
+
+Could you suggest a historical institutional example that would challenge this comparison, and whether the question could support an architecture history/theory dissertation at Daniels?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",163,"Could you suggest a historical institutional example that would challenge this comparison, and whether the question could support an architecture history/theory dissertation at Daniels?",Institutional/public information interfaces; HAAM GDPR rights workflows | No general legal outcome or historical finding claimed,Published professional route; human review before use,2026-11-17,Named published university professional email,https://www.daniels.utoronto.ca/people/core-faculty/john-harwood | https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design | https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Profile/bibliographic description reviewed; no full-book reading or prior relationship assumed. Appropriate first ask is historical counterexample and doctoral fit.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/john_harwood.md,research/phd-contact-map/toronto/profiles/john_harwood.md,writing/outreach/toronto/john_harwood.md
+claire_zimmerman,Claire Zimmerman,Named person,University of Toronto Daniels Faculty,Email,claire.zimmerman@daniels.utoronto.ca,https://www.daniels.utoronto.ca/people/core-faculty/claire-zimmerman,The work behind an “autonomous” building service,"Dear Professor Zimmerman,
+
+The Costs of Architecture and your work on industrial architecture suggest a useful challenge to my research: how should a building account for work that an automated service makes less visible?
+
+I build operational interfaces and am developing MISSING, which proposes responsibilities from organizational evidence. Its research pilot remains proposed. Alongside Humanity’s Backlog, this work has led me to ask who defines a task, checks its completion and absorbs exceptions.
+
+For a Proxy Society PhD proposal, I would map verification, correction, escalation and maintenance around an AI-assisted civic service, then compare two reception layouts. The question is whether the plan exposes the people doing that work or hides them behind a promise of convenience.
+
+Could you help identify a historical comparison or method that would make this an architectural labour question, and advise whether it is a plausible direction for the ALD PhD?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",153,"Could you help identify a historical comparison or method that would make this an architectural labour question, and advise whether it is a plausible direction for the ALD PhD?",MISSING implemented diagnosis versus proposed authorization pilot | Humanity’s Backlog prototype; institutional/operational interface experience,Published professional route; human review before use,2026-11-17,Named published university professional email,https://www.daniels.utoronto.ca/people/core-faculty/claire-zimmerman | https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design | https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Use current individual Professor title. Costs/labour hook is published current research, not a claim to have read a completed book or evaluated Kris’s MISSING prototype.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/claire_zimmerman.md,research/phd-contact-map/toronto/profiles/claire_zimmerman.md,writing/outreach/toronto/claire_zimmerman.md
+goldie_nejat,Goldie Nejat,Named person,"University of Toronto, Mechanical & Industrial Engineering / ASBLab",Email,goldie.nejat@utoronto.ca,https://www.mie.utoronto.ca/faculty_staff/nejat/,Can a robot appear more authorized than it is?,"Dear Professor Nejat,
+
+Your work on socially assistive robots and authority in human–robot interaction connects to a distinction I have been implementing in software: a proposed action is not yet permission to carry it out.
+
+In haam-pay, my prototype evaluates an agent’s proposed payment as allow, ask or deny before execution. My Green Filter MA research also examined values and decision interfaces; the filed research is at https://github.com/krishaamer/green-filter-research.
+
+I’m preparing a Proxy Society PhD proposal about limited, revocable delegation in shared buildings. A proposed experiment would keep a robot’s one-task mandate constant while varying whether it stands beside a queue or in a separate waiting area. People could refuse, stop it or use staff assistance; personal visits remain available.
+
+Could you suggest how to test whether the robot’s placement makes its request feel compulsory, while separating perceived authority from the permission it actually holds?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",151,"Could you suggest how to test whether the robot’s placement makes its request feel compulsory, while separating perceived authority from the permission it actually holds?",haam-pay software permission prototype; no robotics implementation claimed | Filed Green Filter MA research separate from post-thesis product work,Published professional route; human review before use,2026-11-17,Named published professional email,https://www.mie.utoronto.ca/faculty_staff/nejat/ | https://asblab.mie.utoronto.ca/ | https://asblab.mie.utoronto.ca/contact-us.html | https://www.mie.utoronto.ca/programs/graduate/phd/ | https://robotics.utoronto.ca/news/thinking-about-robotics-grad-studies-at-u-of-t-heres-what-you-need-to-know-to-apply/,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Methods/critique enquiry can be prepared now. Before a doctoral-supervision approach, pair with factual CV following official robotics outreach guidance; do not claim attachment already exists. No Nejat-specific CV/transcript first-email rule found in reviewed MIE/lab pages.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/goldie_nejat.md,research/phd-contact-map/toronto/profiles/goldie_nejat.md,writing/outreach/toronto/goldie_nejat.md
+sydney_browne,Sydney Browne,Named person,Diamond Schmitt,Email,sbrowne@dsai.ca,https://dsai.ca/people/sydney-browne/,What a booking interface cannot preserve about a library visit,"Dear Sydney Browne,
+
+North York Central Library’s links between circulation, reading and making connect to a question from my work on cultural-service interfaces: what must remain available after a transaction becomes easier?
+
+I designed and implemented Viirus Theatre’s public interface and worked on Repsal’s rehearsal-space booking service, including the distinction between a request and a confirmed arrangement. One example is https://www.haam.co/en/case-studies/repsal-busholmen.
+
+I’m developing a Proxy Society PhD proposal on AI agents acting for absent people under limited, revocable instructions. In a library model, I would compare a collection point at the entrance with a staffed handoff connected to shared resources. The study would ask whether delegated collection preserves access to help, making and quiet time inside, as well as the option to arrive personally.
+
+Could you critique which part of the library journey would be most important to study, and what a circulation drawing alone would miss?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",154,"Could you critique which part of the library journey would be most important to study, and what a circulation drawing alone would miss?",Viirus public interface/frontend/calendar/ticket paths; no AI or revenue claim | Repsal booking/interface/operational handoff; graphic design credit remains Otto Donner,Published professional route; human review before use,2026-11-17,Named public professional email on Sydney Browne’s official practice biography,https://dsai.ca/people/sydney-browne/ | https://dsai.ca/projects/north-york-central-library/,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Practice critique/referral route, not verified doctoral supervision. No special enquiry restriction found on reviewed public profile/project pages.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/sydney_browne.md,research/phd-contact-map/toronto/profiles/sydney_browne.md,writing/outreach/toronto/sydney_browne.md
+brigitte_shim,Brigitte Shim,Named person,University of Toronto Daniels; Shim-Sutcliffe Architects,Email,brigitte.shim@daniels.utoronto.ca,https://www.daniels.utoronto.ca/people/core-faculty/brigitte-shim,What must remain directly experienced in a place?,"Dear Professor Shim,
+
+Your work across architecture, landscape and interior detail makes me interested in what is lost when we describe a place mainly through the services it provides.
+
+My work presenting Príncipe’s documentary and photographic archive keeps structured records beside people, gestures and landscapes: https://www.haam.co/en/case-studies/segredos-da-floresta. Alongside my Swimmable Cities prototype and urban proposal, it has prompted a question about what a record or representative cannot carry.
+
+I’m developing a Proxy Society PhD proposal on delegated presence. I would compare two civic thresholds: a screened service recess and a shared edge that invites someone to arrive, look outward and stay. Sections and a proposed film comparison would examine light, material, visibility and movement while keeping delegated tasks limited and revocable.
+
+Could you critique which material or spatial relationship would make this comparison worth pursuing, and whether sections, physical models or film would best expose it?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",152,"Could you critique which material or spatial relationship would make this comparison worth pursuing, and whether sections, physical models or film would best expose it?",Segredos website/information architecture/media presentation; research/community authorship separately credited | Swimmable Cities prototype/archived urban proposal; no safety validation or completed architectural fieldwork,Published professional route; human review before use,2026-11-17,Named published professional academic email on Daniels core-faculty page,https://www.daniels.utoronto.ca/people/core-faculty/brigitte-shim | https://www.shim-sutcliffe.com/projects/the-integral-house/ | https://www.daniels.utoronto.ca/programs/phd/phd-architecture-landscape-and-design,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed. Prepare architectural critique or suitable doctoral referral. Do not present her as verified ALD PhD primary supervisor or claim available supervision.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/brigitte_shim.md,research/phd-contact-map/toronto/profiles/brigitte_shim.md,writing/outreach/toronto/brigitte_shim.md
+adam_nicklin,Adam Nicklin,Named person,PUBLIC WORK,Email,info@publicwork.ca,https://publicwork.ca/contact,What a city map leaves out about staying in public space,"Dear Adam Nicklin,
+
+The Bentway’s continuous public ground combines movement routes with places for a varied programme of activity (https://publicwork.ca/projects/the-bentway?category=all). I’m interested in what that organisation allows a destination-and-route map to miss.
+
+My work on WiFi.ee and the Swimmable Cities prototype makes public resources easier to discover while separating known conditions from uncertainty. World Cleanup Day’s map and invitation tools provided a shared digital structure around participation organised locally (https://www.haam.co/en/case-studies/world-cleanup-day).
+
+I’m preparing a Proxy Society PhD proposal about AI acting for absent people without weakening the right to arrive and stay. A proposed public-space comparison would place a limited agent service at a room’s edge, then on a through-route. Plans and staged sequences would trace waiting, detours and informal encounters; instructions would expire and remain revocable.
+
+Could you critique which everyday qualities of occupation that comparison should record before choosing efficiency measures or a pilot site?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",153,Could you critique which everyday qualities of occupation that comparison should record before choosing efficiency measures or a pilot site?,WiFi.ee public infrastructure | Swimmable Cities prototype | World Cleanup Day map/invitation delivery,Published professional route; human review before use,2026-11-17,"Shared practice office email; request routing to the named architect, not a personal mailbox",https://publicwork.ca/contact | https://publicwork.ca/projects/the-bentway?category=all,No measured encounter dataset or current Toronto field study exists. World Cleanup movement outcomes not attributed to website.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/adam_nicklin.md,research/phd-contact-map/toronto/profiles/adam_nicklin.md,writing/outreach/toronto/adam_nicklin.md
+alex_mihailidis,Alex Mihailidis,Named person,"University of Toronto, Occupational Science & Occupational Therapy / Rehabilitation Sciences Institute / IATSL",Email,alex.mihailidis@utoronto.ca,https://rsi.utoronto.ca/faculty/alex-mihailidis,Preserving a person’s account when an assistive system summarises it,"Dear Professor Mihailidis,
+
+IATSL’s HomeLab and CareLab offer a spatial way to study assistance rather than judging a system only through its interface (https://iatsl.org/index.html). I’m interested in how that approach could inform a proposed civic-service study.
+
+In Keha, my personal-data work keeps source observations, derived measures and interpretation separate. That distinction raises a question for Proxy Society, the research programme around which I’m preparing a PhD proposal: when software speaks or acts for someone, can that person still correct the account and take over?
+
+I would begin with synthetic records and a consent-based counter mock-up. A limited agent summary could be inspected, corrected or revoked before staff act. Two arrangements—a quiet assistance alcove and a shared reception edge—would preserve direct arrival while exposing different privacy and help-seeking conditions.
+
+Could you advise which participant-defined measures would distinguish useful assistance from reduced agency, and whether this belongs in Rehabilitation Sciences or an architecture-led collaboration?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",159,"Could you advise which participant-defined measures would distinguish useful assistance from reduced agency, and whether this belongs in Rehabilitation Sciences or an architecture-led collaboration?",Keha provenance-first personal data product | Proxy Society proposed spatial-assistance study,Hold: preparation; first faculty approach requires factual CV and academic transcripts,2026-11-17,Named published professional email,https://rsi.utoronto.ca/faculty/alex-mihailidis | https://rsi.utoronto.ca/finding-supervisor,"No clinical trial, diagnosis, therapeutic efficacy or real health records included; materials hold preserved.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/alex_mihailidis.md,research/phd-contact-map/toronto/profiles/alex_mihailidis.md,writing/outreach/toronto/alex_mihailidis.md
+anastasia_kuzminykh,Anastasia Kuzminykh,Named person,"University of Toronto, Faculty of Information / COoKIE Group",Email,anastasia.kuzminykh@utoronto.ca,https://www.cookie.group/positions-contact,Where a helpful conversation ends and authorization begins,"Dear Professor Kuzminykh,
+
+COoKIE’s conversational information-architecture research asks how people understand paths and locations when visual structure disappears (https://www.cookie.group/). I would like to connect that question to the moment a conversation authorizes action.
+
+My Green Filter research and subsequent Ziran product keep a recommendation’s evidence and uncertainty visible; the filed research is archived here: https://github.com/krishaamer/green-filter-research. The product currently supports decisions rather than making purchases autonomously.
+
+I’m developing a Proxy Society PhD proposal about carrying that boundary into physical space. In a community booking mockup, I would compare a voice-only exchange with a visible instruction showing task, scope, expiry and cancellation at the counter. The person could revise it, speak to staff or attend directly. The question is whether the display makes authority understandable or simply makes the agent look more trustworthy.
+
+Could you suggest a study of that distinction, and advise whether an Information PhD research-fit discussion would be appropriate?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",157,"Could you suggest a study of that distinction, and advise whether an Information PhD research-fit discussion would be appropriate?",Green Filter filed thesis/evaluated prototypes separate from Ziran post-thesis product; app/projects-data.ts decision support stops before autonomous purchase.,Published professional route; human review before use,2026-11-17,Named published professional email,https://www.cookie.group/positions-contact,No claim of applying to the advertised master’s opening or existing doctoral place. Current capacity remains a question.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/anastasia_kuzminykh.md,research/phd-contact-map/toronto/profiles/anastasia_kuzminykh.md,writing/outreach/toronto/anastasia_kuzminykh.md
+andrew_frontini,Andrew Frontini,Named person,Perkins&Will,Contact-form statement,,https://perkinswill.com/person/andrew-frontini/#contact-form,Albion Library and the gap between finding a resource and using a place,"Dear Andrew Frontini,
+
+Albion’s consultation changed the project so the existing library could remain open during construction (https://perkinswill.com/project/albion-library/). That decision interests me because it treats continued access as part of design, rather than simply delivering a replacement building.
+
+My work includes the digital exhibition 100 Objects from Finland, where I developed the online product around a curatorial collection (https://www.haam.co/en/case-studies/100-objects-from-finland). WiFi.ee has raised related questions about making public resources discoverable while distinguishing known availability from uncertainty.
+
+I’m preparing a Proxy Society PhD proposal on AI acting for absent people while preserving the right to arrive and stay. A library journey map would connect discovery and reservation with staff help, creation spaces and informal use, then compare two threshold arrangements.
+
+Could you or an Albion colleague critique which part of that journey a plan or service interface is most likely to overlook?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",147,Could you or an Albion colleague critique which part of that journey a plan or service interface is most likely to overlook?,100 Objects from Finland digital exhibition delivery | WiFi.ee public connectivity infrastructure,Published professional route; human review before use,2026-11-17,Public Say hello to Andrew form on his official profile; human review and accurate sender details needed before submission,https://perkinswill.com/person/andrew-frontini/ | https://perkinswill.com/project/albion-library/,"Curators/producer retain collection authorship; sender’s online product contribution distinguished. Form text only, not email.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/andrew_frontini.md,research/phd-contact-map/toronto/profiles/andrew_frontini.md,writing/outreach/toronto/andrew_frontini.md
+anne_mcilroy,Anne McIlroy,Named person,Brook McIlroy,Email,info@brookmcilroy.com,https://www.brookmcilroy.com/contact,From competing institutional purposes to a spatial brief,"Dear Anne McIlroy,
+
+The Victoria University Integrated Learning Centre design links a Queen’s Park gateway, academic uses and a student common (https://www.brookmcilroy.com/projects/vicu-learning-centre). Alongside your master-planning work, it raises a question about how a shared brief becomes legitimate.
+
+My institutional-interface work includes implementation of the Estonian Academy of Arts platform, while MISSING now asks how public evidence can suggest responsibilities an organisation may lack. A proposed role remains a hypothesis: people must establish its purpose, contest it and authorise action. The study of that transition is still proposed.
+
+I’m preparing a Proxy Society PhD proposal connecting that problem to architecture. Before drawing an agent-assisted campus service, I would compare accounts from students, staff and administrators, preserving disagreement and the option of no intervention. A resulting spatial brief would show whose purpose each threshold or shared area serves.
+
+Could you critique which consultation questions would expose conflicting purposes before a design treats one account as the campus’s collective intent?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",164,Could you critique which consultation questions would expose conflicting purposes before a design treats one account as the campus’s collective intent?,EKA institutional platform implementation | MISSING organisational diagnosis / proposed authorisation study,Published professional route; human review before use,2026-11-17,"Shared practice office email; request routing to the named architect, not a personal mailbox",https://www.brookmcilroy.com/contact | https://www.brookmcilroy.com/projects/vicu-learning-centre,EKA visual identity belongs to Stuudio Stuudio; sender’s platform/interface role distinct. No campus consultation or diagnosis performed.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/anne_mcilroy.md,research/phd-contact-map/toronto/profiles/anne_mcilroy.md,writing/outreach/toronto/anne_mcilroy.md
+brady_peters,Brady Peters,Named person,University of Toronto Daniels Faculty,Email,brady.peters@daniels.utoronto.ca,https://www.daniels.utoronto.ca/people/core-faculty/brady-peters,Where should an agent’s voice belong in a shared room?,"Dear Professor Peters,
+
+Your work connects architectural acoustics with simulation and fabrication (https://www.daniels.utoronto.ca/people/core-faculty/brady-peters). I’m interested in a small question that needs both a spatial and an interaction-design answer.
+
+I designed and implemented the public interfaces and ticket paths for Viirus Theatre (https://www.haam.co/en/case-studies/viirus). That work concerned access to a live experience. For a PhD proposal based on Proxy Society, I now want to examine what happens when an AI representative speaks or acts for someone in a shared room.
+
+I would compare an open service edge with a screened alcove around the same spoken, time-limited instruction. A person could cancel it and speak to staff instead. Sections, simulations and staged walkthroughs would test intelligibility, privacy and interruption of other activities.
+
+Could you suggest the first geometric comparison that would reveal an architectural effect, and the evidence needed to develop it into a doctoral question?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",150,"Could you suggest the first geometric comparison that would reveal an architectural effect, and the evidence needed to develop it into a doctoral question?","Viirus cultural interface delivery; app/projects-data.ts My Voice is writing/representation, not acoustic evidence.",Published professional route; human review before use,2026-11-17,Named published university professional email,https://www.daniels.utoronto.ca/people/core-faculty/brady-peters,"Role and email checked live; bibliography/profile reviewed, not full books. No existing acoustic study or prototype claimed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/brady_peters.md,research/phd-contact-map/toronto/profiles/brady_peters.md,writing/outreach/toronto/brady_peters.md
+christoph_becker,Christoph Becker,Named person,"University of Toronto, Faculty of Information and School of the Environment / Just Sustainability Design Lab",Email,christoph.becker@utoronto.ca,https://justsustainabilitydesign.org/contact/,MISSING: who gets to define the work an AI says is absent?,"Dear Professor Becker,
+
+Your Sidewalk Toronto analysis uses Critical Systems Heuristics to question who defines a system’s purposes and beneficiaries (https://arxiv.org/abs/1906.02266). That is a direct challenge to MISSING, a product and research case I’m developing.
+
+MISSING uses public evidence to propose responsibilities an organisation may lack. The diagnosis remains a hypothesis: a generated role brief does not establish a shared purpose or authorise intervention. The proposed study would compare ordinary responsibility mapping with AI-assisted review, recording disagreement, revision, rejection and decisions to leave things alone.
+
+I’m preparing a PhD proposal based on Proxy Society about how human intent survives delegation. For an architectural case, I would ask who defines the purpose of a new civic-service threshold, who must maintain it and who can contest the proposal before any prototype is introduced.
+
+Could you critique the purpose-setting and boundary questions in that proposed method, and advise whether it could support an Information PhD with an architectural component?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",163,"Could you critique the purpose-setting and boundary questions in that proposed method, and advise whether it could support an Information PhD with an architectural component?",MISSING diagnosis product | MISSING proposed qualitative pilot | Humanity’s Backlog questions about useful work,Published professional route; human review before use,2026-11-17,Named published professional email,https://justsustainabilitydesign.org/contact/ | https://justsustainabilitydesign.org/lab/,MISSING diagnosis is described separately from proposed purpose-setting/authorisation study; no participants/findings claimed.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/christoph_becker.md,research/phd-contact-map/toronto/profiles/christoph_becker.md,writing/outreach/toronto/christoph_becker.md
+daniel_wigdor,Daniel Wigdor,Named person,"University of Toronto, Computer Science / Dynamic Graphics Project",Email,daniel@dgp.toronto.edu,https://media.utoronto.ca/bluebook/daniel-wigdor/,The physical cost of undoing a delegated action,"Dear Professor Wigdor,
+
+Your co-authored work on input errors considers recovery time and attention costs (https://doi.org/10.1145/3472749.3474735). I would like to bring that question to the work required after an AI acts on the wrong interpretation of a person’s request.
+
+I develop workflows for data-access requests and travel recourse where preserving the chosen remedy matters as much as completing a form. Those projects have led me toward a PhD proposal for Proxy Society, examining how delegated action can remain understandable, bounded and reversible.
+
+A proposed civic-service mock-up would compare correcting an agent at the original desk with correction through a separate terminal. Personal attendance and staff assistance would remain available. I would trace walking, queue re-entry and the effort of explaining the mistake, alongside interface recovery.
+
+Could you advise how to separate recovery burdens caused by the layout from those caused by the input method? A focused methods critique would help me establish the doctoral contribution.
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",162,Could you advise how to separate recovery burdens caused by the layout from those caused by the input method? A focused methods critique would help me establish the doctoral contribution.,HAAM GDPR | FI306 rights / recovery workflow,Published professional route; human review before use,2026-11-17,Named published professional email,https://media.utoronto.ca/bluebook/daniel-wigdor/,"No private travel details, legal outcomes or measured general recovery findings are included. New civic mock-up/study is proposed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/daniel_wigdor.md,research/phd-contact-map/toronto/profiles/daniel_wigdor.md,writing/outreach/toronto/daniel_wigdor.md
+fanny_chevalier,Fanny Chevalier,Named person,"University of Toronto, Computer Science and Statistics / Dynamic Graphics Project",Email,fanny@cs.toronto.edu,https://www.cs.utoronto.ca/~fanny/,Showing uncertainty without making a recommendation look certain,"Dear Professor Chevalier,
+
+Your work on resource-allocation tools separates visualization from the framing of a decision (https://arxiv.org/abs/2409.06688). I would like to apply that distinction to the authority people give an AI recommendation.
+
+Building on my Green Filter research, the later Ziran product distinguishes verified, estimated, brand-reported, inferred and unknown information; the filed research is archived at https://github.com/krishaamer/green-filter-research. Keha similarly keeps observations, derived measures and interpretation separate.
+
+For a Proxy Society PhD proposal, I would prepare synthetic examples of an agent reserving a community room under an expiring, revocable instruction. First I would vary the evidence display, then its placement at an individual counter or shared waiting edge while holding the format constant. People would still be able to book directly and correct the agent.
+
+Could you help identify a comparison that tests understanding without treating speed or acceptance as fairness, and whether the contribution belongs in visualization research or an architecture collaboration?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",159,"Could you help identify a comparison that tests understanding without treating speed or acceptance as fairness, and whether the contribution belongs in visualization research or an architecture collaboration?",Green Filter filed thesis vs later product; app/projects-data.ts Ziran/Keha provenance layers; synthetic examples only.,Published professional route; human review before use,2026-11-17,Named published professional email,https://web.cs.toronto.edu/people/faculty-directory | https://www.cs.utoronto.ca/~fanny/,No raw health data or new fairness result claimed; no requirement inferred from ranking/statistics appointment.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/fanny_chevalier.md,research/phd-contact-map/toronto/profiles/fanny_chevalier.md,writing/outreach/toronto/fanny_chevalier.md
+heather_dubbeldam,Heather Dubbeldam,Named person,Dubbeldam Architecture + Design,Email,hello@parkingdaytoronto.ca,https://dubbeldam.ca/projects/parking-day/,A temporary public-space experiment about delegated participation,"Dear Heather Dubbeldam,
+
+Park(ing) Day Toronto’s movement from temporary occupations to a permanent parkette makes a useful reference for testing an idea before assigning it lasting space (https://dubbeldam.ca/projects/parking-day/). The open-air library and storytelling activities are particularly relevant.
+
+I built World Cleanup Day’s website, live map and invitation generator, maintaining the system through 2021 (https://www.haam.co/en/case-studies/world-cleanup-day). Local teams organised participation; the digital tools helped make the shared event understandable across those contexts.
+
+I’m now preparing a Proxy Society PhD proposal about how AI can act for absent people while preserving personal participation. I would begin with a reversible civic-threshold mock-up: a separate agent service point compared with one integrated into shared seating. Limited instructions could expire or be withdrawn; direct arrival and staying would remain possible.
+
+Could your team route this to you or a suitable colleague for advice on what a temporary intervention could reveal, and which public-feedback question should come first?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",158,"Could your team route this to you or a suitable colleague for advice on what a temporary intervention could reveal, and which public-feedback question should come first?",World Cleanup Day website/live map/invitation generator delivery | Swimmable Cities / proposed social-permeability field method,Published professional route; human review before use,2026-11-17,Shared Park(ing) Day Toronto activation-inquiry mailbox; request routing to Heather Dubbeldam or the appropriate prototyping colleague,https://dubbeldam.ca/projects/parking-day/,No movement-scale outcome attributed to website delivery; no public-space installation or observations completed. Coordinate shared event route; one initial enquiry only.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/heather_dubbeldam.md,research/phd-contact-map/toronto/profiles/heather_dubbeldam.md,writing/outreach/toronto/heather_dubbeldam.md
+khai_truong,Khai N. Truong,Named person,"University of Toronto, Computer Science",Email,khai@cs.toronto.edu,https://www.cs.utoronto.ca/~khai/,Keeping a person’s correction inside an agent-generated summary,"Dear Professor Truong,
+
+Your recent pre-consultation work and emphasis on privacy, autonomy and social context suggest a useful challenge to my personal-data systems (https://www.cs.utoronto.ca/~khai/). A tidy summary can hide whether its author can still correct it.
+
+In Keha, observations, deterministic derived measures and interpretation are separate layers. My rights-request workflows also preserve negative instructions across handoffs. For a Proxy Society PhD proposal, I want to examine how those boundaries could remain understandable at a physical service desk.
+
+I would prepare a synthetic request in which an AI summarizes someone’s needs under a limited instruction. Comparing an editable private review alcove with confirmation at an open counter would test correction effort, privacy and access to staff. The person could withdraw the summary, arrive directly and explain matters in their own words.
+
+Could you suggest an accessible evaluation that captures preserved authorship, and whether this is best framed as a CS methods study or an architectural collaboration?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",162,"Could you suggest an accessible evaluation that captures preserved authorship, and whether this is best framed as a CS methods study or an architectural collaboration?",app/projects-data.ts Keha and HAAM GDPR provenance/negative-intent rules; synthetic non-clinical request and new study proposal.,Published professional route; human review before use,2026-11-17,Named published professional email,https://www.cs.utoronto.ca/~khai/,"No clinical validation, medical advice, participant data or real health-record disclosure proposed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/khai_truong.md,research/phd-contact-map/toronto/profiles/khai_truong.md,writing/outreach/toronto/khai_truong.md
+leila_farah,Leila Marie Farah,Named person,"Toronto Metropolitan University, Department of Architectural Science",Email,leila.farah@torontomu.ca,https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/,What does a shopping agent remove from the market encounter?,"Dear Professor Farah,
+
+Mobs & Microbes connects market halls, civic order and public health in your bibliography (https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/). It suggests a productive challenge to my work on shopping decisions.
+
+My Green Filter research and subsequent Ziran product examine how a person’s values, evidence and uncertainty enter a recommendation; the filed research is archived here: https://github.com/krishaamer/green-filter-research. In a Proxy Society PhD proposal, I want to ask what such a recommendation misses about the place where exchange happens.
+
+I would compare a market-hall perimeter collection point with a staffed edge that retains browsing and conversation. An agent could carry one revocable order, while its author could still arrive, revise it and stay. Proposed route drawings and participant-led accounts would examine vendor knowledge, informal assistance and encounters that a product verdict cannot represent.
+
+Could you suggest a participatory comparison that captures those relationships, and advise whether the market-hall question could support TMU’s Architecture PhD?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",158,"Could you suggest a participatory comparison that captures those relationships, and advise whether the market-hall question could support TMU’s Architecture PhD?",Green Filter filed thesis/evaluated prototypes versus later Ziran product; app/projects-data.ts distinguishes those stages.,Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication,2026-11-17,Named published university professional email,https://www.torontomu.ca/architectural-science/people/faculty/leila-farah/ | https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/,"Preparation hold retained for actual CV+brief. No full book reading, market study or medical finding claimed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/leila_farah.md,research/phd-contact-map/toronto/profiles/leila_farah.md,writing/outreach/toronto/leila_farah.md
+lisa_landrum,Lisa Landrum,Named person,"Toronto Metropolitan University, Department of Architectural Science",Email,lisa.landrum@torontomu.ca,https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/,A person arrives and takes back their proxy’s role,"Dear Professor Landrum,
+
+Your work on architectural agency, performance and representation, including Winging it with Alberti: Learning from Distance, suggests a way to investigate delegation through an interrupted scene (https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/).
+
+My work spans cultural interfaces and documentary archive presentation, including the Príncipe project Segredos da Floresta (https://www.haam.co/en/case-studies/segredos-da-floresta). In Proxy Society, I’m preparing a PhD proposal about AI agents acting for absent people without removing their ability to arrive and take over.
+
+I would stage a community-room booking twice: first an agent presents a limited instruction; then its author arrives, corrects it and withdraws permission. A proposed full-scale threshold and short film would examine how the person’s entrance, position and voice change the action. The aim is to make the transfer of authorship spatially observable.
+
+Could you advise what the interruption would need to reveal to become architectural research, and whether it could fit TMU’s design-through-research doctorate?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",153,"Could you advise what the interruption would need to reveal to become architectural research, and whether it could fit TMU’s design-through-research doctorate?","Public HAAM Segredos case: website/information architecture/documentary presentation, not ownership of community knowledge or research coordination; app/projects-data.ts representation cases.",Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication,2026-11-17,Named published university professional email,https://www.torontomu.ca/architectural-science/people/faculty/lisa-landrum/ | https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/,Preparation hold remains: pair with factual CV and brief before first supervisor enquiry. No attachment or materials already prepared claimed.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/lisa_landrum.md,research/phd-contact-map/toronto/profiles/lisa_landrum.md,writing/outreach/toronto/lisa_landrum.md
+marianne_mckenna,Marianne McKenna,Named person,KPMB Architects,Email,info@kpmb.com,https://www.kpmb.com/person/marianne-mckenna/,What can be delegated before arrival at a performance venue?,"Dear Marianne McKenna,
+
+Your Massey Hall renewal interests me as a negotiation between operational change and the experience of arriving for live performance (https://www.kpmb.com/project/massey-hall-renovation-and-expansion/). Separating loading from audience circulation offers a concrete reference for that boundary.
+
+At Viirus Theatre, my work covered the frontend, repertoire, calendar, ticket paths and accessibility controls; the theatre owns its programming and ticketing service (https://www.haam.co/en/case-studies/viirus). That experience leads me to ask what administrative convenience should leave intact once someone reaches the building.
+
+I’m preparing a Proxy Society PhD proposal on limited, revocable AI representation. In a venue model, an agent could arrange one access need or collection, while the person retains direct entry and the option to speak to staff. I would compare a separate service route with a visible shared reception, using plans and a proposed arrival sequence.
+
+Could you critique which part of the live arrival experience that comparison must preserve, beyond completing the transaction?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",159,"Could you critique which part of the live arrival experience that comparison must preserve, beyond completing the transaction?",Viirus Theatre frontend/cultural discovery/ticket paths/accessibility delivery,Published professional route; human review before use,2026-11-17,"Shared practice office email; request routing to the named architect, not a personal mailbox",https://www.kpmb.com/person/marianne-mckenna/ | https://www.kpmb.com/project/massey-hall-renovation-and-expansion/,No Viirus AI deployment or measured ticket-revenue/efficiency result claimed. Arrival sequence/model remains proposed.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/marianne_mckenna.md,research/phd-contact-map/toronto/profiles/marianne_mckenna.md,writing/outreach/toronto/marianne_mckenna.md
+matti_siemiatycki,Matti Siemiatycki,Named person,"University of Toronto, Department of Geography and Planning / Infrastructure Institute",Email,matti.siemiatycki@utoronto.ca,https://media.utoronto.ca/bluebook/matthew-siemiatycki/,Who owns the work behind a usable public service?,"Dear Professor Siemiatycki,
+
+Your work on infrastructure delivery and public-private partnerships makes the ownership of a small service boundary an interesting planning question (https://media.utoronto.ca/bluebook/matthew-siemiatycki/).
+
+I work on WiFi.ee’s public-connectivity information and on MISSING, which investigates apparent gaps in organizational responsibility. The latter’s proposed research asks how people correct, reject or authorize a system’s diagnosis; it does not treat a generated role brief as authority to act.
+
+For a Proxy Society PhD proposal, I would map a mixed-use civic entrance around a proposed AI-assisted service: who maintains data, verifies permission, repairs equipment, handles revocation and pays for the additional work? Two reception arrangements would make those responsibilities more or less visible while preserving personal access and staying. Unknown owners would remain explicit questions for the institution.
+
+Could you suggest a governance comparison that would make the costs and responsibilities researchable, and advise whether it could form a Planning dissertation with architectural methods?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",158,"Could you suggest a governance comparison that would make the costs and responsibilities researchable, and advise whether it could form a Planning dissertation with architectural methods?",app/projects-data.ts WiFi.ee and current local MISSING framing; diagnosis product distinct from proposed authorization study.,Published professional route; human review before use,2026-11-17,Named published university professional email,https://media.utoronto.ca/bluebook/matthew-siemiatycki/,"No actual institution responsibility mapping, accepted mandate, implemented authorization workflow or capacity commitment claimed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/matti_siemiatycki.md,research/phd-contact-map/toronto/profiles/matti_siemiatycki.md,writing/outreach/toronto/matti_siemiatycki.md
+pat_hanson,Pat Hanson,Named person,gh3*,Email,info@gh3.ca,https://www.gh3.ca/contact,A service point that leaves a pavilion porous,"Dear Pat Hanson,
+
+Love Park Pavilion’s arched sides and porous perimeter make a specific reference for my question about service infrastructure in shared space (https://www.gh3.ca/work/love-park-pavilion). I’m referring to gh3’s pavilion design alongside Claude Cormier + Associés’ landscape work.
+
+In WiFi.ee, I work on making public connectivity discoverable without collapsing unknown conditions into certainty. Swimmable Cities extends a related concern to public recreation: a useful map should lead toward being somewhere, while acknowledging what its data cannot establish.
+
+I’m developing those questions into a Proxy Society PhD proposal on bounded AI representation. In a park-service model, I would compare a removable agent point beside an enclosure with one facing an open passage. Instructions would expire and remain revocable. Plans and staged sequences would test waiting, crossings and staff help, preserving direct use and lingering without a service transaction.
+
+Could you critique where that comparison risks turning a porous edge into a checkpoint, and what spatial evidence would expose the change?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",166,"Could you critique where that comparison risks turning a porous edge into a checkpoint, and what spatial evidence would expose the change?",WiFi.ee public connectivity and uncertainty | Swimmable Cities prototype / public-space proposal,Published professional route; human review before use,2026-11-17,"Shared practice office email; request routing to the named architect, not a personal mailbox",https://www.gh3.ca/contact | https://www.gh3.ca/work/love-park-pavilion,"No public-accessibility audit, safe-water finding, completed installation or patron observation claimed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/pat_hanson.md,research/phd-contact-map/toronto/profiles/pat_hanson.md,writing/outreach/toronto/pat_hanson.md
+paul_floerke,Paul Floerke,Named person,"Toronto Metropolitan University, Department of Architectural Science",Email,paul.floerke@torontomu.ca,https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/,Reversible thresholds as a research-through-design comparison,"Dear Professor Floerke,
+
+Your Catalogue of Typologies – Rooftop Extensions and research-through-design teaching offer a useful discipline for comparing adaptations rather than treating one technical solution as inevitable (https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/).
+
+WiFi.ee has made public connectivity and its uncertain status a long-running design problem for me. Proxy Society extends that concern into a PhD proposal: how should a building expose the scope of an AI representative’s permission while continuing to welcome people directly?
+
+I would develop three reversible entrance additions: a removable information surface, a shared staffed service edge, and a recessed machine handoff. Each would support the same limited, expiring instruction and visible cancellation. Construction details, sightlines and maintenance access would be compared, including conditions in which removing the addition is the better outcome.
+
+Could you advise which iteration and documented failure would produce architectural knowledge, and whether this is a suitable starting point for TMU’s design-driven PhD?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",154,"Could you advise which iteration and documented failure would produce architectural knowledge, and whether this is a suitable starting point for TMU’s design-driven PhD?",app/projects-data.ts WiFi.ee public connectivity product and explicit known/unknown conditions. Architectural additions are proposed.,Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication,2026-11-17,Named published university professional email,https://www.torontomu.ca/architectural-science/people/faculty/paul-floerke/ | https://www.torontomu.ca/architectural-science/graduate/phd-program-in-architecture/find-a-phd-supervisor/,"Preparation hold remains for factual CV+brief; no built addition, construction expertise or completed design study attributed to Kris.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/paul_floerke.md,research/phd-contact-map/toronto/profiles/paul_floerke.md,writing/outreach/toronto/paul_floerke.md
+paul_hess,Paul Hess,Named person,"University of Toronto, Department of Geography and Planning",Email,paul.hess@utoronto.ca,https://www.geography.utoronto.ca/people/directories/all-faculty/paul-hess,A discoverable destination is not necessarily a usable public place,"Dear Professor Hess,
+
+Your published focus on streets as public space and the equity of pedestrian environments connects with a gap in my public-infrastructure work (https://www.geography.utoronto.ca/people/directories/all-faculty/paul-hess). A place can be visible in a database while remaining difficult to reach or inhabit.
+
+WiFi.ee distinguishes confirmed connectivity from unknown conditions; Swimmable Cities is a discovery prototype and an earlier urban-swimming proposal. Through Proxy Society, I’m developing a PhD question about how digitally mediated convenience affects the right to arrive and stay.
+
+I would prepare a small access map separating advertised availability, approach conditions, help and places to pause. A proposed civic entrance comparison would then test where an AI representative’s waiting space creates detours or displaces personal use. Delegation would remain limited, expiring and revocable.
+
+Could you suggest an equity measure that would challenge this map, and advise whether the question belongs in Planning research or an architectural committee discussion?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",155,"Could you suggest an equity measure that would challenge this map, and advise whether the question belongs in Planning research or an architectural committee discussion?",app/projects-data.ts WiFi.ee and Swimmable Cities; no measured accessibility audit or water-safety claim.,Hold — verification: current department route is primary-indexed; full profile retrieval blocked,2026-11-17,Named published university professional email,https://www.geography.utoronto.ca/people/directories/all-faculty/paul-hess | https://schoolofcities.utoronto.ca/about-us/school-of-cities-india/school-of-cities-india-affiliated-faculty/,Keep verification hold despite second public institutional email corroboration. Draft work hook rests on dated/indexed primary profile; no sending readiness claim.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/paul_hess.md,research/phd-contact-map/toronto/profiles/paul_hess.md,writing/outreach/toronto/paul_hess.md
+philip_beesley,Philip Beesley,Named person,Philip Beesley Studio / Living Architecture Systems Group; University of Waterloo emeritus affiliation,Email,info@philipbeesleystudioinc.com,https://www.philipbeesleystudioinc.com/contact/,Astrocyte: making a permission change perceptible,"Dear Philip Beesley,
+
+Astrocyte’s Toronto 2017 installation responded to movement through light, vibration and sound (https://livingarchitecturesystems.com/project/astrocyte/). I’m interested in what those architectural responses could—and could not—communicate about an artificial representative’s authority.
+
+In haam-pay, I’m developing a software boundary between an agent’s proposed action and permission to execute it. The evaluator can allow, ask or deny within a mandate. That work has led to a Proxy Society PhD proposal about how people understand limited, revocable agency in physical space.
+
+I would compare a static civic reception edge with a responsive element signalling a single task’s scope and expiry. A staged representative could act for an absent person, who could withdraw permission or arrive personally. Sections and a proposed sensory sequence would distinguish noticing a response from understanding who authorised it.
+
+Could you or a Toronto studio colleague critique which kinetic or sensory change might make withdrawal understandable without making the space intrusive?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",158,Could you or a Toronto studio colleague critique which kinetic or sensory change might make withdrawal understandable without making the space intrusive?,haam-pay permission evaluator prototype | Proxy Society architectural presence / proposed sensory study,Published professional route; human review before use,2026-11-17,Shared Toronto studio email; request routing to Beesley for prototype critique,https://www.philipbeesleystudioinc.com/contact/ | https://livingarchitecturesystems.com/project/astrocyte/,No robotic control integration or sensory prototype completed; collaborative Astrocyte authorship acknowledged by studio/team context.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/philip_beesley.md,research/phd-contact-map/toronto/profiles/philip_beesley.md,writing/outreach/toronto/philip_beesley.md
+ravin_balakrishnan,Ravin Balakrishnan,Named person,"University of Toronto, Computer Science / Dynamic Graphics Project",Email,ravin@dgp.toronto.edu,https://www.dgp.utoronto.ca/~ravin/,When an inferred cue becomes permission to act,"Dear Professor Balakrishnan,
+
+Stargazer uses subtle instructor cues to guide a camera robot (https://arxiv.org/abs/2303.03221). It suggests a useful boundary question for my work: when is recognizing an intention enough to authorize an action?
+
+In haam-pay, I’m developing a permission layer that evaluates a proposed action before execution. My AI-assisted representation workflows also keep a suggestion separate from something the person has actually agreed to say or do.
+
+I’m preparing a Proxy Society PhD proposal around that distinction in shared space. A staged service-counter comparison would hold a request constant while varying conversational activation and an explicit mandate token. The token would identify one task, expiry and cancellation. Personal arrival and staff assistance would remain available. The study would distinguish recognition mistakes from situations where the cue was recognized correctly but never granted authority.
+
+Could you suggest an interaction test that isolates those two errors, and advise on a plausible CS research contribution alongside the architectural comparison?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",163,"Could you suggest an interaction test that isolates those two errors, and advise on a plausible CS research contribution alongside the architectural comparison?",app/projects-data.ts haam-pay and HAAM Jobs; proposals not live irreversible actions or measured error results.,Published professional route; human review before use,2026-11-17,Named published professional email,https://www.dgp.utoronto.ca/~ravin/,"No new HRI data, gesture-recognition expertise or specific doctoral capacity claimed. Alternate institutional ravin@cs.toronto.edu exists; existing DGP route retained.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/ravin_balakrishnan.md,research/phd-contact-map/toronto/profiles/ravin_balakrishnan.md,writing/outreach/toronto/ravin_balakrishnan.md
+robert_soden,Robert Soden,Named person,"University of Toronto, Computer Science and School of the Environment / Toronto Climate Observatory",Admissions discussion statement,soden@cs.toronto.edu,https://robertsoden.io/,"Discussion note: civic coordination, water and situated participation","Research-fit note for a future admissions discussion with Professor Soden:
+
+Your projects page lists the Toronto Water Atlas and its concern with encounters with nature through design (https://robertsoden.io/projects/). It connects closely to a question emerging across my civic coordination and public-space work.
+
+I built World Cleanup Day’s website, live map and invitation generator, with maintenance through 2021 (https://www.haam.co/en/case-studies/world-cleanup-day). Local teams organised participation. More recently, Swimmable Cities has become a discovery prototype and an urban-access proposal; its map does not establish safe or equitable access.
+
+For a Proxy Society PhD proposal, I want to examine what happens when an AI can organise a limited task for an absent participant. A proposed community workshop would compare a system-defined work package with volunteers’ accounts of help, relationships and responsibility. Personal participation, correction and refusal would remain available.
+
+In an appropriate admissions discussion, I would ask which participatory method could expose what these tools overlook, and whether a CS or Environment degree home could support the architectural question.
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",171,"In an appropriate admissions discussion, I would ask which participatory method could expose what these tools overlook, and whether a CS or Environment degree home could support the architectural question.",World Cleanup Day website/map/invitation delivery | Swimmable Cities prototype / archived urban proposal | MISSING / Humanity’s Backlog proposed participatory research,Hold: prospective-student process; use as admissions-discussion note,2026-11-17,Named professional email published; formal prospective-student process takes precedence,https://robertsoden.io/students/ | https://robertsoden.io/projects/,"Movement participation is not attributed to the website. No community consultation, pilot or applicant qualifications invented.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/robert_soden.md,research/phd-contact-map/toronto/profiles/robert_soden.md,writing/outreach/toronto/robert_soden.md
+ted_watson,Ted Watson,Named person,MJMA Architecture & Design,Email,info@mjma.ca,https://www.mjma.ca/contact,What a community-centre booking should leave people free to do,"Dear Ted Watson,
+
+Your Western North York Community Centre work connects interior activity with outdoor space and social circulation. The attention to in-between spaces described in your biography (https://www.mjma.ca/ted-watson) seems important to an architectural question I’m developing.
+
+For Repsal, I designed a rehearsal-space booking journey that keeps availability, a provisional request and human confirmation distinct (https://www.haam.co/en/case-studies/repsal-busholmen). Swimmable Cities has also led me to think about discovery as a means to physical recreation, not its replacement.
+
+My Proxy Society PhD proposal asks how an AI could handle limited administration for an absent person without reducing the eventual visit. I would draw a community-centre sequence from booking to arrival, changing, waiting and the social lobby, then compare where an agent interaction belongs. Instructions would expire and remain revocable; direct service would stay available.
+
+Could you critique where that intervention might support participation and where it would erode the informal use of the promenade?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",158,Could you critique where that intervention might support participation and where it would erode the informal use of the promenade?,Repsal booking/interface/operational handoff | Swimmable Cities discovery prototype and urban proposal,Published professional route; human review before use,2026-11-17,"Shared practice office email; request routing to the named architect, not a personal mailbox",https://www.mjma.ca/contact | https://www.mjma.ca/ted-watson,"Repsal graphic design by Otto Donner; no built swimming project, water-safety validation or centre study claimed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/ted_watson.md,research/phd-contact-map/toronto/profiles/ted_watson.md,writing/outreach/toronto/ted_watson.md
+tovi_grossman,Tovi Grossman,Named person,"University of Toronto, Computer Science / Dynamic Graphics Project",Email,tovi@dgp.toronto.edu,https://www.tovigrossman.com/,From remote viewpoints to permission to act around a model,"Dear Professor Grossman,
+
+ASTEROIDS makes remote viewpoints around a physical demonstration tangible (https://www.dgp.toronto.edu/~jiannanli/resources/2022-chi-asteroids.pdf). I’m interested in what changes when a remote participant delegates an action rather than simply looking.
+
+In my haam-pay prototype, proposed actions are evaluated against a bounded human mandate before execution. I’m developing Proxy Society into a PhD proposal that takes this distinction into shared physical space.
+
+I would prepare a model-review scenario in which a tabletop representative may inspect one model for ten minutes. A visible token would show permission and expiry; the local group and remote author could stop it. Comparing a fixed viewpoint with a moving representative would examine interruption, shared attention and the effort needed to reclaim control. This would be a new staged prototype.
+
+Could you suggest a first interaction comparison that separates remote access from delegated authority, and the technical contribution a CS doctoral study would need?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",153,"Could you suggest a first interaction comparison that separates remote access from delegated authority, and the technical contribution a CS doctoral study would need?",app/projects-data.ts haam-pay permission evaluator/testnet prototype; no existing tangible robot or workshop study.,Published professional route; human review before use,2026-11-17,Named published professional email,https://www.tovigrossman.com/,"Email is doctoral/methods fit enquiry, not attempt to bypass stated form for listed positions. Paper description reviewed; no complete reading claim.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/tovi_grossman.md,research/phd-contact-map/toronto/profiles/tovi_grossman.md,writing/outreach/toronto/tovi_grossman.md
+ute_lehrer,Ute A Lehrer,Named person,"York University, Faculty of Environmental and Urban Change",Email,lehrer@yorku.ca,https://www.yorku.ca/euc/faculty/ute-a-lehrer/,Who defines an improvement to a shared building threshold?,"Dear Professor Lehrer,
+
+Your research on resident participation and suburban high-rise public space offers a way to question whose purposes a service improvement actually serves (https://www.yorku.ca/euc/faculty/ute-a-lehrer/).
+
+I built World Cleanup Day’s website, live map and invitation generator and maintained the work through 2021 (https://www.haam.co/en/case-studies/world-cleanup-day). Participation remained locally organized. That distinction between a coordination tool and the people defining the activity informs my current Proxy Society PhD proposal.
+
+I would use a high-rise common-room mockup to compare an AI-mediated booking point with a shared staffed entrance. Residents could arrive directly, challenge a reservation and revoke a delegated instruction. A proposed workshop would let residents define whether saved journeys, informal help, privacy or time together matter, including the option to reject the intervention.
+
+Could you advise how that disagreement should shape the method, and whether the question could fit an Environmental Studies doctorate with an architectural component?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",152,"Could you advise how that disagreement should shape the method, and whether the question could fit an Environmental Studies doctorate with an architectural component?","Public HAAM World Cleanup Day case: site/map/invitation delivery2018–21, not leadership or movement outcome attribution; current shared-space research proposal.",Published professional route; human review before use,2026-11-17,Named published university professional email,https://www.yorku.ca/euc/faculty/ute-a-lehrer/,"No resident participation, measured civic outcomes or chapter reading claimed. Existing principal-supervisor evidence stays separate from present capacity.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/ute_lehrer.md,research/phd-contact-map/toronto/profiles/ute_lehrer.md,writing/outreach/toronto/ute_lehrer.md
+wes_wilson,Wes Wilson,Named person,Teeple Architects,Email,ca@teeplearch.com,https://teeplearch.com/contact/,Making responsibility visible in an AI institution’s public threshold,"Dear Wes Wilson,
+
+The Schwartz Reisman Innovation Centre combines public engagement at its lower levels with more specialised research space (https://teeplearch.com/portfolio/university-of-toronto-schwartz-reisman-innovation-centre/). I’m interested in the threshold design developed with WEISS/MANFREDI, with Teeple as architect of record.
+
+I’m developing MISSING, which uses public evidence to propose unowned responsibilities, and haam-pay, which separates a proposed AI action from permission to execute it. Those projects have led to a Proxy Society PhD proposal about how authority becomes understandable in physical space.
+
+A first drawing would map visitors, reception, security and technical staff around a proposed delegated-service point. I would compare an open exception desk with a concealed back-office handoff, asking who can stop an expired instruction, explain a refusal and repair a mistake. Personal entry and use of the public lobby would remain available.
+
+Could you critique which spatial comparison would make those responsibilities visible without compromising the lobby’s public role?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",155,Could you critique which spatial comparison would make those responsibilities visible without compromising the lobby’s public role?,MISSING organisational diagnosis | haam-pay permission evaluation prototype,Published professional route; human review before use,2026-11-17,"Shared practice office email; request routing to the named architect, not a personal mailbox",https://teeplearch.com/contact/ | https://teeplearch.com/portfolio/university-of-toronto-schwartz-reisman-innovation-centre/,No real institution responsibility diagnosis or architectural experiment has been performed; drawings would be prepared later.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/wes_wilson.md,research/phd-contact-map/toronto/profiles/wes_wilson.md,writing/outreach/toronto/wes_wilson.md
+will_elsworthy,Will Elsworthy,Named person,Superkül,Email,umlaut@superkul.ca,https://www.superkul.ca/contact/,Where should a delegated booking conversation stop in a quiet room?,"Dear Will Elsworthy,
+
+Your Robarts reading-room work separates quiet, semi-private and enclosed study needs through layout and sound mitigation (https://www.superkul.ca/projects/robarts-library-4th-floor-reading-room/). That is a precise reference for a problem emerging from my booking-interface work.
+
+For Repsal, I connected room information, availability and a usable request while retaining human confirmation for exceptions (https://www.haam.co/en/case-studies/repsal-busholmen). I’m preparing a Proxy Society PhD proposal about what changes when an AI makes that request for an absent person.
+
+In a proposed reading-room model, I would place the same agent-assisted booking interaction outside the acoustic edge, then within an enclosed consultation area. Its authority would cover one request, expire visibly and remain revocable. Direct arrival, quiet study and access to staff would stay available. Sections and staged walkthroughs would compare interruption, wayfinding and clarification.
+
+Could you critique which spatial or acoustic distinction would reveal a useful service rather than an intrusion into the room?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",153,Could you critique which spatial or acoustic distinction would reveal a useful service rather than an intrusion into the room?,Repsal booking/service/operational handoff | Proxy Society proposed reading-room spatial study,Published professional route; human review before use,2026-11-17,"Shared practice office email; request routing to the named architect, not a personal mailbox",https://www.superkul.ca/contact/ | https://www.superkul.ca/practice/,No acoustic research or reading-room study completed. Repsal graphic design by Otto Donner; sender’s service/implementation role kept distinct.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/will_elsworthy.md,research/phd-contact-map/toronto/profiles/will_elsworthy.md,writing/outreach/toronto/will_elsworthy.md
+zach_blas,Zach Blas,Named person,University of Toronto Daniels Faculty / Cinema Studies Institute,Email,zach.blas@daniels.utoronto.ca,https://www.daniels.utoronto.ca/people/core-faculty/zach-blas,When an artificial representative manufactures the person it represents,"Dear Professor Blas,
+
+Facial Weaponization Suite and CULTUS make computational recognition and authority difficult to take for granted (https://www.daniels.utoronto.ca/people/core-faculty/zach-blas). They connect to a problem running through my own systems for AI-assisted representation.
+
+In HAAM Jobs and My Voice, I keep source-supported experience separate from generated descriptions, and preserve corrections when a model misrepresents the person. I’m developing Proxy Society into a PhD proposal about how that right to correction could operate in physical space.
+
+I would stage an institutional reception in which an agent gives an acceptable-looking account of an absent visitor, who then arrives and contradicts it. A synthetic script and two spatial arrangements would test who gets heard, who can interrupt, and whether refusal actually changes the encounter. The installation would be new work, not documentation of an existing study.
+
+Could you critique where this scenario still reproduces coercive recognition, and whether an installation-led investigation could make a credible ALD doctoral contribution?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",161,"Could you critique where this scenario still reproduces coercive recognition, and whether an installation-led investigation could make a credible ALD doctoral contribution?","app/projects-data.ts HAAM Jobs and My Voice; documented representation/correction boundaries, not generated persona as biography.",Published professional route; human review before use,2026-11-17,Named published university professional email,https://www.daniels.utoronto.ca/people/core-faculty/zach-blas,No full-work viewing/reading or existing installation authored by Kris assumed. Source-supported work summaries only.,2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/zach_blas.md,research/phd-contact-map/toronto/profiles/zach_blas.md,writing/outreach/toronto/zach_blas.md
+daniels_researchstream,Daniels ALD PhD research-stream enquiry,Institutional referral,"University of Toronto, Daniels Faculty",Email,researchstream@daniels.utoronto.ca,https://www.daniels.utoronto.ca/admissions/graduate,ALD PhD: linking working permission systems to spatial research,"Dear Daniels research-stream admissions team,
+
+Your ALD PhD application connects history/theory, computation/fabrication, health/society and technology/environment. I’m preparing a proposal that crosses these areas and would value guidance on its disciplinary framing.
+
+My work includes public interfaces for cultural institutions, Green Filter MA research on values and decision interfaces, and a payment-permission prototype that separates an agent’s proposal from authority to execute it. Through Proxy Society, I want to examine what changes when that authority has a physical boundary.
+
+The proposed architectural work would compare two civic-reception arrangements for understanding, narrowing and revoking an absent person’s instruction. Personal arrival, staff help and the ability to stay would remain available. Plans and staged prototypes would need to establish a spatial contribution.
+
+Could you clarify how to frame this cross-field question and the three core-faculty preferences, including whether a technical co-supervisor can support an architecture-led dissertation?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",150,"Could you clarify how to frame this cross-field question and the three core-faculty preferences, including whether a technical co-supervisor can support an architecture-led dissertation?",Cultural/institutional interface delivery; filed Green Filter research; haam-pay prototype | Cross-field spatial research remains proposed,Published programme enquiry route; human review before use,2026-11-17,"Published research-stream admissions mailbox; programme clarification, not a completed application",https://www.daniels.utoronto.ca/admissions/graduate | https://www.daniels.utoronto.ca/doctor-philosophy-architecture-landscape-and-design-phd,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/daniels_researchstream.md,research/phd-contact-map/toronto/referrals/daniels_researchstream.md,writing/outreach/toronto/daniels_researchstream.md
+tpl_research,Toronto Public Library research-process enquiry,Institutional referral,Toronto Public Library,Email,research@tpl.ca,https://tpl.ca/about-the-library/business-with-the-library/research-participation/,Process question about a future library-service study,"Dear TPL research team,
+
+Your published research guidance describes an intake pause and excludes observational research. I’m seeking process guidance while shaping a future doctoral proposal.
+
+My work on cultural interfaces includes Repsal’s rehearsal-space booking journey, where a provisional request remains distinct from human confirmation: https://www.haam.co/en/case-studies/repsal-busholmen. I’m interested in how similar distinctions might remain understandable when an AI representative acts for an absent library user.
+
+For Proxy Society, an off-site mock-up could compare two service-counter arrangements using a limited instruction that expires or can be revoked. A workshop would ask participants what makes access, refusal and staff assistance understandable, while preserving personal visits. This would be new research, subject to the appropriate institutional ethics and library processes.
+
+Could you confirm the current intake status and point me to the appropriate contact for clarifying whether a future consent-based, off-site mock-up workshop would fit your research priorities?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",152,"Could you confirm the current intake status and point me to the appropriate contact for clarifying whether a future consent-based, off-site mock-up workshop would fit your research priorities?",Repsal booking/interface/operational handoff; no efficiency findings asserted | Future off-site workshop; no TPL partnership or permissions established,Hold — published project-intake pause; current reopening unconfirmed; process question only,2026-11-17,Published research-process mailbox; process question only during intake pause,https://tpl.ca/about-the-library/business-with-the-library/research-participation/ | https://tpl.ca/policies-and-terms-of-use/research-participation-policy/,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/tpl_research.md,research/phd-contact-map/toronto/referrals/tpl_research.md,writing/outreach/toronto/tpl_research.md
+toronto_society_architects,Toronto Society of Architects referral enquiry,Institutional referral,Toronto Society of Architects,Email,tsa@torontosocietyofarchitects.ca,https://torontosocietyofarchitects.ca/contact-us/,A practitioner/researcher conversation about delegated public services,"Dear Toronto Society of Architects team,
+
+The TSA’s public discussions and Future-Ready Design Guide connect early design decisions with longer-term use and stewardship. I’m looking for a focused conversation about how a small service intervention might change shared space.
+
+My work includes public cultural interfaces and World Cleanup Day’s website, live map and invitation tools: https://www.haam.co/en/case-studies/world-cleanup-day. These projects have made the relationship between a digital action and actual participation a recurring question for me.
+
+I’m developing a Proxy Society PhD proposal about AI representatives acting under limited, revocable instructions. One proposed civic-building mock-up would compare a removable service bay with a shared staffed waiting edge. People would retain direct access and somewhere to stay; the intervention could be removed if it weakened collective use.
+
+Could you suggest one Toronto practitioner or researcher who could critique the reversibility and public-space consequences of such an arrangement?
+
+Best regards,
+Kris Haamer
+Proxy Society
+https://proxysociety.org/architecture",151,Could you suggest one Toronto practitioner or researcher who could critique the reversibility and public-space consequences of such an arrangement?,"World Cleanup Day website/live map/invitation tools, not movement leadership or website-caused participation | Cultural interface delivery; reversible spatial experiment proposed",Published shared society mailbox; human review before use,2026-11-17,Shared professional-society mailbox; one focused referral request,https://torontosocietyofarchitects.ca/contact-us/,"Independent portfolio-based revision. Work is described within reviewed source boundaries; the spatial study and new diagrams/prototypes remain proposed. No relationship, prior reading of full books, attachments, completed experiment, admission or supervision assumed.",2026-11-17,Toronto portfolio 2,Unsent; human review required,Not sent,writing/outreach/toronto/portfolio-v2/toronto_society_architects.md,research/phd-contact-map/toronto/referrals/toronto_society_architects.md,writing/outreach/toronto/toronto_society_architects.md

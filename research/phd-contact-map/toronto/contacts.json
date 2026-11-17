@@ -29,6 +29,11 @@
       "general_session_questions": 0,
       "admissions_discussion_statements": 1,
       "form_statements": 1
+    },
+    "current_writing_edition": {
+      "path": "writing/outreach/toronto/portfolio-v2/README.md",
+      "prepared_on": "2026-11-17",
+      "status": "Current portfolio-based wording; unsent; human review required; October source/degree snapshot and original drafts preserved"
     }
   },
   "people": [

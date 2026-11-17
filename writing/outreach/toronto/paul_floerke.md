@@ -2,6 +2,8 @@
 
 **Status:** Unsent; human review required. Prepared 2026-10-13; version 1. **Delivery:** Not sent.
 
+**Earlier October wording:** [current portfolio-based draft](portfolio-v2/paul_floerke.md).
+
 **To / channel:** paul.floerke@torontomu.ca
 
 **Route status:** Hold — preparation: published route verified; pair draft with a factual CV and research brief requested for first communication
