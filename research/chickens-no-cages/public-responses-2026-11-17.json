@@ -1,0 +1,164 @@
+{
+  "checkedAt": "2026-11-17",
+  "items": [
+    {
+      "id": "official-first-reading-report",
+      "publisher": "Riigikogu",
+      "kind": "official",
+      "date": "2026-11-12",
+      "background": false,
+      "titleKey": "coverageOfficialTitle",
+      "bodyKey": "coverageOfficialBody",
+      "sourceId": "officialNews",
+      "additionalSources": [
+        "bill970",
+        "bill828"
+      ]
+    },
+    {
+      "id": "tv3-legislation-debate",
+      "publisher": "TV3",
+      "kind": "media",
+      "date": "2026-11-11",
+      "background": true,
+      "titleKey": "coverageTv3Title",
+      "bodyKey": "coverageTv3Body",
+      "sourceId": "tv3"
+    },
+    {
+      "id": "nahtamatud-statutory-ban",
+      "publisher": "Nähtamatud Loomad",
+      "kind": "ngo",
+      "date": null,
+      "background": true,
+      "titleKey": "coverageNahtamatudTitle",
+      "bodyKey": "coverageNahtamatudBody",
+      "sourceId": "nahtamatud",
+      "contextEventDate": "2026-10-17",
+      "dateNote": "Publication date is not displayed. The article discusses the 17 October demonstration and announces 20 October as a future event; no publication date is inferred."
+    },
+    {
+      "id": "loomus-eu-policy",
+      "publisher": "Loomus",
+      "kind": "ngo",
+      "date": "2026-07-08",
+      "background": true,
+      "titleKey": "coverageLoomusTitle",
+      "bodyKey": "coverageLoomusBody",
+      "sourceId": "loomus"
+    },
+    {
+      "id": "producer-declaration",
+      "publisher": "EPKK",
+      "kind": "producer",
+      "date": "2026-02-25",
+      "background": true,
+      "titleKey": "coverageProducersTitle",
+      "bodyKey": "coverageProducersBody",
+      "sourceId": "producers"
+    },
+    {
+      "id": "dava-err-interview",
+      "publisher": "ERR",
+      "kind": "producer",
+      "date": "2026-07-11",
+      "background": true,
+      "titleKey": "coverageErrTitle",
+      "bodyKey": "coverageErrBody",
+      "sourceId": "errDava"
+    }
+  ],
+  "sources": [
+    {
+      "id": "officialNews",
+      "url": "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "bb6f2e4d772a48ed038f8492d78d2377f8d8b4a21d085d9a764421ac4cc1a69d"
+    },
+    {
+      "id": "bill970",
+      "url": "https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "96eee8322212655529860d7b3e7302e387718466ce89bb677719c88982edcba7"
+    },
+    {
+      "id": "bill828",
+      "url": "https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "9ab5485c67b0299354d5d246588708d76ea33fde3ecf7ced9b0db5a67eb708a4"
+    },
+    {
+      "id": "tv3",
+      "url": "https://www.tv3.ee/tv3telekanal/tv3-uudised/tv3-uudised-eelnou-sahtlis-kanad-jatkuvalt-puurides-riigikogu-liige-enne-valimisi-ei-taheta-ebapopulaarseid-otsuseid-teha/",
+      "checkedAt": "2026-11-17",
+      "retrieval": "public_article_read_with_web_tool",
+      "directDownloadStatus": 403,
+      "webExtractSha256": "a82c40325adc5c3afb13334c1aeee1e7c3f405bfc666a00331aa9b2eedeea5f7"
+    },
+    {
+      "id": "loomus",
+      "url": "https://loomus.ee/euroopa-komisjon-plaanib-lopetada-munakanade-broilerite-ja-sigade-puurispidamise/",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "42e7e47a4864db584158dc725f982dc50ce519c4d8f9e4286aa09c94b056c889"
+    },
+    {
+      "id": "producers",
+      "url": "https://epkk.ee/eesti-suurimad-munatootjad-allkirjastasid-pidulikult-kokkuleppe-uleminekuks-puurivabadele-tootmisviisidele-hiljemalt-2035-aastaks/",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "d35fb2a41e16f292d5c6b121374a0d6f7757588056aec1d57146e679106e1e1b"
+    },
+    {
+      "id": "nahtamatud",
+      "url": "https://nahtamatudloomad.ee/reformierakonna-volikogu-ees-toimus-meeleavaldus-kanapuuride-keelu-eelnou-venitamise-vastu",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "28fb23743ebe048bddaf34c383f7c4de5e90411a40f7ffc9e286e1a4a48ec32a"
+    },
+    {
+      "id": "errDava",
+      "url": "https://www.err.ee/1610075359/tootjad-lahiajal-puurikana-munade-muumisest-loobuda-ei-kavatse",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "97c07fba79fc3f06a3cbf895697afd873851db41956c9093dbd143d29920136d"
+    },
+    {
+      "id": "davaOwnSite",
+      "url": "https://davafoods.ee/",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "73912e72105b65fff8483ddf7b0833bc03ae6618494ed96fa13ea362aa691570"
+    },
+    {
+      "id": "roster",
+      "url": "https://api.riigikogu.ee/api/plenary-members?active=true&lang=et",
+      "checkedAt": "2026-11-17",
+      "retrieval": "complete_public_download",
+      "sha256": "d8c703266b1665091311b0eb9de684fe6d0b637138bebce8a977f143fc1ede3b"
+    }
+  ],
+  "scope": "Selected public-source review, not exhaustive media or social-platform monitoring. Original publisher dates are separate from review date.",
+  "companyResponseReview": {
+    "newResponseToFirstReadingVerified": false,
+    "checkedOwnCompanySite": "https://davafoods.ee/",
+    "basis": "Own-company page, EPKK producer declaration and ERR interview, plus dated and site-specific searches. No negative inference about an unobserved response is made.",
+    "declarationsAreCompletedTransitions": false
+  },
+  "chronologyNotes": [
+    "TV3 was published on 11 November before the actual overnight 970 SE debate on 12 November. Its April-reading reference is not used as the date or status of 970 SE.",
+    "The official record places the separate 828 SE first reading on 22 April. TV3’s April date is not used to overwrite that record.",
+    "The Nähtamatud Loomad article is undated; its October event references are not publication metadata.",
+    "Loomus’s July article discusses proposed EU policy, not adoption of 970 SE."
+  ],
+  "membershipCheck": {
+    "checkedAt": "2026-11-17",
+    "members": 101,
+    "namesAndUuidsMatch5NovemberRoster": true,
+    "sourceId": "roster",
+    "sentCopiesVerificationDate": "2026-11-05"
+  }
+}

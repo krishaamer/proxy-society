@@ -1,8 +1,10 @@
 # Chickens, No Cages: public evidence and outreach
 
+- [Eleven replies: 17 November review](replies-2026-11-17.json) · [Mailbox verification](replies-update-2026-11-17.md) · [Public reporting and responses](public-responses-2026-11-17.md)
+
 - [Ten replies: current reviewed excerpts, 15 November](replies-2026-11-15.json) · [Source review](replies-update-2026-11-15.md) · [Previous ten-reply snapshot](replies-2026-11-13.json)
 
-**Current legislative check: 16 November 2026.** [Full transcript review](first-reading-2026-11-12.md) verifies that 970 SE completed its first reading without a plenary vote on 12 November, during the sitting scheduled for 11 November. Amendments remain due 26 November at 17:15 Estonian time. Both 970 SE and 828 SE are listed at the second-reading stage. [Structured source record](legislation-2026-11-16.json) · [Named speech references](first-reading-970-2026-11-12.json). The mailbox-review date remains 15 November, with ten respondents and the later routine acknowledgment excluded from the count.
+**Current legislative check: 17 November 2026.** [Full transcript review](first-reading-2026-11-12.md) verifies that 970 SE completed its first reading without a plenary vote on 12 November, during the sitting scheduled for 11 November. Amendments remain due 26 November at 17:15 Estonian time. Both 970 SE and 828 SE are listed at the second-reading stage. [Structured source record](legislation-2026-11-17.json) · [Named speech references](first-reading-970-2026-11-12.json). The mailbox-review date is 17 November, with eleven respondents and the routine acknowledgment excluded from the count.
 
 - [Nine replies: current reviewed excerpts and source notes, 11 November 2026](replies-2026-11-11.json) · [Current editorial record](../../writing/chickens-no-cages/2026-11-11-replies.md) · [Five replies, 9 November](replies-2026-11-09.json) · [First three replies, 6 November](replies-2026-11-06.json)
 

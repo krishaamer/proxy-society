@@ -1,7 +1,7 @@
 /**
  * Publishable snapshot from the separate, private Chickens, No Cages research workspace.
  *
- * Outreach updated: 2026-11-15; current membership checked: 2026-11-05. The committee first-pass review is from
+ * Outreach updated: 2026-11-17; current membership checked: 2026-11-17. The committee first-pass review is from
  * 2026-09-28; attributed quotations were rechecked on 2026-10-23.
  *
  * Only public parliamentary actions, attributable published quotations and
@@ -57,9 +57,9 @@ export type ChickenMember = {
     repliedAt: string | null;
   };
 };
-export const chickenOutreachSnapshot = "2026-11-15";
+export const chickenOutreachSnapshot = "2026-11-17";
 export const chickenResearchWindow = "2026-01-01 to 2026-10-22";
-export const chickenMembershipAudit = "2026-11-05";
+export const chickenMembershipAudit = "2026-11-17";
 export const chickenMembers: ChickenMember[] = [
   {
     "name": "Jaak Aab",
@@ -2585,9 +2585,9 @@ export const chickenMembers: ChickenMember[] = [
       }
     ],
     "outreach": {
-      "status": "contacted",
+      "status": "replied",
       "contactedAt": "2026-11-05",
-      "repliedAt": null
+      "repliedAt": "2026-11-16"
     },
     "parliamentarySource": {
       "officialRoster": "https://api.riigikogu.ee/api/plenary-members?lang=ET",

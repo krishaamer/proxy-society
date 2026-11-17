@@ -1,0 +1,104 @@
+{
+  "reviewedAt": "2026-11-17",
+  "sourceLanguage": "et",
+  "sourceKind": "email_reply",
+  "dateConvention": "Dates follow the original correspondence in Estonia: the first three replies are dated 5 November, Mait Klaassen 8 November, Züleyxa Izmailova 9 November, and the four further replies 10 November 2026. Editorial updates are dated separately. Reili Rand’s reply is dated 12 November 2026 in Estonia. Riina Sikkut’s reply is dated 16 November 2026 in Estonia.",
+  "verification": "An authenticated Business Gmail review on 17 November searched all mail, including Spam and Trash, excluding Sent and Drafts. Searches covered the bill references, Proxy Society recipient domain and parliamentary sender domain. The broad campaign search returned 14 candidates: 12 campaign messages in 11 distinct respondent threads and two unrelated commercial messages, excluded from the register. No search had a pagination token. Riina Sikkut’s 16 November reply is the only new substantive reply since the 15 November review. Her original thread, From, date, reply references, publication notice and passing authentication headers were read. Kalev Stoicescu’s routine acknowledgment remains excluded from the respondent count. Earlier ten excerpts and original correspondence dates are unchanged. Raw correspondence and mailbox identifiers remain private.",
+  "publicationBasis": "The sent letters disclosed publication of substantive replies, including comments about AI, with name and date on proxysociety.org and invited background-only markings. The user requested a fresh Gmail check and website update on 11 November. Recipient limits are respected in excerpt selection. Mait Klaassen’s excerpt covers his policy position only. The user selected Gmail and asked to continue the website update on 13 November. Reili Rand’s response has no background-only marking. On 15 November, the user requested an update; the existing ten excerpts are retained and the latest routine acknowledgment is excluded. On 17 November the user selected Gmail and requested a data and website update. Riina Sikkut’s reply followed a letter explicitly disclosing publication with her name and date; the reply has no background-only marking.",
+  "editing": "Original Estonian excerpts. Greetings, signatures, contact details and quoted earlier letters are omitted; line wrapping and redundant whitespace are normalized. Earlier five excerpts are unchanged. Urmas Kruuse’s two policy paragraphs are retained together without converting his description of a voluntary transition into support for a statutory ban. Ester Karuse’s paragraph, Helmen Kütt’s statement including her stated intention for the next day, and Kalev Stoicescu’s short answer are retained with original spelling. Statements about future voting are correspondence, not verified roll-call results. Reply status does not imply support, a vote or an assessment of AI ability. Reili Rand’s single substantive paragraph is retained verbatim; its greeting, signature and quoted correspondence are omitted. Her answer supports ending cage housing and does not report an individual vote or AI use. Riina Sikkut’s single substantive sentence is retained verbatim, including its original spelling. Her greeting, signature and quoted history are omitted. Her answer supports a statutory prohibition and is not represented as a roll-call vote.",
+  "replies": [
+    {
+      "id": "andrei-korobeinik",
+      "name": "Andrei Korobeinik",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Hei, esiteks, tuttavatele võiks kirjtada ka ilma AI-ta. Teiseks, loomulikult toetan eelnõu. See ei mõjuta olulisel määral turgu ja parandab kanade heaolu oluliselt."
+      ]
+    },
+    {
+      "id": "jaak-valge",
+      "name": "Jaak Valge",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Toetan munakanade puurispidamise keelustamist Eestis, sest loomade heaolu peab hõlmama võimalust liikuda ja käituda liigiomaselt. Pean oluliseks, et üleminek oleks läbimõeldud ning tootjatele antaks muudatustega kohanemiseks mõistlik aeg.",
+        "Kasutasin vastuse sõnastamisel AI abi. Väljendatud seisukoht on minu enda oma."
+      ]
+    },
+    {
+      "id": "tanel-kiik",
+      "name": "Tanel Kiik",
+      "date": "2026-11-05",
+      "paragraphs": [
+        "Toetan jätkuvalt kanade puurispidamise lõpetamist ja vastavasisulisi seadusemuudatusi."
+      ]
+    },
+    {
+      "id": "mait-klaassen",
+      "name": "Mait Klaassen",
+      "date": "2026-11-08",
+      "paragraphs": [
+        "Olen veendumusel, et kõiki loomi ja linde peab pidama nende liigile bioloogiliselt võimalikult lähedastes tingimustes. Seega ei poolda ma kanade puuris pidamise tehnoloogiat, kuid samas pean märkima, et ühiskondlik kokkulepe ettevõtjate ja ministeeriumi vahel on piisav, et minna üle õrrel ja vabalt kanade pidavatele tehnoloogiatele.",
+        "Kõiki eluvaldkondi pole võimalik ega ka otstarbekas reguleerida seadustega."
+      ]
+    },
+    {
+      "id": "zuleyxa-izmailova",
+      "name": "Züleyxa Izmailova",
+      "date": "2026-11-09",
+      "paragraphs": [
+        "Toetan puuripidamise keelustamist ja olen ka vastavate eelnõude algataja ja allkirjastanud Nähtamatute Loomade petistiooni ning samas selle ka Riigikogus poolt vastu võtnud. Olen osalenud kõigil Tallinnas toimunud meeleavaldustel, tõstatanud küsimust Riigikogu suures saalis ning avaldanud arvamusartikleid.",
+        "AId hetkel vastuse koostamiseks ei kasuta."
+      ]
+    },
+    {
+      "id": "urmas-kruuse",
+      "name": "Urmas Kruuse",
+      "date": "2026-11-10",
+      "paragraphs": [
+        "Maaelukomisjoni enamus on juba varasemalt toetanud üleminekut puurivabale pidamisviisile ning seetõttu on toetanud ettevõtjate kokkulepet vabatahtlikuks üleminekuks. Eestis ei kavatseta luua uusi farme puurikanadele ning Euroopaski on puurikanade arv hakanud vähenema vaatamata sellele, et üleeuroopalist keeldu pole. Hetkel on Eesti kaubanduses puurimuna müük ikkagi 60 %-70%, sõltuvalt kaubandusketist ning vabapidamise mune teatud hetkedel ei jätkugi, sest nende hind on kõrgem ning Eesti tootjad on piisavalt väikesed ja seetõttu karja vahetamisel toodangut ei tule, sest puudub rahaline võimekus investeerida mitmesse karja, kus sellist vahet ei tekiks. Küll on aga piisavalt saada õrrekanade mune, mis peaks rahuldama ka nõudlikuma tarbija vajaduse.",
+        "Lähiajal avatakse Eestiski uusi õrrekanalaleid ning puurikanalad jäävad järjest rohkem minevikku."
+      ]
+    },
+    {
+      "id": "ester-karuse",
+      "name": "Ester Karuse",
+      "date": "2026-11-10",
+      "paragraphs": [
+        "Ma toetan munakanade puuris pidamise keelustamist, sest meie maailm ja väärtused on muutunuf ning mõelda tuleb ka loomade heaolule. Ülemineku aeg on mõistlik ja see on õige eesmärk, mille suunas liikuda."
+      ]
+    },
+    {
+      "id": "helmen-kutt",
+      "name": "Helmen Kütt",
+      "date": "2026-11-10",
+      "paragraphs": [
+        "Tänan Teid kirja eest. Olen alati toetanud seda, et munakanade puurispidamine oleks keelatud. Mõisatagi hääletan vastavalt sellele põhimõttele ka homme."
+      ]
+    },
+    {
+      "id": "kalev-stoicescu",
+      "name": "Kalev Stoicescu",
+      "date": "2026-11-10",
+      "paragraphs": [
+        "Tänan pöördumise eest. Jah, toetan antud eelnõud."
+      ]
+    },
+    {
+      "id": "reili-rand",
+      "name": "Reili Rand",
+      "date": "2026-11-12",
+      "paragraphs": [
+        "Olles eelnõu üheks algatajaks, nagu ka varasemate sellekohaste eelnõude puhul, siis on selge, et toetan kanade puurispidamise lõpetamist."
+      ]
+    },
+    {
+      "id": "riina-sikkut",
+      "name": "Riina Sikkut",
+      "date": "2026-11-16",
+      "paragraphs": [
+        "Jah, toetan munakanade puuripidmaise keelustamist seadusega."
+      ]
+    }
+  ],
+  "previousSnapshot": "replies-2026-11-15.json"
+}
