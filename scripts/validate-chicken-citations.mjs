@@ -13,6 +13,8 @@ const audit=JSON.parse(readFileSync("research/chickens-no-cages/official-2026-sp
 const campaign=JSON.parse(readFileSync("research/chickens-no-cages/outreach-2026-11-05.json","utf8"));
 const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-17.json","utf8"));
 const firstReading=JSON.parse(readFileSync("research/chickens-no-cages/first-reading-970-2026-11-12.json","utf8"));
+assert.equal(source.match(/export const chickenOutreachSnapshot = "([^"]+)"/)[1],replies.reviewedAt,"visible outreach date matches the reply review");
+assert.equal(source.match(/export const chickenMembershipAudit = "([^"]+)"/)[1],replies.reviewedAt,"membership date matches the fresh roster check");
 const previousReplies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-15.json","utf8"));
 assert.deepEqual(replies.replies.slice(0,previousReplies.replies.length),previousReplies.replies,"earlier published excerpts and original dates preserved");
 assert.equal(replies.replies.length,11,"eleven separately verified respondents on 17 November");

@@ -820,7 +820,7 @@
   font-size: 12px;
 }
 .publicCoverage { margin: 44px 0; scroll-margin-top: 100px; }
-.coverageHeading { max-width: 82ch; margin-bottom: 22px; }
+.publicCoverage > .coverageHeading { display: block; max-width: 82ch; margin-bottom: 22px; }
 .coverageHeading h3 {
   margin: 0 0 12px;
   font-size: clamp(24px, 2.5vw, 32px);

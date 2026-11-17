@@ -7,6 +7,8 @@ All 38 coverage and reply/publication editions have been checked against the dat
 - Finnish now describes regular public progress reporting more naturally.
 - The Dutch producer-card title puts the deadline directly with the promised transition.
 - Indonesian public-progress wording, Swedish announced-commitment wording and Ukrainian attribution wording were refined as recommended.
+- The coverage heading explicitly uses block flow so the project page's generic flex layout does not split its date and title into narrow columns, especially on mobile.
+- Preview review corrected the visible data-snapshot and membership dates to 17 November. The coverage-limit note uses a location-neutral reference to the producer statements because it appears after the source cards.
 - Membership and mailbox review dates remain 17 November; historical Sent-copy verification remains 5 November. Publication wording reflects eleven replies and its 17 November update.
 
 The original Estonian email excerpts are outside these translation files. Earlier excerpts and their correspondence dates are preserved; Riina Sikkut’s sentence retains its original spelling. These are assistant language and editorial reviews, not human native-speaker certification.
