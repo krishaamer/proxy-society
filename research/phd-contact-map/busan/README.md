@@ -1,5 +1,7 @@
 # Busan architecture and PhD contacts
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/busan.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Checked **2026-10-13, Asia/Taipei**. **21 named people**, plus **2 separately counted institutional referral routes**. 55 primary source records; 4 programme/process screens. All 23 prepared texts are **unsent**: 22 email drafts and 1 telephone routing script.
 
 21 named records have published professional emails across 21 mailboxes, including shared offices. 0 named routing holds and 0 institutional holds are explicit. Published email is not proof of delivery, personal access or willingness.

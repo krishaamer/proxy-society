@@ -1,5 +1,7 @@
 # Korea — personalized unsent correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/korea.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 31 named-recipient email drafts, one Make Lab expression-of-interest statement and one separately counted UIA institutional referral: **33 prepared texts, all unsent**. Prepared 10 October 2026.
 
 Independent Korea versions based on Architecture of Delegated Presence (website source revision `8b621c9effe179a9f91463c32e10b6183004d13b`). Each named contact has its own published hook, spatial comparison and first ask. No website copy changed, and no Korea visit, qualification, prior relationship or attached material is assumed.

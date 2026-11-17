@@ -1,5 +1,7 @@
 # Tokyo architecture and PhD contacts
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/tokyo.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Checked **2026-10-13, Asia/Taipei**. **33 named people**, plus **2 separately counted institutional referral routes**. 107 primary source records; 9 programme/process screens. All 35 prepared texts are **unsent**: 33 email drafts, 1 contact-form statement and 1 general-session question.
 
 30 named records have published professional emails across 29 mailboxes, including shared offices. 7 named routing holds and 0 institutional holds are explicit. Published email is not proof of delivery, personal access or willingness.

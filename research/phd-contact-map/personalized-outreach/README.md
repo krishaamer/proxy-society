@@ -1,5 +1,7 @@
 # Personalized architecture research and outreach
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/personalized.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Current **version 2**, revised **10 October 2026 (Asia/Manila)**; first prepared 9 October. All **303 lead records** have a source-linked research note and an individual English draft: 153 named people and 150 institutional, practice, team and government referral routes. **No messages were sent.**
 
 Each message connects a published work, method, project or office role to a distinct proposed spatial case and a defined first contribution. The repeated broad project paragraph from version 1 has been replaced. These are proposed alternatives for refining one bounded civic-building study, not 303 agreed experiments or sites. Named supervisors are asked about a doctoral conversation; methods contacts about a protocol; practices about a design lesson; technical teams about an operating constraint. Where the published evidence is thin, the office receives a precise referral request.

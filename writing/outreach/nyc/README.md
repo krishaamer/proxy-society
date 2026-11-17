@@ -1,5 +1,7 @@
 # NYC — specific unsent correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/nyc.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Prepared 2026-10-13, Asia/Taipei. **31 individual drafts and 3 institutional referral drafts; 34 texts, all unsent.** Includes 31 email drafts, 2 contact-form statements, 1 admissions discussion statement; no calls made or forms submitted.
 
 Independent NYC-focused correspondence based on Architecture of Delegated Presence (website source revision 8b621c9effe179a9f91463c32e10b6183004d13b), cited primary sources and the 13 October 2026 role/route check. No website text changed. No qualifications, attachments, trip, prior relationship, invitation, reply, admission or agreed supervision assumed.

@@ -1,5 +1,7 @@
 # Busan — specific unsent correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/busan.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Prepared 2026-10-13, Asia/Taipei. **21 individual drafts and 2 institutional referral drafts; 23 texts, all unsent.** Includes 22 emails and 1 telephone routing script; no calls made.
 
 Independent Busan correspondence prepared 13 October 2026 from published recipient evidence and Architecture of Delegated Presence, website source revision 8b621c9effe179a9f91463c32e10b6183004d13b. The spatial experiments are proposals. No prior contact, qualification, attachment, travel date or site permission is assumed. These drafts do not revise the architecture-route text.

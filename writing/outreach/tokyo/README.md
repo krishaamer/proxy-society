@@ -1,5 +1,7 @@
 # Tokyo — specific unsent correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/tokyo.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Prepared 2026-10-13, Asia/Taipei. **33 individual drafts and 2 institutional referral drafts; 35 texts, all unsent.** Includes 33 email drafts, 1 contact-form statement and 1 general-session question; no calls made or forms submitted.
 
 Independent Tokyo-focused correspondence based on Architecture of Delegated Presence (website source revision 8b621c9effe179a9f91463c32e10b6183004d13b), the cited primary sources and the 13 October 2026 route check. No website text changed. No qualifications, attachments, prior relationship, visit, invitation, response or agreed supervision assumed.

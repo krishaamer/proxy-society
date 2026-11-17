@@ -252,6 +252,18 @@ def render(data):
                 row[key] = ' | '.join(value)
         writer.writerow(row)
     output[HERE / 'contacts.csv'] = buf.getvalue()
+    # Preserve the dated snapshot while directing readers to the opening revision.
+    for index_path, current_link in [
+        (HERE / 'README.md', '../../../writing/outreach/source-openings/japan.md'),
+        (ROOT / 'writing/outreach/japan/README.md', '../source-openings/japan.md'),
+    ]:
+        if index_path in output:
+            heading, rest = output[index_path].split('\n\n', 1)
+            output[index_path] = heading + '\n\n' + (
+                '**Dated research and earlier wording.** The [17 November revised openings and full texts]('
+                + current_link + ') are the current opening review copy. Original evidence dates, cases, '
+                'questions and route/process holds remain in this snapshot. Nothing sent.\n\n'
+            ) + rest
     return output
 
 

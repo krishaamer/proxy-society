@@ -227,6 +227,18 @@ def render(data):
     output[HERE / 'contacts.csv'] = csv_export(people, fields, sources)
     fields = ['id', 'name', 'geography', 'institution', 'city', 'checked_on', 'contact_email', 'contact_url', 'route_scope', 'route_status', 'published_evidence', 'fit_assessment', 'proposed_contribution', 'supervision_evidence', 'open_questions', 'source_urls', 'global_lead_id', 'delivery_status', 'existing_relationship', 'response', 'draft_kind', 'draft_subject', 'draft_body', 'draft_path', 'profile_path']
     output[HERE / 'referrals.csv'] = csv_export(data['referral_routes'], fields, sources)
+    # Preserve the dated snapshot while directing readers to the opening revision.
+    for index_path, current_link in [
+        (HERE / 'README.md', '../../../writing/outreach/source-openings/korea.md'),
+        (ROOT / 'writing/outreach/korea/README.md', '../source-openings/korea.md'),
+    ]:
+        if index_path in output:
+            heading, rest = output[index_path].split('\n\n', 1)
+            output[index_path] = heading + '\n\n' + (
+                '**Dated research and earlier wording.** The [17 November revised openings and full texts]('
+                + current_link + ') are the current opening review copy. Original evidence dates, cases, '
+                'questions and route/process holds remain in this snapshot. Nothing sent.\n\n'
+            ) + rest
     return output
 
 

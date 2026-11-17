@@ -1,5 +1,7 @@
 # Iceland architecture and PhD contacts
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/iceland.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Checked **2026-10-13, Asia/Taipei**. **30 named people**, plus **2 separately counted institutional referral routes**. 79 primary source records; 7 programme/process screens. All 32 prepared texts are **unsent**: 32 email drafts.
 
 30 named records have published professional emails across 28 mailboxes, including shared offices. 0 named routing holds and 0 institutional holds are explicit. Published email is not proof of delivery, personal access or willingness.

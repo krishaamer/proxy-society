@@ -254,6 +254,18 @@ def render(data):
             row.update(draft_kind=p['draft']['kind'], draft_subject=p['draft']['subject'], draft_body=p['draft']['body'], draft_path=p['draft']['path'])
             writer.writerow(row)
         output[HERE / filename] = stream.getvalue()
+    # Preserve the dated snapshot while directing readers to the opening revision.
+    for index_path, current_link in [
+        (HERE / 'README.md', '../../../writing/outreach/source-openings/tokyo.md'),
+        (ROOT / 'writing/outreach/tokyo/README.md', '../source-openings/tokyo.md'),
+    ]:
+        if index_path in output:
+            heading, rest = output[index_path].split('\n\n', 1)
+            output[index_path] = heading + '\n\n' + (
+                '**Dated research and earlier wording.** The [17 November revised openings and full texts]('
+                + current_link + ') are the current opening review copy. Original evidence dates, cases, '
+                'questions and route/process holds remain in this snapshot. Nothing sent.\n\n'
+            ) + rest
     return output
 
 

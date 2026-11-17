@@ -1,5 +1,7 @@
 # Manila architecture and PhD contacts
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/manila.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Checked **2026-10-13, Asia/Taipei**. **27 named people**, plus **4 separately counted institutional referral routes**. 70 primary source records; 5 programme/process screens. All 31 prepared texts are **unsent**: 29 email drafts, 1 telephone routing script and 1 contact-form statement.
 
 26 named records have published professional emails across 24 mailboxes, including shared offices. 0 named routing holds and 0 institutional holds are explicit. Published email is not proof of delivery, personal access or willingness.

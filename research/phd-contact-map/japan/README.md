@@ -1,5 +1,7 @@
 # Japan architecture and PhD contact network
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/japan.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Status: researched leads and **unsent** prepared correspondence. Checked **10 October 2026, Asia/Manila**.
 
 **40 named contacts, 39 personalized email drafts and 1 general-session question**, with 6 programme/process screens and 64 primary source URLs. Scope: architectural doctoral fit, methods collaboration and practice interviews. This is a substantial first Japan cohort; [regional and institutional gaps](#remaining-discovery) remain explicit.

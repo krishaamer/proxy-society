@@ -1,5 +1,7 @@
 # Japan — personalized unsent correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/japan.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 39 individual English email drafts and 1 general-session question, prepared 10 October 2026. **All remain unsent.** Each uses a recipient-specific published work or method, spatial case and first ask.
 
 Independent Japan revisions based on Architecture of Delegated Presence (website source revision `8b621c9effe179a9f91463c32e10b6183004d13b`). No website text changed. No Japan visit, qualification, prior relationship, invitation or attached packet is assumed.

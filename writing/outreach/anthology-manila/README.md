@@ -1,5 +1,7 @@
 # Anthology Manila: prepared correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/anthology-manila.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Status: **102 individual unsent drafts and one unsent organiser enquiry**. Prepared 10 October 2026, Asia/Manila. These are independent first-contact writings based on the [current architecture brief](../../proposals/architecture-of-delegated-presence.md), source revision `8b621c9effe179a9f91463c32e10b6183004d13b`, and the [event research cohort](../../../research/phd-contact-map/anthology-manila/README.md).
 
 Each draft proposes a different spatial case or source/referral question and a bounded contribution. Published sessions establish the reason for enquiry; they do not establish the recipient’s position. No draft claims that Kris attended, met the recipient or heard the talk. Nothing has been sent.

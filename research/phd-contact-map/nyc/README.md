@@ -1,5 +1,7 @@
 # NYC architecture and PhD contacts
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/nyc.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Checked **2026-10-13, Asia/Taipei**. **31 named people**, plus **3 separately counted institutional referral routes**. 92 primary source records; 14 programme/process screens. All 34 prepared texts are **unsent**: 31 email drafts, 2 contact-form statements, 1 admissions discussion statement.
 
 31 named records have published professional emails across 31 mailboxes, including shared offices. 2 named routing holds and 1 institutional holds are explicit. Published email is not proof of delivery, personal access or willingness.

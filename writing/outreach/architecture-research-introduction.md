@@ -24,6 +24,8 @@ A short quotation can help when its exact wording and attribution are checked an
 
 The [36 Toronto opening records](../../research/phd-contact-map/toronto/outreach-hooks.md) document the contact sources, selected passages and interpretation limits behind the [current letters](toronto/portfolio-v3/README.md). Each letter keeps one relevant sentence on adjacent Proxy Society work and an answerable next step. These remain prepared drafts, not authentic past writing samples or delivered messages.
 
+The [17 November review edition](source-openings/README.md) applies this approach to the other 690 existing draft variants, with [evidence and contact-route notes](../../research/phd-contact-map/opening-revisions/README.md). City, event and general approaches remain distinct. Where only an institutional remit or advertised programme role is established, use that precise connection without inventing an individual position or a quotation.
+
 ### Choosing the question
 
 For a prospective supervisor, ask whether the bounded question fits their research, what spatial experiment would establish a doctoral contribution, and which programme or supervisory arrangement could support it.

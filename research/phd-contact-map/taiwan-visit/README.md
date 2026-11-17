@@ -1,5 +1,7 @@
 # Taiwan architecture and PhD visit network
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/taiwan-visit.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Status: source-researched leads and **unsent** individual emails. Checked **10 October 2026, Asia/Manila**.
 
 **56 named contacts, 56 individual drafts, five published doctoral routes and 82 distinct source URLs (91 evidence records).** This is a broad fit-based network, with a [remaining discovery queue](#remaining-coverage). It does not claim to include every possible contact in Taiwan.

@@ -1,5 +1,7 @@
 # Iceland — specific unsent correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/iceland.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Prepared 2026-10-13, Asia/Taipei. **30 individual drafts and 2 institutional referral drafts; 32 texts, all unsent.** Includes 32 email drafts; no calls made or forms submitted.
 
 Independent Iceland-focused correspondence based on Architecture of Delegated Presence (website source revision 8b621c9effe179a9f91463c32e10b6183004d13b), the cited primary sources and the 13 October 2026 role/route check. No website text changed. No qualifications, attachments, trip, prior relationship, invitation, reply or agreed supervision assumed.

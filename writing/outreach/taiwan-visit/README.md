@@ -1,5 +1,7 @@
 # Taiwan visit — personalized unsent correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/taiwan-visit.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 56 individual English drafts prepared 10 October 2026. **All are unsent and require human review.** Each links a specific published work, method or professional role to a different spatial case and a tailored ask.
 
 These are independent visit-specific revisions based on the Architecture of Delegated Presence brief, source revision `8b621c9effe179a9f91463c32e10b6183004d13b`. No website copy changed. For Jeng, Hsu, Hou and Kung, choose these current Taiwan drafts instead of the earlier global-map wording.

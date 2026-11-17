@@ -215,6 +215,18 @@ def render(data):
                 continue
             resolved = (path.parent / target.split('#')[0]).resolve()
             assert resolved in output or resolved.is_file(), f'Broken link in {path}: {target}'
+    # Preserve the dated snapshot while directing readers to the opening revision.
+    for index_path, current_link in [
+        (HERE / 'README.md', '../../../writing/outreach/source-openings/anthology-manila.md'),
+        (ROOT / 'writing/outreach/anthology-manila/README.md', '../source-openings/anthology-manila.md'),
+    ]:
+        if index_path in output:
+            heading, rest = output[index_path].split('\n\n', 1)
+            output[index_path] = heading + '\n\n' + (
+                '**Dated research and earlier wording.** The [17 November revised openings and full texts]('
+                + current_link + ') are the current opening review copy. Original evidence dates, cases, '
+                'questions and route/process holds remain in this snapshot. Nothing sent.\n\n'
+            ) + rest
     return output
 
 

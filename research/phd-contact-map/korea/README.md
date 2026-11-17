@@ -1,5 +1,7 @@
 # Korea architecture and PhD contact network
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../../../writing/outreach/source-openings/korea.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 **Busan update, 13 October:** the [focused Busan network](../busan/README.md) contains 21 named people, two local introduction routes and [23 specific unsent texts](../../../writing/outreach/busan/README.md). It rechecks Paek, Woo and Lawrence Kim, adds university/practice contacts, and supplies newer PNU Architecture doctorate evidence and the Spring 2027 guide. Use the Busan cohort for current city-specific wording; the Korea records below retain their 10 October dates and totals.
 
 Status: researched leads and **unsent** prepared writing. Checked **10 October 2026, Asia/Manila**.

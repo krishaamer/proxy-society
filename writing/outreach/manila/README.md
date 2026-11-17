@@ -1,5 +1,7 @@
 # Manila — specific unsent correspondence
 
+**Dated research and earlier wording.** The [17 November revised openings and full texts](../source-openings/manila.md) are the current opening review copy. Original evidence dates, cases, questions and route/process holds remain in this snapshot. Nothing sent.
+
 Prepared 2026-10-13, Asia/Taipei. **27 individual drafts and 4 institutional referral drafts; 31 texts, all unsent.** Includes 29 emails, 1 telephone routing script and 1 contact-form statement; no calls made or forms submitted.
 
 Independent Manila/Metro Manila correspondence prepared 13 October 2026 from published recipient evidence and Architecture of Delegated Presence, website source revision 8b621c9effe179a9f91463c32e10b6183004d13b. Spatial experiments are proposals. No prior contact, applicant qualification, attachment, travel date or site permission is assumed. These drafts do not revise the architecture-route text.
