@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [Chickens, No Cages: committee timetable, public welfare payments and mailbox review, 21 November](chickens-no-cages/update-2026-11-21.md)
+
 - [Chickens, No Cages: eleven verified respondents and public reporting reviewed 17 November](chickens-no-cages/replies-update-2026-11-17.md) · [Official, media, nonprofit and producer sources](chickens-no-cages/public-responses-2026-11-17.md)
 
 - [Chickens, No Cages: first-reading outcome and attributed transcript summary, checked 16 November](chickens-no-cages/first-reading-2026-11-12.md) · [Speech references](chickens-no-cages/first-reading-970-2026-11-12.json)
@@ -12,7 +14,7 @@
 
 - [Chickens, No Cages: 101 verified sends and current membership](chickens-no-cages/outreach-2026-11-05.md)
 
-This is the project's research index. Index updated 17 November 2026 (Asia/Taipei); individual source dates retain their provenance.
+This is the project's research index. Updated 21 November 2026 (Asia/Taipei).
 
 ## Website languages
 

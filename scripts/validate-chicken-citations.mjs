@@ -11,25 +11,37 @@ assert(offset>=0,"typed member array exists");
 const members=JSON.parse(source.slice(offset+marker.length).trim().replace(/;\s*$/,""));
 const audit=JSON.parse(readFileSync("research/chickens-no-cages/official-2026-speech-audit.json","utf8"));
 const campaign=JSON.parse(readFileSync("research/chickens-no-cages/outreach-2026-11-05.json","utf8"));
-const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-17.json","utf8"));
+const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-21.json","utf8"));
 const firstReading=JSON.parse(readFileSync("research/chickens-no-cages/first-reading-970-2026-11-12.json","utf8"));
 assert.equal(source.match(/export const chickenOutreachSnapshot = "([^"]+)"/)[1],replies.reviewedAt,"visible outreach date matches the reply review");
 assert.equal(source.match(/export const chickenMembershipAudit = "([^"]+)"/)[1],replies.reviewedAt,"membership date matches the fresh roster check");
-const previousReplies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-15.json","utf8"));
-assert.deepEqual(replies.replies.slice(0,previousReplies.replies.length),previousReplies.replies,"earlier published excerpts and original dates preserved");
-assert.equal(replies.replies.length,11,"eleven separately verified respondents on 17 November");
-const coverage=JSON.parse(readFileSync("research/chickens-no-cages/public-responses-2026-11-17.json","utf8"));
-const coverageCopy=JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-17-coverage-localization/en.json","utf8"));
+const previousReplies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-17.json","utf8"));
+assert.deepEqual(replies.replies,previousReplies.replies,"eleven published MP replies and their original dates preserved");
+assert.equal(replies.publicationUpdatedAt,previousReplies.reviewedAt,"mailbox review date is distinct from publication practice date");
+assert.equal(replies.replies.length,11,"eleven distinct MPs in the 21 November review");
+const coverage=JSON.parse(readFileSync("research/chickens-no-cages/public-responses-2026-11-21.json","utf8"));
+const coverageCopy={
+ ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-17-coverage-localization/en.json","utf8")),
+ ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-21-localization.json","utf8")).en
+};
 const coverageSources=new Map(coverage.sources.map(source=>[source.id,source]));
-assert.equal(coverage.items.length,6,"six attributed public-source summaries");
-assert.equal(new Set(coverage.items.map(item=>item.id)).size,6,"unique source-card anchors");
+assert.equal(coverage.items.length,8,"eight attributed public-source summaries");
+assert.equal(new Set(coverage.items.map(item=>item.id)).size,coverage.items.length,"unique source-card anchors");
+assert.equal(coverage.checkedAt,replies.reviewedAt,"coverage and mailbox review dates");
 for(const item of coverage.items){
  assert(coverageSources.has(item.sourceId),"source exists for each public summary");
+ assert((item.additionalSources??[]).every(id=>coverageSources.has(id)),"additional sources resolve to public records");
  assert(coverageCopy[item.titleKey]&&coverageCopy[item.bodyKey],"each summary has reviewed writing");
  assert(["official","media","ngo","producer"].includes(item.kind),"source role is explicit");
  assert(item.date===null||/^\d{4}-\d{2}-\d{2}$/.test(item.date),"source publication date is valid");
  if(item.date===null)assert(item.dateNote,"unknown publication date is explained, not inferred from an event");
 }
+const legislation=JSON.parse(readFileSync("research/chickens-no-cages/legislation-2026-11-21.json","utf8"));
+assert.equal(legislation.checkedAt,coverage.checkedAt,"legislation and coverage checked on the same date");
+assert.equal(legislation.committeeSchedule.source,coverageSources.get("agenda").url,"committee timing uses the published programme");
+assert.equal(legislation.committeeSchedule.discussionDateSetAtReply,false,"secretariat confirmed the preparatory discussion had no date");
+assert.equal(legislation.committeeSchedule.billListedInProgramme,false,"970 SE is absent from the cited programme");
+assert.equal(coverage.items.find(item=>item.id==="pria-laying-hen-welfare-guidance").sourceId,"priaWelfare","funding card uses the public PRIA guidance");
 for(const source of coverage.sources){
  assert.equal(new URL(source.url).protocol,"https:","HTTPS public source");
  assert(/^[a-f0-9]{64}$/.test(source.sha256??source.webExtractSha256),"retrieval evidence hash retained");

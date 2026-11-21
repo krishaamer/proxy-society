@@ -2,7 +2,7 @@ import { chickenCampaignCopy } from "../chicken-campaign-copy";
 import { getCatalog } from "../localization/catalogs";
 import { localizedTree, translatedObject } from "../localization/render";
 import { sourceLocale, type ActiveLocale } from "../localization/locales";
-import coverage from "../../research/chickens-no-cages/public-responses-2026-11-17.json";
+import coverage from "../../research/chickens-no-cages/public-responses-2026-11-21.json";
 import styles from "./ChickenOutreachTracker.module.css";
 
 export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale }) {
@@ -37,7 +37,7 @@ export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale
             <p>{t[item.bodyKey as keyof typeof t]}</p>
             <div className={styles.researchLinks}>
               <a href={source.url} target="_blank" rel="noopener noreferrer" aria-label={`${t.coverageReadSource}: ${item.publisher}: ${title}`}>{t.coverageReadSource} · {item.publisher}</a>
-              {item.kind === "official" && <a href={sources.get("bill970")!.url} target="_blank" rel="noopener noreferrer">970 SE ↗</a>}
+              {item.additionalSources?.includes("bill970") && <a href={sources.get("bill970")!.url} target="_blank" rel="noopener noreferrer">970 SE ↗</a>}
             </div>
           </article>;
         })}

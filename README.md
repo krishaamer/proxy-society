@@ -1,8 +1,8 @@
 # Proxy Society
 
-Latest data: [eleven verified respondents, reviewed 17 November](research/chickens-no-cages/replies-update-2026-11-17.md), including Riina Sikkut’s 16 November reply. [Official coverage, media, animal-welfare organisations and producer statements](research/chickens-no-cages/public-responses-2026-11-17.md). Both bill records and the 101-member roster rechecked 17 November.
+Latest data: [committee timetable, public funding guidance and eleven MP replies, checked on 21 November](research/chickens-no-cages/update-2026-11-21.md). [Public coverage and sources](research/chickens-no-cages/public-responses-2026-11-21.json).
 
-Legislation: [first-reading outcome and transcript summary, checked 16 November](research/chickens-no-cages/first-reading-2026-11-12.md). 970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. Amendments remain due 26 November at 17:15 Estonian time. [Mailbox reviewed 17 November](research/chickens-no-cages/replies-update-2026-11-17.md): eleven respondents, with original excerpts and reply dates preserved.
+970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. Amendments are due on 26 November at 17:15 Estonian time. The committee secretariat reported on 17 November that it was still to set a discussion date. [First-reading transcript summary](research/chickens-no-cages/first-reading-2026-11-12.md).
 
 **AI acts for us now. What is polite?**
 
@@ -10,7 +10,7 @@ Proxy Society is an independent research and design initiative studying the soci
 
 ## Project workspace
 
-Chickens, No Cages: [eleven respondents checked on 17 November](writing/chickens-no-cages/2026-11-17-update.md), including Riina Sikkut’s 16 November response, following the 101 verified sends. Original Estonian excerpts and the reply counter are maintained separately from earlier parliamentary quotations. Reply status does not imply support for a legal ban.
+The Chickens, No Cages register contains original Estonian excerpts from eleven respondents after the 101 verified sends. The [21 November update](writing/chickens-no-cages/2026-11-21-update.md) adds the latest institutional and public-source details.
 
 This repository is the home for the entire Proxy Society project: the website, research, contact leads, PhD planning and prepared writing.
 
