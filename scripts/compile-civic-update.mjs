@@ -13,7 +13,7 @@ const coverageFields = Object.keys(JSON.parse(fs.readFileSync(`${coverageDirecto
 const latest = JSON.parse(fs.readFileSync("writing/chickens-no-cages/2026-11-21-localization.json", "utf8"));
 const latestFields = [
   "snapshot", "repliesIntro", "coverageOfficialBody",
-  "coverageScheduleTitle", "coverageScheduleBody", "coveragePriaTitle", "coveragePriaBody"
+  "coverageScheduleTitle", "coverageScheduleBody", "coveragePriaTitle", "coveragePriaBody", "coverageGrantUpdate"
 ];
 const legislationFields = ["legislation", "billStatus"];
 const locales = registry.languagePlan.map(([code])=>code).filter(code=>registry.activeLocales.includes(code));
@@ -34,7 +34,7 @@ const copies = Object.fromEntries(locales.map(locale => {
 const fields = Object.keys(copies.en);
 assert.equal(firstReadingFields.length, 13);
 assert.equal(coverageFields.length, 23);
-assert.equal(fields.length, 55);
+assert.equal(fields.length, 56);
 for (const [locale, copy] of Object.entries(copies)) {
   assert.deepEqual(Object.keys(copy), fields, `${locale}: all fields in source order`);
   for (const field of fields) assert(typeof copy[field] === "string" && copy[field].trim(), `${locale}/${field}: empty`);

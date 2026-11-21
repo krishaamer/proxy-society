@@ -32,6 +32,7 @@ for(const item of coverage.items){
  assert(coverageSources.has(item.sourceId),"source exists for each public summary");
  assert((item.additionalSources??[]).every(id=>coverageSources.has(id)),"additional sources resolve to public records");
  assert(coverageCopy[item.titleKey]&&coverageCopy[item.bodyKey],"each summary has reviewed writing");
+ if(item.updateKey)assert(coverageCopy[item.updateKey],"each coverage update has reviewed writing");
  assert(["official","media","ngo","producer"].includes(item.kind),"source role is explicit");
  assert(item.date===null||/^\d{4}-\d{2}-\d{2}$/.test(item.date),"source publication date is valid");
  if(item.date===null)assert(item.dateNote,"unknown publication date is explained, not inferred from an event");

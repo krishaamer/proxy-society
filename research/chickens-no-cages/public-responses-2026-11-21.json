@@ -34,6 +34,7 @@
       "background": true,
       "titleKey": "coveragePriaTitle",
       "bodyKey": "coveragePriaBody",
+      "updateKey": "coverageGrantUpdate",
       "sourceId": "priaWelfare",
       "dateNote": "PRIA displays a last-modified date of 15 May 2026. The publication date is unspecified."
     },
@@ -197,5 +198,12 @@
     "sourceId": "roster",
     "sentCopiesVerificationDate": "2026-11-05"
   },
-  "previousSnapshot": "public-responses-2026-11-17.json"
+  "previousSnapshot": "public-responses-2026-11-17.json",
+  "ministryGrantFollowUp": {
+    "office": "Ministry of Regional Affairs and Agriculture",
+    "askedOn": "2026-11-21",
+    "topic": "Whether an investment grant is planned to help egg producers switch to cage-free housing",
+    "automaticAcknowledgementOn": "2026-11-21",
+    "replyStatusAtReview": "Awaiting a substantive reply"
+  }
 }
