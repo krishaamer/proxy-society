@@ -27,6 +27,7 @@ export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale
         {coverage.items.map(item => {
           const source = sources.get(item.sourceId)!;
           const title = t[item.titleKey as keyof typeof t];
+          const update = item.updateKey ? t[item.updateKey as keyof typeof t] : null;
           return <article className={`${styles.researchRecord} ${styles.coverageCard}`} key={item.id} aria-labelledby={`coverage-${item.id}`}>
             <p className={styles.coverageMeta}>
               <span>{labels[item.kind as keyof typeof labels]}</span>
@@ -35,6 +36,7 @@ export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale
             </p>
             <h4 id={`coverage-${item.id}`}>{title}</h4>
             <p>{t[item.bodyKey as keyof typeof t]}</p>
+            {update && <p>{update}</p>}
             <div className={styles.researchLinks}>
               <a href={source.url} target="_blank" rel="noopener noreferrer" aria-label={`${t.coverageReadSource}: ${item.publisher}: ${title}`}>{t.coverageReadSource} · {item.publisher}</a>
               {item.additionalSources?.includes("bill970") && <a href={sources.get("bill970")!.url} target="_blank" rel="noopener noreferrer">970 SE ↗</a>}

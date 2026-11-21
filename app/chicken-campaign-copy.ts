@@ -55,7 +55,8 @@ export const chickenCampaignCopy = {
     "coverageScheduleTitle": "Committee discussion date still pending",
     "coverageScheduleBody": "On 17 November, we sent six inquiries to public offices. The Rural Affairs Committee secretariat replied that day that no date had been set for its discussion to prepare the second reading of 970 SE. The Riigikogu’s advance programme for 23–29 November does not list the bill.",
     "coveragePriaTitle": "Welfare payments for cage-free laying hens",
-    "coveragePriaBody": "PRIA’s public guidance for 2026 sets out a payment per eligible cage-free laying hen for meeting welfare requirements. The 2026 application window closed on 15 June."
+    "coveragePriaBody": "PRIA’s public guidance for 2026 sets out a payment per eligible cage-free laying hen for meeting welfare requirements. The 2026 application window closed on 15 June.",
+    "coverageGrantUpdate": "On 21 November, we asked Estonia’s agriculture ministry whether it plans an investment grant to help egg producers switch to cage-free housing. The ministry sent an automatic acknowledgement. We’re waiting for an answer."
   },
   "et": {
     "status": "101 kirja saadetud / 2026-11-05",
@@ -112,7 +113,8 @@ export const chickenCampaignCopy = {
     "coverageScheduleTitle": "Komisjoni arutelu kuupäev on veel lahtine",
     "coverageScheduleBody": "17. novembril saatsime avaliku sektori asutustele kuus päringut. Maaelukomisjoni sekretariaat vastas samal päeval, et 970 SE teise lugemise ettevalmistamiseks ei ole arutelu kuupäeva veel määratud. Riigikogu avaldatud 23.–29. novembri eelinfos eelnõu ei ole.",
     "coveragePriaTitle": "Toetus puurivabalt peetavate munakanade heaolu eest",
-    "coveragePriaBody": "PRIA avalike tingimuste järgi arvestatakse 2026. aasta heaolutoetust iga toetusõigusliku puurivabalt peetava munakana kohta. Taotluste esitamise tähtaeg oli 15. juuni 2026."
+    "coveragePriaBody": "PRIA avalike tingimuste järgi arvestatakse 2026. aasta heaolutoetust iga toetusõigusliku puurivabalt peetava munakana kohta. Taotluste esitamise tähtaeg oli 15. juuni 2026.",
+    "coverageGrantUpdate": "21. novembril küsisime Regionaal- ja Põllumajandusministeeriumilt, kas on plaanis investeeringutoetus, mis aitaks munatootjatel üle minna puurivabale pidamisele. Ministeerium kinnitas kirja kättesaamist automaatvastusega. Ootame sisulist vastust."
   },
   "zh-TW": {
     "status": "101 封信件已寄出／2026-11-05",
@@ -169,6 +171,7 @@ export const chickenCampaignCopy = {
     "coverageScheduleTitle": "委員會尚未排定討論日期",
     "coverageScheduleBody": "我們在 11 月 17 日向公部門發出六項詢問。農村事務委員會秘書處當天回覆，970 SE 法案二讀前的準備討論尚未排定日期。愛沙尼亞國會公布的 11 月 23 日至 29 日預定議程也未列入這項法案。",
     "coveragePriaTitle": "非籠飼蛋雞的動物福利補助",
-    "coveragePriaBody": "PRIA 公布的 2026 年指引說明，符合動物福利要求的養殖戶，補助按符合資格的非籠飼蛋雞數量計算。申請已於 2026 年 6 月 15 日截止。"
+    "coveragePriaBody": "PRIA 公布的 2026 年指引說明，符合動物福利要求的養殖戶，補助按符合資格的非籠飼蛋雞數量計算。申請已於 2026 年 6 月 15 日截止。",
+    "coverageGrantUpdate": "11 月 21 日，我們詢問愛沙尼亞主管農業的部會，是否計畫提供投資補助，協助蛋品生產者轉用非籠飼系統。該部會已寄出自動收件通知。我們正在等候答覆。"
   }
 } as const;
