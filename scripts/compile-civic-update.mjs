@@ -10,6 +10,11 @@ const firstReadingDirectory = "writing/chickens-no-cages/2026-11-16-first-readin
 const firstReadingFields = Object.keys(JSON.parse(fs.readFileSync(`${firstReadingDirectory}/en.json`, "utf8")));
 const coverageDirectory = "writing/chickens-no-cages/2026-11-17-coverage-localization";
 const coverageFields = Object.keys(JSON.parse(fs.readFileSync(`${coverageDirectory}/en.json`, "utf8")));
+const latest = JSON.parse(fs.readFileSync("writing/chickens-no-cages/2026-11-21-localization.json", "utf8"));
+const latestFields = [
+  "snapshot", "repliesIntro", "coverageOfficialBody",
+  "coverageScheduleTitle", "coverageScheduleBody", "coveragePriaTitle", "coveragePriaBody"
+];
 const legislationFields = ["legislation", "billStatus"];
 const locales = registry.languagePlan.map(([code])=>code).filter(code=>registry.activeLocales.includes(code));
 const replyFields = ["verified", "snapshot", "repliesTitle", "repliesIntro", "replySource", "readReply", "publicationScope", "publicationUpdated"];
@@ -22,12 +27,14 @@ const copies = Object.fromEntries(locales.map(locale => {
   assert.deepEqual(Object.keys(firstReading), firstReadingFields, `${locale}: reviewed first-reading summary fields`);
   const coverage = JSON.parse(fs.readFileSync(`${coverageDirectory}/${locale}.json`, "utf8"));
   assert.deepEqual(Object.keys(coverage), coverageFields, `${locale}: reviewed public-response fields`);
-  return [locale, {...JSON.parse(fs.readFileSync(`${directory}/${locale}.json`, "utf8")), ...reply, ...legislation, ...firstReading, ...coverage}];
+  const current = latest[locale];
+  assert.deepEqual(Object.keys(current), latestFields, `${locale}: reviewed 21 November fields`);
+  return [locale, {...JSON.parse(fs.readFileSync(`${directory}/${locale}.json`, "utf8")), ...reply, ...legislation, ...firstReading, ...coverage, ...current}];
 }));
 const fields = Object.keys(copies.en);
 assert.equal(firstReadingFields.length, 13);
 assert.equal(coverageFields.length, 23);
-assert.equal(fields.length, 51);
+assert.equal(fields.length, 55);
 for (const [locale, copy] of Object.entries(copies)) {
   assert.deepEqual(Object.keys(copy), fields, `${locale}: all fields in source order`);
   for (const field of fields) assert(typeof copy[field] === "string" && copy[field].trim(), `${locale}/${field}: empty`);

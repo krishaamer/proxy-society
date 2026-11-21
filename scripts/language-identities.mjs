@@ -4,7 +4,7 @@ const readModule=async path=>import('data:text/javascript;base64,'+Buffer.from(t
 const {chickenMembers}=await readModule('app/chicken-outreach-data.ts');
 const {civicPortraits}=await readModule('app/chicken-portrait-rights.ts');
 export const publicIdentities=new Set(['haam-pay','MODE: HUMAN_PROXY / v0.1','24 FPS','hello@proxysociety.org ↗','Jahu tn 14-219, Põhja-Tallinna linnaosa, 10415 Tallinn, Harju maakond, Estonia']);
-const publicCoverage=JSON.parse(fs.readFileSync('research/chickens-no-cages/public-responses-2026-11-17.json','utf8'));
+const publicCoverage=JSON.parse(fs.readFileSync('research/chickens-no-cages/public-responses-2026-11-21.json','utf8'));
 for(const item of publicCoverage.items)publicIdentities.add(item.publisher);
 for(const member of chickenMembers){publicIdentities.add(member.name);if(member.publicResearch?.sourceTitle)publicIdentities.add(member.publicResearch.sourceTitle);if(member.quote){for(const k of ['sourceTitle','sourcePublisher','sourceAuthor'])if(member.quote[k])publicIdentities.add(member.quote[k]);if(member.quote.sourceAuthor)publicIdentities.add('· '+member.quote.sourceAuthor);}}
 for(const portrait of Object.values(civicPortraits))for(const key of ['credit','attribution','license'])if(portrait[key])publicIdentities.add(portrait[key]);

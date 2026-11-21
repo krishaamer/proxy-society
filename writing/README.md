@@ -1,5 +1,7 @@
 # Proxy Society prepared writing
 
+- [Chickens, No Cages: committee timetable, funding guidance and review dates in 38 editions, 21 November](chickens-no-cages/2026-11-21-update.md)
+
 - [Chickens, No Cages: eleven replies and public reporting in 38 editions, 17 November](chickens-no-cages/2026-11-17-update.md)
 
 - [Chickens, No Cages: first-reading transcript summary in 38 editions, 16 November](chickens-no-cages/2026-11-16-first-reading.md)
@@ -12,7 +14,7 @@
 
 - [Chickens, No Cages: dated website status and 28-language update](chickens-no-cages/2026-11-05-status.md)
 
-Prepared writing lives in this repository alongside the website and research. Index updated 17 November 2026.
+Prepared writing lives in this repository alongside the website and research. Index updated 21 November 2026.
 
 ## Writing index
 

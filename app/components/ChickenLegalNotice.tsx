@@ -4,7 +4,7 @@ import {sourceLocale, type ActiveLocale} from "../localization/locales";
 import SiteHeader from "./SiteHeader";
 import { civicPortraits } from "../chicken-portrait-rights";
 import { chickenCampaignCopy } from "../chicken-campaign-copy";
-import { chickenReplyReview } from "../chicken-replies";
+import { chickenPublicationUpdated } from "../chicken-replies";
 import styles from "./ChickenLegalNotice.module.css";
 
 const copy = {
@@ -153,7 +153,7 @@ export default function ChickenLegalNotice({ locale }: { locale: ActiveLocale })
             <div>
               <h2>{entry[0]}</h2>
               <p>{index === 1 ? publication.publicationScope : entry[1]}</p>
-              {index === 1 && <p><time dateTime={chickenReplyReview}>{publication.publicationUpdated}</time></p>}
+              {index === 1 && <p><time dateTime={chickenPublicationUpdated}>{publication.publicationUpdated}</time></p>}
             </div>
           </section>
         ))}

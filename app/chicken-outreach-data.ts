@@ -57,9 +57,9 @@ export type ChickenMember = {
     repliedAt: string | null;
   };
 };
-export const chickenOutreachSnapshot = "2026-11-17";
+export const chickenOutreachSnapshot = "2026-11-21";
 export const chickenResearchWindow = "2026-01-01 to 2026-10-22";
-export const chickenMembershipAudit = "2026-11-17";
+export const chickenMembershipAudit = "2026-11-21";
 export const chickenMembers: ChickenMember[] = [
   {
     "name": "Jaak Aab",

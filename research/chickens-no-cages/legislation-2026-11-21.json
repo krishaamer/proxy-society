@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-11-21",
+  "dateConvention": "The official bill records and the 23–29 November advance programme were reviewed on 21 November. The original first-reading debate and committee correspondence retain their event dates.",
+  "bills": [
+    {
+      "number": "970 SE",
+      "source": "https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/",
+      "phase": "Teine lugemine",
+      "status": "Esimene lugemine lõpetatud",
+      "amendmentDeadlineLocal": "2026-11-26T17:15:00+02:00",
+      "timeZone": "Europe/Tallinn",
+      "committeeRapporteur": "Urmas Kruuse",
+      "interpretation": "First reading complete; pending at second-reading stage. The phase label does not establish that a second reading has taken place or that the bill has been adopted."
+    },
+    {
+      "number": "828 SE",
+      "source": "https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/",
+      "phase": "Teine lugemine",
+      "status": "Esimene lugemine lõpetatud",
+      "interpretation": "Separate pending bill, still at the second-reading stage. No new second-reading event is established."
+    }
+  ],
+  "replyCoverage": "The 21 November mailbox review found no new substantive MP response after the 17 November review. The count remains eleven.",
+  "previousSnapshot": "legislation-2026-11-17.json",
+  "firstReadingRecord": "first-reading-970-2026-11-12.json",
+  "committeeSchedule": {
+    "bill": "970 SE",
+    "secretariatReplyDate": "2026-11-17",
+    "discussionDateSetAtReply": false,
+    "programmePublishedAt": "2026-11-20",
+    "programmePeriod": "2026-11-23/2026-11-29",
+    "billListedInProgramme": false,
+    "source": "https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-23-29-novembrini-2/",
+    "interpretation": "The secretariat reported that it had yet to set a date for discussing preparation of the second reading. The published programme is corroborating evidence for the stated week."
+  }
+}
