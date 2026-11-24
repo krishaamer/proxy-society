@@ -144,7 +144,7 @@ export default function DelegatingAReschedule() {
         </div>
         <div className={styles.heroGrid}>
           <div>
-            <h1><span>Delegating</span><em>a reschedule</em></h1>
+            <h1><span>Delegating </span><em>a reschedule</em></h1>
             <p className={styles.subtitle}>Authority, verification, and the way back to the human</p>
           </div>
           <aside className={styles.caseCard} aria-label="Case at a glance">

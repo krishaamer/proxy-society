@@ -82,7 +82,7 @@ export default function RescheduleReplay() {
             <button
               className={styles.stageButton}
               type="button"
-              aria-label={`${index + 1}. ${item.label}`}
+              aria-label={`${String(index + 1).padStart(2, "0")} ${item.label}`}
               aria-pressed={selected === index}
               aria-controls={panelId}
               onClick={() => setSelected(index)}
