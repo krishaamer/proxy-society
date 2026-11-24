@@ -1,0 +1,212 @@
+.replay {
+  width: 100%;
+  min-width: 0;
+  color: #fffaf0;
+  background: #0f0e0c;
+  border: 1px solid rgba(255, 250, 240, 0.18);
+  border-radius: 24px;
+  padding: clamp(18px, 3vw, 36px);
+}
+
+.introduction {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #dbe8ff;
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.instruction {
+  margin: 0;
+  color: #b8b0a4;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.stages {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.stages li {
+  min-width: 0;
+}
+
+.stageButton {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  min-height: 84px;
+  border: 1px solid rgba(255, 250, 240, 0.2);
+  border-radius: 12px;
+  padding: 14px 12px;
+  color: #fffaf0;
+  background: transparent;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.stageButton:hover {
+  border-color: #dbe8ff;
+}
+
+.stageButton:focus-visible {
+  outline: 3px solid #dbe8ff;
+  outline-offset: 4px;
+}
+
+.stageButton[aria-pressed="true"] {
+  border-color: #dbe8ff;
+  color: #0f0e0c;
+  background: #dbe8ff;
+}
+
+.stepNumber {
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+
+.panel {
+  min-width: 0;
+  border: 1px solid rgba(255, 250, 240, 0.16);
+  border-radius: 18px;
+  padding: clamp(18px, 3vw, 30px);
+  background: rgba(255, 250, 240, 0.035);
+}
+
+.panelTopline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px 24px;
+  margin-bottom: 24px;
+}
+
+.progress {
+  margin: 0;
+  color: #dbe8ff;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.actor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 10px;
+  margin: 0;
+  color: #fffaf0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.actorLabel {
+  color: #b8b0a4;
+}
+
+.panelTitle {
+  max-width: 30ch;
+  margin: 0 0 16px;
+  color: #fffaf0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.explanation {
+  max-width: 75ch;
+  margin: 0;
+  color: #b8b0a4;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.statuses {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 26px 0 0;
+}
+
+.statusCard {
+  min-width: 0;
+  border-top: 1px solid rgba(255, 250, 240, 0.22);
+  padding-top: 16px;
+}
+
+.statusCard dt {
+  margin: 0 0 8px;
+  color: #b8b0a4;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.statusCard dd {
+  margin: 0;
+  color: #fffaf0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.qualification {
+  margin: 18px 0 0;
+  color: #b8b0a4;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .stages {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .replay {
+    border-radius: 18px;
+  }
+
+  .stages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stageButton {
+    min-height: 78px;
+  }
+
+  .panelTopline {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .statuses {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+}

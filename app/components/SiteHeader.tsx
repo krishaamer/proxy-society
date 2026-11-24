@@ -28,7 +28,7 @@ export default function SiteHeader({locale="en",active,languageLinks,currentPath
  }
  // A language change starts a fresh document with its own HTML language and metadata.
  languages.sort((a,b)=>a.label.localeCompare(b.label,"en",{sensitivity:"base"}));
- const choices=(<details key={locale+":"+route} className="language-menu" title={translate("Choose language")}>
+ const choices=languages.length===0 ? <span className="language-current">{translate("Language")}: <bdi lang={htmlLanguages[locale]}>{languageNames[locale]}</bdi></span> : (<details key={locale+":"+route} className="language-menu" title={translate("Choose language")}>
   <summary>
    <span className="language-current">{translate("Language")}: <bdi lang={htmlLanguages[locale]}>{languageNames[locale]}</bdi></span>
    <svg className="language-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
@@ -49,3 +49,4 @@ export default function SiteHeader({locale="en",active,languageLinks,currentPath
   <details key={route} className="mobile-menu"><summary>{translate(t.menu)}<span aria-hidden="true">☰</span></summary><nav aria-label={translate(t.navigation)}>{links}</nav></details>
  </header>;
 }
+
