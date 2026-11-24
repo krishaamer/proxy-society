@@ -14,12 +14,13 @@
 
 - [Chickens, No Cages: dated website status and 28-language update](chickens-no-cages/2026-11-05-status.md)
 
-Prepared writing lives in this repository alongside the website and research. Index updated 21 November 2026.
+Prepared writing lives in this repository alongside the website and research. Index updated 25 November 2026.
 
 ## Writing index
 
 | Writing | Status | Purpose and provenance |
 | --- | --- | --- |
+| [Delegating a reschedule](cases/delegating-a-reschedule.md) | English website field note; recorded 25 November 2026 | An anonymized observed interaction, developed with AI assistance. Rendered source: `app/(en)/research/delegating-a-reschedule/page.tsx`. Bounded authority, user correction, verification, representation and outcome limits. [Evidence and method](../research/delegated-rescheduling/README.md). |
 | [Ten further language and regional editions](localization/next-language-editions.md) | Assistant translation and editorial review complete, 5–6 November 2026; release verification pending | Eight additional language/script editions and two regional adaptations, Arabic direction and mixed-script handling, self-hosted script fonts and bounded cross-reviews. |
 | [25-language website translation](localization/multilingual-rollout.md) | Assistant translation and editorial record, 4 November 2026; publication tracked in deployment history | 525 new translated pages, shared terminology, per-language and bounded cross-reviews, [rendered reading copies](localization/copy/README.md) and verification. |
 | [Estonian website translation and language preparation](localization/README.md) | Local review draft, 4 November 2026; not deployed | 21 Estonian routes using the corrected voice guide, rendered review copy, source provenance and broader language plan. |
@@ -62,3 +63,4 @@ Develop new text here. When a version is intended to replace website copy, updat
 ## Outreach
 
 Save prepared contact language and recipient-specific drafts under `outreach/`, with the intended audience, source lead ID, preparation date and delivery status. Use only verified personal claims. Store sources and fit judgments in the [lead map](../research/phd-contact-map/README.md), and record delivery or replies only when they actually occur.
+

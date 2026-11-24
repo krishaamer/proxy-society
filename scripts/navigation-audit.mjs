@@ -128,7 +128,7 @@ async function main() {
     await mobile.waitForURL(base + target);
     assert.equal(new URL(mobile.url()).pathname, target, "Mobile navigation did not reach " + target);
   }
-  for (const path of ["/", "/research", "/architecture", "/human-intent", "/proposal", "/social-permeability", "/projects", "/vari", "/contact", "/zh-tw", "/zh-tw/research", "/zh-tw/projects", "/zh-tw/vari", "/zh-tw/contact"]) {
+  for (const path of ["/", "/research", "/research/delegating-a-reschedule", "/architecture", "/human-intent", "/proposal", "/social-permeability", "/projects", "/vari", "/contact", "/zh-tw", "/zh-tw/research", "/zh-tw/projects", "/zh-tw/vari", "/zh-tw/contact"]) {
     await mobile.goto(base + path);
     const results = await new AxeBuilder({ page: mobile })
       .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])

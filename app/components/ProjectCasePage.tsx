@@ -10,6 +10,7 @@ import ChickenLegislativeUpdate from "./ChickenLegislativeUpdate";
 import { chickenLegislativeSources } from "../chicken-legislation";
 import { getProject, getProjects } from "../projects-data";
 import {civicLanguageRoutes, estonianChickensProject} from "../chicken-locales";
+import ReschedulingCaseLink from "./ReschedulingCaseLink";
 
 const labels = {
   en: {
@@ -140,6 +141,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
             <div className={styles.statusBox}><small>{t.status}</small><strong>{project.status}</strong></div>
           </aside>
         </div>
+        {locale === "en" && slug === "haam-jobs" && <ReschedulingCaseLink />}
         <nav className={styles.caseNav} aria-label={locale === "et" ? "Projektide vahel liikumine" : "Project cases"}>
           <Link href={`${t.index}/${previous.slug}`}>← {t.previous}: {previous.name}</Link>
           <Link href={`${t.index}/${next.slug}`}>{t.next}: {next.name} →</Link>
@@ -152,3 +154,4 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
     </main>
   ), locale, getCatalog(locale,"projects"));
 }
+

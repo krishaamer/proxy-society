@@ -14,7 +14,11 @@
 
 - [Chickens, No Cages: 101 verified sends and current membership](chickens-no-cages/outreach-2026-11-05.md)
 
-This is the project's research index. Updated 21 November 2026 (Asia/Taipei).
+This is the project's research index. Updated 25 November 2026 (Asia/Taipei).
+
+## Observed delegated workflows
+
+- [Delegating a reschedule: evidence and method](delegated-rescheduling/README.md): one anonymized scheduling interaction, including human correction, a technically enforced verification handoff, first-person representation, and separately verified booking and attendee-response states. [English field note](https://proxysociety.org/research/delegating-a-reschedule) · [Writing record](../writing/cases/delegating-a-reschedule.md). Recorded 25 November; no controlled comparison or efficiency claim.
 
 ## Website languages
 
@@ -95,3 +99,4 @@ These route links locate the public-facing case studies. Their underlying source
 ## Recording new research
 
 Create a topic folder with a readable overview and, where useful, structured data. Record the question, evidence, sources, date, interpretation and open points. Lead status should distinguish research, prepared contact, sent contact, reply, agreed next step and confirmed collaboration.
+
