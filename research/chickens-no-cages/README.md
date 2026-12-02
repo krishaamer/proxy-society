@@ -1,12 +1,14 @@
 # Chickens, No Cages: public evidence and outreach
 
+- [2 December ministry reply and open grant question](update-2026-12-02.md) · [Source record](ministry-reply-2026-12-02.json)
+
 - [21 November review](update-2026-11-21.md) · [Eleven verified MP replies](replies-2026-11-21.json) · [Public coverage and funding guidance](public-responses-2026-11-21.json)
 
 - [Eleven replies: 17 November review](replies-2026-11-17.json) · [Mailbox verification](replies-update-2026-11-17.md) · [Public reporting and responses](public-responses-2026-11-17.md)
 
 - [Ten replies: current reviewed excerpts, 15 November](replies-2026-11-15.json) · [Source review](replies-update-2026-11-15.md) · [Previous ten-reply snapshot](replies-2026-11-13.json)
 
-**Current legislative check, 21 November 2026.** Both 970 SE and 828 SE are at the second-reading stage. Amendments to 970 SE are due on 26 November at 17:15 Estonian time. The secretariat reported on 17 November that the committee had yet to set a date to discuss preparations for the second reading. [Structured legislative record](legislation-2026-11-21.json) · [First-reading transcript review](first-reading-2026-11-12.md) · [Named speech references](first-reading-970-2026-11-12.json).
+**Legislative snapshot, 21 November 2026.** Both 970 SE and 828 SE are at the second-reading stage. Amendments to 970 SE are due on 26 November at 17:15 Estonian time. The secretariat reported on 17 November that the committee had yet to set a date to discuss preparations for the second reading. [Structured legislative record](legislation-2026-11-21.json) · [First-reading transcript review](first-reading-2026-11-12.md) · [Named speech references](first-reading-970-2026-11-12.json).
 
 - [Nine replies: current reviewed excerpts and source notes, 11 November 2026](replies-2026-11-11.json) · [Current editorial record](../../writing/chickens-no-cages/2026-11-11-replies.md) · [Five replies, 9 November](replies-2026-11-09.json) · [First three replies, 6 November](replies-2026-11-06.json)
 

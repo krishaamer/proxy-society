@@ -1,8 +1,8 @@
 # Proxy Society
 
-Latest data: [committee timetable, public funding guidance and eleven MP replies, checked on 21 November](research/chickens-no-cages/update-2026-11-21.md). [Public coverage and sources](research/chickens-no-cages/public-responses-2026-11-21.json).
+Latest update on [the agriculture ministry’s 2 December reply and the grant question](research/chickens-no-cages/update-2026-12-02.md). [21 November coverage and eleven MP replies](research/chickens-no-cages/update-2026-11-21.md).
 
-970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. Amendments are due on 26 November at 17:15 Estonian time. The committee secretariat reported on 17 November that it was still to set a discussion date. [First-reading transcript summary](research/chickens-no-cages/first-reading-2026-11-12.md).
+970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. The deadline for amendments passed on 26 November at 17:15 Estonian time. On 2 December the Riigikogu’s bill record still listed no date for the second reading. [First-reading transcript summary](research/chickens-no-cages/first-reading-2026-11-12.md).
 
 **AI acts for us now. What is polite?**
 
@@ -10,7 +10,7 @@ Proxy Society is an independent research and design initiative studying the soci
 
 ## Project workspace
 
-The Chickens, No Cages register contains original Estonian excerpts from eleven respondents after the 101 verified sends. The [21 November update](writing/chickens-no-cages/2026-11-21-update.md) adds the latest institutional and public-source details.
+The Chickens, No Cages register contains original Estonian excerpts from eleven respondents after the 101 verified sends. The [2 December update](writing/chickens-no-cages/2026-12-02-ministry-update.md) covers the ministry’s reply and the open question of funding the transition.
 
 This repository is the home for the entire Proxy Society project: the website, research, contact leads, PhD planning and prepared writing.
 

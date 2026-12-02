@@ -34,7 +34,6 @@
       "background": true,
       "titleKey": "coveragePriaTitle",
       "bodyKey": "coveragePriaBody",
-      "updateKey": "coverageGrantUpdate",
       "sourceId": "priaWelfare",
       "dateNote": "PRIA displays a last-modified date of 15 May 2026. The publication date is unspecified."
     },

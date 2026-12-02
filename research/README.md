@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [Chickens, No Cages: ministry reply and open grant question, 2 December](chickens-no-cages/update-2026-12-02.md)
+
 - [Chickens, No Cages: committee timetable, public welfare payments and mailbox review, 21 November](chickens-no-cages/update-2026-11-21.md)
 
 - [Chickens, No Cages: eleven verified respondents and public reporting reviewed 17 November](chickens-no-cages/replies-update-2026-11-17.md) · [Official, media, nonprofit and producer sources](chickens-no-cages/public-responses-2026-11-17.md)

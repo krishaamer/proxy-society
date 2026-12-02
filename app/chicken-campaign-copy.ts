@@ -30,7 +30,7 @@ export const chickenCampaignCopy = {
     "firstReadingTranscript": "Read the full transcript ↗",
     "firstReadingVideo": "Watch the closing announcement ↗",
     "coverageTitle": "Public reporting and responses",
-    "coverageIntro": "Official records, news reporting, animal-welfare organisations and producers’ stated positions. Dates below are source publication dates; earlier statements are marked as background.",
+    "coverageIntro": "Official records and replies, news reports, and statements from animal-welfare organisations and producers. Earlier statements are marked as background.",
     "coverageChecked": "Reviewed",
     "coverageReadSource": "Read source ↗",
     "coverageUndated": "Publication date not stated",
@@ -56,7 +56,10 @@ export const chickenCampaignCopy = {
     "coverageScheduleBody": "On 17 November, we sent six inquiries to public offices. The Rural Affairs Committee secretariat replied that day that no date had been set for its discussion to prepare the second reading of 970 SE. The Riigikogu’s advance programme for 23–29 November does not list the bill.",
     "coveragePriaTitle": "Welfare payments for cage-free laying hens",
     "coveragePriaBody": "PRIA’s public guidance for 2026 sets out a payment per eligible cage-free laying hen for meeting welfare requirements. The 2026 application window closed on 15 June.",
-    "coverageGrantUpdate": "On 21 November, we asked Estonia’s agriculture ministry whether it plans an investment grant to help egg producers switch to cage-free housing. The ministry sent an automatic acknowledgement. We’re waiting for an answer."
+    "coverageGrantUpdate": "The ministry confirmed its July recommendation that the government support 970 SE. It is waiting for the bill’s second reading. The reply leaves open whether it plans an investment grant to help egg producers switch to cage-free housing.",
+    "coverageMinistryTitle": "Agriculture ministry’s reply on 970 SE",
+    "coverageCommissionBody": "The European Commission plans to propose updated welfare rules for laying hens and broilers by the end of 2026, including a phase-out of cages.",
+    "coverageCommissionLabel": "European Commission"
   },
   "et": {
     "status": "101 kirja saadetud / 2026-11-05",
@@ -88,7 +91,7 @@ export const chickenCampaignCopy = {
     "firstReadingTranscript": "Loe kogu stenogrammi ↗",
     "firstReadingVideo": "Vaata lugemise lõpetamise teadet ↗",
     "coverageTitle": "Avalik kajastus ja seisukohad",
-    "coverageIntro": "Ametlikud dokumendid, uudised, loomakaitseorganisatsioonide ja tootjate avalikud seisukohad. Kuupäevad tähistavad allika avaldamist; varasemad seisukohad on märgitud taustainfoks.",
+    "coverageIntro": "Ametlikud dokumendid ja vastused, uudised ning loomakaitseorganisatsioonide ja tootjate avalikud seisukohad. Varasemad seisukohad on märgitud taustainfoks.",
     "coverageChecked": "Üle vaadatud",
     "coverageReadSource": "Loe allikat ↗",
     "coverageUndated": "Avaldamiskuupäev puudub",
@@ -114,7 +117,10 @@ export const chickenCampaignCopy = {
     "coverageScheduleBody": "17. novembril saatsime avaliku sektori asutustele kuus päringut. Maaelukomisjoni sekretariaat vastas samal päeval, et 970 SE teise lugemise ettevalmistamiseks ei ole arutelu kuupäeva veel määratud. Riigikogu avaldatud 23.–29. novembri eelinfos eelnõu ei ole.",
     "coveragePriaTitle": "Toetus puurivabalt peetavate munakanade heaolu eest",
     "coveragePriaBody": "PRIA avalike tingimuste järgi arvestatakse 2026. aasta heaolutoetust iga toetusõigusliku puurivabalt peetava munakana kohta. Taotluste esitamise tähtaeg oli 15. juuni 2026.",
-    "coverageGrantUpdate": "21. novembril küsisime Regionaal- ja Põllumajandusministeeriumilt, kas on plaanis investeeringutoetus, mis aitaks munatootjatel üle minna puurivabale pidamisele. Ministeerium kinnitas kirja kättesaamist automaatvastusega. Ootame sisulist vastust."
+    "coverageGrantUpdate": "Ministeerium kinnitas, et tegi juulis valitsusele ettepaneku toetada eelnõu 970 SE. Nüüd ootab ministeerium eelnõu teist lugemist. Vastusest ei selgu, kas ministeerium plaanib investeeringutoetust, mis aitaks munatootjatel üle minna puurivabale pidamisele.",
+    "coverageMinistryTitle": "Ministeeriumi vastus eelnõu 970 SE kohta",
+    "coverageCommissionBody": "Euroopa Komisjon kavatseb 2026. aasta lõpuks teha ettepaneku ajakohastada munakanade ja broilerite heaolunõudeid. Ettepanek hõlmab puurispidamise järkjärgulist lõpetamist.",
+    "coverageCommissionLabel": "Euroopa Komisjon"
   },
   "zh-TW": {
     "status": "101 封信件已寄出／2026-11-05",
@@ -146,7 +152,7 @@ export const chickenCampaignCopy = {
     "firstReadingTranscript": "閱讀完整議事紀錄 ↗",
     "firstReadingVideo": "觀看宣布一讀結束的片段 ↗",
     "coverageTitle": "公開報導與回應",
-    "coverageIntro": "官方紀錄、新聞報導，以及動物福利組織和生產商公開表明的立場。以下日期均為來源的發布日期；較早的聲明會標示為背景資料。",
+    "coverageIntro": "這裡收錄官方文件與回覆、新聞報導，以及動物福利組織和生產商的公開立場。較早的聲明會標示為背景資料。",
     "coverageChecked": "審閱日期",
     "coverageReadSource": "閱讀來源 ↗",
     "coverageUndated": "未註明發布日期",
@@ -172,6 +178,9 @@ export const chickenCampaignCopy = {
     "coverageScheduleBody": "我們在 11 月 17 日向公部門發出六項詢問。農村事務委員會秘書處當天回覆，970 SE 法案二讀前的準備討論尚未排定日期。愛沙尼亞國會公布的 11 月 23 日至 29 日預定議程也未列入這項法案。",
     "coveragePriaTitle": "非籠飼蛋雞的動物福利補助",
     "coveragePriaBody": "PRIA 公布的 2026 年指引說明，符合動物福利要求的養殖戶，補助按符合資格的非籠飼蛋雞數量計算。申請已於 2026 年 6 月 15 日截止。",
-    "coverageGrantUpdate": "11 月 21 日，我們詢問愛沙尼亞主管農業的部會，是否計畫提供投資補助，協助蛋品生產者轉用非籠飼系統。該部會已寄出自動收件通知。我們正在等候答覆。"
+    "coverageGrantUpdate": "該部會確認，已於 7 月建議政府支持 970 SE 法案，目前正等待國會二讀。回覆未說明是否會提供投資補助，協助蛋品生產者改用非籠飼系統。",
+    "coverageMinistryTitle": "愛沙尼亞農業主管部會對 970 SE 法案的回覆",
+    "coverageCommissionBody": "歐盟執委會計畫在 2026 年底前提出修訂蛋雞及肉雞福利規範的提案，內容包括逐步淘汰籠飼。",
+    "coverageCommissionLabel": "歐盟執委會"
   }
 } as const;
