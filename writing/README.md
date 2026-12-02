@@ -1,5 +1,7 @@
 # Proxy Society prepared writing
 
+- [Chickens, No Cages: ministry reply and open grant question in 38 editions, 2 December](chickens-no-cages/2026-12-02-ministry-update.md)
+
 - [Chickens, No Cages: committee timetable, funding guidance and review dates in 38 editions, 21 November](chickens-no-cages/2026-11-21-update.md)
 
 - [Chickens, No Cages: eleven replies and public reporting in 38 editions, 17 November](chickens-no-cages/2026-11-17-update.md)

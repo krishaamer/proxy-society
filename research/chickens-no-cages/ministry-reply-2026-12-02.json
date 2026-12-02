@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-02",
+  "item": {
+    "id": "ministry-cage-free-reply",
+    "publisher": "Regionaal- ja Põllumajandusministeerium",
+    "kind": "official",
+    "date": "2026-12-02",
+    "background": false,
+    "titleKey": "coverageMinistryTitle",
+    "bodyKey": "coverageGrantUpdate",
+    "updateKey": "coverageCommissionBody",
+    "sourceId": "ministryBillPosition",
+    "additionalSources": ["bill970", "commissionAnimalWelfare"]
+  },
+  "fundingInquiry": {
+    "sentAt": "2026-11-21",
+    "replyReceivedAt": "2026-12-02",
+    "status": "question_unanswered"
+  },
+  "sources": [
+    {
+      "id": "ministryBillPosition",
+      "url": "https://dhs.riigikantselei.ee/avalikteave.nsf/documents/NT0041A0B6?open=",
+      "checkedAt": "2026-12-02",
+      "retrieval": "complete_public_download",
+      "sha256": "fd91b3241fc0e4cec721e088a8a1c56425ae88b6b1c515fd1c645a963e88b56a"
+    },
+    {
+      "id": "commissionAnimalWelfare",
+      "url": "https://food.ec.europa.eu/animals/animal-welfare/evaluations-and-impact-assessment/revision-eu-animal-welfare-legislation_en",
+      "checkedAt": "2026-12-02",
+      "retrieval": "complete_public_download",
+      "sha256": "2f029cb681d43dd3ee159239ca19c4156ec7ee55a8faac14191eb5a105e78123"
+    }
+  ]
+}

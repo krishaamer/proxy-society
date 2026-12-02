@@ -20,15 +20,22 @@ assert.deepEqual(replies.replies,previousReplies.replies,"eleven published MP re
 assert.equal(replies.publicationUpdatedAt,previousReplies.reviewedAt,"mailbox review date is distinct from publication practice date");
 assert.equal(replies.replies.length,11,"eleven distinct MPs in the 21 November review");
 const coverage=JSON.parse(readFileSync("research/chickens-no-cages/public-responses-2026-11-21.json","utf8"));
+const ministryReply=JSON.parse(readFileSync("research/chickens-no-cages/ministry-reply-2026-12-02.json","utf8"));
 const coverageCopy={
  ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-17-coverage-localization/en.json","utf8")),
- ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-21-localization.json","utf8")).en
+ ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-21-localization.json","utf8")).en,
+ ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-12-02-ministry-localization.json","utf8")).en
 };
-const coverageSources=new Map(coverage.sources.map(source=>[source.id,source]));
-assert.equal(coverage.items.length,8,"eight attributed public-source summaries");
-assert.equal(new Set(coverage.items.map(item=>item.id)).size,coverage.items.length,"unique source-card anchors");
-assert.equal(coverage.checkedAt,replies.reviewedAt,"coverage and mailbox review dates");
-for(const item of coverage.items){
+const coverageItems=[ministryReply.item,...coverage.items];
+const allCoverageSources=[...coverage.sources,...ministryReply.sources];
+const coverageSources=new Map(allCoverageSources.map(source=>[source.id,source]));
+assert.equal(coverageSources.size,allCoverageSources.length,"unique public coverage sources");
+assert.equal(coverageItems.length,9,"nine attributed coverage summaries");
+assert.equal(new Set(coverageItems.map(item=>item.id)).size,coverageItems.length,"unique source-card anchors");
+assert.equal(coverage.checkedAt,replies.reviewedAt,"21 November coverage and MP mailbox review dates");
+assert.equal(ministryReply.item.date,ministryReply.checkedAt,"ministry reply has its own review date");
+assert.equal(ministryReply.fundingInquiry.status,"question_unanswered","ministry reply does not resolve the grant question");
+for(const item of coverageItems){
  assert(coverageSources.has(item.sourceId),"source exists for each public summary");
  assert((item.additionalSources??[]).every(id=>coverageSources.has(id)),"additional sources resolve to public records");
  assert(coverageCopy[item.titleKey]&&coverageCopy[item.bodyKey],"each summary has reviewed writing");
@@ -43,7 +50,7 @@ assert.equal(legislation.committeeSchedule.source,coverageSources.get("agenda").
 assert.equal(legislation.committeeSchedule.discussionDateSetAtReply,false,"secretariat confirmed the preparatory discussion had no date");
 assert.equal(legislation.committeeSchedule.billListedInProgramme,false,"970 SE is absent from the cited programme");
 assert.equal(coverage.items.find(item=>item.id==="pria-laying-hen-welfare-guidance").sourceId,"priaWelfare","funding card uses the public PRIA guidance");
-for(const source of coverage.sources){
+for(const source of allCoverageSources){
  assert.equal(new URL(source.url).protocol,"https:","HTTPS public source");
  assert(/^[a-f0-9]{64}$/.test(source.sha256??source.webExtractSha256),"retrieval evidence hash retained");
 }
