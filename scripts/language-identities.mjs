@@ -8,6 +8,8 @@ const publicCoverage=JSON.parse(fs.readFileSync('research/chickens-no-cages/publ
 for(const item of publicCoverage.items)publicIdentities.add(item.publisher);
 const ministryReply=JSON.parse(fs.readFileSync('research/chickens-no-cages/ministry-reply-2026-12-02.json','utf8'));
 publicIdentities.add(ministryReply.item.publisher);
+const ptaInspections=JSON.parse(fs.readFileSync('research/chickens-no-cages/pta-inspections-2026-12-03.json','utf8'));
+publicIdentities.add(ptaInspections.item.publisher);
 for(const member of chickenMembers){publicIdentities.add(member.name);if(member.publicResearch?.sourceTitle)publicIdentities.add(member.publicResearch.sourceTitle);if(member.quote){for(const k of ['sourceTitle','sourcePublisher','sourceAuthor'])if(member.quote[k])publicIdentities.add(member.quote[k]);if(member.quote.sourceAuthor)publicIdentities.add('· '+member.quote.sourceAuthor);}}
 for(const portrait of Object.values(civicPortraits))for(const key of ['credit','attribution','license'])if(portrait[key])publicIdentities.add(portrait[key]);
 const ast=ts.createSourceFile('lineage.tsx',fs.readFileSync('app/components/LineageTrail.tsx','utf8'),ts.ScriptTarget.Latest,true,ts.ScriptKind.TSX);

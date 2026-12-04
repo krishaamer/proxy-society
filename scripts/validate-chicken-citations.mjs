@@ -4,6 +4,7 @@
  */
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 const source=readFileSync("app/chicken-outreach-data.ts","utf8");
 const marker="export const chickenMembers: ChickenMember[] = ";
 const offset=source.indexOf(marker);
@@ -21,16 +22,18 @@ assert.equal(replies.publicationUpdatedAt,previousReplies.reviewedAt,"mailbox re
 assert.equal(replies.replies.length,11,"eleven distinct MPs in the 21 November review");
 const coverage=JSON.parse(readFileSync("research/chickens-no-cages/public-responses-2026-11-21.json","utf8"));
 const ministryReply=JSON.parse(readFileSync("research/chickens-no-cages/ministry-reply-2026-12-02.json","utf8"));
+const pta=JSON.parse(readFileSync("research/chickens-no-cages/pta-inspections-2026-12-03.json","utf8"));
 const coverageCopy={
  ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-17-coverage-localization/en.json","utf8")),
  ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-21-localization.json","utf8")).en,
- ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-12-02-ministry-localization.json","utf8")).en
+ ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-12-02-ministry-localization.json","utf8")).en,
+ ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-12-04-pta-localization.json","utf8")).en
 };
-const coverageItems=[ministryReply.item,...coverage.items];
-const allCoverageSources=[...coverage.sources,...ministryReply.sources];
+const coverageItems=[pta.item,ministryReply.item,...coverage.items];
+const allCoverageSources=[...coverage.sources,...ministryReply.sources,pta.source];
 const coverageSources=new Map(allCoverageSources.map(source=>[source.id,source]));
 assert.equal(coverageSources.size,allCoverageSources.length,"unique public coverage sources");
-assert.equal(coverageItems.length,9,"nine attributed coverage summaries");
+assert.equal(coverageItems.length,10,"ten attributed coverage summaries");
 assert.equal(new Set(coverageItems.map(item=>item.id)).size,coverageItems.length,"unique source-card anchors");
 assert.equal(coverage.checkedAt,replies.reviewedAt,"21 November coverage and MP mailbox review dates");
 assert.equal(ministryReply.item.date,ministryReply.checkedAt,"ministry reply has its own review date");
@@ -50,9 +53,18 @@ assert.equal(legislation.committeeSchedule.source,coverageSources.get("agenda").
 assert.equal(legislation.committeeSchedule.discussionDateSetAtReply,false,"secretariat confirmed the preparatory discussion had no date");
 assert.equal(legislation.committeeSchedule.billListedInProgramme,false,"970 SE is absent from the cited programme");
 assert.equal(coverage.items.find(item=>item.id==="pria-laying-hen-welfare-guidance").sourceId,"priaWelfare","funding card uses the public PRIA guidance");
+const note=readFileSync("research/chickens-no-cages/pta-inspections-2026-12-03.md");
+assert.equal(pta.source.publicNoteSha256,createHash("sha256").update(note).digest("hex"),"PTA public evidence note matches its source record");
+assert.equal(pta.source.publication,"aggregate_inspection_and_corrective_order_figures_with_pta_attribution");
+assert.deepEqual(pta.periods,[{year:2025,yearToDate:false},{year:2026,yearToDate:true}],"2026 figures are year to date");
+const ptaCounts=Object.fromEntries(pta.rows.map(row=>[row.labelKey,row.values]));
+assert.deepEqual(ptaCounts,{
+ coveragePtaBusinesses:[40,47],coveragePtaWelfare:[17,16],coveragePtaDisease:[20,28],
+ coveragePtaCages:[3,3],coveragePtaOrders:[3,3]
+},"PTA approved aggregate counts");
 for(const source of allCoverageSources){
  assert.equal(new URL(source.url).protocol,"https:","HTTPS public source");
- assert(/^[a-f0-9]{64}$/.test(source.sha256??source.webExtractSha256),"retrieval evidence hash retained");
+ assert(/^[a-f0-9]{64}$/.test(source.sha256??source.webExtractSha256??source.publicNoteSha256),"retrieval evidence hash retained");
 }
 assert.equal(coverage.companyResponseReview.newResponseToFirstReadingVerified,false,"older producer statements are not labeled as a new reaction");
 assert.equal(firstReading.bill,"970 SE","first-reading record belongs to the correct bill");

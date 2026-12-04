@@ -59,7 +59,17 @@ export const chickenCampaignCopy = {
     "coverageGrantUpdate": "The ministry confirmed its July recommendation that the government support 970 SE. It is waiting for the bill’s second reading. The reply leaves open whether it plans an investment grant to help egg producers switch to cage-free housing.",
     "coverageMinistryTitle": "Agriculture ministry’s reply on 970 SE",
     "coverageCommissionBody": "The European Commission plans to propose updated welfare rules for laying hens and broilers by the end of 2026, including a phase-out of cages.",
-    "coverageCommissionLabel": "European Commission"
+    "coverageCommissionLabel": "European Commission",
+    "coveragePtaTitle": "Poultry inspections in Estonia",
+    "coveragePtaBody": "Estonia’s Agricultural and Food Board (PTA) checked laying-hen welfare during these inspections. The agency supplied the figures and gave permission to publish them.",
+    "coveragePtaMeasure": "Measure",
+    "coveragePtaYtd": "to date",
+    "coveragePtaBusinesses": "Poultry businesses checked",
+    "coveragePtaWelfare": "Animal welfare payment checks",
+    "coveragePtaDisease": "Disease surveillance checks",
+    "coveragePtaCages": "Checks at businesses using enriched cages",
+    "coveragePtaOrders": "Corrective orders",
+    "coveragePtaNote": "PTA reported one corrective order in each inspection category in both years."
   },
   "et": {
     "status": "101 kirja saadetud / 2026-11-05",
@@ -120,7 +130,17 @@ export const chickenCampaignCopy = {
     "coverageGrantUpdate": "Ministeerium kinnitas, et tegi juulis valitsusele ettepaneku toetada eelnõu 970 SE. Nüüd ootab ministeerium eelnõu teist lugemist. Vastusest ei selgu, kas ministeerium plaanib investeeringutoetust, mis aitaks munatootjatel üle minna puurivabale pidamisele.",
     "coverageMinistryTitle": "Ministeeriumi vastus eelnõu 970 SE kohta",
     "coverageCommissionBody": "Euroopa Komisjon kavatseb 2026. aasta lõpuks teha ettepaneku ajakohastada munakanade ja broilerite heaolunõudeid. Ettepanek hõlmab puurispidamise järkjärgulist lõpetamist.",
-    "coverageCommissionLabel": "Euroopa Komisjon"
+    "coverageCommissionLabel": "Euroopa Komisjon",
+    "coveragePtaTitle": "PTA kontrollid linnupidamisettevõtetes",
+    "coveragePtaBody": "Põllumajandus- ja Toiduamet (PTA) kontrollis muu hulgas munakanade heaolunõuete täitmist. Andmed pärinevad PTA-lt ja avaldame need ameti loal.",
+    "coveragePtaMeasure": "Näitaja",
+    "coveragePtaYtd": "senine seis",
+    "coveragePtaBusinesses": "Kontrollitud linnupidamisettevõtted",
+    "coveragePtaWelfare": "Loomade heaolutoetuse kontrollid",
+    "coveragePtaDisease": "Haiguste seire raames tehtud kontrollid",
+    "coveragePtaCages": "Kontrollid täiustatud puure kasutavates ettevõtetes",
+    "coveragePtaOrders": "Ettekirjutused",
+    "coveragePtaNote": "PTA andmetel tehti mõlemal aastal igas kontrollirühmas üks ettekirjutus."
   },
   "zh-TW": {
     "status": "101 封信件已寄出／2026-11-05",
@@ -181,6 +201,16 @@ export const chickenCampaignCopy = {
     "coverageGrantUpdate": "該部會確認，已於 7 月建議政府支持 970 SE 法案，目前正等待國會二讀。回覆未說明是否會提供投資補助，協助蛋品生產者改用非籠飼系統。",
     "coverageMinistryTitle": "愛沙尼亞農業主管部會對 970 SE 法案的回覆",
     "coverageCommissionBody": "歐盟執委會計畫在 2026 年底前提出修訂蛋雞及肉雞福利規範的提案，內容包括逐步淘汰籠飼。",
-    "coverageCommissionLabel": "歐盟執委會"
+    "coverageCommissionLabel": "歐盟執委會",
+    "coveragePtaTitle": "愛沙尼亞家禽飼養查核",
+    "coveragePtaBody": "愛沙尼亞農業與食品局（PTA）在這些查核中也檢查了蛋雞福利規範的遵守情況。數據由該局提供，並經其許可發布。",
+    "coveragePtaMeasure": "項目",
+    "coveragePtaYtd": "截至回覆時",
+    "coveragePtaBusinesses": "接受查核的家禽飼養業者",
+    "coveragePtaWelfare": "動物福利補助相關查核",
+    "coveragePtaDisease": "疾病監測相關查核",
+    "coveragePtaCages": "使用豐富化籠具業者的查核",
+    "coveragePtaOrders": "改善命令",
+    "coveragePtaNote": "該局表示，兩年中每一類查核每年各開出一件改善命令。"
   }
 } as const;

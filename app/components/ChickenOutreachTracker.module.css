@@ -840,6 +840,31 @@
 .coverageBackground { color: var(--muted); }
 .coverageCard .researchLinks { margin-top: auto; }
 .coverageCard .researchLinks a { display: inline-flex; align-items: center; min-height: 40px; max-width: 100%; font-size: 12px; }
+.inspectionTable {
+  inline-size: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin-block-end: 14px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.inspectionTable th, .inspectionTable td {
+  border-block-end: 1px solid var(--line);
+  padding: 6px 4px;
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.inspectionTable thead th:not(:first-child) { inline-size: 22%; }
+.inspectionTable th[scope="row"] { font-weight: 500; }
+.inspectionTable th:not(:first-child), .inspectionTable td {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.inspectionTable th span { display: block; color: var(--muted); font-weight: 400; }
+
 .coverageLimit { max-width: 95ch; margin: 20px 0 0; }
 @media (max-width: 680px) {
   .coverageGrid { grid-template-columns: 1fr; }

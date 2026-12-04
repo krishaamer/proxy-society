@@ -4,6 +4,7 @@ import { localizedTree, translatedObject } from "../localization/render";
 import { sourceLocale, type ActiveLocale } from "../localization/locales";
 import coverage from "../../research/chickens-no-cages/public-responses-2026-11-21.json";
 import ministryReply from "../../research/chickens-no-cages/ministry-reply-2026-12-02.json";
+import ptaInspections from "../../research/chickens-no-cages/pta-inspections-2026-12-03.json";
 import styles from "./ChickenOutreachTracker.module.css";
 
 export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale }) {
@@ -19,13 +20,13 @@ export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale
     ["bill970", "970 SE"],
     ["commissionAnimalWelfare", t.coverageCommissionLabel]
   ]);
-  const items = [ministryReply.item, ...coverage.items];
-  const sources = new Map([...coverage.sources, ...ministryReply.sources].map(source => [source.id, source]));
+  const items = [ptaInspections.item, ministryReply.item, ...coverage.items];
+  const sources = new Map([...coverage.sources, ...ministryReply.sources, ptaInspections.source].map(source => [source.id, source]));
 
   return localizedTree((
     <section className={styles.publicCoverage} id="public-coverage" aria-labelledby="public-coverage-heading">
       <div className={styles.coverageHeading}>
-        <p className={styles.kicker}>{t.coverageChecked}: <time dateTime={ministryReply.checkedAt}>{ministryReply.checkedAt}</time></p>
+        <p className={styles.kicker}>{t.coverageChecked}: <time dateTime={ptaInspections.checkedAt}>{ptaInspections.checkedAt}</time></p>
         <h3 id="public-coverage-heading">{t.coverageTitle}</h3>
         <p>{t.coverageIntro}</p>
       </div>
@@ -43,6 +44,32 @@ export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale
             <h4 id={`coverage-${item.id}`}>{title}</h4>
             <p>{t[item.bodyKey as keyof typeof t]}</p>
             {update && <p>{update}</p>}
+            {item.id === ptaInspections.item.id && <>
+              <table className={styles.inspectionTable} aria-labelledby={`coverage-${item.id}`}>
+                <thead>
+                  <tr>
+                    <th scope="col">{t.coveragePtaMeasure}</th>
+                    {ptaInspections.periods.map(period => (
+                      <th scope="col" key={period.year}>
+                        {period.year}
+                        {period.yearToDate && <span>{t.coveragePtaYtd}</span>}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {ptaInspections.rows.map(row => (
+                    <tr key={row.labelKey}>
+                      <th scope="row">{t[row.labelKey as keyof typeof t]}</th>
+                      {row.values.map((value, index) => (
+                        <td key={ptaInspections.periods[index].year}>{value}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <p>{t.coveragePtaNote}</p>
+            </>}
             <div className={styles.researchLinks}>
               <a href={source.url} target="_blank" rel="noopener noreferrer" aria-label={`${t.coverageReadSource}: ${item.publisher}: ${title}`}>{t.coverageReadSource} · {item.publisher}</a>
               {item.additionalSources?.filter(id => linkedSourceLabels.has(id)).map(id => (
