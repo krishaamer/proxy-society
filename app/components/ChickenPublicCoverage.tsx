@@ -4,7 +4,7 @@ import { localizedTree, translatedObject } from "../localization/render";
 import { sourceLocale, type ActiveLocale } from "../localization/locales";
 import coverage from "../../research/chickens-no-cages/public-responses-2026-11-21.json";
 import ministryReply from "../../research/chickens-no-cages/ministry-reply-2026-12-02.json";
-import ptaInspections from "../../research/chickens-no-cages/pta-inspections-2026-12-03.json";
+import ptaInspections from "../../public/data/pta-inspections-2025-2026.json";
 import styles from "./ChickenOutreachTracker.module.css";
 
 export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale }) {
