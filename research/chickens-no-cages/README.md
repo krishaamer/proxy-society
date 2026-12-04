@@ -1,6 +1,6 @@
 # Chickens, No Cages: public evidence and outreach
 
-- [PTA poultry inspection figures, 2025 and 2026 to date](pta-inspections-2026-12-03.md) · [Structured figures](pta-inspections-2026-12-03.json)
+- [PTA poultry inspection figures, 2025 and 2026 to date](pta-inspections-2026-12-03.md) · [Structured figures](../../public/data/pta-inspections-2025-2026.json)
 
 - [2 December ministry reply and open grant question](update-2026-12-02.md) · [Source record](ministry-reply-2026-12-02.json)
 

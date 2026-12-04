@@ -22,7 +22,7 @@ assert.equal(replies.publicationUpdatedAt,previousReplies.reviewedAt,"mailbox re
 assert.equal(replies.replies.length,11,"eleven distinct MPs in the 21 November review");
 const coverage=JSON.parse(readFileSync("research/chickens-no-cages/public-responses-2026-11-21.json","utf8"));
 const ministryReply=JSON.parse(readFileSync("research/chickens-no-cages/ministry-reply-2026-12-02.json","utf8"));
-const pta=JSON.parse(readFileSync("research/chickens-no-cages/pta-inspections-2026-12-03.json","utf8"));
+const pta=JSON.parse(readFileSync("public/data/pta-inspections-2025-2026.json","utf8"));
 const coverageCopy={
  ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-17-coverage-localization/en.json","utf8")),
  ...JSON.parse(readFileSync("writing/chickens-no-cages/2026-11-21-localization.json","utf8")).en,

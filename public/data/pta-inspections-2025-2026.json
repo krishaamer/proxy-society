@@ -13,11 +13,13 @@
   },
   "source": {
     "id": "ptaInspectionFigures",
-    "url": "https://github.com/krishaamer/proxy-society/blob/main/research/chickens-no-cages/pta-inspections-2026-12-03.md",
+    "url": "https://www.proxysociety.org/data/pta-inspections-2025-2026.json",
     "checkedAt": "2026-12-04",
     "retrieval": "aggregate_figures_supplied_by_agency",
     "publication": "aggregate_inspection_and_corrective_order_figures_with_pta_attribution",
-    "publicNoteSha256": "127e5bdb8b76c4f722be9cb6f80e4ef60d1f266d3f752fc9ea6e99e2323e7817"
+    "publicNoteSha256": "2f73a29e3458bf5daacc73380bf7e6bd42a271110bf756c5a8916430cf8cd092",
+    "agency": "Põllumajandus- ja Toiduamet (PTA)",
+    "agencyUrl": "https://pta.agri.ee/jarelevalve-korraldus-ja-tulemused/jarelevalve-korraldus"
   },
   "periods": [
     {
@@ -35,35 +37,40 @@
       "values": [
         40,
         47
-      ]
+      ],
+      "label": "Poultry businesses checked"
     },
     {
       "labelKey": "coveragePtaWelfare",
       "values": [
         17,
         16
-      ]
+      ],
+      "label": "Animal welfare payment checks"
     },
     {
       "labelKey": "coveragePtaDisease",
       "values": [
         20,
         28
-      ]
+      ],
+      "label": "Disease surveillance checks"
     },
     {
       "labelKey": "coveragePtaCages",
       "values": [
         3,
         3
-      ]
+      ],
+      "label": "Checks at businesses using enriched cages"
     },
     {
       "labelKey": "coveragePtaOrders",
       "values": [
         3,
         3
-      ]
+      ],
+      "label": "Corrective orders"
     }
   ]
 }
