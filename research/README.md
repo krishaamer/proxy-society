@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [Chickens, No Cages: PTA inspection and corrective-order figures](chickens-no-cages/pta-inspections-2026-12-03.md)
+
 - [Chickens, No Cages: ministry reply and open grant question, 2 December](chickens-no-cages/update-2026-12-02.md)
 
 - [Chickens, No Cages: committee timetable, public welfare payments and mailbox review, 21 November](chickens-no-cages/update-2026-11-21.md)

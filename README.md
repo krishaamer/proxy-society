@@ -1,8 +1,8 @@
 # Proxy Society
 
-Latest update on [the agriculture ministry’s 2 December reply and the grant question](research/chickens-no-cages/update-2026-12-02.md). [21 November coverage and eleven MP replies](research/chickens-no-cages/update-2026-11-21.md).
+Latest update on [PTA’s poultry inspections in 2025 and 2026 to date](research/chickens-no-cages/pta-inspections-2026-12-03.md). [Agriculture ministry’s 2 December reply and the grant question](research/chickens-no-cages/update-2026-12-02.md).
 
-970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. The deadline for amendments passed on 26 November at 17:15 Estonian time. On 2 December the Riigikogu’s bill record still listed no date for the second reading. [First-reading transcript summary](research/chickens-no-cages/first-reading-2026-11-12.md).
+970 SE completed its first reading without a plenary vote on 12 November, during the overnight sitting scheduled for 11 November. The deadline for amendments passed on 26 November at 17:15 Estonian time. On 4 December the Riigikogu’s bill record still listed no date for the second reading. [First-reading transcript summary](research/chickens-no-cages/first-reading-2026-11-12.md).
 
 **AI acts for us now. What is polite?**
 

@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2026-12-04",
+  "item": {
+    "id": "pta-poultry-inspections",
+    "publisher": "PTA",
+    "kind": "official",
+    "date": "2026-12-03",
+    "background": false,
+    "titleKey": "coveragePtaTitle",
+    "bodyKey": "coveragePtaBody",
+    "sourceId": "ptaInspectionFigures",
+    "additionalSources": []
+  },
+  "source": {
+    "id": "ptaInspectionFigures",
+    "url": "https://github.com/krishaamer/proxy-society/blob/main/research/chickens-no-cages/pta-inspections-2026-12-03.md",
+    "checkedAt": "2026-12-04",
+    "retrieval": "aggregate_figures_supplied_by_agency",
+    "publication": "aggregate_inspection_and_corrective_order_figures_with_pta_attribution",
+    "publicNoteSha256": "127e5bdb8b76c4f722be9cb6f80e4ef60d1f266d3f752fc9ea6e99e2323e7817"
+  },
+  "periods": [
+    {
+      "year": 2025,
+      "yearToDate": false
+    },
+    {
+      "year": 2026,
+      "yearToDate": true
+    }
+  ],
+  "rows": [
+    {
+      "labelKey": "coveragePtaBusinesses",
+      "values": [
+        40,
+        47
+      ]
+    },
+    {
+      "labelKey": "coveragePtaWelfare",
+      "values": [
+        17,
+        16
+      ]
+    },
+    {
+      "labelKey": "coveragePtaDisease",
+      "values": [
+        20,
+        28
+      ]
+    },
+    {
+      "labelKey": "coveragePtaCages",
+      "values": [
+        3,
+        3
+      ]
+    },
+    {
+      "labelKey": "coveragePtaOrders",
+      "values": [
+        3,
+        3
+      ]
+    }
+  ]
+}
