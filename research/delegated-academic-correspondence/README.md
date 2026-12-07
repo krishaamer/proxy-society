@@ -45,7 +45,7 @@ This case differs from the earlier rescheduling case: there, a previously chosen
 - **Reciprocity:** what the counterpart voluntarily offered or requested; neither fluent prose nor a positive reply establishes informed consent to AI involvement.
 - **Ownership and accountability:** who can review, correct, disavow or take responsibility for claims and commitments.
 
-Call the separation between execution and principal awareness **asynchronous delegated presence** as a working term, not a claim of a newly discovered phenomenon. The metaphor of a distributed human conversation is an interpretation. A fully bilateral proxy-to-proxy conversation remains hypothetical here.
+**Asynchronous delegated presence** is a working term for the possibility that a person's existing interests, knowledge and intentions are represented in an interaction by a proxy while the person's active attention is elsewhere. Unlike ordinary asynchronous messaging, this can separate the person from the composition or initiation of their own side of an exchange, not merely from the moment of reception. Delegation and authorization are separate from awareness: neither delayed awareness nor a message that accurately reflects the principal's work establishes a mandate. This is a proposed analytical distinction, not a claim of a newly discovered phenomenon. The metaphor of a distributed human conversation is an interpretation. A fully bilateral proxy-to-proxy conversation remains hypothetical here.
 
 ## Design implications
 
@@ -64,4 +64,4 @@ Compare manual composition, AI-drafted with human send, bounded automated send w
 
 ## Editorial status
 
-This is a research note and a companion independent writing draft, not live website content. Do not deploy or publish before the principal reviews the representation and privacy boundary. No additional messages were sent in documenting the case.
+This is a research note and a companion independent writing draft, revised on 7 December 2026 for readability and alignment with the agent-etiquette principles, not live website content. The revision adds no new empirical observations. Do not deploy or publish before the principal reviews the representation and privacy boundary. No additional messages were sent in documenting the case.
