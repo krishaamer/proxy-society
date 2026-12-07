@@ -5,6 +5,7 @@ import Link from "next/link";
 import SiteHeader from "./SiteHeader";
 import { researchTracks } from "./RelatedResearch";
 import ReschedulingCaseLink from "./ReschedulingCaseLink";
+import DelegatedCorrespondenceCaseLink from "./DelegatedCorrespondenceCaseLink";
 
 type Locale = ActiveLocale;
 
@@ -102,7 +103,7 @@ export default function ResearchIndex({ locale }: { locale: Locale }) {
           })}
         </nav>
       </section>
-      {locale === "en" && <div className="section shell"><ReschedulingCaseLink /></div>}
+      {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div></>}
       <section className="section shell" aria-labelledby="research-foundations-heading">
         <div className="section-heading">
           <div><p className="section-kicker">02 / BACKGROUND & PRACTICE</p><h2 id="research-foundations-heading">{t.foundations}</h2></div>

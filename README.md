@@ -17,6 +17,7 @@ This repository is the home for the entire Proxy Society project: the website, r
 | Area | Record |
 | --- | --- |
 | Research and project index | [research/README.md](research/README.md) |
+| A Conversation I Didn't Know I Was Having | [English field note](https://proxysociety.org/research/a-conversation-i-didnt-know-i-was-having) · [Writing record](writing/cases/a-conversation-i-didnt-know-i-was-having.md) · [Evidence and method](research/delegated-academic-correspondence/README.md). Anonymized academic exchange observed 7 December; principal awareness, human provenance, possible AI-assisted expression, and handoff. Website publication authorized 7 December; deployment tracked separately. |
 | Delegating a reschedule | [English field note](https://proxysociety.org/research/delegating-a-reschedule) · [Evidence and method](research/delegated-rescheduling/README.md) · [Writing record](writing/cases/delegating-a-reschedule.md). One anonymized observed interaction, recorded 25 November: bounded authority, user correction, verification handoff, representation and reconciliation of the original commitment. |
 | Architecture and PhD contact leads | [Contact map](research/phd-contact-map/README.md) · [CSV tracker](research/phd-contact-map/contacts.csv) · [Structured records](research/phd-contact-map/contacts.json) |
 | Revised first-contact openings across all remaining cohorts | [690 full draft variants](writing/outreach/source-openings/README.md) · [Source and contact-route audit](research/phd-contact-map/opening-revisions/README.md) · [CSV](writing/outreach/source-openings/drafts.csv): recipient-specific discovery and work hooks across global, Anthology, Taiwan, Japan, Korea, Busan, Manila, Tokyo, Iceland and NYC sets; prepared 17 November; all unsent |
@@ -67,7 +68,7 @@ The website has a shared, responsive primary navigation: **Home · Projects · R
 | Overview and agent etiquette | `/` and each registered locale root, including `/et`, `/ar`, `/hi` and `/zh-cn` |
 | Field projects and cases | `/projects` and its equivalent in all 38 editions; civic legal-rights routes are localized too |
 | Research atlas and related essays | `/research` and localized equivalents; all four essays in 37 editions, with a Traditional Chinese overview |
-| Observed field notes | `/research/delegating-a-reschedule`, in English; linked from the research index and HAAM Jobs |
+| Observed field notes | `/research/delegating-a-reschedule`, and `/research/a-conversation-i-didnt-know-i-was-having`, in English; linked from the research index; rescheduling also linked from HAAM Jobs |
 | Cinema and VARI | `/vari` and localized equivalents |
 | Contact and registered association | `/contact` and localized equivalents |
 
