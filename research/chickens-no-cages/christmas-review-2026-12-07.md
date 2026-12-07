@@ -1,6 +1,6 @@
 # Christmas review of the laying-hen inquiry
 
-**7 December 2026.** All 101 members who received the original inquiry still appear in the official active-member register. Eleven MPs replied. The remaining 90 each received the 5 November question and 10 November reminder. The Christmas follow-up is prepared and unsent. [Member evidence table, 90 rows](member-evidence-2026-12-07.csv) · [Estonian Christmas question](../../writing/chickens-no-cages/2026-12-07-christmas-question.md)
+**7 December 2026.** All 101 members who received the original inquiry still appear in the official active-member register. Eleven MPs had replied before the Christmas mailing. The remaining 90 each received the 5 November question and 10 November reminder. After the pre-send check, Kris authorized all 90 individual Christmas follow-ups. Each was sent and verified in the campaign mailbox on 7 December. [Member evidence table, 90 rows](member-evidence-2026-12-07.csv) · [Estonian Christmas question](../../writing/chickens-no-cages/2026-12-07-christmas-question.md)
 
 ## Contact reconciliation
 
@@ -10,11 +10,16 @@
 | Individual reminders sent on 10 November | 96 |
 | Distinct MPs who replied by this review | 11 |
 | Originally contacted MPs with an outstanding answer | 90 |
-| Christmas questions found in Sent, Drafts or Scheduled | 0 |
+| Christmas questions in Sent, Drafts or Scheduled before authorization | 0 |
+| Individual Christmas questions subsequently verified in Sent on 7 December | 90 |
 
 The review matched recipients against sent messages and checked incoming mail, including replies from alternate addresses. It covered the campaign mailbox and searched the other two connected mailboxes for a Christmas wave. One MP replied from another address and one sent a later courtesy note. Agency answers, automatic acknowledgments and NGO newsletters have their own records. No matching delivery-failure notice surfaced. A Sent record establishes dispatch. [Verified first contact](outreach-2026-11-05.md) · [Eleven previously documented respondents](replies-2026-11-21.json)
 
 All 101 official names and member identifiers matched the original recipient register. The active roster supplied a current parliamentary email address for each. Party affiliation, unrelated quotations and unanswered email are excluded as evidence of a view. [Riigikogu active-member register](https://api.riigikogu.ee/api/plenary-members?active=true&lang=et)
+
+## Christmas mailing on 7 December
+
+The final pre-send check found no new MP replies and no earlier Christmas sends. Gmail recorded one separate sent message for each of the 90 recipients in the [member table](member-evidence-2026-12-07.csv). Each sent copy was checked against the reviewed subject, recipient and full text in both message formats. The From and Reply-To address was `kris@proxysociety.org`. All 11 earlier respondents were excluded. Receipt by the member and any subsequent replies are separate outcomes.
 
 ## What Parliament has done since the original inquiry
 

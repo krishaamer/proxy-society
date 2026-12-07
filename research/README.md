@@ -1,6 +1,6 @@
 # Proxy Society research
 
-- [Chickens, No Cages Christmas research, 7 December](chickens-no-cages/christmas-review-2026-12-07.md) · [90 member records](chickens-no-cages/member-evidence-2026-12-07.csv)
+- [Chickens, No Cages Christmas research and 90 verified sends, 7 December](chickens-no-cages/christmas-review-2026-12-07.md) · [90 member records](chickens-no-cages/member-evidence-2026-12-07.csv)
 
 - [Chickens, No Cages: PTA inspection and corrective-order figures](chickens-no-cages/pta-inspections-2026-12-03.md)
 
