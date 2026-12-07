@@ -21,9 +21,11 @@ All 101 official names and member identifiers matched the original recipient reg
 
 The final pre-send check found no new MP replies and no earlier Christmas sends. Gmail recorded one separate sent message for each of the 90 recipients in the [member table](member-evidence-2026-12-07.csv). Each sent copy was checked against the reviewed subject, recipient and full text in both message formats. The From and Reply-To address was `kris@proxysociety.org`. All 11 earlier respondents were excluded. Receipt by the member and any subsequent replies are separate outcomes.
 
-## First reply after the Christmas mailing
+## Replies after the Christmas mailing
 
 On 7 December at 14:43 Estonian time, Hanah Lahe (Reform Party) said she personally supports the bill’s aim. In her account, a sizeable portion of coalition MPs oppose the bill and its aim because producers signed a voluntary cage-free transition agreement. This is Lahe’s account, not a verified count, a coalition position or a commitment about how she will vote. It is the first reply found after the Christmas mailing and does not change the pre-send counts above.
+
+On 7 December at 14:56 Estonian time, Vilja Toomast (Reform Party) said she still supports banning cage housing for laying hens and looks forward to the bill reaching the floor. She did not explicitly endorse the 2035 deadline or commit to a vote. This is a current personal stance, separate from her 2010 European Parliament vote.
 
 The four signatories named by EPKK are the same four operators associated with the 18 sites primarily affected in the bill’s explanatory memorandum. That site figure is a 21 October 2024 baseline, not a present-day conversion count. The voluntary pledge includes regular public progress reporting. A 7 December search located the pledge but did not verify a current conversion figure or a recurring reporting location. The next evidence to seek is the latest progress report, its reporting date, and coverage by site or hen place. [EPKK declaration announcement](https://epkk.ee/eesti-suurimad-munatootjad-allkirjastasid-pidulikult-kokkuleppe-uleminekuks-puurivabadele-tootmisviisidele-hiljemalt-2035-aastaks/) · [970 SE explanatory memorandum, registry copy](https://dokumendiregistrid.karlerss.com/dokumendid/1075437/loomakaitseseaduse-muutmise-seaduse-eelnou-970-se)
 
