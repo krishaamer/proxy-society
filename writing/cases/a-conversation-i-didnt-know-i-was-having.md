@@ -2,7 +2,7 @@
 
 *Proxy Society field note, 7 December 2026. Revised first-person draft for Kris Haamer's review, prepared with AI assistance. Not published.*
 
-This morning I discovered that I was having a rather interesting conversation with someone I had never met. Until I saw the reply, I hadn't been aware that I had sent the first message.
+This morning I discovered that I was having a rather interesting conversation with another researcher. I hadn't even been aware that I had sent the first message.
 
 I had missed an academic conference where one of my papers had been accepted. An email from my account had reached another researcher, identified an overlap between his work and mine, and suggested that we talk.
 
