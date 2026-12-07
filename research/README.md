@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [Delegated ecological stewardship](ecological-stewardship/README.md): proposed simulated evaluation of ecological mandates, intergenerational handoff and accountable delegation, 7 December 2026.
+
 - [Chickens, No Cages Christmas research and 90 verified sends, 7 December](chickens-no-cages/christmas-review-2026-12-07.md) · [90 member records](chickens-no-cages/member-evidence-2026-12-07.csv)
 
 - [Chickens, No Cages: PTA inspection and corrective-order figures](chickens-no-cages/pta-inspections-2026-12-03.md)
