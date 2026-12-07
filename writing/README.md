@@ -1,5 +1,7 @@
 # Proxy Society prepared writing
 
+- [Chickens, No Cages Christmas question in Estonian, prepared 7 December](chickens-no-cages/2026-12-07-christmas-question.md)
+
 - [Chickens, No Cages: PTA inspection figures in 38 editions, 4 December](chickens-no-cages/2026-12-04-pta-update.md)
 
 - [Chickens, No Cages: ministry reply and open grant question in 38 editions, 2 December](chickens-no-cages/2026-12-02-ministry-update.md)
