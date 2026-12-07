@@ -1,10 +1,10 @@
 # Delegated academic correspondence: evidence and method
 
-Recorded 7 December 2026 (Asia/Taipei). Status: anonymized observed interaction; draft for principal review, not a controlled study or independently verified account of AI authorship.
+Recorded 7 December 2026 (Asia/Taipei). Status: anonymized observed interaction; authorized for anonymized website publication on 7 December 2026, not a controlled study or independently verified account of AI authorship.
 
 Prepared with AI assistance following a first-person observation by Kris Haamer. The principal is also the researcher. The assistant inspected the mailbox and attachments after the interaction; it does not have an execution trace identifying the system responsible for the original send.
 
-Companion draft: [A Conversation I Didn't Know I Was Having](../../writing/cases/a-conversation-i-didnt-know-i-was-having.md). Related: [Delegated rescheduling](../delegated-rescheduling/README.md), [Agent etiquette](../../writing/propositions/agent-etiquette.md), [Maintaining human intent](../../writing/propositions/maintaining-human-intent.md).
+Companion field note: [A Conversation I Didn't Know I Was Having](../../writing/cases/a-conversation-i-didnt-know-i-was-having.md). Related: [Delegated rescheduling](../delegated-rescheduling/README.md), [Agent etiquette](../../writing/propositions/agent-etiquette.md), [Maintaining human intent](../../writing/propositions/maintaining-human-intent.md).
 
 ## Research question
 
@@ -62,6 +62,10 @@ Recover the original delegation or send log if available, with the principal's r
 
 Compare manual composition, AI-drafted with human send, bounded automated send with post-action receipt, and explicitly bilateral proxy-mediated exchange. Measure accurate representation, principal recall, corrections, unwanted commitments, recipient burden and perception of agency, mutual interest and later collaboration. Obtain appropriate participant consent before studying recipient experiences. No such experiment has yet been performed.
 
+## Publication correction
+
+During preparation, the principal asked to publish the note. The assistant interpreted the request as “polish this” and revised the writing rather than publishing it. The principal corrected the misunderstanding and explicitly authorized publication. The interaction illustrates the difference between intended instruction, interpreted instruction and executed action; the mechanism of the misrecognition is not established. No additional evidence about the original email exchange follows from this correction.
+
 ## Editorial status
 
-This is a research note and a companion independent writing draft, revised on 7 December 2026 for readability and alignment with the agent-etiquette principles, not live website content. The revision adds no new empirical observations. Do not deploy or publish before the principal reviews the representation and privacy boundary. No additional messages were sent in documenting the case.
+The field note was revised for readability and alignment with the agent-etiquette principles, then authorized for publication on 7 December 2026. Public route: `/research/a-conversation-i-didnt-know-i-was-having`. The website source and writing record carry the same account, including the subsequent publication correction. Live release requires deployment verification. No additional email messages were sent in documenting the case.
