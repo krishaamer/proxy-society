@@ -1,5 +1,7 @@
 # Proxy Society
 
+[Delegated ecological stewardship](research/ecological-stewardship/README.md): shared Stability 3000 research proposition on ecological continuity and accountable delegation, 7 December 2026.
+
 [7 December Christmas research review](research/chickens-no-cages/christmas-review-2026-12-07.md) · [Estonian follow-up question](writing/chickens-no-cages/2026-12-07-christmas-question.md). All 90 Christmas follow-ups were sent individually and verified on 7 December.
 
 Latest update on [PTA’s poultry inspections in 2025 and 2026 to date](research/chickens-no-cages/pta-inspections-2026-12-03.md). [Agriculture ministry’s 2 December reply and the grant question](research/chickens-no-cages/update-2026-12-02.md).
