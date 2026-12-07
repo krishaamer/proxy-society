@@ -1,6 +1,6 @@
 # A Conversation I Didn't Know I Was Having
 
-*Proxy Society field note, 7 December 2026. Revised first-person draft for Kris Haamer's review, prepared with AI assistance. Not published.*
+*Proxy Society field note, 7 December 2026. By Kris Haamer, developed with AI assistance. Authorized for website publication on 7 December. Rendered source: [`page.tsx`](../../app/(en)/research/a-conversation-i-didnt-know-i-was-having/page.tsx). Live release is tracked separately.*
 
 This morning I discovered that I was having a rather interesting conversation with another researcher. I hadn't even been aware that I had sent the first message.
 
@@ -51,6 +51,10 @@ The goal is not to automate friendship or intellectual curiosity. It is to under
 There is still an open empirical question about whether people experience such relationships as their own, and whether they experience them differently when they know how the exchange began.
 
 In this case, the possibility of a human connection has emerged. What happens to that connection is still up to us.
+
+## Postscript: polish or publish?
+
+When I asked the assistant to publish this very note, it understood my request as “polish this” and revised the essay instead. I had to correct it. It is quite a good joke about the subject of the essay itself. The intention, the interpreted instruction and the actual action were three different things.
 
 ---
 
