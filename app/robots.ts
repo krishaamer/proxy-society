@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
+import { SITE_ORIGIN } from "./localization/locales";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: "*", allow: "/" },
-    sitemap: "https://proxysociety.org/sitemap.xml",
+    sitemap: SITE_ORIGIN + "/sitemap.xml",
   };
 }

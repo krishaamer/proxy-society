@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "VARI 電影俱樂部 | Proxy Society",
     description: "電影由光影構成。當影像能被生成，電影又會變成什麼？",
-    url: "https://proxysociety.org/zh-tw/vari",
+    url: pageAlternates("/vari","zh-TW").canonical,
     locale: "zh_TW",
     siteName: "Proxy Society",
     type: "website",

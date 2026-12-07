@@ -76,6 +76,8 @@ The website has a shared, responsive primary navigation: **Home · Projects · R
 
 When publishing a new public page, make sure it has a discoverable inbound link from the appropriate index or another relevant page, a logical path in `app/sitemap.ts`, a unique `<h1>`, `id="main-content"` on its `<main>`, and the shared `SiteHeader`. For localized pages, send visitors to the translated equivalent where it exists. Otherwise, label the language of the destination explicitly rather than pretending a translation exists.
 
+The canonical website origin is `https://www.proxysociety.org`; the apex domain permanently redirects to it. Sitemap entries, hreflang, canonical metadata and robots.txt must use www. After a production release, run `npm run test:seo:production` (or `npm run test:seo:production -- --all` for every sitemap page) to verify live redirects and canonical metadata.
+
 After building, `npm run test:navigation` exercises the sitemap, verifies that pages can be reached from the homepage, checks desktop and keyboard-driven mobile navigation, and runs automated accessibility scans. `npm run test:a11y` still covers the civic tracker. Automated scans are useful regression checks but cannot substitute for human accessibility testing.
 
 ## Run locally

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "VARI Film Club | By Proxy Society",
     description: "Cinema is made of shadows. What happens when the shadows can be generated?",
-    url: "https://proxysociety.org/vari",
+    url: pageAlternates("/vari","en").canonical,
     siteName: "Proxy Society",
     type: "website",
   },
