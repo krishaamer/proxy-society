@@ -1,5 +1,7 @@
 # Proxy Society prepared writing
 
+- [Delegated ecological stewardship](propositions/delegated-ecological-stewardship.md): English website proposition, 7 December 2026; not an observed result.
+
 - [Chickens, No Cages Christmas question in Estonian, sent individually to 90 MPs on 7 December](chickens-no-cages/2026-12-07-christmas-question.md)
 
 - [Chickens, No Cages: PTA inspection figures in 38 editions, 4 December](chickens-no-cages/2026-12-04-pta-update.md)
