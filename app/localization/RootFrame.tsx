@@ -1,5 +1,5 @@
 import type {Metadata,Viewport} from "next";
-import {htmlLanguages,openGraphLanguages,localePath,pageAlternates,textDirection,type ActiveLocale} from "./locales";
+import {htmlLanguages,openGraphLanguages,localePath,pageAlternates,textDirection,SITE_ORIGIN,type ActiveLocale} from "./locales";
 import {getCatalog} from "./catalogs";
 import {translatedText} from "./render";
 import "../globals.css";
@@ -18,9 +18,9 @@ export function rootMetadata(locale:ActiveLocale):Metadata {
  const title=locale==="et"?"Proxy Society | AI head tavad":locale==="zh-TW"?"Proxy Society | AI 代理人禮儀":translatedText("Proxy Society | AI Agent Etiquette",catalog);
  const socialDescription=locale==="en"?"AI acts for us now. What is polite?":description;
  return {
-  metadataBase:new URL("https://proxysociety.org"),title:{default:title,template:"%s | Proxy Society"},description,
+  metadataBase:new URL(SITE_ORIGIN),title:{default:title,template:"%s | Proxy Society"},description,
   alternates:pageAlternates("/",locale),manifest:locale==="en"||locale==="zh-TW"?"/manifest.webmanifest":`/${locale.toLowerCase()}/manifest.webmanifest`,
-  openGraph:{title:"Proxy Society",description:socialDescription,url:"https://proxysociety.org"+localePath(locale,"/"),siteName:"Proxy Society",type:"website",locale:openGraphLanguages[locale]},
+  openGraph:{title:"Proxy Society",description:socialDescription,url:SITE_ORIGIN+localePath(locale,"/"),siteName:"Proxy Society",type:"website",locale:openGraphLanguages[locale]},
   twitter:{card:"summary_large_image",title:"Proxy Society",description:socialDescription},
  };
 }

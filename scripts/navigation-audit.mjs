@@ -10,6 +10,7 @@ import { setTimeout as delay } from "node:timers/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
 import {registry} from "./language-registry.mjs";
+import {assertPageMetadata, assertRobots, canonicalOrigin, parseSitemap} from "./seo-audit-helpers.mjs";
 
 const port = 34571;
 const base = "http://127.0.0.1:" + port;
@@ -36,9 +37,12 @@ async function waitForServer() {
 
 async function main() {
   await waitForServer();
-  const sitemap = await fetch(base + "/sitemap.xml").then(r => r.text());
-  const paths = [...new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
-    .map(match => new URL(match[1].replaceAll("&amp;", "&")).pathname))];
+  const sitemapResponse = await fetch(base + "/sitemap.xml", {redirect: "manual"});
+  assert.equal(sitemapResponse.status, 200, "Sitemap HTTP status");
+  const paths = parseSitemap(await sitemapResponse.text()).map(url => url.pathname);
+  const robotsResponse = await fetch(base + "/robots.txt", {redirect: "manual"});
+  assert.equal(robotsResponse.status, 200, "Robots HTTP status");
+  assertRobots(await robotsResponse.text());
   const required = [
     "/", "/zh-tw", "/research", "/zh-tw/research",
     "/research/a-conversation-i-didnt-know-i-was-having",
@@ -64,9 +68,10 @@ async function main() {
 
   const graph = new Map();
   for (const path of paths) {
-    const response = await fetch(base + path, { signal: AbortSignal.timeout(10000) });
+    const response = await fetch(base + path, { redirect: "manual", signal: AbortSignal.timeout(10000) });
     assert.equal(response.status, 200, "Invalid sitemap page: " + path);
     const html = await response.text();
+    assertPageMetadata(html, canonicalOrigin + path);
     assert.match(html, /<main\b[^>]*id="main-content"/, "Missing skip-link target: " + path);
     assert.match(html, /<h1\b/, "Missing primary heading: " + path);
     assert.match(html, /class="desktop-nav"/, "Missing site-wide navigation: " + path);
@@ -95,7 +100,7 @@ async function main() {
   }
   const stranded = paths.filter(path => !reachable.has(path));
   assert.deepEqual(stranded, [], "Sitemap pages not discoverable from home through internal links");
-  console.log("Checked all " + paths.length + " sitemap pages, including static route coverage and inbound link reachability.");
+  console.log("Checked all " + paths.length + " sitemap pages, including canonical metadata, static route coverage and inbound link reachability.");
 
   browser = await chromium.launch({ headless: true, channel: process.env.PLAYWRIGHT_CHANNEL || undefined });
   const desktopContext = await browser.newContext({ viewport: { width: 1280, height: 900 } });

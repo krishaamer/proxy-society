@@ -1,5 +1,8 @@
 import {completedTranslations} from "./availability.generated";
 
+/** Public HTTPS origin; Vercel redirects the apex domain to this host. */
+export const SITE_ORIGIN = "https://www.proxysociety.org";
+
 export type ActiveLocale = typeof languagePlan[number][0];
 export type SourceLocale = "en" | "et" | "zh-TW";
 export function sourceLocale(locale:ActiveLocale):SourceLocale{return locale==="et"||locale==="zh-TW"?locale:"en";}
@@ -66,10 +69,10 @@ export function localizeHref(href: string, locale: ActiveLocale): string {
 
 export function pageAlternates(path: string, locale: ActiveLocale) {
   return {
-    canonical: "https://proxysociety.org" + localePath(locale,path),
+    canonical: SITE_ORIGIN + localePath(locale,path),
     languages: Object.fromEntries([
-      ...localesForPath(path).map(code=>[htmlLanguages[code],"https://proxysociety.org"+localePath(code,path)]),
-      ["x-default","https://proxysociety.org"+canonicalPath(path)],
+      ...localesForPath(path).map(code=>[htmlLanguages[code],SITE_ORIGIN+localePath(code,path)]),
+      ["x-default",SITE_ORIGIN+canonicalPath(path)],
     ]),
   };
 }
