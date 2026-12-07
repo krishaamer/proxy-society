@@ -22,6 +22,8 @@ This is the project's research index. Updated 25 November 2026 (Asia/Taipei).
 
 ## Observed delegated workflows
 
+- [Delegated academic correspondence: evidence and method](delegated-academic-correspondence/README.md): anonymized academic exchange observed 7 December, including principal-reported delayed awareness, a substantive reply, document metadata and an unresolved human handoff. AI authorship and original send authorization unverified. [Independent field-note draft](../writing/cases/a-conversation-i-didnt-know-i-was-having.md).
+
 - [Delegating a reschedule: evidence and method](delegated-rescheduling/README.md): one anonymized scheduling interaction, including human correction, a technically enforced verification handoff, first-person representation, and separately verified booking and attendee-response states. [English field note](https://proxysociety.org/research/delegating-a-reschedule) · [Writing record](../writing/cases/delegating-a-reschedule.md). Recorded 25 November; no controlled comparison or efficiency claim.
 
 ## Website languages
