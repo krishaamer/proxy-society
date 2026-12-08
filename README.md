@@ -1,5 +1,7 @@
 # Proxy Society
 
+[8 December Chickens, No Cages website update](research/chickens-no-cages/website-update-2026-12-08.md): 90 Christmas follow-ups sent, 13 distinct respondents recorded, both cage-housing bills awaiting second reading.
+
 [Delegated ecological stewardship](research/ecological-stewardship/README.md): shared Stability 3000 research proposition on ecological continuity and accountable delegation, 7 December 2026.
 
 [7 December Christmas research review](research/chickens-no-cages/christmas-review-2026-12-07.md) · [Estonian follow-up question](writing/chickens-no-cages/2026-12-07-christmas-question.md). All 90 Christmas follow-ups were sent individually and verified on 7 December.

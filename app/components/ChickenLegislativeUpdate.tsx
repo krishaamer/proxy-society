@@ -49,6 +49,7 @@ export default function ChickenLegislativeUpdate({ locale }: { locale: ActiveLoc
           <p className={styles.researchTopic}>{event.description[sourceLocale(locale)]}</p>
           <div className={styles.researchLinks}>
             <a href={event.source} target="_blank" rel="noopener noreferrer" aria-label={t.source + ": " + event.eventDate + ": " + event.id}>{t.source}</a>
+            {event.additionalSource && <a href={event.additionalSource} target="_blank" rel="noopener noreferrer" aria-label={t.source + ": 2026-12-07 / 2026-12-13"}>{t.source} · 2026-12-07 / 2026-12-13</a>}
             {event.copy && <a href={event.copy} target="_blank" rel="noopener noreferrer">{t.copy}</a>}
           </div>
         </article>

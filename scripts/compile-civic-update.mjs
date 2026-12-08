@@ -23,6 +23,8 @@ const ptaFields = [
   "coveragePtaBusinesses", "coveragePtaWelfare", "coveragePtaDisease",
   "coveragePtaCages", "coveragePtaOrders", "coveragePtaNote"
 ];
+const decemberCopy = JSON.parse(fs.readFileSync("writing/chickens-no-cages/2026-12-08-localization.json", "utf8"));
+const decemberFields = ["status", "verified", "legislation", "billStatus"];
 const legislationFields = ["legislation", "billStatus"];
 const locales = registry.languagePlan.map(([code])=>code).filter(code=>registry.activeLocales.includes(code));
 const replyFields = ["verified", "snapshot", "repliesTitle", "repliesIntro", "replySource", "readReply", "publicationScope", "publicationUpdated"];
@@ -41,7 +43,9 @@ const copies = Object.fromEntries(locales.map(locale => {
   assert.deepEqual(Object.keys(ministry), ministryFields, `${locale}: reviewed ministry and Commission fields`);
   const pta = ptaCopy[locale];
   assert.deepEqual(Object.keys(pta), ptaFields, `${locale}: reviewed PTA inspection fields`);
-  return [locale, {...JSON.parse(fs.readFileSync(`${directory}/${locale}.json`, "utf8")), ...reply, ...legislation, ...firstReading, ...coverage, ...current, ...ministry, ...pta}];
+  const december = decemberCopy[locale];
+  assert.deepEqual(Object.keys(december), decemberFields, `${locale}: reviewed December outreach and legislation fields`);
+  return [locale, {...JSON.parse(fs.readFileSync(`${directory}/${locale}.json`, "utf8")), ...reply, ...legislation, ...firstReading, ...coverage, ...current, ...ministry, ...pta, ...december, snapshot: december.verified, firstReadingNext: december.billStatus, coverageOfficialBody: december.legislation}];
 }));
 const fields = Object.keys(copies.en);
 assert.equal(firstReadingFields.length, 13);
@@ -51,6 +55,7 @@ for (const [locale, copy] of Object.entries(copies)) {
   assert.deepEqual(Object.keys(copy), fields, `${locale}: all fields in source order`);
   for (const field of fields) assert(typeof copy[field] === "string" && copy[field].trim(), `${locale}/${field}: empty`);
   for (const field of ["status", "sent", "verified", "directory"]) assert(copy[field].includes("101"), `${locale}/${field}: recipient count`);
+  for (const token of ["101", "96", "90", "13", "11", "2", "88"]) assert(copy.verified.includes(token), `${locale}: outreach counts`);
   for (const token of ["970 SE", "2027", "2035"]) assert(copy.provisions.includes(token), `${locale}: proposed provisions`);
   assert(copy.legislation.includes("970 SE") && copy.legislation.includes("Urmas Kruuse"), `${locale}: bill and rapporteur`);
   assert(copy.coverageMinistryTitle.includes("970 SE") && copy.coverageGrantUpdate.includes("970 SE"), `${locale}: bill in ministry reply`);

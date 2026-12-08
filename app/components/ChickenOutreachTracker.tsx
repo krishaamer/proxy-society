@@ -2,6 +2,7 @@
 
 import { chickenCampaignCopy } from "../chicken-campaign-copy";
 import { chickenReplies } from "../chicken-replies";
+import outreachSummary from "../../research/chickens-no-cages/outreach-summary-2026-12-08.json";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import {
@@ -415,7 +416,6 @@ const counts = {
   quotes: chickenMembers.filter((m) => m.quote !== null).length,
   actionOnly: chickenMembers.filter((m) => m.quote === null && m.actions.length > 0).length,
   contacted: chickenMembers.filter((m) => m.outreach.status !== "not_contacted").length,
-  replies: chickenMembers.filter((m) => m.outreach.status === "replied").length,
 };
 const unverified = counts.members - counts.quotes - counts.actionOnly;
 
@@ -508,6 +508,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           <span>{t.snapshotLabel}</span>
           <strong>{chickenOutreachSnapshot}</strong>
           <p>{t.snapshotNote}</p>
+          <a href={outreachSummary.source} target="_blank" rel="noopener noreferrer">{t.source} · 2026-12-07</a>
         </aside>
       </div>
 
@@ -522,7 +523,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           [counts.profiles, t.metrics.profiles],
           [counts.quotes, t.metrics.quotes],
           [counts.contacted, t.metrics.contacted],
-          [counts.replies, t.metrics.replies],
+          [outreachSummary.distinctRepliesRecorded, t.metrics.replies],
         ].map(([value, label]) => (
           <div className={styles.stat} key={label}>
             <strong>{value}</strong>
