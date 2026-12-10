@@ -167,7 +167,7 @@ export default function AgentCodeResearch() {
           </section>
         </article>
       </div>
-      <footer className="site-footer shell"><span>© 2026 PROXY SOCIETY MTÜ</span><Link href="/research">Back to research</Link><a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a></footer>
+      <footer className="site-footer shell"><span>© 2026 PROXY SOCIETY MTÜ</span><Link href="/research" style={{display:"inline-flex", alignItems:"center", minHeight:"44px"}}>Back to research</Link><a href="mailto:hello@proxysociety.org" style={{display:"inline-flex", alignItems:"center", minHeight:"44px"}}>hello@proxysociety.org</a></footer>
     </main>
   );
 }
