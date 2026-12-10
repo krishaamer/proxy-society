@@ -42,6 +42,7 @@ async function main() {
   const required = [
     "/", "/zh-tw", "/research", "/zh-tw/research",
     "/research/a-conversation-i-didnt-know-i-was-having",
+    "/research/agent-code",
     "/architecture", "/human-intent", "/proposal", "/social-permeability",
     "/projects", "/zh-tw/projects", "/vari", "/zh-tw/vari",
     "/contact", "/zh-tw/contact", "/et/projects/chickens-no-cages"
@@ -110,6 +111,10 @@ async function main() {
   for (const route of ["/architecture", "/human-intent", "/proposal", "/social-permeability"]) {
     assert(researchLinks.includes(route), "Unlisted research article: " + route);
   }
+  await desktop.locator('a[href="/research/agent-code"]').click();
+  await desktop.waitForURL(base + "/research/agent-code");
+  assert.match(await desktop.locator("h1").innerText(), /agent act for\?/);
+  assert(await desktop.getByRole("link", { name: "Read the Riigikogu bill record and current status" }).isVisible());
   await desktop.goto(base + "/proposal");
   assert(await desktop.locator('.related-research a[href="/social-permeability"]').count() > 0, "Missing cross-links on proposal");
 
@@ -129,7 +134,12 @@ async function main() {
     await mobile.waitForURL(base + target);
     assert.equal(new URL(mobile.url()).pathname, target, "Mobile navigation did not reach " + target);
   }
-  for (const path of ["/", "/research", "/research/delegating-a-reschedule", "/research/a-conversation-i-didnt-know-i-was-having", "/architecture", "/human-intent", "/proposal", "/social-permeability", "/projects", "/vari", "/contact", "/zh-tw", "/zh-tw/research", "/zh-tw/projects", "/zh-tw/vari", "/zh-tw/contact"]) {
+  await mobile.goto(base + "/research");
+  await mobile.locator('a[href="/research/agent-code"]').click();
+  await mobile.waitForURL(base + "/research/agent-code");
+  assert(await mobile.locator("h1").isVisible(), "Agent-code heading hidden on mobile");
+  assert(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "Agent-code mobile overflow");
+  for (const path of ["/", "/research", "/research/agent-code", "/research/delegating-a-reschedule", "/research/a-conversation-i-didnt-know-i-was-having", "/architecture", "/human-intent", "/proposal", "/social-permeability", "/projects", "/vari", "/contact", "/zh-tw", "/zh-tw/research", "/zh-tw/projects", "/zh-tw/vari", "/zh-tw/contact"]) {
     await mobile.goto(base + path);
     const results = await new AxeBuilder({ page: mobile })
       .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
