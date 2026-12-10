@@ -26,6 +26,10 @@
 
 This is the project's research index. Updated 25 November 2026 (Asia/Taipei).
 
+## Policy comparators for delegated action
+
+- [Estonia’s agendikood (1092 SE)](estonia-agendikood/README.md): proposed attribution to a person, separate from authorization and proof of outcome. Legislative status checked 10 December 2026.
+
 ## Observed delegated workflows
 
 - [Delegated academic correspondence: evidence and method](delegated-academic-correspondence/README.md): anonymized academic exchange observed 7 December, including principal-reported delayed awareness, a substantive reply, document metadata and an unresolved human handoff. AI authorship and original send authorization unverified. [English field note](https://proxysociety.org/research/a-conversation-i-didnt-know-i-was-having) · [Writing record](../writing/cases/a-conversation-i-didnt-know-i-was-having.md). Publication authorized 7 December; live release tracked separately.
