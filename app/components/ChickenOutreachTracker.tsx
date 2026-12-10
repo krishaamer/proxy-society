@@ -535,6 +535,9 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
       </div>
 
       <section id="replies" className={styles.featuredSection} aria-labelledby="replies-heading">
+        <div className={styles.subhead}>
+          <h3 id="replies-heading">{replyCopy.repliesTitle}</h3>
+        </div>
         <article id={`reply-${christmasReply.id}`} className={styles.quoteCard} lang={copyLocale} dir="ltr" aria-labelledby="christmas-reply-name">
           <div className={styles.quoteHead}>
             <h4 id="christmas-reply-name">{christmasReply.name}</h4>
@@ -544,7 +547,6 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           <p>{christmasReplyCopy.body}</p>
         </article>
         <div className={styles.subhead}>
-          <h3 id="replies-heading">{replyCopy.repliesTitle}</h3>
           <p>{replyCopy.repliesIntro}</p>
         </div>
         <div className={`${styles.quoteGrid} ${styles.replyGrid}`}>
