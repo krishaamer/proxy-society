@@ -1,0 +1,7 @@
+# Who did the agent act for?
+
+**Status:** English public research article authorized 10 December 2026. The authoritative rendered copy is [the page source](../../app/(en)/research/agent-code/page.tsx). The [public route](https://www.proxysociety.org/research/agent-code) is tracked separately from legislative status.
+
+**Evidence and policy status:** [Estonia’s agent-code research record](../../research/estonia-agendikood/README.md) preserves the dated comparison between attribution, authority and outcome. This is a policy comparison, not an observed deployment or legal advice.
+
+**Publication scope:** the article covers Estonia and 8 comparators. The appointment example is hypothetical. Research and deploy checks should preserve the distinction between proposed and binding measures.
