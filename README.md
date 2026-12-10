@@ -1,5 +1,7 @@
 # Proxy Society
 
+[Legislative watch](research/legislative-watch/README.md): two research tracks, three Riigikogu bills (1092 SE on AI agent identity and 970 SE / 828 SE on cage housing); source-verified baseline 10 December 2026.
+
 [8 December Chickens, No Cages website update](research/chickens-no-cages/website-update-2026-12-08.md): 90 Christmas follow-ups sent, 13 distinct respondents recorded, both cage-housing bills awaiting second reading.
 
 [Delegated ecological stewardship](research/ecological-stewardship/README.md): shared Stability 3000 research proposition on ecological continuity and accountable delegation, 7 December 2026.
