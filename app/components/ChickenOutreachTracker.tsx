@@ -2,6 +2,7 @@
 
 import { chickenCampaignCopy } from "../chicken-campaign-copy";
 import { chickenReplies } from "../chicken-replies";
+import christmasReply from "../../research/chickens-no-cages/reply-toomast-2026-12-07.json";
 import outreachSummary from "../../research/chickens-no-cages/outreach-summary-2026-12-08.json";
 import { useMemo, useState } from "react";
 import Image from "next/image";
@@ -456,6 +457,7 @@ function evidenceKind(member: ChickenMember): EvidenceFilter {
 export default function ChickenOutreachTracker({ locale, catalog = {} }: { locale: ActiveLocale;catalog?:TranslationCatalog }) {
   const copyLocale = sourceLocale(locale);
   const t = translatedObject(text[copyLocale],catalog);
+  const christmasReplyCopy = christmasReply.copy[copyLocale];
   const replyCopy = translatedObject(chickenCampaignCopy[copyLocale],catalog);
   const [query, setQuery] = useState("");
   const [evidence, setEvidence] = useState<EvidenceFilter>("all");
@@ -475,7 +477,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
       chickenMembers
         .filter((m) => normalizeName([m.name, ...(m.knownAs ?? [])].join(" ")).includes(normalizeName(query.trim())))
         .filter((m) => evidence === "all" || evidenceKind(m) === evidence)
-        .filter((m) => outreach === "all" || m.outreach.status === outreach)
+        .filter((m) => outreach === "all" || (m.name === christmasReply.name ? "replied" : m.outreach.status) === outreach)
         .sort((a, b) => {
           const weight = (m: ChickenMember) => (m.quote ? 2 : m.actions.length > 0 ? 1 : 0);
           return weight(b) - weight(a) || a.name.localeCompare(b.name, "et");
@@ -535,6 +537,16 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
       <section id="replies" className={styles.featuredSection} aria-labelledby="replies-heading">
         <div className={styles.subhead}>
           <h3 id="replies-heading">{replyCopy.repliesTitle}</h3>
+        </div>
+        <article id={`reply-${christmasReply.id}`} className={styles.quoteCard} lang={copyLocale} dir="ltr" aria-labelledby="christmas-reply-name">
+          <div className={styles.quoteHead}>
+            <h4 id="christmas-reply-name">{christmasReply.name}</h4>
+            <time dateTime={christmasReply.date}>{christmasReply.date}</time>
+          </div>
+          <p className={styles.languageNote}>{christmasReplyCopy.label} / {christmasReply.bill}</p>
+          <p>{christmasReplyCopy.body}</p>
+        </article>
+        <div className={styles.subhead}>
           <p>{replyCopy.repliesIntro}</p>
         </div>
         <div className={`${styles.quoteGrid} ${styles.replyGrid}`}>
@@ -699,7 +711,9 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
             </div>
             {pageMembers.map((member) => {
               const kind = evidenceKind(member);
-              const publishedReply = chickenReplies.find((reply) => reply.name === member.name);
+              const latestReply = member.name === christmasReply.name ? christmasReply : undefined;
+              const publishedReply = latestReply ?? chickenReplies.find((reply) => reply.name === member.name);
+              const repliedAt = latestReply?.date ?? member.outreach.repliedAt;
               return (
                 <details className={styles.entry} key={member.name}>
                   <summary>
@@ -709,7 +723,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                     </span>
                     <span className={styles.contactState}>
                       {member.outreach.status === "not_contacted"
-                        ? t.notContacted : member.outreach.status === "replied" ? t.replied : t.contacted}
+                        ? t.notContacted : repliedAt ? t.replied : t.contacted}
                     </span>
                     <span className={styles.expand} aria-hidden="true">+</span>
                   </summary>
@@ -781,9 +795,9 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                       {member.outreach.contactedAt ? (
                         <p>{t.sentOn}: {member.outreach.contactedAt}</p>
                       ) : <p>{t.noSent}</p>}
-                      {member.outreach.repliedAt && (
+                      {repliedAt && (
                         <>
-                          <p>{t.repliedOn}: {member.outreach.repliedAt}.</p>
+                          <p>{t.repliedOn}: {repliedAt}.</p>
                           {publishedReply
                             ? <a href={`#reply-${publishedReply.id}`}>{replyCopy.readReply} ↑</a>
                             : <p>{t.replyCaution}</p>}
