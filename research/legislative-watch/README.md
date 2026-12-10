@@ -18,6 +18,18 @@ Status verified against the official Riigikogu dockets on 10 December 2026.
 
 **970 SE and 828 SE: cage housing.** The proposed 2027 restriction on new entrants and 2035 prohibition remain proposals, not enacted law. The official dockets record amendment deadlines of 26 November 2026 at 17:15 for 970 SE and 7 May 2026 at 17:15 for 828 SE. Follow committee decisions, amendments, votes, effective dates, transition arrangements and producer/implementation evidence. Retain the existing field project's separate outreach and publication protocol.
 
+## EU comparator: poultry welfare proposal
+
+| File | Date | Status | Why it matters |
+| --- | --- | --- | --- |
+| [COM(2026) 1187 final](https://food.ec.europa.eu/document/download/87461335-b8f5-423d-9612-6dce7a50d9af_en?filename=aw_end-cage_proposal_2026-1187_1.pdf#page=1) · 2026/0392 (COD) | 9 December 2026 | Commission adopted its proposal; not an enacted regulation | Proposed cage rules would start one year after entry into force for new, rebuilt or first-used establishments, and twelve years after entry into force for other covered non-broiler establishments. |
+
+**Verified 10 December 2026.** This is the poultry proposal the Estonian Rural Affairs Committee was expecting by year-end ([26 October minutes](https://dokumendiregistrid.karlerss.com/dokumendid/1174683/maek-protokoll-26102026)). The publication of a proposal does not start either clock. [Article 25(2), Commission text](https://food.ec.europa.eu/document/download/87461335-b8f5-423d-9612-6dce7a50d9af_en?filename=aw_end-cage_proposal_2026-1187_1.pdf#page=41) sets the domestic transitions, and [Article 25(7)](https://food.ec.europa.eu/document/download/87461335-b8f5-423d-9612-6dce7a50d9af_en?filename=aw_end-cage_proposal_2026-1187_1.pdf#page=42) sets a separate twelve-year cage-related import transition for the covered categories. Neither the draft Estonian statutory deadline nor the separate voluntary producer pledge is an EU deadline.
+
+[Article 15](https://food.ec.europa.eu/document/download/87461335-b8f5-423d-9612-6dce7a50d9af_en?filename=aw_end-cage_proposal_2026-1187_1.pdf#page=36) distinguishes stricter national rules already in force when the regulation takes effect from later rules in listed areas, including specified housing conditions. It attaches compatibility, internal-market and notification conditions and protects market access for products within its scope. The draft does not settle either pre-emption or compatibility of 970 SE as introduced. Track the Parliament and Council texts; report changes to transition periods, Article 15, and import scope against the Commission version.
+
+Separate implementation evidence: [PRIA's 2026 welfare scheme](https://www.pria.ee/toetused/loomade-heaolu-toetus-2026) lists €1.60 annually per qualifying cage-free laying hen and decisions by 10 February 2027. If layers-only aggregate awards are later available, report supported birds and keepers separately from payments, conversion counts and capital expenditure. No verified post-pledge site conversions are inferred from the scheme.
+
 ## Monitoring and evidence protocol
 
 - Use official Riigikogu dockets, linked texts and opinions, committee and plenary calendars, minutes, transcripts and voting records. For 1092 SE also review responsible ministry and Information System Authority (RIA) publications.
