@@ -68,6 +68,11 @@ async function main() {
       const rows = (body.match(/<details\b/g) || []).length - (body.match(/<details\b[^>]*class="(?:mobile-menu|language-menu)"/g) || []).length;
       assert.equal(rows, 12, path + " limited initial directory entries");
       assert(body.includes("101"), path + " documented coverage");
+      const reply = body.match(/<article[^>]*id="reply-vilja-toomast"[\s\S]*?<\/article>/)?.[0];
+      assert(reply?.includes("Vilja Toomast") && reply.includes("2026-12-07"), path + " published reply and original date");
+      assert(reply.includes("970 SE") && reply.includes("2035"), path + " attribution limits");
+      assert(!reply.includes("mailto:") && !reply.includes("<blockquote"), path + " summary without raw correspondence");
+      assert.equal((body.match(/id="reply-vilja-toomast"/g) || []).length, 1, path + " unique reply anchor");
       assert(body.includes("/portraits/urmas-kruuse.webp"), path + " first-party cached portrait");
       assert((body.match(/loading="lazy"/g) || []).length >= 3, path + " lazily loaded portraits");
     }
