@@ -6,6 +6,7 @@ import SiteHeader from "./SiteHeader";
 import { researchTracks } from "./RelatedResearch";
 import ReschedulingCaseLink from "./ReschedulingCaseLink";
 import DelegatedCorrespondenceCaseLink from "./DelegatedCorrespondenceCaseLink";
+import AgentCodeCaseLink from "./AgentCodeCaseLink";
 
 type Locale = ActiveLocale;
 
@@ -103,6 +104,7 @@ export default function ResearchIndex({ locale }: { locale: Locale }) {
           })}
         </nav>
       </section>
+      {locale === "en" && <AgentCodeCaseLink />}
       {locale === "en" && <section className="section shell"><p className="section-kicker">CROSS-PROJECT RESEARCH / STABILITY 3000</p><Link href="/research/ecological-stewardship" className="research-track-card"><strong>Delegated ecological stewardship</strong><p>How can ecological commitments survive institutional turnover, delegation and changing technology?</p><span className="research-track-action">READ PROPOSITION ↗</span></Link></section>}
       {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div></>}
       <section className="section shell" aria-labelledby="research-foundations-heading">
