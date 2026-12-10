@@ -1,5 +1,8 @@
 # Proxy Society research
 
+- [Legislative watch](legislative-watch/README.md): 1092 SE agendikood and cage-hen bills 970 SE / 828 SE, with official source links and a shared monitoring protocol.
+- [Estonia’s agendikood](estonia-agendikood/README.md): attribution, authorization and service outcomes; proposal at first-reading stage, checked 10 December 2026.
+
 - [Chickens, No Cages December 8 website update and aggregate outreach](chickens-no-cages/website-update-2026-12-08.md) · [Legislative snapshot](chickens-no-cages/legislation-2026-12-08.json)
 
 - [Delegated ecological stewardship](ecological-stewardship/README.md): proposed simulated evaluation of ecological mandates, intergenerational handoff and accountable delegation, 7 December 2026.
