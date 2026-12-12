@@ -87,9 +87,142 @@ const comparisons: Comparison[] = [
     "scope": "International model law, not binding on its own",
     "law": "Model Law on Automated Contracting (2024), Arts. 7–8",
     "href": "https://uncitral.un.org/en/mlac",
-    "copy": "For contracting parties, Article 7 looks first to their agreed attribution procedure. The fallback looks to the person using the automated system for that purpose. Article 8 provides an optional rule for unexpected actions, distinct from attribution itself."
+    "copy": "For contracting parties, Article 7 looks first to their agreed attribution procedure. The fallback looks to the person using the automated system for that purpose. Under optional Article 8, unless the parties agree otherwise, a counterparty cannot rely on an attributed action if it was not reasonably foreseeable by the party it is attributed to and the counterparty knew or reasonably should have known it was unexpected. The rule does not allocate the burden of proof and is not an administrative appeal."
   }
 ];
+const authorityAndRedress: { title: string; entries: Comparison[] }[] = [
+  {
+    "title": "Identity and permission before an agent acts",
+    "entries": [
+      {
+        "name": "Netherlands",
+        "scope": "Operational human delegation · not an AI law",
+        "law": "DigiD Authorisation",
+        "href": "https://www.digid.nl/en/apply-and-activate/authorisation",
+        "copy": "A person can authorize someone else for a specific task and period. The representative uses their own credentials, and affiliated providers can receive proof that a specific authorization registration is valid. This does not establish how to undo an act already taken.",
+        "related": {
+          "label": "DigiD: what proof the provider receives",
+          "href": "https://www.digid.nl/en/about-digid/privacy"
+        }
+      },
+      {
+        "name": "Singapore",
+        "scope": "Parliamentary proposal · 4 November 2026",
+        "law": "National Digital Identity Infrastructure for AI Agents",
+        "href": "https://openhansard.sg/reports/matter-adj-3062",
+        "copy": "MP Tin Pei Ling proposed a way to verify an agent’s identity, accountable owner and mandate. The government is exploring how to make those checks work across organisations; GovTech’s internal registry in development serves public agencies and is separate. The debate did not enact a nationwide registry.",
+        "related": {
+          "label": "GovTech: public-sector registry context",
+          "href": "https://www.tech.gov.sg/10yearsofgovtech/"
+        }
+      },
+      {
+        "name": "Singapore",
+        "scope": "Financial-sector proposal · not a binding rule",
+        "law": "Monetary Authority of Singapore: SAFR",
+        "href": "https://www.mas.gov.sg/news/speeches/2026/building-trusted-foundations-for-digital-finance",
+        "copy": "Safeguards for Agentic Finance at Runtime proposes checking an agent’s identity and whether each proposed action falls within the user’s mandate before execution, then keeping an audit record. It is not a public-service complaints procedure.",
+        "related": {
+          "label": "MAS and industry: July 2026 white paper announcement",
+          "href": "https://www.mas.gov.sg/news/media-releases/2026/mas-partners-industry-to-develop-safeguards-for-ai-agents-in-finance"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Disputed actions and who supplies the evidence",
+    "entries": [
+      {
+        "name": "European Union and Estonia",
+        "scope": "Payment law · in force",
+        "law": "PSD2, Arts. 72–73",
+        "href": "https://eur-lex.europa.eu/legal-content/en/ALL/?uri=CELEX%3A32015L2366",
+        "copy": "A provider’s record that a payment instrument was used does not by itself necessarily prove consent. The provider has to show authentication and proper recording; the directive sets a refund process for unauthorized payments, subject to its conditions and exceptions. Estonia implements these rules in its Law of Obligations Act, including § 733⁴. This does not apply to an ordinary appointment booking.",
+        "related": {
+          "label": "Estonia: implementing act",
+          "href": "https://www.riigiteataja.ee/akt/107122017001"
+        }
+      },
+      {
+        "name": "United Kingdom",
+        "scope": "Payment law · in force",
+        "law": "Payment Services Regulations 2017, regs. 75–76",
+        "href": "https://www.legislation.gov.uk/uksi/2017/752/regulation/75",
+        "copy": "A recorded use of the instrument is not necessarily enough to prove authorization. Separate provisions govern refunds and restoration of the account where an executed payment was unauthorized.",
+        "related": {
+          "label": "Regulation 76: remedy and conditions",
+          "href": "https://www.legislation.gov.uk/uksi/2017/752/regulation/76"
+        }
+      },
+      {
+        "name": "United States",
+        "scope": "Consumer electronic transfers · federal regulation",
+        "law": "Regulation E, 12 CFR § 1005.11",
+        "href": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+        "copy": "An unauthorized electronic fund transfer can trigger the financial institution’s duty to investigate, report its findings and correct a confirmed error under specified deadlines and conditions. This is distinct from E-SIGN’s rule on contract validity."
+      },
+      {
+        "name": "Australia",
+        "scope": "Electronic contracting · federal statute",
+        "law": "Electronic Transactions Act 1999, §§ 15C–15D",
+        "href": "https://www.legislation.gov.au/C2004A00553/2025-12-05/2025-12-05/text/original/epub/OEBPS/document_1/document_1.html",
+        "copy": "Automated contract formation does not require review by a natural person. A narrow withdrawal provision applies when a person makes an input error and the other party’s automated system offers no chance to correct it. It is not a general right to reverse what an agent does."
+      },
+      {
+        "name": "Estonia",
+        "scope": "Existing administrative and civil law · scope depends on the act",
+        "law": "Administrative Procedure Act, §§ 71–73 and 85",
+        "href": "https://www.riigiteataja.ee/en/akt/513032023002",
+        "copy": "A person can challenge qualifying administrative acts or measures under the existing framework. General civil law separately addresses transactions without or beyond authority. Neither source alone establishes which route applies to an agent’s disputed appointment booking under 1092 SE.",
+        "related": {
+          "label": "General Part of the Civil Code Act, §§ 115 and 128–129",
+          "href": "https://www.riigiteataja.ee/en/akt/523012025003"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Challenging an automated decision about you",
+    "entries": [
+      {
+        "name": "France",
+        "scope": "Public administration law · in force",
+        "law": "Code des relations entre le public et l’administration, Arts. L311-3-1 and R311-3-1-2",
+        "href": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000031366350/LEGISCTA000031367694/",
+        "copy": "An individual administrative decision based on algorithmic processing must give notice. On request, the administration must explain the algorithm’s role, data sources, relevant parameters and operations in an intelligible form, subject to legally protected secrets. This is about the authority’s own decision, not a citizen’s agent or a reversal right."
+      },
+      {
+        "name": "United Kingdom",
+        "scope": "Data protection law · in force",
+        "law": "UK GDPR Art. 22C, introduced by the Data (Use and Access) Act 2025, § 80",
+        "href": "https://www.legislation.gov.uk/ukpga/2025/18/section/80",
+        "copy": "For covered significant decisions based solely on automated processing, safeguards include information, a chance to make representations, human intervention and the ability to contest. This addresses someone else’s decision about you, not your own agent exceeding its instructions."
+      },
+      {
+        "name": "Québec",
+        "scope": "Provincial private-sector privacy law · in force",
+        "law": "Act respecting the protection of personal information in the private sector, § 12.1",
+        "href": "https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf#page=9",
+        "copy": "For an exclusively automated decision based on personal information, the person must be informed. They can request the information used and principal factors, seek correction of the information, and present observations to someone able to review the decision."
+      },
+      {
+        "name": "Canada",
+        "scope": "Federal administrative policy · not a statute",
+        "law": "Directive on Automated Decision-Making: scope and obligations",
+        "href": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/guide-scope-directive-automated-decision-making.html",
+        "copy": "Federal departments must provide recourse for decisions covered by the directive. Its scope can include partial automation that assists administrative decisions; it is not a nationwide agent mandate law."
+      },
+      {
+        "name": "Brazil",
+        "scope": "Data protection law · in force",
+        "law": "Lei Geral de Proteção de Dados Pessoais, Art. 20",
+        "href": "https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "copy": "A person can request review of a solely automated decision based on personal data that affects their interests, and obtain information on the criteria and procedures subject to statutory limits. The provision does not generally guarantee that a human conducts the review."
+      }
+    ]
+  }
+];
+
 const layers = [
   [
     "Attribution",
@@ -135,7 +268,7 @@ export default function AgentCodeResearch() {
       <div className={`${styles.articleLayout} shell`}>
         <nav className={styles.contents} aria-label="On this page">
           <span className={styles.eyebrow}>On this page</span>
-          <ol><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
+          <ol><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#authority-and-redress">Authority and redress</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
         </nav>
         <article className={styles.prose}>
           <section id="estonia" aria-labelledby="estonia-heading">
@@ -147,6 +280,7 @@ export default function AgentCodeResearch() {
           <section id="first-reading" aria-labelledby="first-reading-heading">
             <h2 id="first-reading-heading">A question for MPs</h2>
             <p>The Riigikogu’s <a href={schedule}>11 December advance schedule</a> lists 1092 SE for first reading on <time dateTime="2026-12-16">16 December 2026</time>. The sitting starts at 14:00 Tallinn time; that is not a time slot for this bill. The weekly agenda is due for approval on 14 December. The first reading has not taken place.</p>
+            <p>In the <a href="https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/54073131-630c-4bf0-95ec-970c53f0b27a/">23 November committee discussion</a>, Pipi-Liis Siemann asked how to establish who used an agent and who was responsible after misuse. Minister Liina Vahtras described controls to prevent or stop misuse. Her reply there did not identify a process for correcting an action already completed.</p>
             <p>Say you allow an assistant to check available appointments in a public service, but it books one. Under the proposal, the code can link that booking to you without showing you gave permission to book.</p>
             <p><strong>If an agent exceeds its authorization and the action is attributed to the person under 1092 SE, what evidence must the public service provide so the person can challenge it, and who is responsible for correcting the record?</strong></p>
             <p lang="et">Kui tehisaruagent ületab talle antud volitust ja 1092 SE järgi loetakse toiming inimese tehtuks, millised tõendid peab avaliku teenuse osutaja inimesele vaidlustamiseks andma ja kes vastutab kande parandamise eest?</p>
@@ -154,13 +288,29 @@ export default function AgentCodeResearch() {
           </section>
           <section id="world" aria-labelledby="world-heading">
             <h2 id="world-heading">Comparisons around the world</h2>
-            <p>China’s proposal is the closest match on identifiers in this comparison. Other rules address a different part of the problem: checking mandates, deciding when automated contracts count, disclosing AI use or correcting errors. These examples have different scopes and legal status.</p>
+            <p>China’s proposal is a close technical comparison on identifiers. Singapore’s parliamentary proposal below adds a different idea: verifying what the agent is allowed to do. Other rules concern mandates, contracts, disclosure or error correction. None of the enacted rules reviewed here is equivalent to 1092 SE as introduced.</p>
             {comparisons.map((entry) => <div key={entry.name}>
               <span className={styles.eyebrow}>{entry.scope}</span>
               <h3>{entry.name}</h3>
               <p>{entry.copy} <a href={entry.href}>{entry.law}</a>.</p>
               {entry.related && <p>{entry.related.copy && <>{entry.related.copy} </>}<a href={entry.related.href}>{entry.related.label}</a>.</p>}
             </div>)}
+          </section>
+          <section id="authority-and-redress" aria-labelledby="authority-and-redress-heading">
+            <h2 id="authority-and-redress-heading">Authority and redress</h2>
+            <p>Three separate questions matter in a dispute: what could the service check before acting, what evidence can it show afterward, and who can correct the result? These examples are not all AI laws or rules for public services.</p>
+            {authorityAndRedress.map((group) => (
+              <div key={group.title}>
+                <h3>{group.title}</h3>
+                {group.entries.map((entry) => (
+                  <div key={entry.law}>
+                    <p><strong>{entry.name}</strong> · {entry.scope}</p>
+                    <p>{entry.copy} <a href={entry.href}>{entry.law}</a>.{entry.related && <> <a href={entry.related.href}>{entry.related.label}</a>.</>}</p>
+                  </div>
+                ))}
+              </div>
+            ))}
+            <p>The <a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0210%28COD%29">proposed EU Payment Services Regulation</a> was still awaiting Parliament’s second reading when checked on 12 December 2026. That is separate from the existing PSD2 rules above.</p>
           </section>
           <section id="receipts" aria-labelledby="receipts-heading">
             <h2 id="receipts-heading">Three records to keep</h2>
