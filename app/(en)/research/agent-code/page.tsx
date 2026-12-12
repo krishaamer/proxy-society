@@ -8,13 +8,14 @@ const title = "Who did the agent act for?";
 const description = "Estonia’s proposed agendikood and what laws around the world say about attribution, authorization and correction.";
 const url = "https://www.proxysociety.org" + path;
 const bill = "https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/";
+const schedule = "https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-14-20-detsembrini-2/";
 const draft = "https://adr-docs.karlerss.com/4ergekqRJJnkjOOAiuNOPWGqQmG1AESB/Eeln%C3%B5u.pdf";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url, languages: { en: url, "x-default": url } },
-  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10" },
+  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-12" },
 };
 
 type Comparison = {
@@ -122,7 +123,7 @@ export default function AgentCodeResearch() {
           <aside className={styles.caseCard} aria-label="Estonia’s bill at a glance">
             <span className={styles.eyebrow}>Estonia / 1092 SE</span>
             <p>The proposal would link a software-mediated action to a person. It explicitly says the code does not prove authorization.</p>
-            <dl><div><dt>Status</dt><dd>Sent for first reading; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-10">10 December 2026</time></dd></div></dl>
+            <dl><div><dt>Status</dt><dd>First reading listed for 16 December; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-12">12 December 2026</time></dd></div></dl>
           </aside>
         </div>
         <div className={styles.byline}><span>Proxy Society research · Developed with AI assistance</span><span>English</span></div>
@@ -134,7 +135,7 @@ export default function AgentCodeResearch() {
       <div className={`${styles.articleLayout} shell`}>
         <nav className={styles.contents} aria-label="On this page">
           <span className={styles.eyebrow}>On this page</span>
-          <ol><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
+          <ol><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
         </nav>
         <article className={styles.prose}>
           <section id="estonia" aria-labelledby="estonia-heading">
@@ -142,6 +143,14 @@ export default function AgentCodeResearch() {
             <p>Under <a href={draft}>proposed § 43¹¹ of the Public Information Act</a>, a persistent code would be linked to a natural person. An act made using that code would count as the linked person’s act. The software would still have to authenticate securely to bind the action to the code.</p>
             <p>The code would not give access to a service or require providers to accept it. Its use would be required for covered software-mediated acts in the state information system. The draft separates attribution from the authority to take the specific action.</p>
             <p><a href={bill}>Read the Riigikogu bill record and current status</a>.</p>
+          </section>
+          <section id="first-reading" aria-labelledby="first-reading-heading">
+            <h2 id="first-reading-heading">A question for MPs</h2>
+            <p>The Riigikogu’s <a href={schedule}>11 December advance schedule</a> lists 1092 SE for first reading on <time dateTime="2026-12-16">16 December 2026</time>. The sitting starts at 14:00 Tallinn time; that is not a time slot for this bill. The weekly agenda is due for approval on 14 December. The first reading has not taken place.</p>
+            <p>Say you allow an assistant to check available appointments in a public service, but it books one. Under the proposal, the code can link that booking to you without showing you gave permission to book.</p>
+            <p><strong>If an agent exceeds its authorization and the action is attributed to the person under 1092 SE, what evidence must the public service provide so the person can challenge it, and who is responsible for correcting the record?</strong></p>
+            <p lang="et">Kui tehisaruagent ületab talle antud volitust ja 1092 SE järgi loetakse toiming inimese tehtuks, millised tõendid peab avaliku teenuse osutaja inimesele vaidlustamiseks andma ja kes vastutab kande parandamise eest?</p>
+            <p>A useful answer would identify what the service recorded about the permission and the action, whether the person can see that evidence, and where they can go if the records disagree. These are questions for lawmakers, not requirements in the draft.</p>
           </section>
           <section id="world" aria-labelledby="world-heading">
             <h2 id="world-heading">Comparisons around the world</h2>
