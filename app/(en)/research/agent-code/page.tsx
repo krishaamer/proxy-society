@@ -95,6 +95,17 @@ const authorityAndRedress: { title: string; entries: Comparison[] }[] = [
     "title": "Identity and permission before an agent acts",
     "entries": [
       {
+        "name": "Netherlands",
+        "scope": "Operational human delegation · not an AI law",
+        "law": "DigiD Authorisation",
+        "href": "https://www.digid.nl/en/apply-and-activate/authorisation",
+        "copy": "A person can authorize someone else for a specific task and period. The representative uses their own credentials, and affiliated providers can receive proof that a specific authorization registration is valid. This does not establish how to undo an act already taken.",
+        "related": {
+          "label": "DigiD: what proof the provider receives",
+          "href": "https://www.digid.nl/en/about-digid/privacy"
+        }
+      },
+      {
         "name": "Singapore",
         "scope": "Parliamentary proposal · 4 November 2026",
         "law": "National Digital Identity Infrastructure for AI Agents",
@@ -173,6 +184,13 @@ const authorityAndRedress: { title: string; entries: Comparison[] }[] = [
   {
     "title": "Challenging an automated decision about you",
     "entries": [
+      {
+        "name": "France",
+        "scope": "Public administration law · in force",
+        "law": "Code des relations entre le public et l’administration, Arts. L311-3-1 and R311-3-1-2",
+        "href": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000031366350/LEGISCTA000031367694/",
+        "copy": "An individual administrative decision based on algorithmic processing must give notice. On request, the administration must explain the algorithm’s role, data sources, relevant parameters and operations in an intelligible form, subject to legally protected secrets. This is about the authority’s own decision, not a citizen’s agent or a reversal right."
+      },
       {
         "name": "United Kingdom",
         "scope": "Data protection law · in force",
@@ -262,6 +280,7 @@ export default function AgentCodeResearch() {
           <section id="first-reading" aria-labelledby="first-reading-heading">
             <h2 id="first-reading-heading">A question for MPs</h2>
             <p>The Riigikogu’s <a href={schedule}>11 December advance schedule</a> lists 1092 SE for first reading on <time dateTime="2026-12-16">16 December 2026</time>. The sitting starts at 14:00 Tallinn time; that is not a time slot for this bill. The weekly agenda is due for approval on 14 December. The first reading has not taken place.</p>
+            <p>In the <a href="https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/54073131-630c-4bf0-95ec-970c53f0b27a/">23 November committee discussion</a>, Pipi-Liis Siemann asked how to establish who used an agent and who was responsible after misuse. Minister Liina Vahtras described controls to prevent or stop misuse. Her reply there did not identify a process for correcting an action already completed.</p>
             <p>Say you allow an assistant to check available appointments in a public service, but it books one. Under the proposal, the code can link that booking to you without showing you gave permission to book.</p>
             <p><strong>If an agent exceeds its authorization and the action is attributed to the person under 1092 SE, what evidence must the public service provide so the person can challenge it, and who is responsible for correcting the record?</strong></p>
             <p lang="et">Kui tehisaruagent ületab talle antud volitust ja 1092 SE järgi loetakse toiming inimese tehtuks, millised tõendid peab avaliku teenuse osutaja inimesele vaidlustamiseks andma ja kes vastutab kande parandamise eest?</p>
