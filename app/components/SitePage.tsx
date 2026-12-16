@@ -1,3 +1,4 @@
+import VisitAnalytics from "./VisitAnalytics";
 import { localizedTree } from "../localization/render";
 import {getCatalog} from "../localization/catalogs";
 import {localeFromHtml, type ActiveLocale} from "../localization/locales";
@@ -15,7 +16,7 @@ export default function SitePage({ content, locale }: { content: SiteContent;loc
   const variHref = content.lang === "zh-Hant-TW" ? "/zh-tw/vari" : "/vari";
   const isTraditionalChinese = content.lang === "zh-Hant-TW";
 
-  return localizedTree((
+  const home = localizedTree((
     <main id="main-content" lang={content.lang}>
       <div className="ambient-grid" aria-hidden="true" />
       <SiteHeader
@@ -261,4 +262,5 @@ export default function SitePage({ content, locale }: { content: SiteContent;loc
       </footer>
     </main>
   ), renderLocale, getCatalog(renderLocale,"home"));
+  return <>{home}<VisitAnalytics /></>;
 }
