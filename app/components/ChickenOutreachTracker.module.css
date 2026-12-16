@@ -715,6 +715,7 @@
 .resultLine { font-size: 12px; }
 .columnHead { font-size: 11px; }
 .recordQuote > span { font-size: 11px; }
+.quoteCard > ul > li > a,
 .actions li a { min-height: 32px; display: inline-flex; align-items: center; }
 .citationTitle { font-size: 12px; }
 .rightsRibbon a { font-size: 12px; }
