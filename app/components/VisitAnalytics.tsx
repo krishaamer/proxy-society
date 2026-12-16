@@ -1,25 +1,25 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 // Match the opt-in preference shared by HAAM's public project homepages.
-const preferenceKey = "haam-project-analytics-consent";
+const preferenceKey = "haam-project-analytics-consent-v2";
 const measurement = "G-2JS9WPRSJB";
 const hosts = ["www.proxysociety.org"];
 const paths = ["/","/et","/zh-tw","/ar","/bg","/cs","/da","/de","/el","/es-419","/es","/fi","/fr","/ga","/hi","/hr","/hu","/id","/it","/ja","/ko","/lt","/lv","/mt","/nb","/nl","/pl","/pt-br","/pt","/ro","/ru","/sk","/sl","/sv","/tr","/uk","/vi","/zh-cn"];
 const project = "Proxy Society";
 
 const copyByLanguage: Record<string, string[]> = {
-    en: ["Analytics preferences", "Allow Google Analytics to measure visits to this site?", "Allow", "Decline", "Allowed", "Declined"],
-    et: ["Analüütika eelistused", "Kas lubad Google Analyticsil mõõta selle saidi külastusi?", "Luba", "Keeldu", "Lubatud", "Keelatud"],
-    fi: ["Analytiikka-asetukset", "Sallitko Google Analyticsin mitata tämän sivuston käyntejä?", "Salli", "Hylkää", "Sallittu", "Hylätty"],
-    fr: ["Préférences de mesure d’audience", "Autoriser Google Analytics à mesurer les visites de ce site ?", "Autoriser", "Refuser", "Autorisé", "Refusé"],
-    pt: ["Preferências de análise", "Permitir que o Google Analytics meça as visitas a este site?", "Permitir", "Recusar", "Permitido", "Recusado"],
-    es: ["Preferencias de analítica", "¿Permitir que Google Analytics mida las visitas a este sitio?", "Permitir", "Rechazar", "Permitido", "Rechazado"],
-    it: ["Preferenze di analisi", "Consentire a Google Analytics di misurare le visite a questo sito?", "Consenti", "Rifiuta", "Consentito", "Rifiutato"],
-    ja: ["アクセス解析の設定", "Google アナリティクスによるこのサイトの訪問計測を許可しますか？", "許可", "拒否", "許可済み", "拒否済み"],
-    ko: ["방문 통계 설정", "Google 애널리틱스에서 이 사이트의 방문을 측정하도록 허용할까요?", "허용", "거부", "허용됨", "거부됨"],
-    zh: ["網站分析偏好設定", "允許 Google Analytics 統計此網站的瀏覽量嗎？", "允許", "拒絕", "已允許", "已拒絕"],
+    en: ["Analytics preferences", "Allow Google Analytics + Vercel to measure visits to this site?", "Allow", "Decline", "Allowed", "Declined"],
+    et: ["Analüütika eelistused", "Kas lubad Google Analyticsil ja Vercelil mõõta selle saidi külastusi?", "Luba", "Keeldu", "Lubatud", "Keelatud"],
+    fi: ["Analytiikka-asetukset", "Sallitko Google Analytics + Vercelin mitata tämän sivuston käyntejä?", "Salli", "Hylkää", "Sallittu", "Hylätty"],
+    fr: ["Préférences de mesure d’audience", "Autoriser Google Analytics + Vercel à mesurer les visites de ce site ?", "Autoriser", "Refuser", "Autorisé", "Refusé"],
+    pt: ["Preferências de análise", "Permitir que o Google Analytics + Vercel meça as visitas a este site?", "Permitir", "Recusar", "Permitido", "Recusado"],
+    es: ["Preferencias de analítica", "¿Permitir que Google Analytics + Vercel mida las visitas a este sitio?", "Permitir", "Rechazar", "Permitido", "Rechazado"],
+    it: ["Preferenze di analisi", "Consentire a Google Analytics + Vercel di misurare le visite a questo sito?", "Consenti", "Rifiuta", "Consentito", "Rifiutato"],
+    ja: ["アクセス解析の設定", "Google アナリティクス + Vercelによるこのサイトの訪問計測を許可しますか？", "許可", "拒否", "許可済み", "拒否済み"],
+    ko: ["방문 통계 설정", "Google 애널리틱스 + Vercel에서 이 사이트의 방문을 측정하도록 허용할까요?", "허용", "거부", "허용됨", "거부됨"],
+    zh: ["網站分析偏好設定", "允許 Google Analytics + Vercel 統計此網站的瀏覽量嗎？", "允許", "拒絕", "已允許", "已拒絕"],
   };
 
 let optedOut = false;
@@ -92,6 +92,7 @@ function measurementPage() {
 
 export default function VisitAnalytics() {
   const saved = useSyncExternalStore(listen, preferences, () => "");
+  useEffect(() => { if (saved === "granted") countPublicView(); }, [saved]);
   if (!saved) return null;
   const lang = document.documentElement.lang.toLowerCase().split("-")[0];
   const [label, question, allow, decline, allowed, declined] = copyByLanguage[lang] || copyByLanguage.en;
@@ -112,4 +113,45 @@ export default function VisitAnalytics() {
       {saved === "granted" && <iframe hidden title={label} referrerPolicy="no-referrer" srcDoc={measurementPage()} />}
     </div>
   );
+}
+
+// One opted-in production pageview. Keep automatic SPA, form and referrer
+// tracking out of the parent document and recheck consent after loading.
+function countPublicView() {
+  const page = location.href;
+  function eligibleForView() {
+    try {
+      return window.top === window && location.protocol === "https:" &&
+        ["www.proxysociety.org"].includes(location.host) &&
+        location.href === page && page === location.origin + location.pathname &&
+        navigator.doNotTrack !== "1" &&
+        !("globalPrivacyControl" in navigator && navigator.globalPrivacyControl) &&
+        (localStorage.getItem("haam-project-analytics-consent-v2") === "granted");
+    } catch { return false; }
+  }
+  if (!eligibleForView() || document.getElementById("public-view-counter")) return;
+  const frame = document.createElement("iframe");
+  frame.id = "public-view-counter";
+  frame.title = "Optional Vercel pageview";
+  frame.hidden = true;
+  frame.referrerPolicy = "no-referrer";
+  document.body.append(frame);
+  const doc = frame.contentDocument;
+  if (!doc || !frame.contentWindow) return;
+  const script = doc.createElement("script");
+  script.src = location.origin + "/_vercel/insights/script.js";
+  script.referrerPolicy = "no-referrer";
+  script.dataset.endpoint = location.origin + "/_vercel/insights";
+  script.dataset.disableAutoTrack = "1";
+  let sent = false;
+  Object.assign(frame.contentWindow, { vaq: [
+    ["beforeSend", (event: { type: string }) => {
+      if (sent || event.type !== "pageview" || !eligibleForView()) return null;
+      sent = true;
+      return { type: "pageview", url: page };
+    }],
+    ["pageview", {}],
+  ] });
+  script.onerror = () => frame.remove();
+  doc.head.append(script);
 }
