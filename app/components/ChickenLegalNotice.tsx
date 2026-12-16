@@ -153,6 +153,7 @@ export default function ChickenLegalNotice({ locale }: { locale: ActiveLocale })
             <div>
               <h2>{entry[0]}</h2>
               <p>{index === 1 ? publication.publicationScope : entry[1]}</p>
+              {index === 1 && <p>{publication.replyDisclosure}</p>}
               {index === 1 && <p><time dateTime={chickenPublicationUpdated}>{publication.publicationUpdated}</time></p>}
             </div>
           </section>

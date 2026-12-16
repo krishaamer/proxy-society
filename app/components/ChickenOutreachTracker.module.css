@@ -267,12 +267,12 @@
   border-inline-start: 1px solid var(--line);
 }
 .replyGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.replyGrid h4 { margin: 0; font-size: 19px; font-weight: 650; }
+.summaryGrid h4, .replyGrid h4 { margin: 0; font-size: 19px; font-weight: 650; }
 .replyGrid blockquote p { margin: 0; }
 .replyGrid blockquote p + p { margin-top: 1em; }
-.replyGrid article { scroll-margin-top: 24px; }
+.summaryGrid article, .replyGrid article { scroll-margin-top: 24px; }
 @media (max-width: 900px) {
-  .replyGrid { grid-template-columns: 1fr; }
+  .summaryGrid, .replyGrid { grid-template-columns: 1fr; }
 }
 .quoteCard {
   display: flex;
@@ -715,6 +715,7 @@
 .resultLine { font-size: 12px; }
 .columnHead { font-size: 11px; }
 .recordQuote > span { font-size: 11px; }
+.quoteCard > ul > li > a,
 .actions li a { min-height: 32px; display: inline-flex; align-items: center; }
 .citationTitle { font-size: 12px; }
 .rightsRibbon a { font-size: 12px; }

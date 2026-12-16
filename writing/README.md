@@ -1,5 +1,7 @@
 # Proxy Society prepared writing
 
+- [Chickens, No Cages · 16 December reply summaries and register update](chickens-no-cages/2026-12-16-replies.md)
+
 - [Chickens, No Cages: December 8 website update in 38 editions](chickens-no-cages/2026-12-08-website-update.md)
 
 - [Delegated ecological stewardship](propositions/delegated-ecological-stewardship.md): English website proposition, 7 December 2026; not an observed result.

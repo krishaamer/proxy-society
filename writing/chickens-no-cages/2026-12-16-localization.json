@@ -1,0 +1,405 @@
+{
+  "en": {
+    "status": "13 of 101 MPs replied / 2026-12-16",
+    "verified": "We sent 101 letters on 5 November, 96 reminders on 10 November and 90 follow-ups on 7 December. So far, 13 MPs have replied and 88 have yet to respond. Sent copies confirm dispatch. We can’t verify receipt from them alone.",
+    "snapshot": "Of the original 101 MPs, 13 replied and 88 have yet to reply. We publish 11 excerpts in Estonian and 2 summaries of replies to the 7 December follow-up.",
+    "replyDisclosure": "We publish 11 excerpts in Estonian and 2 summaries of replies to the 7 December follow-up."
+  },
+  "et": {
+    "status": "101 Riigikogu liikmest on vastanud 13 / 2026-12-16",
+    "verified": "5. novembril saatsime 101 kirja, 10. novembril 96 meeldetuletust ja 7. detsembril 90 järelpäringut. Vastanud on 13 saadikut, 88-lt ootame veel vastust. Saadetud kirjade koopiad tõendavad saatmist. Kättesaamist me nende põhjal kinnitada ei saa.",
+    "snapshot": "5. novembril kirjutasime 101 saadikule. Neist 13 on vastanud, 88-lt ootame veel vastust. Avaldame 11 vastusest katkendid eesti keeles. 7. detsembri järelpäringule tulnud 2 vastust avaldame kokkuvõttena.",
+    "replyDisclosure": "Avaldame 11 vastusest katkendid eesti keeles. 7. detsembri järelpäringule tulnud 2 vastust avaldame kokkuvõttena."
+  },
+  "zh-TW": {
+    "status": "101 位議員中有 13 位回覆 / 2026-12-16",
+    "verified": "101 封首次詢問信（2026-11-05）、96 封提醒信（2026-11-10），以及 90 封聖誕節前的追蹤信（2026-12-07）。最初聯繫的 101 位議員中，13 位已回覆，88 位尚未回覆。寄件副本能證明已寄出，但不能證明對方已收信。",
+    "snapshot": "最初聯繫的 101 位議員中，13 位已回覆，88 位尚未回覆。我們刊登了 11 封回信的愛沙尼亞文原文節錄，以及 12 月 7 日追蹤信收到的 2 封回覆的摘要。",
+    "replyDisclosure": "我們刊登了 11 封回信的愛沙尼亞文原文節錄，以及 12 月 7 日追蹤信收到的 2 封回覆的摘要。"
+  },
+  "bg": {
+    "status": "Отговориха 13 от 101 депутати / 2026-12-16",
+    "verified": "101 първоначални писма (2026-11-05), 96 напомняния (2026-11-10) и 90 предколедни писма (2026-12-07). От първоначалните 101 депутати 13 отговориха, а от 88 все още няма отговор. Изпратените копия доказват изпращане, а не получаване.",
+    "snapshot": "От първоначалните 101 депутати 13 отговориха, а от 88 все още няма отговор. Публикуваме 11 откъса на естонски и 2 резюмета на отговори на писмото от 7 декември.",
+    "replyDisclosure": "Публикуваме 11 откъса на естонски и 2 резюмета на отговори на писмото от 7 декември.",
+    "summaries": {
+      "label": "Резюме на отговора на предколедното писмо",
+      "hanah-lahe": "Lahe заяви, че лично подкрепя целта на законопроекта да се прекрати отглеждането на кокошки носачки в клетки. Тя не уточни дали подкрепя предложения срок до 2035 г., нито как би гласувала.",
+      "vilja-toomast": "Toomast потвърди, че продължава да подкрепя забраната за отглеждане на кокошки носачки в клетки и очаква законопроектът да влезе в пленарната зала. Тя не се ангажира със срока до 2035 г. или с конкретен вот."
+    }
+  },
+  "hr": {
+    "status": "Odgovorilo je 13 od 101 zastupnika / 2026-12-16",
+    "verified": "101 početno pismo (2026-11-05), 96 podsjetnika (2026-11-10) i 90 predbožićnih upita (2026-12-07). Od 101 zastupnika kojima smo se prvotno obratili odgovorilo ih je 13. Od njih 88 još nema odgovora. Kopije potvrđuju slanje, ne primitak.",
+    "snapshot": "Od 101 zastupnika kojima smo se prvotno obratili odgovorilo ih je 13. Od njih 88 još nema odgovora. Objavljujemo 11 ulomaka na estonskom i 2 sažetka odgovora na dopis od 7. prosinca.",
+    "replyDisclosure": "Objavljujemo 11 ulomaka na estonskom i 2 sažetka odgovora na dopis od 7. prosinca.",
+    "summaries": {
+      "label": "Sažetak odgovora na predbožićni upit",
+      "hanah-lahe": "Lahe je rekla da osobno podržava cilj zakonskog prijedloga da se ukine držanje kokoši nesilica u kavezima. Nije rekla podržava li predloženi rok do 2035. ni kako bi glasovala.",
+      "vilja-toomast": "Toomast je potvrdila da i dalje podržava zabranu držanja kokoši nesilica u kavezima i očekuje da će se o prijedlogu raspravljati na plenarnoj sjednici. Nije se izjasnila o roku do 2035. ni o tome kako bi glasovala."
+    }
+  },
+  "cs": {
+    "status": "Odpovědělo 13 ze 101 poslanců / 2026-12-16",
+    "verified": "101 prvních dopisů (2026-11-05), 96 připomínek (2026-11-10) a 90 předvánočních dotazů (2026-12-07). Z původně oslovených 101 poslanců odpovědělo 13, od 88 zatím odpověď nemáme. Kopie dokládají odeslání, nikoli doručení.",
+    "snapshot": "Z původně oslovených 101 poslanců odpovědělo 13, od 88 zatím odpověď nemáme. Zveřejňujeme 11 úryvků v estonštině a 2 shrnutí odpovědí na dopis ze 7. prosince.",
+    "replyDisclosure": "Zveřejňujeme 11 úryvků v estonštině a 2 shrnutí odpovědí na dopis ze 7. prosince.",
+    "summaries": {
+      "label": "Shrnutí odpovědi na předvánoční dotaz",
+      "hanah-lahe": "Lahe uvedla, že osobně podporuje cíl návrhu zákona ukončit klecový chov nosnic. Neuvedla, zda podporuje navržený termín v roce 2035 ani jak by hlasovala.",
+      "vilja-toomast": "Toomast potvrdila, že nadále podporuje zákaz klecového chovu nosnic a očekává projednání návrhu v plénu. Nevyjádřila se k termínu v roce 2035 ani k tomu, jak by hlasovala."
+    }
+  },
+  "da": {
+    "status": "13 af 101 parlamentsmedlemmer har svaret / 2026-12-16",
+    "verified": "101 første breve (2026-11-05), 96 påmindelser (2026-11-10) og 90 juleopfølgninger (2026-12-07). Af de 101 parlamentsmedlemmer, vi først skrev til, har 13 svaret. Vi afventer stadig svar fra 88. Sendte kopier dokumenterer afsendelse, ikke modtagelse.",
+    "snapshot": "Af de 101 parlamentsmedlemmer, vi først skrev til, har 13 svaret. Vi afventer stadig svar fra 88. Vi offentliggør 11 uddrag på estisk og 2 resuméer af svar på opfølgningen den 7. december.",
+    "replyDisclosure": "Vi offentliggør 11 uddrag på estisk og 2 resuméer af svar på opfølgningen den 7. december.",
+    "summaries": {
+      "label": "Resumé af svar på henvendelsen før jul",
+      "hanah-lahe": "Lahe sagde, at hun personligt støtter lovforslagets mål om at udfase burhold af æglæggende høner. Hun oplyste hverken, om hun støtter den foreslåede frist i 2035, eller hvordan hun ville stemme.",
+      "vilja-toomast": "Toomast bekræftede, at hun fortsat støtter et forbud mod burhold af æglæggende høner og ønsker lovforslaget behandlet i plenarsalen. Hun tog ikke stilling til fristen i 2035 eller til, hvordan hun ville stemme."
+    }
+  },
+  "nl": {
+    "status": "13 van de 101 parlementsleden hebben geantwoord / 2026-12-16",
+    "verified": "101 eerste brieven (2026-11-05), 96 herinneringen (2026-11-10) en 90 kerstvervolgvragen (2026-12-07). Van de 101 oorspronkelijk aangeschreven parlementsleden hebben er 13 geantwoord. Van 88 is nog geen antwoord ontvangen. Verzendkopieën bewijzen verzending, niet ontvangst.",
+    "snapshot": "Van de 101 oorspronkelijk aangeschreven parlementsleden hebben er 13 geantwoord. Van 88 is nog geen antwoord ontvangen. We publiceren 11 fragmenten in het Ests en 2 samenvattingen van antwoorden op de vervolgbrief van 7 december.",
+    "replyDisclosure": "We publiceren 11 fragmenten in het Ests en 2 samenvattingen van antwoorden op de vervolgbrief van 7 december.",
+    "summaries": {
+      "label": "Samenvatting van het antwoord op de vervolgbrief voor Kerstmis",
+      "hanah-lahe": "Lahe zei dat ze persoonlijk achter het doel van het wetsvoorstel staat om een einde te maken aan het houden van leghennen in kooien. Ze zei niet of ze de voorgestelde termijn tot 2035 steunt of hoe ze zou stemmen.",
+      "vilja-toomast": "Toomast bevestigde dat ze een verbod op het houden van leghennen in kooien blijft steunen en wil dat het wetsvoorstel plenair wordt behandeld. Ze legde zich niet vast op de termijn tot 2035 of op haar stem."
+    }
+  },
+  "fi": {
+    "status": "101 kansanedustajasta 13 on vastannut / 2026-12-16",
+    "verified": "101 alkuperäistä kirjettä (2026-11-05), 96 muistutusta (2026-11-10) ja 90 joulunaluskyselyä (2026-12-07). Alun perin tavoitelluista 101 kansanedustajasta 13 on vastannut. Vielä 88:lta ei ole saatu vastausta. Lähetetyt kopiot osoittavat lähettämisen, eivät vastaanottoa.",
+    "snapshot": "Alun perin tavoitelluista 101 kansanedustajasta 13 on vastannut. Vielä 88:lta ei ole saatu vastausta. Julkaisemme 11 vironkielistä otetta ja 2 tiivistelmää vastauksista 7. joulukuuta lähetettyyn jatkokysymykseen.",
+    "replyDisclosure": "Julkaisemme 11 vironkielistä otetta ja 2 tiivistelmää vastauksista 7. joulukuuta lähetettyyn jatkokysymykseen.",
+    "summaries": {
+      "label": "Tiivistelmä vastauksesta ennen joulua lähetettyyn jatkokysymykseen",
+      "hanah-lahe": "Lahe kertoi kannattavansa henkilökohtaisesti lakiesityksen tavoitetta lopettaa munivien kanojen häkkikasvatus. Hän ei kertonut, kannattaako hän ehdotettua vuoden 2035 määräaikaa tai miten hän äänestäisi.",
+      "vilja-toomast": "Toomast vahvisti kannattavansa edelleen munivien kanojen häkkikasvatuksen kieltämistä ja toivovansa lakiesityksen käsittelyä täysistunnossa. Hän ei ottanut kantaa vuoden 2035 määräaikaan eikä kertonut, miten hän äänestäisi."
+    }
+  },
+  "fr": {
+    "status": "13 députés sur 101 ont répondu / 2026-12-16",
+    "verified": "101 lettres initiales (2026-11-05), 96 rappels (2026-11-10) et 90 relances de Noël (2026-12-07). Sur les 101 députés contactés au départ, 13 ont répondu. Nous attendons encore 88 réponses. Les copies attestent l’envoi, pas la réception.",
+    "snapshot": "Sur les 101 députés contactés au départ, 13 ont répondu. Nous attendons encore 88 réponses. Nous publions 11 extraits en estonien et 2 résumés de réponses à la relance du 7 décembre.",
+    "replyDisclosure": "Nous publions 11 extraits en estonien et 2 résumés de réponses à la relance du 7 décembre.",
+    "summaries": {
+      "label": "Résumé de la réponse à la relance avant Noël",
+      "hanah-lahe": "Lahe a déclaré soutenir personnellement l’objectif du texte, qui vise à mettre fin à l’élevage en cage des poules pondeuses. Elle n’a précisé ni si elle approuvait l’échéance proposée pour 2035 ni comment elle voterait.",
+      "vilja-toomast": "Toomast a confirmé qu’elle restait favorable à l’interdiction de l’élevage en cage des poules pondeuses et souhaitait que le texte soit examiné en séance plénière. Elle ne s’est engagée ni sur l’échéance de 2035 ni sur son vote."
+    }
+  },
+  "de": {
+    "status": "13 von 101 Abgeordneten haben geantwortet / 2026-12-16",
+    "verified": "101 erste Schreiben (2026-11-05), 96 Erinnerungen (2026-11-10) und 90 Weihnachtsnachfragen (2026-12-07). Von den ursprünglich angeschriebenen 101 Abgeordneten haben 13 geantwortet. Von 88 steht eine Antwort aus. Versandkopien belegen den Versand, nicht den Empfang.",
+    "snapshot": "Von den ursprünglich angeschriebenen 101 Abgeordneten haben 13 geantwortet. Von 88 steht eine Antwort aus. Wir veröffentlichen 11 Auszüge auf Estnisch und 2 Zusammenfassungen von Antworten auf die Nachfrage vom 7. Dezember.",
+    "replyDisclosure": "Wir veröffentlichen 11 Auszüge auf Estnisch und 2 Zusammenfassungen von Antworten auf die Nachfrage vom 7. Dezember.",
+    "summaries": {
+      "label": "Zusammenfassung der Antwort auf die Nachfrage vor Weihnachten",
+      "hanah-lahe": "Lahe sagte, sie unterstütze persönlich das Ziel des Gesetzentwurfs, die Käfighaltung von Legehennen zu beenden. Sie ließ offen, ob sie die vorgeschlagene Frist bis 2035 befürwortet und wie sie abstimmen würde.",
+      "vilja-toomast": "Toomast bekräftigte, dass sie ein Verbot der Käfighaltung von Legehennen weiterhin unterstützt und sich eine Beratung des Entwurfs im Plenum wünscht. Sie legte sich weder auf die Frist bis 2035 noch auf ihr Abstimmungsverhalten fest."
+    }
+  },
+  "el": {
+    "status": "Απάντησαν 13 από τους 101 βουλευτές / 2026-12-16",
+    "verified": "101 αρχικές επιστολές (2026-11-05), 96 υπενθυμίσεις (2026-11-10) και 90 χριστουγεννιάτικες επανερωτήσεις (2026-12-07). Από τους 101 βουλευτές στους οποίους απευθυνθήκαμε αρχικά, απάντησαν 13. Από τους υπόλοιπους 88 δεν έχουμε λάβει ακόμη απάντηση. Τα αντίγραφα αποδεικνύουν αποστολή, όχι παραλαβή.",
+    "snapshot": "Από τους 101 βουλευτές στους οποίους απευθυνθήκαμε αρχικά, απάντησαν 13. Από τους υπόλοιπους 88 δεν έχουμε λάβει ακόμη απάντηση. Δημοσιεύουμε 11 αποσπάσματα στα εσθονικά και 2 περιλήψεις απαντήσεων στην επιστολή της 7ης Δεκεμβρίου.",
+    "replyDisclosure": "Δημοσιεύουμε 11 αποσπάσματα στα εσθονικά και 2 περιλήψεις απαντήσεων στην επιστολή της 7ης Δεκεμβρίου.",
+    "summaries": {
+      "label": "Περίληψη απάντησης στην επιστολή πριν από τα Χριστούγεννα",
+      "hanah-lahe": "Η Lahe δήλωσε ότι προσωπικά στηρίζει τον στόχο του νομοσχεδίου να τερματιστεί η εκτροφή ωοπαραγωγών ορνίθων σε κλουβιά. Δεν διευκρίνισε αν στηρίζει την προτεινόμενη προθεσμία του 2035 ή πώς θα ψήφιζε.",
+      "vilja-toomast": "Η Toomast επιβεβαίωσε ότι εξακολουθεί να στηρίζει την απαγόρευση της εκτροφής ωοπαραγωγών ορνίθων σε κλουβιά και επιθυμεί να συζητηθεί το νομοσχέδιο στην ολομέλεια. Δεν δεσμεύτηκε για την προθεσμία του 2035 ή για την ψήφο της."
+    }
+  },
+  "hu": {
+    "status": "101 képviselőből 13 válaszolt / 2026-12-16",
+    "verified": "101 első levél (2026-11-05), 96 emlékeztető (2026-11-10) és 90 karácsony előtti megkeresés (2026-12-07). Az eredetileg megkeresett 101 képviselőből 13 válaszolt, 88-tól még nem érkezett válasz. Az elküldött másolatok a feladást, nem az átvételt igazolják.",
+    "snapshot": "Az eredetileg megkeresett 101 képviselőből 13 válaszolt, 88-tól még nem érkezett válasz. 11 észt nyelvű részletet és a december 7-i megkeresésre érkezett válaszok közül 2 összefoglalóját közöljük.",
+    "replyDisclosure": "11 észt nyelvű részletet és a december 7-i megkeresésre érkezett válaszok közül 2 összefoglalóját közöljük.",
+    "summaries": {
+      "label": "A karácsony előtti megkeresésre adott válasz összefoglalója",
+      "hanah-lahe": "Lahe elmondta, hogy személy szerint támogatja a törvényjavaslat célját, a tojótyúkok ketreces tartásának megszüntetését. Arról nem nyilatkozott, hogy támogatja-e a javasolt 2035-ös határidőt, illetve hogyan szavazna.",
+      "vilja-toomast": "Toomast megerősítette, hogy továbbra is támogatja a tojótyúkok ketreces tartásának betiltását, és várja, hogy a javaslat a plenáris ülés elé kerüljön. A 2035-ös határidő és a szavazata kapcsán nem vállalt kötelezettséget."
+    }
+  },
+  "ga": {
+    "status": "D’fhreagair 13 as 101 feisire / 2026-12-16",
+    "verified": "101 litir tosaigh (2026-11-05), 96 meabhrúchán (2026-11-10) agus 90 fiosrú leantach Nollag (2026-12-07). As an 101 feisire ar scríobhamar chucu ar dtús, d’fhreagair 13 díobh. Táimid fós ag fanacht le freagra ó 88 díobh. Deimhníonn cóipeanna seolta seoladh, ní fáil.",
+    "snapshot": "As an 101 feisire ar scríobhamar chucu ar dtús, d’fhreagair 13 díobh. Táimid fós ag fanacht le freagra ó 88 díobh. Foilsímid 11 sliocht in Eastóinis agus 2 achoimre ar fhreagraí ar an litir leantach a seoladh ar an 7 Nollaig.",
+    "replyDisclosure": "Foilsímid 11 sliocht in Eastóinis agus 2 achoimre ar fhreagraí ar an litir leantach a seoladh ar an 7 Nollaig.",
+    "summaries": {
+      "label": "Achoimre ar an bhfreagra ar an litir leantach roimh an Nollaig",
+      "hanah-lahe": "Dúirt Lahe go dtacaíonn sí go pearsanta le haidhm an bhille deireadh a chur le cearca breithe a choinneáil i gcásanna. Níor luaigh sí an dtacaíonn sí leis an spriocdháta atá molta do 2035 ná cén chaoi a vótálfadh sí.",
+      "vilja-toomast": "Dhearbhaigh Toomast go dtacaíonn sí fós le cosc a chur ar chearca breithe a choinneáil i gcásanna agus gur mian léi an bille a chur faoi bhráid na parlaiminte i seisiún iomlánach. Níor thug sí gealltanas maidir leis an spriocdháta in 2035 ná maidir lena vóta."
+    }
+  },
+  "it": {
+    "status": "Hanno risposto 13 parlamentari su 101 / 2026-12-16",
+    "verified": "101 lettere iniziali (2026-11-05), 96 promemoria (2026-11-10) e 90 solleciti natalizi (2026-12-07). Dei 101 parlamentari contattati inizialmente, 13 hanno risposto. Attendiamo ancora 88 risposte. Le copie attestano l’invio, non la ricezione.",
+    "snapshot": "Dei 101 parlamentari contattati inizialmente, 13 hanno risposto. Attendiamo ancora 88 risposte. Pubblichiamo 11 estratti in estone e 2 sintesi delle risposte al sollecito del 7 dicembre.",
+    "replyDisclosure": "Pubblichiamo 11 estratti in estone e 2 sintesi delle risposte al sollecito del 7 dicembre.",
+    "summaries": {
+      "label": "Sintesi della risposta al sollecito prima di Natale",
+      "hanah-lahe": "Lahe ha dichiarato di sostenere personalmente l’obiettivo della proposta di legge di porre fine all’allevamento in gabbia delle galline ovaiole. Non ha precisato se approva la scadenza proposta per il 2035 né come voterebbe.",
+      "vilja-toomast": "Toomast ha confermato di essere ancora favorevole al divieto di allevare galline ovaiole in gabbia e ha auspicato che la proposta arrivi in aula. Non ha preso impegni sulla scadenza del 2035 né sul voto."
+    }
+  },
+  "lv": {
+    "status": "Atbildējuši 13 no 101 deputāta / 2026-12-16",
+    "verified": "101 sākotnējā vēstule (2026-11-05), 96 atgādinājumi (2026-11-10) un 90 pirmssvētku papildu jautājumi (2026-12-07). No sākotnēji uzrunātā 101 deputāta atbildējuši 13. No 88 atbildi vēl neesam saņēmuši. Nosūtītās kopijas apliecina nosūtīšanu, ne saņemšanu.",
+    "snapshot": "No sākotnēji uzrunātā 101 deputāta atbildējuši 13. No 88 atbildi vēl neesam saņēmuši. Publicējam 11 fragmentus igauņu valodā un 2 kopsavilkumus par atbildēm uz 7. decembra vēstuli.",
+    "replyDisclosure": "Publicējam 11 fragmentus igauņu valodā un 2 kopsavilkumus par atbildēm uz 7. decembra vēstuli.",
+    "summaries": {
+      "label": "Atbildes kopsavilkums par pirms Ziemassvētkiem nosūtīto vēstuli",
+      "hanah-lahe": "Lahe sacīja, ka personīgi atbalsta likumprojekta mērķi izbeigt dējējvistu turēšanu sprostos. Viņa nenorādīja, vai atbalsta ierosināto termiņu līdz 2035. gadam un kā balsotu.",
+      "vilja-toomast": "Toomast apstiprināja, ka joprojām atbalsta aizliegumu turēt dējējvistas sprostos un gaida likumprojekta izskatīšanu plenārsēdē. Viņa nepauda nostāju par termiņu līdz 2035. gadam un nenorādīja, kā balsotu."
+    }
+  },
+  "lt": {
+    "status": "Atsakė 13 iš 101 parlamentaro / 2026-12-16",
+    "verified": "101 pirminis laiškas (2026-11-05), 96 priminimai (2026-11-10) ir 90 prieškalėdinių paklausimų (2026-12-07). Iš 101 parlamentaro, į kurį iš pradžių kreipėmės, atsakė 13. Iš 88 atsakymo dar negavome. Kopijos patvirtina išsiuntimą, ne gavimą.",
+    "snapshot": "Iš 101 parlamentaro, į kurį iš pradžių kreipėmės, atsakė 13. Iš 88 atsakymo dar negavome. Skelbiame 11 ištraukų estų kalba ir 2 atsakymų į gruodžio 7 d. laišką santraukas.",
+    "replyDisclosure": "Skelbiame 11 ištraukų estų kalba ir 2 atsakymų į gruodžio 7 d. laišką santraukas.",
+    "summaries": {
+      "label": "Atsakymo į prieš Kalėdas išsiųstą laišką santrauka",
+      "hanah-lahe": "Lahe teigė asmeniškai remianti įstatymo projekto tikslą atsisakyti vištų dedeklių laikymo narvuose. Ji nenurodė, ar pritaria siūlomam terminui iki 2035 m. ir kaip balsuotų.",
+      "vilja-toomast": "Toomast patvirtino, kad ir toliau remia draudimą laikyti vištas dedekles narvuose ir laukia projekto svarstymo plenariniame posėdyje. Ji neįsipareigojo dėl termino iki 2035 m. ar dėl savo balsavimo."
+    }
+  },
+  "mt": {
+    "status": "Wieġbu 13 minn 101 deputat / 2026-12-16",
+    "verified": "101 ittra inizjali (2026-11-05), 96 tfakkira (2026-11-10) u 90 mistoqsija ta’ segwitu qabel il-Milied (2026-12-07). Mill-101 deputat li ktibna lilhom għall-ewwel darba, wieġbu 13. Għadna ma rċevejniex tweġiba mingħand 88. Il-kopji mibgħuta jikkonfermaw li ntbagħtu, mhux li waslu.",
+    "snapshot": "Mill-101 deputat li ktibna lilhom għall-ewwel darba, wieġbu 13. Għadna ma rċevejniex tweġiba mingħand 88. Nippubblikaw 11-il silta bl-Estonjan u 2 sommarji ta’ tweġibiet għall-ittra ta’ segwitu tas-7 ta’ Diċembru.",
+    "replyDisclosure": "Nippubblikaw 11-il silta bl-Estonjan u 2 sommarji ta’ tweġibiet għall-ittra ta’ segwitu tas-7 ta’ Diċembru.",
+    "summaries": {
+      "label": "Sommarju tat-tweġiba għall-ittra ta’ qabel il-Milied",
+      "hanah-lahe": "Lahe qalet li personalment tappoġġa l-għan tal-abbozz ta’ liġi li tintemm il-prattika li t-tiġieġ tal-bajd jinżammu fil-gaġeġ. Ma qalitx jekk taqbilx mal-iskadenza proposta għall-2035 jew kif tivvota.",
+      "vilja-toomast": "Toomast ikkonfermat li għadha favur il-projbizzjoni taż-żamma tat-tiġieġ tal-bajd fil-gaġeġ u tixtieq li l-abbozz jitressaq quddiem il-plenarja. Ma ħadet ebda impenn dwar l-iskadenza tal-2035 jew dwar kif tivvota."
+    }
+  },
+  "pl": {
+    "status": "Odpowiedziało 13 ze 101 posłów / 2026-12-16",
+    "verified": "101 pierwszych listów (2026-11-05), 96 przypomnień (2026-11-10) i 90 przedświątecznych pytań (2026-12-07). Spośród 101 posłów, do których napisaliśmy na początku, odpowiedziało 13. Od 88 wciąż nie mamy odpowiedzi. Kopie potwierdzają wysłanie, nie odbiór.",
+    "snapshot": "Spośród 101 posłów, do których napisaliśmy na początku, odpowiedziało 13. Od 88 wciąż nie mamy odpowiedzi. Publikujemy 11 fragmentów w języku estońskim i 2 streszczenia odpowiedzi na ponowne zapytanie z 7 grudnia.",
+    "replyDisclosure": "Publikujemy 11 fragmentów w języku estońskim i 2 streszczenia odpowiedzi na ponowne zapytanie z 7 grudnia.",
+    "summaries": {
+      "label": "Streszczenie odpowiedzi na przedświąteczne zapytanie",
+      "hanah-lahe": "Lahe powiedziała, że osobiście popiera cel projektu ustawy, którym jest odejście od chowu klatkowego kur niosek. Nie wskazała, czy popiera proponowany termin do 2035 roku ani jak by głosowała.",
+      "vilja-toomast": "Toomast potwierdziła, że nadal popiera zakaz chowu klatkowego kur niosek i czeka na skierowanie projektu pod obrady plenarne. Nie zadeklarowała poparcia dla terminu do 2035 roku ani tego, jak by głosowała."
+    }
+  },
+  "pt": {
+    "status": "Responderam 13 dos 101 deputados / 2026-12-16",
+    "verified": "101 cartas iniciais (2026-11-05), 96 lembretes (2026-11-10) e 90 seguimentos de Natal (2026-12-07). Dos 101 deputados contactados inicialmente, 13 responderam. Ainda aguardamos resposta de 88. As cópias comprovam o envio, não a receção.",
+    "snapshot": "Dos 101 deputados contactados inicialmente, 13 responderam. Ainda aguardamos resposta de 88. Publicamos 11 excertos em estónio e 2 resumos de respostas à nova mensagem de 7 de dezembro.",
+    "replyDisclosure": "Publicamos 11 excertos em estónio e 2 resumos de respostas à nova mensagem de 7 de dezembro.",
+    "summaries": {
+      "label": "Resumo da resposta à mensagem enviada antes do Natal",
+      "hanah-lahe": "Lahe disse que apoia pessoalmente o objetivo do projeto de lei de pôr fim à criação de galinhas poedeiras em gaiolas. Não indicou se apoia o prazo proposto para 2035 nem como votaria.",
+      "vilja-toomast": "Toomast confirmou que continua a apoiar a proibição da criação de galinhas poedeiras em gaiolas e que espera que o projeto chegue ao plenário. Não assumiu qualquer compromisso quanto ao prazo de 2035 ou ao sentido do seu voto."
+    }
+  },
+  "ro": {
+    "status": "Au răspuns 13 din 101 deputați / 2026-12-16",
+    "verified": "101 scrisori inițiale (2026-11-05), 96 de reamintiri (2026-11-10) și 90 de întrebări înainte de Crăciun (2026-12-07). Dintre cei 101 deputați contactați inițial, 13 au răspuns. De la 88 încă nu am primit răspuns. Copiile confirmă trimiterea, nu primirea.",
+    "snapshot": "Dintre cei 101 deputați contactați inițial, 13 au răspuns. De la 88 încă nu am primit răspuns. Publicăm 11 fragmente în estonă și 2 rezumate ale răspunsurilor la mesajul din 7 decembrie.",
+    "replyDisclosure": "Publicăm 11 fragmente în estonă și 2 rezumate ale răspunsurilor la mesajul din 7 decembrie.",
+    "summaries": {
+      "label": "Rezumatul răspunsului la mesajul trimis înainte de Crăciun",
+      "hanah-lahe": "Lahe a declarat că susține personal obiectivul proiectului de lege de a pune capăt creșterii găinilor ouătoare în cuști. Nu a precizat dacă susține termenul propus pentru 2035 sau cum ar vota.",
+      "vilja-toomast": "Toomast a confirmat că susține în continuare interzicerea creșterii găinilor ouătoare în cuști și așteaptă ca proiectul să ajungă în plen. Nu și-a luat niciun angajament privind termenul din 2035 sau votul său."
+    }
+  },
+  "sk": {
+    "status": "Odpovedalo 13 zo 101 poslancov / 2026-12-16",
+    "verified": "101 prvých listov (2026-11-05), 96 pripomenutí (2026-11-10) a 90 predvianočných otázok (2026-12-07). Z pôvodne oslovených 101 poslancov odpovedalo 13. Od 88 zatiaľ odpoveď nemáme. Kópie potvrdzujú odoslanie, nie doručenie.",
+    "snapshot": "Z pôvodne oslovených 101 poslancov odpovedalo 13. Od 88 zatiaľ odpoveď nemáme. Zverejňujeme 11 úryvkov v estónčine a 2 zhrnutia odpovedí na list zo 7. decembra.",
+    "replyDisclosure": "Zverejňujeme 11 úryvkov v estónčine a 2 zhrnutia odpovedí na list zo 7. decembra.",
+    "summaries": {
+      "label": "Zhrnutie odpovede na predvianočnú otázku",
+      "hanah-lahe": "Lahe uviedla, že osobne podporuje cieľ návrhu zákona ukončiť klietkový chov nosníc. Neuviedla, či podporuje navrhovaný termín v roku 2035 ani ako by hlasovala.",
+      "vilja-toomast": "Toomast potvrdila, že naďalej podporuje zákaz klietkového chovu nosníc a očakáva prerokovanie návrhu v pléne. Nezaviazala sa k termínu v roku 2035 ani k tomu, ako bude hlasovať."
+    }
+  },
+  "sl": {
+    "status": "Odgovorilo je 13 od 101 poslanca / 2026-12-16",
+    "verified": "101 prvo pismo (2026-11-05), 96 opomnikov (2026-11-10) in 90 predbožičnih vprašanj (2026-12-07). Od 101 poslanca, ki smo jih sprva nagovorili, jih je odgovorilo 13. Od 88 odgovora še nismo prejeli. Kopije dokazujejo pošiljanje, ne prejema.",
+    "snapshot": "Od 101 poslanca, ki smo jih sprva nagovorili, jih je odgovorilo 13. Od 88 odgovora še nismo prejeli. Objavljamo 11 odlomkov v estonščini in 2 povzetka odgovorov na dopis s 7. decembra.",
+    "replyDisclosure": "Objavljamo 11 odlomkov v estonščini in 2 povzetka odgovorov na dopis s 7. decembra.",
+    "summaries": {
+      "label": "Povzetek odgovora na predbožično vprašanje",
+      "hanah-lahe": "Lahe je povedala, da osebno podpira cilj predloga zakona, da se odpravi reja kokoši nesnic v kletkah. Ni povedala, ali podpira predlagani rok do leta 2035 ali kako bi glasovala.",
+      "vilja-toomast": "Toomast je potrdila, da še naprej podpira prepoved reje kokoši nesnic v kletkah in pričakuje obravnavo predloga na plenarni seji. Glede roka do leta 2035 in svojega glasovanja se ni zavezala."
+    }
+  },
+  "es": {
+    "status": "Han respondido 13 de 101 diputados / 2026-12-16",
+    "verified": "101 cartas iniciales (2026-11-05), 96 recordatorios (2026-11-10) y 90 consultas de seguimiento navideñas (2026-12-07). De los 101 diputados a los que escribimos inicialmente, 13 han respondido. Aún esperamos respuesta de 88. Las copias acreditan el envío, no la recepción.",
+    "snapshot": "De los 101 diputados a los que escribimos inicialmente, 13 han respondido. Aún esperamos respuesta de 88. Publicamos 11 extractos en estonio y 2 resúmenes de respuestas al recordatorio del 7 de diciembre.",
+    "replyDisclosure": "Publicamos 11 extractos en estonio y 2 resúmenes de respuestas al recordatorio del 7 de diciembre.",
+    "summaries": {
+      "label": "Resumen de la respuesta al recordatorio previo a Navidad",
+      "hanah-lahe": "Lahe afirmó que apoya personalmente el objetivo del proyecto de ley de acabar con la cría de gallinas ponedoras en jaulas. No indicó si respalda el plazo propuesto para 2035 ni cómo votaría.",
+      "vilja-toomast": "Toomast confirmó que sigue apoyando la prohibición de criar gallinas ponedoras en jaulas y que espera que el proyecto llegue al pleno. No se comprometió con el plazo de 2035 ni adelantó el sentido de su voto."
+    }
+  },
+  "sv": {
+    "status": "13 av 101 ledamöter har svarat / 2026-12-16",
+    "verified": "101 första brev (2026-11-05), 96 påminnelser (2026-11-10) och 90 juluppföljningar (2026-12-07). Av de 101 ledamöter vi först skrev till har 13 svarat. Vi väntar fortfarande på svar från 88. Skickade kopior bekräftar avsändning, inte mottagande.",
+    "snapshot": "Av de 101 ledamöter vi först skrev till har 13 svarat. Vi väntar fortfarande på svar från 88. Vi publicerar 11 utdrag på estniska och 2 sammanfattningar av svar på uppföljningen den 7 december.",
+    "replyDisclosure": "Vi publicerar 11 utdrag på estniska och 2 sammanfattningar av svar på uppföljningen den 7 december.",
+    "summaries": {
+      "label": "Sammanfattning av svaret på frågan före jul",
+      "hanah-lahe": "Lahe sade att hon personligen stöder lagförslagets mål att sluta hålla värphöns i bur. Hon angav varken om hon stöder den föreslagna tidsfristen till 2035 eller hur hon skulle rösta.",
+      "vilja-toomast": "Toomast bekräftade att hon fortfarande stöder ett förbud mot att hålla värphöns i bur och vill att förslaget tas upp i plenum. Hon gjorde inga utfästelser om tidsfristen till 2035 eller hur hon skulle rösta."
+    }
+  },
+  "ja": {
+    "status": "議員101人のうち13人が回答 / 2026-12-16",
+    "verified": "初回の手紙101通（2026-11-05）、リマインダー96通（2026-11-10）、クリスマス前のフォローアップ90通（2026-12-07）。最初に問い合わせた議員101人のうち13人から回答があり、88人からはまだ回答がありません。送信済みコピーは送信を確認するもので、受信を証明するものではありません。",
+    "snapshot": "最初に問い合わせた議員101人のうち13人から回答があり、88人からはまだ回答がありません。エストニア語の原文からの抜粋11件と、12月7日の再質問に対する回答の要約2件を掲載しています。",
+    "replyDisclosure": "エストニア語の原文からの抜粋11件と、12月7日の再質問に対する回答の要約2件を掲載しています。",
+    "summaries": {
+      "label": "クリスマス前の再質問に対する回答の要約",
+      "hanah-lahe": "Lahe議員は、採卵鶏のケージ飼育を廃止するという法案の目的に個人として賛成だと述べた。提案されている2035年の期限に賛成かどうか、採決でどう投票するかについては明言しなかった。",
+      "vilja-toomast": "Toomast議員は、採卵鶏のケージ飼育の禁止を引き続き支持し、法案の本会議での審議を望んでいると述べた。2035年の期限への賛否や採決での投票については明言しなかった。"
+    }
+  },
+  "ko": {
+    "status": "의원 101명 중 13명 회신 / 2026-12-16",
+    "verified": "최초 서신 101건(2026-11-05), 알림 96건(2026-11-10), 성탄절 전 후속 문의 90건(2026-12-07). 처음 연락한 의원 101명 중 13명이 답했고 88명에게서는 아직 답을 받지 못했습니다. 발송 사본은 발송을 입증할 뿐 수신을 입증하지 않습니다.",
+    "snapshot": "처음 연락한 의원 101명 중 13명이 답했고 88명에게서는 아직 답을 받지 못했습니다. 에스토니아어 원문 발췌 11건과 12월 7일에 다시 보낸 질문에 대한 답변 요약 2건을 공개합니다.",
+    "replyDisclosure": "에스토니아어 원문 발췌 11건과 12월 7일에 다시 보낸 질문에 대한 답변 요약 2건을 공개합니다.",
+    "summaries": {
+      "label": "크리스마스 전 후속 질문에 대한 답변 요약",
+      "hanah-lahe": "Lahe 의원은 산란계의 케이지 사육을 폐지하려는 법안의 취지에 개인적으로 찬성한다고 밝혔다. 법안에서 제안한 2035년 기한에 찬성하는지, 표결에서 어떤 선택을 할지는 밝히지 않았다.",
+      "vilja-toomast": "Toomast 의원은 산란계의 케이지 사육 금지를 여전히 지지하며 법안이 본회의에 상정되기를 바란다고 밝혔다. 2035년 기한에 대한 입장이나 표결 의사는 밝히지 않았다."
+    }
+  },
+  "uk": {
+    "status": "Відповіли 13 зі 101 депутата / 2026-12-16",
+    "verified": "101 початковий лист (2026-11-05), 96 нагадувань (2026-11-10) і 90 передріздвяних повторних запитів (2026-12-07). Зі 101 депутата, до яких ми звернулися спочатку, відповіли 13. Від 88 відповіді ще немає. Копії підтверджують відправлення, а не отримання.",
+    "snapshot": "Зі 101 депутата, до яких ми звернулися спочатку, відповіли 13. Від 88 відповіді ще немає. Публікуємо 11 уривків естонською мовою та 2 стислих виклади відповідей на повторне звернення від 7 грудня.",
+    "replyDisclosure": "Публікуємо 11 уривків естонською мовою та 2 стислих виклади відповідей на повторне звернення від 7 грудня.",
+    "summaries": {
+      "label": "Стислий виклад відповіді на передріздвяне звернення",
+      "hanah-lahe": "Lahe сказала, що особисто підтримує мету законопроєкту припинити утримання курей-несучок у клітках. Вона не уточнила, чи підтримує запропонований термін до 2035 року та як би голосувала.",
+      "vilja-toomast": "Toomast підтвердила, що й далі підтримує заборону утримання курей-несучок у клітках і чекає на розгляд законопроєкту на пленарному засіданні. Вона не взяла на себе зобов’язань щодо терміну до 2035 року чи свого голосування."
+    }
+  },
+  "ru": {
+    "status": "Ответили 13 из 101 депутата / 2026-12-16",
+    "verified": "101 первоначальное письмо (2026-11-05), 96 напоминаний (2026-11-10) и 90 предрождественских повторных запросов (2026-12-07). Из 101 депутата, к которым мы обратились изначально, ответили 13. От 88 ответ пока не поступил. Копии подтверждают отправку, но не получение.",
+    "snapshot": "Из 101 депутата, к которым мы обратились изначально, ответили 13. От 88 ответ пока не поступил. Публикуем 11 отрывков на эстонском языке и 2 кратких пересказа ответов на повторное обращение от 7 декабря.",
+    "replyDisclosure": "Публикуем 11 отрывков на эстонском языке и 2 кратких пересказа ответов на повторное обращение от 7 декабря.",
+    "summaries": {
+      "label": "Краткое содержание ответа на предрождественское обращение",
+      "hanah-lahe": "Lahe сообщила, что лично поддерживает цель законопроекта — прекратить содержание кур-несушек в клетках. Она не уточнила, поддерживает ли предложенный срок до 2035 года и как бы проголосовала.",
+      "vilja-toomast": "Toomast подтвердила, что по-прежнему выступает за запрет содержания кур-несушек в клетках и ждёт рассмотрения законопроекта на пленарном заседании. Она не взяла на себя обязательств ни по сроку до 2035 года, ни по поводу голосования."
+    }
+  },
+  "nb": {
+    "status": "13 av 101 representanter har svart / 2026-12-16",
+    "verified": "101 første brev (2026-11-05), 96 påminnelser (2026-11-10) og 90 juleoppfølginger (2026-12-07). Av de 101 representantene vi først skrev til, har 13 svart. Vi venter fortsatt på svar fra 88. Sendte kopier bekrefter utsendelse, ikke mottak.",
+    "snapshot": "Av de 101 representantene vi først skrev til, har 13 svart. Vi venter fortsatt på svar fra 88. Vi publiserer 11 utdrag på estisk og 2 sammendrag av svar på oppfølgingen 7. desember.",
+    "replyDisclosure": "Vi publiserer 11 utdrag på estisk og 2 sammendrag av svar på oppfølgingen 7. desember.",
+    "summaries": {
+      "label": "Sammendrag av svaret på henvendelsen før jul",
+      "hanah-lahe": "Lahe sa at hun personlig støtter lovforslagets mål om å avvikle burhold av verpehøner. Hun sa ikke om hun støtter den foreslåtte fristen i 2035 eller hvordan hun ville stemme.",
+      "vilja-toomast": "Toomast bekreftet at hun fortsatt støtter et forbud mot burhold av verpehøner og ønsker at forslaget behandles i plenum. Hun forpliktet seg verken til fristen i 2035 eller til å stemme på en bestemt måte."
+    }
+  },
+  "tr": {
+    "status": "101 milletvekilinden 13’ü yanıt verdi / 2026-12-16",
+    "verified": "101 ilk mektup (2026-11-05), 96 hatırlatma (2026-11-10) ve 90 Noel öncesi takip mesajı (2026-12-07). İlk olarak yazdığımız 101 milletvekilinden 13’ü yanıt verdi. 88’inden henüz yanıt almadık. Gönderilen kopyalar gönderimi doğrular, teslim alındığını değil.",
+    "snapshot": "İlk olarak yazdığımız 101 milletvekilinden 13’ü yanıt verdi. 88’inden henüz yanıt almadık. Estonca 11 alıntı ile 7 Aralık’ta gönderdiğimiz takip mesajına verilen 2 yanıtın özetini yayımlıyoruz.",
+    "replyDisclosure": "Estonca 11 alıntı ile 7 Aralık’ta gönderdiğimiz takip mesajına verilen 2 yanıtın özetini yayımlıyoruz.",
+    "summaries": {
+      "label": "Noel öncesi takip mesajına verilen yanıtın özeti",
+      "hanah-lahe": "Lahe, yasa teklifinin yumurta tavuklarının kafeslerde yetiştirilmesine son verme hedefini kişisel olarak desteklediğini söyledi. Önerilen 2035 tarihini destekleyip desteklemediğini veya nasıl oy kullanacağını belirtmedi.",
+      "vilja-toomast": "Toomast, yumurta tavuklarının kafeslerde yetiştirilmesinin yasaklanmasını hâlâ desteklediğini ve teklifin genel kurula gelmesini beklediğini belirtti. 2035 tarihi veya nasıl oy kullanacağı konusunda taahhütte bulunmadı."
+    }
+  },
+  "zh-CN": {
+    "status": "101 名议员中有 13 名回复 / 2026-12-16",
+    "verified": "101封初次询问信（2026-11-05）、96封提醒信（2026-11-10）及90封圣诞节前跟进信（2026-12-07）。最初联系的 101 名议员中，13 名已回复，88 名尚未回复。已发送副本可证明发送，但不证明收件。",
+    "snapshot": "最初联系的 101 名议员中，13 名已回复，88 名尚未回复。我们公布了 11 封回信的爱沙尼亚语原文摘录，以及 12 月 7 日跟进信收到的 2 封回复的摘要。",
+    "replyDisclosure": "我们公布了 11 封回信的爱沙尼亚语原文摘录，以及 12 月 7 日跟进信收到的 2 封回复的摘要。",
+    "summaries": {
+      "label": "圣诞节前跟进信的回复摘要",
+      "hanah-lahe": "Lahe 表示，她个人支持法案终止蛋鸡笼养的目标。她没有说明是否支持提案中规定的 2035 年期限，也未表明会如何投票。",
+      "vilja-toomast": "Toomast 表示，她仍然支持禁止笼养蛋鸡，并希望法案能提交全体会议审议。她没有承诺支持提案中的 2035 年期限，也未表明会如何投票。"
+    }
+  },
+  "id": {
+    "status": "13 dari 101 anggota parlemen telah menjawab / 2026-12-16",
+    "verified": "101 surat awal (2026-11-05), 96 pengingat (2026-11-10), dan 90 tindak lanjut Natal (2026-12-07). Dari 101 anggota parlemen yang awalnya kami hubungi, 13 sudah menjawab. Kami masih menunggu jawaban dari 88 lainnya. Salinan terkirim membuktikan pengiriman, bukan penerimaan.",
+    "snapshot": "Dari 101 anggota parlemen yang awalnya kami hubungi, 13 sudah menjawab. Kami masih menunggu jawaban dari 88 lainnya. Kami menerbitkan 11 kutipan dalam bahasa Estonia dan 2 ringkasan jawaban atas surat lanjutan tertanggal 7 Desember.",
+    "replyDisclosure": "Kami menerbitkan 11 kutipan dalam bahasa Estonia dan 2 ringkasan jawaban atas surat lanjutan tertanggal 7 Desember.",
+    "summaries": {
+      "label": "Ringkasan jawaban atas surat lanjutan menjelang Natal",
+      "hanah-lahe": "Lahe mengatakan bahwa secara pribadi ia mendukung tujuan rancangan undang-undang untuk mengakhiri pemeliharaan ayam petelur dalam sangkar. Ia tidak menyebutkan apakah ia mendukung tenggat yang diusulkan untuk 2035 atau bagaimana ia akan memberikan suara.",
+      "vilja-toomast": "Toomast menegaskan bahwa ia tetap mendukung larangan memelihara ayam petelur dalam sangkar dan berharap rancangan undang-undang itu dibahas dalam sidang pleno. Ia tidak berkomitmen mengenai tenggat 2035 ataupun pilihan suaranya."
+    }
+  },
+  "vi": {
+    "status": "13 trong số 101 nghị sĩ đã trả lời / 2026-12-16",
+    "verified": "101 thư ban đầu (2026-11-05), 96 thư nhắc (2026-11-10) và 90 thư hỏi lại trước Giáng sinh (2026-12-07). Trong số 101 nghị sĩ được liên hệ ban đầu, 13 người đã trả lời. Chúng tôi vẫn chờ phản hồi từ 88 người còn lại. Bản sao thư gửi xác nhận việc gửi, không xác nhận đã nhận.",
+    "snapshot": "Trong số 101 nghị sĩ được liên hệ ban đầu, 13 người đã trả lời. Chúng tôi vẫn chờ phản hồi từ 88 người còn lại. Chúng tôi công bố 11 đoạn trích bằng tiếng Estonia và 2 bản tóm tắt các câu trả lời cho thư hỏi tiếp ngày 7 tháng 12.",
+    "replyDisclosure": "Chúng tôi công bố 11 đoạn trích bằng tiếng Estonia và 2 bản tóm tắt các câu trả lời cho thư hỏi tiếp ngày 7 tháng 12.",
+    "summaries": {
+      "label": "Tóm tắt phản hồi cho thư gửi trước Giáng sinh",
+      "hanah-lahe": "Bà Lahe cho biết cá nhân bà ủng hộ mục tiêu của dự luật là chấm dứt việc nuôi gà mái đẻ trong lồng. Bà không nói rõ liệu bà có ủng hộ thời hạn đề xuất vào năm 2035 hay sẽ bỏ phiếu thế nào.",
+      "vilja-toomast": "Bà Toomast xác nhận vẫn ủng hộ việc cấm nuôi gà mái đẻ trong lồng và mong dự luật được đưa ra thảo luận tại phiên toàn thể. Bà không đưa ra cam kết về thời hạn năm 2035 hay cách bà sẽ bỏ phiếu."
+    }
+  },
+  "ar": {
+    "status": "ردّ 13 من أصل 101 نائب / 2026-12-16",
+    "verified": "101 رسالة أولية (2026-11-05)، و96 تذكيرًا (2026-11-10)، و90 متابعة قبل عيد الميلاد (2026-12-07). من بين 101 نائب راسلناهم في البداية، ردّ 13 نائبًا ولم نتلقَّ بعد ردًا من 88 نائبًا. تثبت نسخ الرسائل الإرسال لا الاستلام.",
+    "snapshot": "من بين 101 نائب راسلناهم في البداية، ردّ 13 نائبًا ولم نتلقَّ بعد ردًا من 88 نائبًا. ننشر 11 مقتطفًا باللغة الإستونية وملخّصَي الردّين على رسالة المتابعة المؤرخة في 7 ديسمبر.",
+    "replyDisclosure": "ننشر 11 مقتطفًا باللغة الإستونية وملخّصَي الردّين على رسالة المتابعة المؤرخة في 7 ديسمبر.",
+    "summaries": {
+      "label": "ملخّص الرد على رسالة المتابعة قبل عيد الميلاد",
+      "hanah-lahe": "قالت لاهي إنها تؤيد شخصيًا هدف مشروع القانون المتمثل في إنهاء تربية الدجاج البيّاض في الأقفاص. ولم توضّح ما إذا كانت تؤيد الموعد المقترح في عام 2035 أو كيف ستصوّت.",
+      "vilja-toomast": "أكدت توماست أنها لا تزال تؤيد حظر تربية الدجاج البيّاض في الأقفاص وتتطلع إلى عرض مشروع القانون على الجلسة العامة. ولم تلتزم بموعد عام 2035 أو بطريقة تصويت محددة."
+    }
+  },
+  "hi": {
+    "status": "101 में से 13 सांसदों ने जवाब दिया / 2026-12-16",
+    "verified": "101 प्रारंभिक पत्र (2026-11-05), 96 अनुस्मारक (2026-11-10) और क्रिसमस से पहले 90 अनुवर्ती पत्र (2026-12-07)। जिन 101 सांसदों को हमने पहले पत्र लिखा था, उनमें से 13 ने जवाब दिया है। 88 के जवाब अभी नहीं मिले हैं। भेजी गई प्रतियाँ प्रेषण की पुष्टि करती हैं, प्राप्ति की नहीं।",
+    "snapshot": "जिन 101 सांसदों को हमने पहले पत्र लिखा था, उनमें से 13 ने जवाब दिया है। 88 के जवाब अभी नहीं मिले हैं। हम एस्टोनियाई भाषा में 11 मूल अंश और 7 दिसंबर को दोबारा भेजे गए पत्र के 2 जवाबों के सार प्रकाशित कर रहे हैं।",
+    "replyDisclosure": "हम एस्टोनियाई भाषा में 11 मूल अंश और 7 दिसंबर को दोबारा भेजे गए पत्र के 2 जवाबों के सार प्रकाशित कर रहे हैं।",
+    "summaries": {
+      "label": "क्रिसमस से पहले दोबारा भेजे गए पत्र के जवाब का सार",
+      "hanah-lahe": "लाहे ने कहा कि वे अंडे देने वाली मुर्गियों को पिंजरों में रखने की प्रथा खत्म करने के विधेयक के उद्देश्य का व्यक्तिगत रूप से समर्थन करती हैं। उन्होंने यह नहीं बताया कि वे 2035 की प्रस्तावित समय सीमा का समर्थन करती हैं या मतदान में क्या रुख अपनाएँगी।",
+      "vilja-toomast": "तोमास्त ने पुष्टि की कि वे अब भी अंडे देने वाली मुर्गियों को पिंजरों में रखने पर रोक का समर्थन करती हैं और चाहती हैं कि विधेयक सदन में पेश हो। उन्होंने 2035 की समय सीमा या अपने मत को लेकर कोई वादा नहीं किया।"
+    }
+  },
+  "pt-BR": {
+    "status": "13 dos 101 deputados responderam / 2026-12-16",
+    "verified": "101 cartas iniciais (2026-11-05), 96 lembretes (2026-11-10) e 90 contatos de acompanhamento de Natal (2026-12-07). Dos 101 deputados que contatamos inicialmente, 13 responderam. Ainda aguardamos a resposta de 88. As cópias comprovam o envio, não o recebimento.",
+    "snapshot": "Dos 101 deputados que contatamos inicialmente, 13 responderam. Ainda aguardamos a resposta de 88. Publicamos 11 trechos em estoniano e 2 resumos de respostas à mensagem de acompanhamento de 7 de dezembro.",
+    "replyDisclosure": "Publicamos 11 trechos em estoniano e 2 resumos de respostas à mensagem de acompanhamento de 7 de dezembro.",
+    "summaries": {
+      "label": "Resumo da resposta à mensagem enviada antes do Natal",
+      "hanah-lahe": "Lahe disse que apoia pessoalmente o objetivo do projeto de lei de acabar com a criação de galinhas poedeiras em gaiolas. Ela não informou se apoia o prazo proposto para 2035 nem como votaria.",
+      "vilja-toomast": "Toomast confirmou que continua a apoiar a proibição da criação de galinhas poedeiras em gaiolas e espera que o projeto chegue ao plenário. Ela não assumiu compromisso quanto ao prazo de 2035 nem quanto ao seu voto."
+    }
+  },
+  "es-419": {
+    "status": "Respondieron 13 de los 101 diputados / 2026-12-16",
+    "verified": "101 cartas iniciales (2026-11-05), 96 recordatorios (2026-11-10) y 90 consultas de seguimiento navideñas (2026-12-07). De los 101 diputados a quienes escribimos inicialmente, 13 respondieron. Aún esperamos la respuesta de 88. Las copias confirman el envío, no la recepción.",
+    "snapshot": "De los 101 diputados a quienes escribimos inicialmente, 13 respondieron. Aún esperamos la respuesta de 88. Publicamos 11 fragmentos en estonio y 2 resúmenes de las respuestas al mensaje de seguimiento del 7 de diciembre.",
+    "replyDisclosure": "Publicamos 11 fragmentos en estonio y 2 resúmenes de las respuestas al mensaje de seguimiento del 7 de diciembre.",
+    "summaries": {
+      "label": "Resumen de la respuesta al mensaje enviado antes de Navidad",
+      "hanah-lahe": "Lahe dijo que personalmente apoya el objetivo del proyecto de ley de poner fin a la cría de gallinas ponedoras en jaulas. No indicó si respalda el plazo propuesto para 2035 ni cómo votaría.",
+      "vilja-toomast": "Toomast confirmó que sigue apoyando la prohibición de criar gallinas ponedoras en jaulas y que espera que el proyecto se debata en el pleno. No se comprometió con el plazo de 2035 ni anticipó cómo votaría."
+    }
+  }
+}
