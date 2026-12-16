@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [Chickens, No Cages · Hanah Lahe’s 7 December response](chickens-no-cages/reply-lahe-2026-12-07.json) · [16 December count](../public/data/outreach-2026-12-16.json)
+
 - [Legislative watch](legislative-watch/README.md): 1092 SE agendikood and cage-hen bills 970 SE / 828 SE, with official source links and a shared monitoring protocol.
 - [Estonia’s agendikood](estonia-agendikood/README.md): attribution, authorization and service outcomes; proposal at first-reading stage, checked 10 December 2026.
 

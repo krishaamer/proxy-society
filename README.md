@@ -1,5 +1,7 @@
 # Proxy Society
 
+[Chickens, No Cages · 16 December](writing/chickens-no-cages/2026-12-16-replies.md) · [13 respondents from the original 101 MPs](public/data/outreach-2026-12-16.json)
+
 [Legislative watch](research/legislative-watch/README.md): two research tracks, three Riigikogu bills (1092 SE on AI agent identity and 970 SE / 828 SE on cage housing); source-verified baseline 10 December 2026.
 
 [8 December Chickens, No Cages website update](research/chickens-no-cages/website-update-2026-12-08.md): 90 Christmas follow-ups sent, 13 distinct respondents recorded, both cage-housing bills awaiting second reading.
