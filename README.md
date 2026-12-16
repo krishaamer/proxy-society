@@ -1,5 +1,7 @@
 # Proxy Society
 
+- [Would you pay an AI to protect you from another AI?](writing/delegation/agent-check.md) · 17 December 2026 · Current English working paper v1, AI-assisted draft · [Study protocol](research/agent-check/README.md) · [Interactive route source](app/%28en%29/research/agent-check/page.tsx)
+
 - [When the interface disappears, where does consent go?](writing/delegation/where-does-consent-go.md) · 16 December 2026 · English research note on delegated invitations and correction.
 
 [Chickens, No Cages · 16 December](writing/chickens-no-cages/2026-12-16-replies.md) · [13 respondents from the original 101 MPs](public/data/outreach-2026-12-16.json)

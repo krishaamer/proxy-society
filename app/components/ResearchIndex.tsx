@@ -1,4 +1,4 @@
-import { ConsentCaseLink, StewardshipCaseLink } from "./EnglishResearchLinks";
+import { AgentCheckLink, ConsentCaseLink, StewardshipCaseLink } from "./EnglishResearchLinks";
 import { localizedTree } from "../localization/render";
 import {getCatalog} from "../localization/catalogs";
 import {contentLocale, type ActiveLocale} from "../localization/locales";
@@ -107,7 +107,7 @@ export default function ResearchIndex({ locale }: { locale: Locale }) {
       </section>
       {locale === "en" && <AgentCodeCaseLink />}
       {locale === "en" && <StewardshipCaseLink />}
-      {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div><ConsentCaseLink /></>}
+      {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div><AgentCheckLink /><ConsentCaseLink /></>}
       <section className="section shell" aria-labelledby="research-foundations-heading">
         <div className="section-heading">
           <div><p className="section-kicker">02 / BACKGROUND & PRACTICE</p><h2 id="research-foundations-heading">{t.foundations}</h2></div>
