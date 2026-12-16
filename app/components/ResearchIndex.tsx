@@ -106,7 +106,7 @@ export default function ResearchIndex({ locale }: { locale: Locale }) {
       </section>
       {locale === "en" && <AgentCodeCaseLink />}
       {locale === "en" && <section className="section shell"><p className="section-kicker">CROSS-PROJECT RESEARCH / STABILITY 3000</p><Link href="/research/ecological-stewardship" className="research-track-card"><strong>Delegated ecological stewardship</strong><p>How can ecological commitments survive institutional turnover, delegation and changing technology?</p><span className="research-track-action">READ PROPOSITION ↗</span></Link></section>}
-      {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div></>}
+      {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div><div className="section shell"><Link className="research-track-card" href="/research/where-does-consent-go"><strong>When the interface disappears, where does consent go?</strong><p>A calendar invitation viewed from the recipient’s side.</p><span className="research-track-action">READ FIELD NOTE ↗</span></Link></div></>}
       <section className="section shell" aria-labelledby="research-foundations-heading">
         <div className="section-heading">
           <div><p className="section-kicker">02 / BACKGROUND & PRACTICE</p><h2 id="research-foundations-heading">{t.foundations}</h2></div>

@@ -1,5 +1,7 @@
 # Proxy Society research
 
+- [When the interface disappears, where does consent go?](../writing/delegation/where-does-consent-go.md) · 16 December 2026 · English research note on delegated invitations and correction.
+
 - [Chickens, No Cages · Hanah Lahe’s 7 December response](chickens-no-cages/reply-lahe-2026-12-07.json) · [16 December count](../public/data/outreach-2026-12-16.json)
 
 - [Legislative watch](legislative-watch/README.md): 1092 SE agendikood and cage-hen bills 970 SE / 828 SE, with official source links and a shared monitoring protocol.
