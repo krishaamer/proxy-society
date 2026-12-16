@@ -1,5 +1,7 @@
 # Proxy Society prepared writing
 
+- [When the interface disappears, where does consent go?](delegation/where-does-consent-go.md) · 16 December 2026 · English research note on delegated invitations and correction.
+
 - [Chickens, No Cages · 16 December reply summaries and register update](chickens-no-cages/2026-12-16-replies.md)
 
 - [Chickens, No Cages: December 8 website update in 38 editions](chickens-no-cages/2026-12-08-website-update.md)

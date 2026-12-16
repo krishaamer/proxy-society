@@ -1,5 +1,7 @@
 # Proxy Society
 
+- [When the interface disappears, where does consent go?](writing/delegation/where-does-consent-go.md) · 16 December 2026 · English research note on delegated invitations and correction.
+
 [Chickens, No Cages · 16 December](writing/chickens-no-cages/2026-12-16-replies.md) · [13 respondents from the original 101 MPs](public/data/outreach-2026-12-16.json)
 
 [Legislative watch](research/legislative-watch/README.md): two research tracks, three Riigikogu bills (1092 SE on AI agent identity and 970 SE / 828 SE on cage housing); source-verified baseline 10 December 2026.

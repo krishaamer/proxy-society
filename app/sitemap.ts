@@ -2,12 +2,13 @@ import type {MetadataRoute} from "next";
 import {translatedPaths,localesForPath,localePath,pageAlternates} from "./localization/locales";
 
 export default function sitemap():MetadataRoute.Sitemap {
-  const paths = [...translatedPaths, "/research/delegating-a-reschedule", "/research/a-conversation-i-didnt-know-i-was-having", "/research/ecological-stewardship", "/research/agent-code"];
+  const consent = "/research/where-does-consent-go";
+  const paths = [consent, ...translatedPaths, "/research/delegating-a-reschedule", "/research/a-conversation-i-didnt-know-i-was-having", "/research/ecological-stewardship", "/research/agent-code"];
   return paths.flatMap(path=>localesForPath(path).map(locale=>({
-    url:(path==="/research/agent-code"||path==="/research/ecological-stewardship"?"https://www.proxysociety.org":"https://proxysociety.org")+localePath(locale,path),
-    lastModified:new Date(path==="/research/agent-code"?"2026-12-10":path==="/research/ecological-stewardship"?"2026-12-07":path==="/research/a-conversation-i-didnt-know-i-was-having"?"2026-12-07":path==="/research/delegating-a-reschedule"?"2026-11-25":"2026-11-05"),
+    url:(path===consent||path==="/research/agent-code"||path==="/research/ecological-stewardship"?"https://www.proxysociety.org":"https://proxysociety.org")+localePath(locale,path),
+    lastModified:new Date(path===consent?"2026-12-16":path==="/research/agent-code"?"2026-12-10":path==="/research/ecological-stewardship"?"2026-12-07":path==="/research/a-conversation-i-didnt-know-i-was-having"?"2026-12-07":path==="/research/delegating-a-reschedule"?"2026-11-25":"2026-11-05"),
     changeFrequency:path.endsWith("/rights")?"yearly" as const:"monthly" as const,
     priority:path==="/"?1:path.endsWith("/rights")?0.5:0.8,
-    alternates:{languages:path==="/research/agent-code"||path==="/research/ecological-stewardship"?{en:"https://www.proxysociety.org"+path,"x-default":"https://www.proxysociety.org"+path}:pageAlternates(path,locale).languages},
+    alternates:{languages:path===consent||path==="/research/agent-code"||path==="/research/ecological-stewardship"?{en:"https://www.proxysociety.org"+path,"x-default":"https://www.proxysociety.org"+path}:pageAlternates(path,locale).languages},
   })));
 }
