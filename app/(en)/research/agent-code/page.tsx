@@ -8,14 +8,14 @@ const title = "Who did the agent act for?";
 const description = "Estonia’s proposed agendikood and what laws around the world say about attribution, authorization and correction.";
 const url = "https://www.proxysociety.org" + path;
 const bill = "https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/";
-const schedule = "https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-14-20-detsembrini-2/";
+const firstReadingVideo = "https://www.youtube.com/watch?v=t5rhXaXkxxY&t=15026s";
 const draft = "https://adr-docs.karlerss.com/4ergekqRJJnkjOOAiuNOPWGqQmG1AESB/Eeln%C3%B5u.pdf";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url, languages: { en: url, "x-default": url } },
-  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-12" },
+  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-17" },
 };
 
 type Comparison = {
@@ -256,7 +256,7 @@ export default function AgentCodeResearch() {
           <aside className={styles.caseCard} aria-label="Estonia’s bill at a glance">
             <span className={styles.eyebrow}>Estonia / 1092 SE</span>
             <p>The proposal would link a software-mediated action to a person. It explicitly says the code does not prove authorization.</p>
-            <dl><div><dt>Status</dt><dd>First reading listed for 16 December; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-12">12 December 2026</time></dd></div></dl>
+            <dl><div><dt>Status</dt><dd>First reading completed; second-reading stage; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-17">17 December 2026</time></dd></div></dl>
           </aside>
         </div>
         <div className={styles.byline}><span>Proxy Society research · Developed with AI assistance</span><span>English</span></div>
@@ -279,7 +279,7 @@ export default function AgentCodeResearch() {
           </section>
           <section id="first-reading" aria-labelledby="first-reading-heading">
             <h2 id="first-reading-heading">A question for MPs</h2>
-            <p>The Riigikogu’s <a href={schedule}>11 December advance schedule</a> lists 1092 SE for first reading on <time dateTime="2026-12-16">16 December 2026</time>. The sitting starts at 14:00 Tallinn time; that is not a time slot for this bill. The weekly agenda is due for approval on 14 December. The first reading has not taken place.</p>
+            <p>1092 SE completed its <a href={firstReadingVideo}>first reading</a> on <time dateTime="2026-12-16">16 December 2026</time>. The <a href={bill}>Riigikogu dossier</a> lists it at the second-reading stage, not as law. The amendment deadline is <time dateTime="2027-01-04T16:00:00+02:00">4 January 2027 at 16:00 Tallinn time</time> (14:00 UTC). A second-reading sitting date is not listed.</p>
             <p>In the <a href="https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/54073131-630c-4bf0-95ec-970c53f0b27a/">23 November committee discussion</a>, Pipi-Liis Siemann asked how to establish who used an agent and who was responsible after misuse. Minister Liina Vahtras described controls to prevent or stop misuse. Her reply there did not identify a process for correcting an action already completed.</p>
             <p>Say you allow an assistant to check available appointments in a public service, but it books one. Under the proposal, the code can link that booking to you without showing you gave permission to book.</p>
             <p><strong>If an agent exceeds its authorization and the action is attributed to the person under 1092 SE, what evidence must the public service provide so the person can challenge it, and who is responsible for correcting the record?</strong></p>
