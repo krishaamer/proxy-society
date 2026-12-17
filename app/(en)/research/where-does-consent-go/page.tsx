@@ -33,6 +33,7 @@ export default function Consent() {
           <a href="#mandate">The mandate</a>
           <a href="#correction">The correction</a>
           <a href="#series">The experiment</a>
+          <a href="#december-17-update">17 December update</a>
         </nav>
         <article className={styles.prose}>
           <section id="recipient">
@@ -59,6 +60,13 @@ export default function Consent() {
             <p><a href="https://design.haam.co/disappearing-interface">01 / HAAM Design · Compare three interfaces</a></p>
             <p><a href="https://www.rawdrafts.xyz/blog/the-disappearing-interface">02 / RawDrafts · The more AI can do, the less interface it seems to need</a></p>
             <p>Continue with <Link href="/research/delegating-a-reschedule">Delegating a reschedule</Link>.</p>
+          </section>
+          <section id="december-17-update" aria-labelledby="december-17-title">
+            <h2 id="december-17-title"><time dateTime="2026-12-17">17 December 2026</time>: Who can finish the correction?</h2>
+            <p>OpenAI’s <a href="https://openai.com/products/release-notes/?category=codex">14 December release notes</a> describe bringing Chat and Work together. Its <a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits">shared-usage documentation</a> separately describes plan-dependent allowances that can cover deeper reasoning and Codex work, including a turn automatically routed to deeper reasoning. Ordinary Instant text is exempt. These are product rules, not evidence that any particular calendar action stops or that most users encounter a limit.</p>
+            <p>Return to Alex. Suppose the sender authorized a correction, but the assistant paused before it could verify delivery. A record saying “correction requested” is accurate. A record saying “corrected” is not. The sender needs a checkpoint that distinguishes the authorized action, what was attempted, what reached Alex, and who can take over. Alex needs a reliable meeting status and a route to challenge it, not details about the sender’s usage allowance.</p>
+            <p>That suggests a design test: exhaust capacity immediately before an external action, immediately after it, and while verifying its result. Check that the recipient never sees an unverified outcome as final and that resuming never repeats a send. Preserve a manual correction route. Protected capacity may help finish work, but it does not extend an expired mandate or prove that another system applied the correction.</p>
+            <p>The <a href="https://design.haam.co/disappearing-interface">HAAM Design case study and experiment</a> examine how allocation affects the person delegating. This companion asks whether the people affected can still establish what happened and correct it.</p>
           </section>
         </article>
       </div>
