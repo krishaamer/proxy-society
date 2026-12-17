@@ -9,3 +9,5 @@ Research question: Can both parties establish the scope of delegation and obtain
 ## 17 December 2026 update
 
 The English route now adds a dated section without revising the v1 manuscript. It separates authority from practical capacity to correct an external action and specifies three pause points for a recovery test. Sources: [OpenAI’s 14 December release notes](https://openai.com/products/release-notes/?category=codex) and [shared-usage documentation](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits), accessed 17 December 2026. The test is a design proposal, not observed product behavior or a legal conclusion.
+
+The [pricing example](https://design.haam.co/disappearing-interface#effective-price) holds a fictional $20 subscription fixed: eight verified corrections cost $2.50 each versus $5 at four, before any top-ups or remediation time and with the full fee allocated to the comparable outcomes. This is not a plan price or usage estimate. A staffed correction or appeal route should not depend on the affected person purchasing usage.
