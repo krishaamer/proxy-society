@@ -1,6 +1,6 @@
 # Estonia’s agendikood: attributing action is not proving permission
 
-**Policy case, checked 10 December 2026.** Estonia’s government introduced [bill 1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) on 16 November 2026. The Riigikogu records it as sent for first reading; the proposal has not been enacted or launched. It would amend the Public Information Act and is separate from Estonia’s implementation of the EU AI Act.
+**Estonian legislative status checked 17 December 2026.** Estonia’s government introduced [bill 1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) on 16 November 2026. [First reading](<https://www.youtube.com/watch?v=t5rhXaXkxxY&t=15026s>) was completed on 16 December. The dossier lists the second-reading stage and an amendment deadline of 4 January 2027 at 16:00 Tallinn (14:00 UTC). The proposal has not been enacted or launched. It would amend the Public Information Act and is separate from Estonia’s implementation of the EU AI Act.
 
 ## What the bill actually proposes
 
@@ -24,7 +24,7 @@ If the system attributes an act to a person, **what evidence can that person or 
 
 Compare with [Delegating a reschedule](../delegated-rescheduling/README.md) and [Delegated academic correspondence](../delegated-academic-correspondence/README.md). These design comparisons are not provisions of 1092 SE.
 
-**Watch next:** first-reading record, changes to the attribution and authorization clauses, and any published RIA criteria or pilot showing how a resident can inspect, dispute, or correct an attributed act.
+**Watch next:** publication of a first-reading transcript and committee materials, changes to the attribution and authorization clauses, and any published RIA criteria or pilot showing how a resident can inspect, dispute, or correct an attributed act.
 
 ## International comparison checked 10 December 2026
 
