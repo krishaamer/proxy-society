@@ -4,12 +4,14 @@ import { localizedTree, translatedObject } from "../localization/render";
 import { sourceLocale, type ActiveLocale } from "../localization/locales";
 import coverage from "../../research/chickens-no-cages/public-responses-2026-11-21.json";
 import ministryReply from "../../research/chickens-no-cages/ministry-reply-2026-12-02.json";
+import fundingUpdate from "../../writing/chickens-no-cages/2026-12-18-funding-localization.json";
 import ptaInspections from "../../public/data/pta-inspections-2025-2026.json";
 import styles from "./ChickenOutreachTracker.module.css";
 
 export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale }) {
   const catalog = getCatalog(locale, "civic");
   const t = translatedObject(chickenCampaignCopy[sourceLocale(locale)], catalog);
+  const funding = locale === "en" || locale === "et" || locale === "zh-TW" ? fundingUpdate.copy[locale] : null;
   const labels = {
     official: t.coverageOfficialLabel,
     media: t.coverageMediaLabel,
@@ -26,11 +28,22 @@ export default function ChickenPublicCoverage({ locale }: { locale: ActiveLocale
   return localizedTree((
     <section className={styles.publicCoverage} id="public-coverage" aria-labelledby="public-coverage-heading">
       <div className={styles.coverageHeading}>
-        <p className={styles.kicker}>{t.coverageChecked}: <time dateTime={ptaInspections.checkedAt}>{ptaInspections.checkedAt}</time></p>
+        <p className={styles.kicker}>{t.coverageChecked}: <time dateTime={funding ? fundingUpdate.date : ptaInspections.checkedAt}>{funding ? fundingUpdate.date : ptaInspections.checkedAt}</time></p>
         <h3 id="public-coverage-heading">{t.coverageTitle}</h3>
         <p>{t.coverageIntro}</p>
       </div>
       <div className={styles.coverageGrid}>
+        {funding && (
+          <article className={`${styles.researchRecord} ${styles.coverageCard}`} aria-labelledby="cage-free-funding-update">
+            <p className={styles.coverageMeta}>
+              <span>{labels.official}</span>
+              <time dateTime={fundingUpdate.date}>{fundingUpdate.date}</time>
+            </p>
+            <h4 id="cage-free-funding-update">{funding.title}</h4>
+            <p>{funding.current}</p>
+            <p>{funding.next}</p>
+          </article>
+        )}
         {items.map(item => {
           const source = sources.get(item.sourceId)!;
           const title = t[item.titleKey as keyof typeof t];
