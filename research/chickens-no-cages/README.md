@@ -8,6 +8,8 @@
 
 - [PTA poultry inspection figures, 2025 and 2026 to date](pta-inspections-2026-12-03.md) · [Structured figures](../../public/data/pta-inspections-2025-2026.json)
 
+- [18 December ministry follow-up on cage-free conversion funding](update-2026-12-18.md)
+
 - [2 December ministry reply and open grant question](update-2026-12-02.md) · [Source record](ministry-reply-2026-12-02.json)
 
 - [21 November review](update-2026-11-21.md) · [Eleven verified MP replies](replies-2026-11-21.json) · [Public coverage and funding guidance](public-responses-2026-11-21.json)
