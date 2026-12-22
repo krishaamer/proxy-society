@@ -4,11 +4,11 @@
 
 ## Tracked bills
 
-Status verified against the official Riigikogu dockets on 10 December 2026.
+1092 SE checked on 17 December 2026; other entries retain the 10 December 2026 docket check.
 
 | Bill | Research track | Introduced | Current parliamentary status | Lead committee |
 | --- | --- | --- | --- | --- |
-| [1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) | [AI agent identity and accountable delegation](../estonia-agendikood/README.md) | 16 November 2026 | Sent to first reading (Saadetud esimesele lugemisele) | Constitutional Committee (Põhiseaduskomisjon) |
+| [1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) | [AI agent identity and accountable delegation](../estonia-agendikood/README.md) | 16 November 2026 | First reading completed 16 December; second-reading stage. Amendments due 4 January 2027 at 16:00 Tallinn (14:00 UTC). | Constitutional Committee (Põhiseaduskomisjon) |
 | [970 SE](https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/) | [Chickens, No Cages](../chickens-no-cages/README.md) | 17 June 2026 | First reading completed; second-reading stage | Rural Affairs Committee (Maaelukomisjon) |
 | [828 SE](https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/) | [Chickens, No Cages](../chickens-no-cages/README.md) | 19 February 2026 | First reading completed; second-reading stage | Rural Affairs Committee (Maaelukomisjon) |
 
