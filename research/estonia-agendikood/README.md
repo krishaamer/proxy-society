@@ -1,6 +1,6 @@
 # Estonia’s agendikood: attributing action is not proving permission
 
-**Policy case, checked 10 December 2026.** Estonia’s government introduced [bill 1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) on 16 November 2026. The Riigikogu records it as sent for first reading; the proposal has not been enacted or launched. It would amend the Public Information Act and is separate from Estonia’s implementation of the EU AI Act.
+**Estonian legislative status checked 22 December 2026.** Estonia’s government introduced [bill 1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) on 16 November 2026. The first reading was completed on 16 December 2026. The official dossier lists the second-reading stage and an amendment deadline of 4 January 2027 at 16:00 Tallinn (14:00 UTC), with no second reading date or adopted amendment listed on 22 December. The proposal has not been enacted or launched. It would amend the Public Information Act and is separate from Estonia’s implementation of the EU AI Act.
 
 ## What the bill actually proposes
 
@@ -24,7 +24,19 @@ If the system attributes an act to a person, **what evidence can that person or 
 
 Compare with [Delegating a reschedule](../delegated-rescheduling/README.md) and [Delegated academic correspondence](../delegated-academic-correspondence/README.md). These design comparisons are not provisions of 1092 SE.
 
-**Watch next:** first-reading record, changes to the attribution and authorization clauses, and any published RIA criteria or pilot showing how a resident can inspect, dispute, or correct an attributed act.
+**Watch next:** committee consideration of opinions, actual amendment texts, changes to attribution and authorization, and any published RIA criteria or pilot showing how a resident can inspect, dispute, or correct an attributed act.
+
+## External opinion, registered 21 December 2026
+
+[DigitalTrade4.EU's submission](https://api.riigikogu.ee/api/files/4cedbfef-0f11-43af-b08b-cd97747f4e12/download) (reference 1-1/15-1092/3; [official register](https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/f754ee20-be7c-4cd8-bf7b-2915c3b5ae56/), checked 22 December) proposes 15 changes to § 43¹¹. It is an external opinion, not parliamentary amendment text or adopted law. The separate December 17 opinion is restricted; we do not infer its contents.
+
+- Table 1, rows 2–3: a rebuttable attribution presumption based on evidenced checks; the code alone would not prove consent, authority or a binding transaction.
+- Rows 4 and 12–14: code and individual agent link management, immediate suspension and correction; separate active codes where role separation justifies them. Row 10 suggests service-specific identifiers.
+- Rows 9 and 11: additional mandate verification before serious/hard-to-reverse actions; first-contact disclosure for autonomous negotiation and access to authority evidence for consequential acts.
+- Row 5: action-linked check evidence in state information systems, access to the evidence, review of attribution, correction of errors and explanation of appeal options. Section 3.2 distinguishes the service's execution decision, issuer correction of code/link errors, and mandate owner correction of authority data.
+- Sections 2.4 and 6: RIA is preferred conditionally, subject to assessed costs, funding and independent oversight. The text calls for a common trust/interoperability framework and testing before requiring it in the state information system.
+
+**Research implication:** the opinion substantially overlaps with the existing three-record distinction. It does not establish a general right to reverse every completed act. The revised MP question targets the actual action: if an assistant checked availability but then booked without authorization, what evidence must the service provide and who can correct the booking itself, not only its attribution? This is a question for legislators, not an assertion of existing rights.
 
 ## International comparison checked 10 December 2026
 

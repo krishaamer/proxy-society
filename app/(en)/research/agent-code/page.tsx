@@ -8,14 +8,15 @@ const title = "Who did the agent act for?";
 const description = "Estonia’s proposed agendikood and what laws around the world say about attribution, authorization and correction.";
 const url = "https://www.proxysociety.org" + path;
 const bill = "https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/";
-const schedule = "https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-14-20-detsembrini-2/";
+const firstReadingVideo = "https://www.youtube.com/watch?v=t5rhXaXkxxY&t=15026s";
+const opinion = "https://api.riigikogu.ee/api/files/4cedbfef-0f11-43af-b08b-cd97747f4e12/download";
 const draft = "https://adr-docs.karlerss.com/4ergekqRJJnkjOOAiuNOPWGqQmG1AESB/Eeln%C3%B5u.pdf";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url, languages: { en: url, "x-default": url } },
-  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-12" },
+  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-22" },
 };
 
 type Comparison = {
@@ -256,7 +257,7 @@ export default function AgentCodeResearch() {
           <aside className={styles.caseCard} aria-label="Estonia’s bill at a glance">
             <span className={styles.eyebrow}>Estonia / 1092 SE</span>
             <p>The proposal would link a software-mediated action to a person. It explicitly says the code does not prove authorization.</p>
-            <dl><div><dt>Status</dt><dd>First reading listed for 16 December; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-12">12 December 2026</time></dd></div></dl>
+            <dl><div><dt>Status</dt><dd>First reading completed; second-reading stage; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-22">22 December 2026</time></dd></div></dl>
           </aside>
         </div>
         <div className={styles.byline}><span>Proxy Society research · Developed with AI assistance</span><span>English</span></div>
@@ -268,7 +269,7 @@ export default function AgentCodeResearch() {
       <div className={`${styles.articleLayout} shell`}>
         <nav className={styles.contents} aria-label="On this page">
           <span className={styles.eyebrow}>On this page</span>
-          <ol><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#authority-and-redress">Authority and redress</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
+          <ol><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#december-opinion">21 December opinion</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#authority-and-redress">Authority and redress</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
         </nav>
         <article className={styles.prose}>
           <section id="estonia" aria-labelledby="estonia-heading">
@@ -279,12 +280,26 @@ export default function AgentCodeResearch() {
           </section>
           <section id="first-reading" aria-labelledby="first-reading-heading">
             <h2 id="first-reading-heading">A question for MPs</h2>
-            <p>The Riigikogu’s <a href={schedule}>11 December advance schedule</a> lists 1092 SE for first reading on <time dateTime="2026-12-16">16 December 2026</time>. The sitting starts at 14:00 Tallinn time; that is not a time slot for this bill. The weekly agenda is due for approval on 14 December. The first reading has not taken place.</p>
+            <p>1092 SE completed its <a href={firstReadingVideo}>first reading</a> on <time dateTime="2026-12-16">16 December 2026</time>. The <a href={bill}>Riigikogu dossier</a> lists it at the second-reading stage, not as law. The amendment deadline is <time dateTime="2027-01-04T16:00:00+02:00">4 January 2027 at 16:00 Tallinn time</time> (14:00 UTC). No second-reading sitting date or adopted amendment was listed on 22 December.</p>
             <p>In the <a href="https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/54073131-630c-4bf0-95ec-970c53f0b27a/">23 November committee discussion</a>, Pipi-Liis Siemann asked how to establish who used an agent and who was responsible after misuse. Minister Liina Vahtras described controls to prevent or stop misuse. Her reply there did not identify a process for correcting an action already completed.</p>
             <p>Say you allow an assistant to check available appointments in a public service, but it books one. Under the proposal, the code can link that booking to you without showing you gave permission to book.</p>
-            <p><strong>If an agent exceeds its authorization and the action is attributed to the person under 1092 SE, what evidence must the public service provide so the person can challenge it, and who is responsible for correcting the record?</strong></p>
-            <p lang="et">Kui tehisaruagent ületab talle antud volitust ja 1092 SE järgi loetakse toiming inimese tehtuks, millised tõendid peab avaliku teenuse osutaja inimesele vaidlustamiseks andma ja kes vastutab kande parandamise eest?</p>
+            <p><strong>If an agent books an appointment when it was only authorized to check availability, what evidence must the public service provide to resolve the dispute, and who can correct the booking itself rather than only the attribution record?</strong></p>
+            <p lang="et">Kui tehisaruagent broneerib aja, kuigi talle anti volitus üksnes vabade aegade kontrollimiseks, millised tõendid peab avaliku teenuse osutaja vaidluse lahendamiseks esitama ning kes saab parandada broneeringut ennast, mitte ainult toimingu omistamise kannet?</p>
             <p>A useful answer would identify what the service recorded about the permission and the action, whether the person can see that evidence, and where they can go if the records disagree. These are questions for lawmakers, not requirements in the draft.</p>
+          </section>
+          <section id="december-opinion" aria-labelledby="december-opinion-heading">
+            <h2 id="december-opinion-heading">A proposal for safeguards</h2>
+            <p><time dateTime="2026-12-21">21 December 2026</time> · External opinion, not adopted text.</p>
+            <p>DigitalTrade4.EU submitted <a href={opinion}>15 proposed changes to 1092 SE (PDF)</a>, registered as 1-1/15-1092/3. It supports the code in principle, while asking the legislature to define who issues it, how the link to a person and software is verified, and how errors can be challenged. The opinion makes several distinctions that matter for our appointment example.</p>
+            <ul>
+              <li><strong>Attribution.</strong> Rows 2 and 3 propose a rebuttable presumption after the party relying on attribution establishes the required checks. A valid link would not, by itself, establish consent, representation or a binding transaction.</li>
+              <li><strong>Scope and disclosure.</strong> Rows 9 and 11 propose an additional permission check before high-risk or hard-to-reverse actions, and notification at the first contact when an agent acts independently for someone. A recipient must be able to check the scope of authority in significant cases.</li>
+              <li><strong>Visibility and revocation.</strong> Rows 4, 12–14 propose separate management of the person's code and individual agent links, with the option of multiple codes for distinct roles if needed. Row 10 proposes service-specific identifiers to limit cross-service linking.</li>
+              <li><strong>Review.</strong> Row 5 proposes a check record linked to the action, access to the recorded evidence, and a route to challenge attribution in the state information system. The service would correct errors and explain its decision and the available appeal route.</li>
+            </ul>
+            <p>The opinion also favors RIA as an initial issuer only if impact assessment, funding and independent oversight support that model. It calls for an interoperability framework and tests before the code becomes mandatory in state-system actions. Neither an issuer decision nor a deployment is established by this submission.</p>
+            <p>These proposals reinforce the distinction between attribution, authority and outcome. They do not create an unconditional right to undo an action. A person might correct the identity link or revoke the agent's authority and still need the receiving service to restore a lost appointment. The research question is how the receiving service's authoritative outcome and correction procedure are made visible, without treating an agent's own statement as proof.</p>
+            <p><a href="https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/f754ee20-be7c-4cd8-bf7b-2915c3b5ae56/">Riigikogu document register (21 December)</a> · <a href={opinion}>Full opinion, table 1 and sections 2.4 and 3.2</a>. Checked 22 December 2026.</p>
           </section>
           <section id="world" aria-labelledby="world-heading">
             <h2 id="world-heading">Comparisons around the world</h2>

@@ -1,6 +1,6 @@
 # Who did the agent act for?
 
-**Status:** English public research article authorized 10 December 2026. The authoritative rendered copy is [the page source](../../app/(en)/research/agent-code/page.tsx). The [public route](https://www.proxysociety.org/research/agent-code) is tracked separately from legislative status.
+**Status:** English public research article authorized 10 December 2026; updated 22 December 2026 at the user's request to incorporate the first-reading outcome and DigitalTrade4.EU's 21 December external opinion, with a revised bilingual question about correction of the actual outcome. The dated update does not alter the original publication date. The authoritative rendered copy is [the page source](../../app/(en)/research/agent-code/page.tsx). The [public route](https://www.proxysociety.org/research/agent-code) is tracked separately from legislative status.
 
 **Evidence and policy status:** [Estonia’s agent-code research record](../../research/estonia-agendikood/README.md) preserves the dated comparison between attribution, authority and outcome. This is a policy comparison, not an observed deployment or legal advice.
 
