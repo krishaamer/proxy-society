@@ -1,5 +1,21 @@
 [
   {
+    "id": "missing-work-counter-evidence-review",
+    "date": "2026-12-24",
+    "project": "MISSING",
+    "title": "Counter-evidence across 13 company screens and verified review boundaries",
+    "href": "/projects/missing-work#research-heading",
+    "localizedRoutes": true,
+    "et": {
+      "project": "MISSING",
+      "title": "Vastutõendid 13 ettevõtte vaatluses ja kontrollitud ülevaatuse piirid"
+    },
+    "zh-TW": {
+      "project": "MISSING",
+      "title": "13 家企業公開檢視中的反證與已驗證的審查邊界"
+    }
+  },
+  {
     "id": "algorithmic-work-bolt-manila",
     "date": "2026-12-24",
     "project": "Labour / human agency",
