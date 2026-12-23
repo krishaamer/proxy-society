@@ -8,3 +8,5 @@ Connect to Humanity's Backlog for fair compensation, acceptance and appeals; MIS
 
 
 23 December field-evidence revision: the presentation's six proposed rights and AI hiring discussion prompt frame the distinction between review after a decision and participation before system change. See the field-evidence update in the source register. No raw private correspondence, media, or unverified legal claims are included.
+
+23 December UTC second revision (staged): extend the Jeju notes with the actual Bolt driver suspension guidance, historical Tallinn worker interviews, official survey measures and the Fairwork Philippines/Grab assessment. Anthology and the Book Stop are distinct case material for the conditions of civic participation rather than evidence of platform employment or a partnership. Introduce a proposed decision-review-remedy sequence; original participant interviews have not been conducted. Photographs awaiting editorial review; no personal records used in public code.

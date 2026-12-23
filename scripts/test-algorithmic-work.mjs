@@ -29,10 +29,13 @@ try{
    const link=page.locator('a[href="/research/algorithmic-work"]').first();
    await link.click();await page.waitForURL(base+"/research/algorithmic-work");
    assert.equal(new URL(page.url()).pathname,"/research/algorithmic-work");
-   assert.equal(await page.locator("article h2").count(),6);
+   assert.equal(await page.locator("article h2").count(),8);
    assert.equal(await page.locator("#jeju-field-note").count(),1);
+   assert.equal(await page.locator("#bolt-flow-caption").count(),1);
+   assert.equal(await page.locator('article a[href="https://bolt.eu/en-ee/support/articles/115002925114/"]').count(),1);
+   assert.equal(await page.locator('article a[href="https://fairwork.oii.ox.ac.uk/en/ratings/platforms/philippines-grabfood-express/?y=2025"]').count(),1);
    assert.equal(await page.locator('article a[href="/research/agent-code#jeju-delegation"]').count(),1);
-   for(const id of ["work","estonia","korea","jeju","design","projects"])assert.equal(await page.locator("#"+id).count(),1);
+   for(const id of ["work","estonia","bolt","korea","jeju","manila","design","projects"])assert.equal(await page.locator("#"+id).count(),1);
    assert(await page.locator('main').evaluate(el=>el.scrollWidth<=el.clientWidth+1),"article overflow");
    const axe=await new AxeBuilder({page}).include("article").withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze();assert.deepEqual(axe.violations.map(v=>[v.id,v.nodes.map(n=>n.target)]),[]);
    await page.locator('article a[href="/projects/humanitys-backlog"]').click();await page.waitForURL(base+"/projects/humanitys-backlog");

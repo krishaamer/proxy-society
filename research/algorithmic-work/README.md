@@ -31,3 +31,26 @@ The 10 December event was documented in a private field archive of three short v
 - IMG_8245 (16:49 KST): unnamed audience member asks about citizen rights and Korean AI Basic Act Articles 34–35. Speaker's characterization and apparent mistaken commencement month are not treated as legal findings. IMG_8246–8247 contain the moderator's restatement and partial reply on delegated agents (see agent-code record). No observed platform decision or participant outcome.
 
 Under EU Directive 2024/2831, keep individual review of decisions (Art. 11) separate from information and consultation before relevant system changes (Art. 13). Evaluate who learns of the change in time, how they can object and whether the feedback affects what is ultimately deployed. The design proposal does not assert a universal duty in every workplace.
+
+
+## Bolt, Tallinn and the Philippines: evidence expansion (23 December 2026 UTC)
+
+| Source | Evidence and limitations |
+|---|---|
+| [Bolt Estonia driver suspension help](https://bolt.eu/en-ee/support/articles/115002925114/), checked 23 December | Company describes account status, reasons, temporary timeline, human pre-review for excessive declines in EU, and one support appeal for that case. Verification and conduct have different appeal rules. Not an authenticated driver UI test, measured appeal time, outcome or compliance determination. |
+| [1003 SE docket](https://www.riigikogu.ee/tegevus/dokumendiregister/toimik/0c85c27e-1bcd-4edc-a4fb-32a66893b1f3/), checked 23 December | Submissions listed: Wolt 20 Oct, Estonian Trade Union Confederation 22 Oct, Bolt 23 Oct, employers 26 Oct 2026. Content not yet independently reviewed; no attribution of lobbying positions. |
+| [Unt, Kall, Roosalu & Ojamäe (2024), *Perceiving Platform Work as Decent Work?*](https://doi.org/10.1007/978-3-031-49147-4_13), 29 Feb | Qualitative evidence: 15 individual interviews Nov 2019–Mar 2020, four-person focus group Nov 2020 (Uber/Bolt and Airbnb), self-selection and demographic imbalance. Pricing/rating opacity and constrained worker voice reported; some workers valued flexibility. Historic perceptions, no current prevalence or causal measure. |
+| [Foresight Centre, situation of platform workers](https://arenguseire.ee/raportid/platvormitoo-tegijate-olukord-eestis/), 13 Dec 2025 | Interim research: roughly a quarter of surveyed taxi/courier workers over 50 hours/week; 14% of responding regular platform workers lacked health insurance; 32% had unemployment insurance. Different denominators; do not extrapolate to Bolt specifically or infer algorithmic causation. |
+| [Fairwork Philippines 2025](https://fair.work/en/fw/publications/fairwork-philippines-2025/) and [GrabFood/Express country assessment](https://fairwork.oii.ox.ac.uk/en/ratings/platforms/philippines-grabfood-express/?y=2025), checked 23 Dec 2026 | Nine rated providers; weather risks, worker costs and five fair-work dimensions. Grab found to have accessible human channel and documented discipline/deactivation appeals for 2025. Evidence threshold, not comparative statutory compliance or tested 2026 outcomes. |
+| [Anthology 2026 programme](https://www.anthologyfest.com/news/the-anthology-asean-architecture-festival), [Intramuros Administration Book Stop](https://intramuros.gov.ph/bookstop/), [WTA Labs community library](https://www.wtalabs.ph/the-book-stop-project) checked 23 Dec | Festival explicitly explores care, maintenance work and collective futures; library is a community activity platform, not labour policy. Use only as design comparator for access to deliberation and accountable influence. No affiliation, joint project or partner endorsement implied. |
+
+### Proposed photographic treatment
+
+- Jeju: a field photograph of public forum session sign or venue, captioned as event context; no recognizable attendees or private meeting photographs without review.
+- Manila: an open-air library pavilion / Book Stop photograph from Intramuros, captioned as shared civic infrastructure; verify the exact installation using the official project photographs, not an illustration of Grab working conditions. Crop or obscure identifiable people and remove metadata before publishing.
+- Tallinn: neutral photograph of a public street or platform transport infrastructure only if relevant and reviewed. An operator's promotional graphic is not independent labour evidence. Prefer an original visual explaining documented policy and hypothetical review stages rather than an invented app screen.
+- Originals and private Google Photos links remain private. Public derivatives not selected for release yet.
+
+### Empirical follow-up protocol
+
+Test with consent and independent recruitment. Distinguish an actual notice, access to a human, the authority of the reviewer, time to disposition, verified correction, and safe collective participation. Include workers with different income dependence and languages. Redact personal identifiers and customer data; do not create real suspensions or conduct deceptive tests. Treat any relationship between perceived control and work outcomes as a hypothesis. 
