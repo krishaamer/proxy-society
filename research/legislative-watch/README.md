@@ -4,7 +4,7 @@
 
 ## Tracked bills
 
-1092 SE checked on 22 December 2026; other entries retain the 10 December 2026 docket check.
+1092 SE checked on 23 December 2026; other entries retain the 10 December 2026 docket check.
 
 | Bill | Research track | Introduced | Current parliamentary status | Lead committee |
 | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@
 
 ## Research questions
 
-**1092 SE: agendikood.** The proposed Public Information Act amendment establishes a legal basis for a code associated with a natural person to attribute AI-mediated actions. Attribution is not proof of authentication, authorization or a service outcome. Track changes to these distinctions, scope of application, security, RIA criteria, implementation evidence, human review, revocation, dispute and correction mechanisms. The government introduced the proposal; the official docket names Ando Kiviberg as the lead committee's representative and the docket now lists a consultation letter and two opinions. The 21 December DigitalTrade4.EU public opinion proposes 15 safeguards; the other opinion is restricted. No adopted amendment, enactment or operational deployment is established. See the [dated analysis](../estonia-agendikood/README.md#external-opinion-registered-21-december-2026).
+**1092 SE: agendikood.** The proposed Public Information Act amendment establishes a legal basis for a code associated with a natural person to attribute AI-mediated actions. Attribution is not proof of authentication, authorization or a service outcome. Track changes to these distinctions, scope of application, security, RIA criteria, implementation evidence, human review, revocation, dispute and correction mechanisms. The government introduced the proposal; the official docket names Ando Kiviberg as the lead committee's representative and the docket now lists a consultation letter and three opinions. The 21 December DigitalTrade4.EU opinion proposes 15 safeguards; the 22 December SAS Axokey opinion proposes verifying commercial prerequisites before conditional financial execution. The 17 December opinion is restricted. No adopted amendment, enactment or operational deployment is established. See the [DigitalTrade4.EU analysis](../estonia-agendikood/README.md#external-opinion-registered-21-december-2026) and [Axokey analysis](../estonia-agendikood/README.md#external-opinion-registered-22-december-2026).
 
 **970 SE and 828 SE: cage housing.** The proposed 2027 restriction on new entrants and 2035 prohibition remain proposals, not enacted law. The official dockets record amendment deadlines of 26 November 2026 at 17:15 for 970 SE and 7 May 2026 at 17:15 for 828 SE. Follow committee decisions, amendments, votes, effective dates, transition arrangements and producer/implementation evidence. Retain the existing field project's separate outreach and publication protocol.
 
