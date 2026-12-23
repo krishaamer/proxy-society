@@ -121,6 +121,10 @@ The existing field-project case studies are maintained in [app/projects-data.ts]
 
 These route links locate the public-facing case studies. Their underlying source records and operational outcomes are not re-audited by this index.
 
+## Public research updates
+
+The [chronological public feed](https://www.proxysociety.org/research#research-updates) records published developments across research strands and field projects. Add a precise dated entry to [the feed data](../app/research-updates.json) when a substantive change is published. Private working notes and routine maintenance are not feed entries.
+
 ## Recording new research
 
 Create a topic folder with a readable overview and, where useful, structured data. Record the question, evidence, sources, date, interpretation and open points. Lead status should distinguish research, prepared contact, sent contact, reply, agreed next step and confirmed collaboration.
