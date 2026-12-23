@@ -1,3 +1,4 @@
+import missingWork from "./missing-work.json";
 import type {ActiveLocale} from "./localization/locales";
 export type ProjectLocale = ActiveLocale;
 
@@ -203,7 +204,7 @@ const englishProjects: ProjectCase[] = [
     ],
     question: "If AI changes what work is worth doing, who decides which human effort is useful, safe, fairly paid and actually used?",
     status: "Research prototype seeking a real institutional pilot",
-    links: []
+    links: [{ label: "yah.quest ↗", href: "https://www.yah.quest/" }]
   },
   {
     number: "10",
@@ -405,7 +406,7 @@ const traditionalChineseProjects: ProjectCase[] = [
     ],
     question: "如果 AI 改變什麼工作值得人做，那誰來決定人的努力是否有用、安全、公平付費，而且真的被使用？",
     status: "正在尋找真實機構 pilot 的研究原型",
-    links: []
+    links: [{ label: "yah.quest ↗", href: "https://www.yah.quest/" }]
   },
   {
     ...englishProjects[9],
@@ -444,12 +445,14 @@ const traditionalChineseProjects: ProjectCase[] = [
 ];
 
 export function getProjects(locale: ProjectLocale): ProjectCase[] {
-  return locale === "zh-TW" ? traditionalChineseProjects : englishProjects;
+  const existing = locale === "zh-TW" ? traditionalChineseProjects : englishProjects;
+  const missing = missingWork[locale === "et" || locale === "zh-TW" ? locale : "en"];
+  return [...existing, missing];
 }
 
 export function getProject(slug: string, locale: ProjectLocale): ProjectCase | undefined {
   return getProjects(locale).find((project) => project.slug === slug);
 }
 
-export const projectSlugs = englishProjects.map((project) => project.slug);
+export const projectSlugs = getProjects("en").map((project) => project.slug);
 import { chickenCampaignCopy } from "./chicken-campaign-copy";

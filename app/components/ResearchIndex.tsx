@@ -8,6 +8,7 @@ import ResearchUpdates from "./ResearchUpdates";
 import { researchTracks } from "./RelatedResearch";
 import ReschedulingCaseLink from "./ReschedulingCaseLink";
 import DelegatedCorrespondenceCaseLink from "./DelegatedCorrespondenceCaseLink";
+import LabourResearchLink from "./LabourResearchLink";
 import AgentCodeCaseLink from "./AgentCodeCaseLink";
 
 type Locale = ActiveLocale;
@@ -107,6 +108,7 @@ export default function ResearchIndex({ locale }: { locale: Locale }) {
           })}
         </nav>
       </section>
+      <LabourResearchLink locale={locale} />
       {locale === "en" && <AgentCodeCaseLink />}
       {locale === "en" && <StewardshipCaseLink />}
       {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div><AgentCheckLink /><ConsentCaseLink /></>}

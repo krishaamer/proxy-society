@@ -1,4 +1,6 @@
 [
+  {"id": "algorithmic-work-estonia-korea-jeju", "date": "2026-12-23", "project": "Labour / human agency", "title": "Estonia and Korea: who can challenge a decision made at work?", "href": "/research/algorithmic-work", "et": {"project": "Töö / inimese otsustusõigus", "title": "Eesti ja Korea: kes saab tööl tehtud algoritmilist otsust vaidlustada?"}, "zh-TW": {"project": "勞動／人類能動性", "title": "愛沙尼亞與韓國：誰能對工作中的演算法決策提出異議？"}},
+  {"id": "missing-organizational-agency", "date": "2026-12-23", "project": "MISSING", "title": "Organizational agency: who can authorize and contest proposed work?", "href": "/projects/missing-work", "localizedRoutes": true, "et": {"project": "MISSING", "title": "Organisatsioon: kes saab tööettepanekuid heaks kiita ja vaidlustada?"}, "zh-TW": {"project": "MISSING", "title": "組織能動性：誰能授權或質疑工作提案？"}},
   {
     "id": "agent-code-payment-conditions",
     "date": "2026-12-23",
