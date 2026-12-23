@@ -10,6 +10,8 @@ import ChickenLegislativeUpdate from "./ChickenLegislativeUpdate";
 import { chickenLegislativeSources } from "../chicken-legislation";
 import { getProject, getProjects } from "../projects-data";
 import {civicLanguageRoutes, estonianChickensProject} from "../chicken-locales";
+import missingWork from "../missing-work.json";
+import LabourResearchLink from "./LabourResearchLink";
 import ReschedulingCaseLink from "./ReschedulingCaseLink";
 
 const labels = {
@@ -59,7 +61,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
   const fallbackLocale = contentLocale(locale);
   const projects = getProjects(fallbackLocale);
   const originalProject = locale === "et" && slug === "chickens-no-cages"
-    ? estonianChickensProject : getProject(slug, fallbackLocale);
+    ? estonianChickensProject : getProject(slug, slug==="missing-work"?locale:fallbackLocale);
   if (!originalProject) return null;
   const civic = slug === "chickens-no-cages";
   const update = civicUpdate[sourceLocale(locale)];
@@ -141,6 +143,13 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
             <div className={styles.statusBox}><small>{t.status}</small><strong>{project.status}</strong></div>
           </aside>
         </div>
+        {slug === "missing-work" && <section className={styles.evidencePanel} aria-labelledby="research-heading">
+          <h2 id="research-heading">{missingWork[sourceLocale(locale)].research.title}</h2>
+          <ul>{missingWork[sourceLocale(locale)].research.questions.map(question=><li key={question}>{question}</li>)}</ul>
+          <p>{missingWork[sourceLocale(locale)].research.method}</p><p>{missingWork[sourceLocale(locale)].research.status}</p>
+          <p><Link href="/projects/humanitys-backlog">Humanity&apos;s Backlog ↗</Link></p>
+        </section>}
+        {["humanitys-backlog","missing-work"].includes(slug) && <LabourResearchLink locale={locale} />}
         {locale === "en" && slug === "haam-jobs" && <ReschedulingCaseLink />}
         <nav className={styles.caseNav} aria-label={locale === "et" ? "Projektide vahel liikumine" : "Project cases"}>
           <Link href={`${t.index}/${previous.slug}`}>← {t.previous}: {previous.name}</Link>
@@ -148,7 +157,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
         </nav>
       </section>
       <footer className="site-footer shell">
-        <span>© 2026 PROXY SOCIETY MTÜ</span><span>{locale === "et" ? "JUHTUM" : "FIELD SYSTEM"} {project.number} / 11</span>
+        <span>© 2026 PROXY SOCIETY MTÜ</span><span>{locale === "et" ? "JUHTUM" : "FIELD SYSTEM"} {project.number} / {projects.length}</span>
         <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
       </footer>
     </main>

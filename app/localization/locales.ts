@@ -52,6 +52,7 @@ export function localePath(locale: ActiveLocale, path: string): string {
 
 export function localesForPath(path: string): ActiveLocale[] {
   const canonical = canonicalPath(path);
+  if (canonical === "/projects/missing-work") return ["en", "et", "zh-TW"];
   if (!translatedPaths.includes(canonical)) return ["en"];
   return articlePaths.includes(canonical) ? activeLocales.filter(code=>code!=="zh-TW") : [...activeLocales];
 }

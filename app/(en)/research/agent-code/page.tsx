@@ -355,7 +355,7 @@ export default function AgentCodeResearch() {
               </table>
             </div>
             <p>The appointment is a hypothetical test, not an Estonian deployment. A useful receipt would let the resident see what the assistant was allowed to do and what the office actually did, without displaying a permanent identifier unnecessarily. If the two records disagree, the resident needs a named place to ask for a correction.</p>
-            <p>Related research: <Link href="/research/delegating-a-reschedule">Delegating a reschedule</Link> and <Link href="/human-intent">Maintaining human intent</Link>.</p>
+            <p>Related research: <Link href="/research/algorithmic-work">Who controls work when algorithms manage workers?</Link>, <Link href="/research/delegating-a-reschedule">Delegating a reschedule</Link> and <Link href="/human-intent">Maintaining human intent</Link>.</p>
           </section>
         </article>
       </div>

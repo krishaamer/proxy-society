@@ -36,6 +36,8 @@ Prepared writing lives in this repository alongside the website and research. In
 
 | Writing | Status | Purpose and provenance |
 | --- | --- | --- |
+| [Who controls work when algorithms manage workers?](cases/algorithmic-work.md) | English comparison, authorized 23 December 2026 | Estonia, Korea and Jeju; [source register](../research/algorithmic-work/README.md). |
+| [MISSING: organizational agency](propositions/missing-work.md) | Recovered November 2026 case, publication revision 23 December | Current source `app/missing-work.json`; [proposed pilot](../research/missing-work/README.md). |
 | [Who did the agent act for?](cases/agent-code.md) | English policy comparison, authorized 10 December 2026 | Estonia’s proposed code, international comparators and separate evidence of authorization and outcome. |
 | [A Conversation I Didn't Know I Was Having](cases/a-conversation-i-didnt-know-i-was-having.md) | English website field note; publication authorized 7 December 2026; live release tracked separately | Anonymized academic correspondence, asynchronous delegated presence, human provenance and relationship handoff. Rendered source: `app/(en)/research/a-conversation-i-didnt-know-i-was-having/page.tsx`. [Evidence and method](../research/delegated-academic-correspondence/README.md). |
 | [Delegating a reschedule](cases/delegating-a-reschedule.md) | English website field note; recorded 25 November 2026 | An anonymized observed interaction, developed with AI assistance. Rendered source: `app/(en)/research/delegating-a-reschedule/page.tsx`. Bounded authority, user correction, verification, representation and outcome limits. [Evidence and method](../research/delegated-rescheduling/README.md). |

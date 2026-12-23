@@ -118,6 +118,8 @@ The existing field-project case studies are maintained in [app/projects-data.ts]
 | Humanity's Backlog | [/projects/humanitys-backlog](https://proxysociety.org/projects/humanitys-backlog) |
 | Swimmable Cities | [/projects/swimmable-cities](https://proxysociety.org/projects/swimmable-cities) |
 | WiFi.ee | [/projects/wifi-ee](https://proxysociety.org/projects/wifi-ee) |
+| MISSING | [/projects/missing-work](https://www.proxysociety.org/projects/missing-work) · [Proposed pilot](missing-work/README.md) |
+| Algorithmic management | [/research/algorithmic-work](https://www.proxysociety.org/research/algorithmic-work) · [Legal comparison and source register](algorithmic-work/README.md) |
 
 These route links locate the public-facing case studies. Their underlying source records and operational outcomes are not re-audited by this index.
 

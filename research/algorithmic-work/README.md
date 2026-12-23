@@ -1,0 +1,23 @@
+# Algorithmic management: Estonia, Korea and Jeju
+
+Checked 23 December 2026. A comparative research note, not a finding of compliance or a controlled study. Website copy: `app/(en)/research/algorithmic-work/page.tsx`. Public-source evidence only; meeting correspondence and participant material remain private.
+
+| Evidence | Status and scope | Source |
+|---|---|---|
+| Estonia Platform Work Act 1003 SE | Adopted 18 November (51–22), official docket says published. Parliament describes 14-day review, human account restriction/suspension/closure decisions, reasons and correction or compensation. The enacted text link returned a JavaScript shell in this research environment; do not infer an effective date from earlier drafts. | [English parliamentary account](https://www.riigikogu.ee/en/pressiteated/the-riigikogu-approved-the-reform-of-public-libraries/), [docket](https://www.riigikogu.ee/tegevus/eelnoud/0c85c27e-1bcd-4edc-a4fb-32a66893b1f3/platvormitoo-seadus/), [published law](https://www.riigiteataja.ee/akt/105122026001) |
+| EU Platform Work Directive | Enacted 2024/2831, especially arts. 7–11, 13; differentiated scopes. Algorithm-assisted decisions, worker representatives, review and correction. | [Consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02024L2831-20241111) |
+| Estonia labour conditions | 18 August 2026 Foresight Centre report from TalTech, University of Tartu and Tallinn University study. A fifth of app-based couriers/ride-hailing drivers full-time and self-described overqualified; no AI-causal inference. | [Foresight Centre](https://arenguseire.ee/en/news/report-a-fifth-of-ride-hailing-and-courier-service-providers-are-at-a-dead-end-of-their-careers/) |
+| Korea PIPA | Current Art. 37-2 fully automated personal-data decisions, conditional refusal, explanation and possible reconsideration. Administrative automatic dispositions excluded. Implementing rule Article 8 generally 30 days. | [Statute](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029334889), [implementing rules](https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000247380) |
+| Korea AI Basic Act | Arts. 31, 34 notice and high-impact AI governance; not a platform-specific 14-day remedy. | [Law](https://www.law.go.kr/lsInfoP.do?lsiSeq=291229) |
+| Korea working people's rights | Ministry conference 26 November; pending reform and employment-status presumption reported delayed 22 December. ILO C193 not ratified as checked. | [Ministry](https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20312), [Dec 22 report](https://www.labortoday.co.kr/news/articleView.html?idxno=238370), [ILO ratification status](https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB%3A11210%3A0%3A%3ANO%3A%3AP11210_COUNTRY_ID%3A103123) |
+| Jeju forum | 10 December 2026, workplace AI surveillance and consultation as discussion/proposal, not a new enacted duty. | [Programme](https://www.jejunews.biz/news/articleView.html?idxno=108104), [post-event coverage](https://www.jejusori.net/news/articleView.html?idxno=509184) |
+| Jeju AI Democracy ordinance | 23 October plenary item 37, 44–0, passed as introduced. Reported introduced text includes guidance on rights-related objections/reconsideration. Promulgation, final terms, effective date and actual review route unverified. | [Official minutes](https://record.council.jeju.kr/source/view/video.html?angun=3&fidx=3989&pos=163), [introduced text report](https://www.news1.kr/local/jeju/6304754) |
+| Jeju December policy overhaul | Reported Dec 18 passage and alternative phone/in-person access. Primary vote and promulgated text unverified. | [21 December reporting](https://www.channeljeju.com/news/articleView.html?idxno=204011) |
+
+## Proposed evaluation
+
+Legibility; meaningful participation before change; accessible and timely review; accountable correction and verifiable remedy. Distinct from attribution of a person's agent action under proposed 1092 SE. Compare actual notice and challenge paths, no claim of equivalent scopes or outcome rankings. A hypothetical reduced assignment or denied payment is a test scenario, not a documented worker experience.
+
+- MISSING: [pre-existing proposed organizational study](../missing-work/README.md); current product source local revision 0c26c10, documentation shows review workflow, not deployment or participant outcomes.
+- Humanity's Backlog: work package, compensation, acceptance, verifier and appeal design; no actual paid work or measured effects claimed.
+- Individual data rights, collective influence over systems, access without AI, and legitimate authority to correct are separate dimensions.
