@@ -5,3 +5,6 @@ Status: publication approved 23 December 2026. English comparative research arti
 The question arose from the December Jeju Human Rights Forum: a worker who depends on a platform for income needs to understand its decisions, participate in shaping workplace systems, and reach a human capable of correcting mistakes. Estonia's adopted Platform Work Act provides a concrete sector-specific comparison; Korea's PIPA and AI Basic Act operate through different scopes, and pending worker-rights reform must not be presented as enacted. Jeju's provincial deliberations provide another form of participation and public-service review without demonstrating how appeals work in practice.
 
 Connect to Humanity's Backlog for fair compensation, acceptance and appeals; MISSING for organizational responsibility, disagreement and authorized work; agent-code research for separating attribution, authorization and verified outcome. No private correspondence or invented participant findings.
+
+
+23 December field-evidence revision: the presentation's six proposed rights and AI hiring discussion prompt frame the distinction between review after a decision and participation before system change. See the field-evidence update in the source register. No raw private correspondence, media, or unverified legal claims are included.

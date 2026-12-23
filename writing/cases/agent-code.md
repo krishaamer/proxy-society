@@ -5,3 +5,6 @@
 **Evidence and policy status:** [Estonia’s agent-code research record](../../research/estonia-agendikood/README.md) preserves the dated comparison between attribution, authority and outcome. This is a policy comparison, not an observed deployment or legal advice.
 
 **Publication scope:** the article covers Estonia and 8 comparators. The appointment and conditional-payment examples are hypothetical. Research and deploy checks should preserve the distinction between proposed and binding measures.
+
+
+23 December field-evidence revision: added the moderator's restatement of the audience question and a partial answer from the Jeju forum, with explicit recording limits and the design questions that follow. See the dated source register. The original publication date and legislative status remain unchanged.

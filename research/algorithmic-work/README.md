@@ -1,6 +1,6 @@
 # Algorithmic management: Estonia, Korea and Jeju
 
-Checked 23 December 2026. A comparative research note, not a finding of compliance or a controlled study. Website copy: `app/(en)/research/algorithmic-work/page.tsx`. Public-source evidence only; meeting correspondence and participant material remain private.
+Checked 23 December 2026. A comparative research note, not a finding of compliance or a controlled study. Website copy: `app/(en)/research/algorithmic-work/page.tsx`. Public legal and policy sources supplemented by a limited record from the public forum. Private correspondence, unredacted photos, audio and discussion materials remain private.
 
 | Evidence | Status and scope | Source |
 |---|---|---|
@@ -21,3 +21,13 @@ Legibility; meaningful participation before change; accessible and timely review
 - MISSING: [pre-existing proposed organizational study](../missing-work/README.md); current product source local revision 0c26c10, documentation shows review workflow, not deployment or participant outcomes.
 - Humanity's Backlog: work package, compensation, acceptance, verifier and appeal design; no actual paid work or measured effects claimed.
 - Individual data rights, collective influence over systems, access without AI, and legitimate authority to correct are separate dimensions.
+
+## Field-evidence update, 23 December 2026
+
+The 10 December event was documented in a private field archive of three short video clips and 25 photographs (not continuous proceedings). Korean audio and photo-text transcriptions, with an English translation, are maintained in HAAM Jeju. The public page uses paraphrases of the presentation and anonymous discussion prompts, not the underlying media or private exchanges.
+
+- Slide 21 (IMG_8229–8232, 8234, 8236–8238): Choi Ho-ung's six proposed citizens' rights, including participation and oversight. Slide IMG_8239: explanation and reassessment in AI recruitment. IMG_8246–8247 screen: participation in public-sector AI introduction. The slide statements establish proposed safeguards, not enacted requirements.
+- IMG_8243–8244: fragment of a discussion paper visible on a tablet addresses prior information, consultation and participation, collective bargaining and distribution of transition costs. Authorship, completeness and circulation status unverified; do not reproduce the photographed paper or present its statements as verified law. Public research takes the question of early worker participation forward independently.
+- IMG_8245 (16:49 KST): unnamed audience member asks about citizen rights and Korean AI Basic Act Articles 34–35. Speaker's characterization and apparent mistaken commencement month are not treated as legal findings. IMG_8246–8247 contain the moderator's restatement and partial reply on delegated agents (see agent-code record). No observed platform decision or participant outcome.
+
+Under EU Directive 2024/2831, keep individual review of decisions (Art. 11) separate from information and consultation before relevant system changes (Art. 13). Evaluate who learns of the change in time, how they can object and whether the feedback affects what is ultimately deployed. The design proposal does not assert a universal duty in every workplace.
