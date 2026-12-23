@@ -44,12 +44,12 @@ Under EU Directive 2024/2831, keep individual review of decisions (Art. 11) sepa
 | [Fairwork Philippines 2025](https://fair.work/en/fw/publications/fairwork-philippines-2025/) and [GrabFood/Express country assessment](https://fairwork.oii.ox.ac.uk/en/ratings/platforms/philippines-grabfood-express/?y=2025), checked 23 Dec 2026 | Nine rated providers; weather risks, worker costs and five fair-work dimensions. Grab found to have accessible human channel and documented discipline/deactivation appeals for 2025. Evidence threshold, not comparative statutory compliance or tested 2026 outcomes. |
 | [Anthology 2026 programme](https://www.anthologyfest.com/news/the-anthology-asean-architecture-festival), [Intramuros Administration Book Stop](https://intramuros.gov.ph/bookstop/), [WTA Labs community library](https://www.wtalabs.ph/the-book-stop-project) checked 23 Dec | Festival explicitly explores care, maintenance work and collective futures; library is a community activity platform, not labour policy. Use only as design comparator for access to deliberation and accountable influence. No affiliation, joint project or partner endorsement implied. |
 
-### Proposed photographic treatment
+### Field photographs authorized 24 December 2026
 
-- Jeju: a field photograph of public forum session sign or venue, captioned as event context; no recognizable attendees or private meeting photographs without review.
-- Manila: an open-air library pavilion / Book Stop photograph from Intramuros, captioned as shared civic infrastructure; verify the exact installation using the official project photographs, not an illustration of Grab working conditions. Crop or obscure identifiable people and remove metadata before publishing.
-- Tallinn: neutral photograph of a public street or platform transport infrastructure only if relevant and reviewed. An operator's promotional graphic is not independent labour evidence. Prefer an original visual explaining documented policy and hypothetical review stages rather than an invented app screen.
-- Originals and private Google Photos links remain private. Public derivatives not selected for release yet.
+- Jeju, 10 December 2026: public forum session sign, cropped from the photograph to exclude a distant person and unrelated surroundings. 453 × 1200 WebP (53,662 bytes). Establishes context only.
+- Manila, 4 October 2026: Book Stop pavilion, Intramuros. The photographed exhibition sign reads “Tracing our Roots: The Book Stop Story”; the library and sloping metal structure match the documented project. Crop isolates roof and book shelves, excluding visitors; 1200 × 736 WebP (169,588 bytes). Physical civic infrastructure, not evidence of Grab employment conditions or an Anthology session.
+- Photographer: Kris Haamer. User approved use in this article. Both selected derivatives have been visually inspected and stripped of EXIF, XMP and location metadata; no originals or private Google Photos links are in the public repository. Static images served directly, avoiding image-optimization transformations.
+- Tallinn: retain the original appeal-process diagram rather than a company promotional image. No independently verified Bolt photograph selected.
 
 ### Empirical follow-up protocol
 

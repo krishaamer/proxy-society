@@ -32,6 +32,13 @@ try{
    assert.equal(await page.locator("article h2").count(),8);
    assert.equal(await page.locator("#jeju-field-note").count(),1);
    assert.equal(await page.locator("#bolt-flow-caption").count(),1);
+   for(const id of ["jeju-forum-photo","manila-book-stop-photo"]){
+    const figure=page.locator("#"+id);assert.equal(await figure.count(),1);
+    const img=figure.locator("img");assert.equal(await img.count(),1);assert((await img.getAttribute("alt")).length>20);
+    await img.scrollIntoViewIfNeeded();
+    await img.evaluate(el=>el.decode());
+    assert(await img.evaluate(el=>el.naturalWidth>0&&el.getBoundingClientRect().width<=el.parentElement.clientWidth+1),id+" image load/overflow");
+   }
    assert.equal(await page.locator('article a[href="https://bolt.eu/en-ee/support/articles/115002925114/"]').count(),1);
    assert.equal(await page.locator('article a[href="https://fairwork.oii.ox.ac.uk/en/ratings/platforms/philippines-grabfood-express/?y=2025"]').count(),1);
    assert.equal(await page.locator('article a[href="/research/agent-code#jeju-delegation"]').count(),1);
