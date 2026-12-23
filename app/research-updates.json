@@ -1,0 +1,93 @@
+[
+  {
+    "id": "agent-code-payment-conditions",
+    "date": "2026-12-23",
+    "project": "Agent code",
+    "title": "Permission to pay is not proof that payment is due",
+    "href": "/research/agent-code#payment-conditions",
+    "et": {"project": "Agendikood", "title": "Makseõigus ei tõenda maksekohustuse tekkimist"},
+    "zh-TW": {"project": "代理人識別碼", "title": "獲准付款，不代表付款條件已成立"}
+  },
+  {
+    "id": "agent-code-safeguards",
+    "date": "2026-12-22",
+    "project": "Agent code",
+    "title": "DigitalTrade4.EU proposes 15 safeguards after the first reading",
+    "href": "/research/agent-code#december-opinion",
+    "et": {"project": "Agendikood", "title": "DigitalTrade4.EU pakub pärast esimest lugemist välja 15 kaitsemeedet"},
+    "zh-TW": {"project": "代理人識別碼", "title": "DigitalTrade4.EU 在一讀後提出 15 項保障措施"}
+  },
+  {
+    "id": "cage-free-funding",
+    "date": "2026-12-18",
+    "project": "Chickens, No Cages",
+    "title": "Ministry clarifies funding options for cage-free conversion",
+    "href": "/projects/chickens-no-cages#cage-free-funding-update",
+    "localizedRoutes": true,
+    "et": {"project": "Kanad ilma puurideta", "title": "Ministeerium täpsustab puurivabale pidamisele ülemineku rahastusvõimalusi"},
+    "zh-TW": {"project": "雞隻不關籠", "title": "農業部說明轉型非籠飼的資金選項"}
+  },
+  {
+    "id": "agent-check-working-paper",
+    "date": "2026-12-17",
+    "project": "Agent Check",
+    "title": "Would you pay an AI to protect you from another AI? A working paper and experiment",
+    "href": "/research/agent-check",
+    "et": {"project": "Agent Check", "title": "Kas maksaksid tehisintellektile kaitse eest teise tehisintellekti eest? Töödokument ja katse"},
+    "zh-TW": {"project": "Agent Check", "title": "你願意付費讓 AI 保護你免受另一個 AI 影響嗎？工作論文與實驗"}
+  },
+  {
+    "id": "delegated-consent",
+    "date": "2026-12-16",
+    "project": "Delegated scheduling",
+    "title": "When the interface disappears, where does consent go?",
+    "href": "/research/where-does-consent-go",
+    "et": {"project": "Kohtumiste delegeerimine", "title": "Kui kasutajaliides kaob, kuhu jääb nõusolek?"},
+    "zh-TW": {"project": "行程委託", "title": "當介面消失，使用者的同意去了哪裡？"}
+  },
+  {
+    "id": "agent-code-international",
+    "date": "2026-12-12",
+    "project": "Agent code",
+    "title": "International precedents for authority and redress",
+    "href": "/research/agent-code#authority-and-redress",
+    "et": {"project": "Agendikood", "title": "Rahvusvahelised näited volitustest ja õiguskaitsevahenditest"},
+    "zh-TW": {"project": "代理人識別碼", "title": "授權與救濟機制的國際先例"}
+  },
+  {
+    "id": "agent-code-case",
+    "date": "2026-12-10",
+    "project": "Agent code",
+    "title": "Estonia's proposed agent identity code enters the research atlas",
+    "href": "/research/agent-code#estonia",
+    "et": {"project": "Agendikood", "title": "Eesti agendikoodi ettepanek lisandus uurimissuundade hulka"},
+    "zh-TW": {"project": "代理人識別碼", "title": "愛沙尼亞提出的代理人識別碼納入研究"}
+  },
+  {
+    "id": "ecological-stewardship",
+    "date": "2026-12-07",
+    "project": "Ecological stewardship",
+    "title": "A proposition for ecological commitments that outlast their stewards",
+    "href": "/research/ecological-stewardship",
+    "et": {"project": "Ökoloogiline vastutus", "title": "Uurimishüpotees: kuidas ökoloogilised kohustused kestavad kauem kui nende eest vastutavad inimesed"},
+    "zh-TW": {"project": "生態治理", "title": "研究命題：如何讓生態承諾超越管理者的任期"}
+  },
+  {
+    "id": "delegated-correspondence",
+    "date": "2026-12-07",
+    "project": "Delegated correspondence",
+    "title": "A conversation I didn't know I was having",
+    "href": "/research/a-conversation-i-didnt-know-i-was-having",
+    "et": {"project": "Delegeeritud suhtlus", "title": "Vestlus, milles ma ei teadnud end osalevat"},
+    "zh-TW": {"project": "委託通訊", "title": "一場我不知道自己正在參與的對話"}
+  },
+  {
+    "id": "delegated-rescheduling",
+    "date": "2026-11-25",
+    "project": "Delegated scheduling",
+    "title": "A field note on delegating a reschedule",
+    "href": "/research/delegating-a-reschedule",
+    "et": {"project": "Kohtumiste delegeerimine", "title": "Vaatlusmärge kohtumisaja muutmise delegeerimisest"},
+    "zh-TW": {"project": "行程委託", "title": "委託代理人重新安排時間的田野筆記"}
+  }
+]

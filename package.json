@@ -10,6 +10,7 @@
     "test:smoke": "node scripts/smoke-civic.mjs",
     "test:navigation": "node scripts/navigation-audit.mjs",
     "test:a11y": "node scripts/a11y-civic.mjs",
+    "test:research-updates": "node scripts/test-research-updates.mjs",
     "test:research": "node scripts/validate-chicken-citations.mjs",
     "test:localization": "node scripts/extract-localization.mjs && node scripts/localization-audit.mjs",
     "localization:compile": "node scripts/compile-translations.mjs",

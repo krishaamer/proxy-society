@@ -7,6 +7,7 @@ import SectionNav from "./SectionNav";
 import EtiquetteLab from "./EtiquetteLab";
 import LineageTrail from "./LineageTrail";
 import ProjectsPreview from "./ProjectsPreview";
+import ResearchUpdates from "./ResearchUpdates";
 import variStyles from "./VariFilmClub.module.css";
 import type { SiteContent } from "../site-content";
 
@@ -83,6 +84,8 @@ export default function SitePage({ content, locale }: { content: SiteContent;loc
           </div>
         </div>
       </section>
+
+      <ResearchUpdates locale={renderLocale} />
 
       <section className="statement" id="thesis">
         <div className="shell statement-grid">
