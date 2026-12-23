@@ -1,5 +1,20 @@
 [
   {
+    "id": "algorithmic-work-korea-jeju-ordinances",
+    "date": "2026-12-24",
+    "project": "Labour / human agency",
+    "title": "Korea’s contract carve-out, Jeju Ordinances 4179 and 4377, and ILO Convention 193 parity",
+    "href": "/research/algorithmic-work#korea",
+    "et": {
+      "project": "Töö / inimese otsustusõigus",
+      "title": "Korea lepinguline erand, Jeju määrused nr 4179 ja 4377 ning ILO konventsiooni nr 193 seis"
+    },
+    "zh-TW": {
+      "project": "勞動／人類能動性",
+      "title": "韓國契約排除條款、濟州第 4179 與 4377 號自治條例及國際勞工組織第 193 號公約現況"
+    }
+  },
+  {
     "id": "algorithmic-work-bolt-manila",
     "date": "2026-12-24",
     "project": "Labour / human agency",
