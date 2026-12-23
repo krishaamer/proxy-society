@@ -10,13 +10,15 @@ const url = "https://www.proxysociety.org" + path;
 const bill = "https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/";
 const firstReadingVideo = "https://www.youtube.com/watch?v=t5rhXaXkxxY&t=15026s";
 const opinion = "https://api.riigikogu.ee/api/files/4cedbfef-0f11-43af-b08b-cd97747f4e12/download";
+const axokeyOpinion = "https://api.riigikogu.ee/api/files/87ff54c3-6bdf-4290-a823-047892ebdce5/download";
+const axokeyRegister = "https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/5be2cc2a-ff48-4e43-a75e-2039491c1daf/";
 const draft = "https://adr-docs.karlerss.com/4ergekqRJJnkjOOAiuNOPWGqQmG1AESB/Eeln%C3%B5u.pdf";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url, languages: { en: url, "x-default": url } },
-  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-22" },
+  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-23" },
 };
 
 type Comparison = {
@@ -257,7 +259,7 @@ export default function AgentCodeResearch() {
           <aside className={styles.caseCard} aria-label="Estonia’s bill at a glance">
             <span className={styles.eyebrow}>Estonia / 1092 SE</span>
             <p>The proposal would link a software-mediated action to a person. It explicitly says the code does not prove authorization.</p>
-            <dl><div><dt>Status</dt><dd>First reading completed; second-reading stage; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-22">22 December 2026</time></dd></div></dl>
+            <dl><div><dt>Status</dt><dd>First reading completed; second-reading stage; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-23">23 December 2026</time></dd></div></dl>
           </aside>
         </div>
         <div className={styles.byline}><span>Proxy Society research · Developed with AI assistance</span><span>English</span></div>
@@ -269,7 +271,7 @@ export default function AgentCodeResearch() {
       <div className={`${styles.articleLayout} shell`}>
         <nav className={styles.contents} aria-label="On this page">
           <span className={styles.eyebrow}>On this page</span>
-          <ol><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#december-opinion">21 December opinion</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#authority-and-redress">Authority and redress</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
+          <ol><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#december-opinion">21 December opinion</a></li><li><a href="#payment-conditions">22 December opinion</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#authority-and-redress">Authority and redress</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
         </nav>
         <article className={styles.prose}>
           <section id="estonia" aria-labelledby="estonia-heading">
@@ -280,7 +282,7 @@ export default function AgentCodeResearch() {
           </section>
           <section id="first-reading" aria-labelledby="first-reading-heading">
             <h2 id="first-reading-heading">A question for MPs</h2>
-            <p>1092 SE completed its <a href={firstReadingVideo}>first reading</a> on <time dateTime="2026-12-16">16 December 2026</time>. The <a href={bill}>Riigikogu dossier</a> lists it at the second-reading stage, not as law. The amendment deadline is <time dateTime="2027-01-04T16:00:00+02:00">4 January 2027 at 16:00 Tallinn time</time> (14:00 UTC). No second-reading sitting date or adopted amendment was listed on 22 December.</p>
+            <p>1092 SE completed its <a href={firstReadingVideo}>first reading</a> on <time dateTime="2026-12-16">16 December 2026</time>. The <a href={bill}>Riigikogu dossier</a> lists it at the second-reading stage, not as law. The amendment deadline is <time dateTime="2027-01-04T16:00:00+02:00">4 January 2027 at 16:00 Tallinn time</time> (14:00 UTC). No second-reading sitting date or adopted amendment was listed on 23 December.</p>
             <p>In the <a href="https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/54073131-630c-4bf0-95ec-970c53f0b27a/">23 November committee discussion</a>, Pipi-Liis Siemann asked how to establish who used an agent and who was responsible after misuse. Minister Liina Vahtras described controls to prevent or stop misuse. Her reply there did not identify a process for correcting an action already completed.</p>
             <p>Say you allow an assistant to check available appointments in a public service, but it books one. Under the proposal, the code can link that booking to you without showing you gave permission to book.</p>
             <p><strong>If an agent books an appointment when it was only authorized to check availability, what evidence must the public service provide to resolve the dispute, and who can correct the booking itself rather than only the attribution record?</strong></p>
@@ -300,6 +302,22 @@ export default function AgentCodeResearch() {
             <p>The opinion also favors RIA as an initial issuer only if impact assessment, funding and independent oversight support that model. It calls for an interoperability framework and tests before the code becomes mandatory in state-system actions. Neither an issuer decision nor a deployment is established by this submission.</p>
             <p>These proposals reinforce the distinction between attribution, authority and outcome. They do not create an unconditional right to undo an action. A person might correct the identity link or revoke the agent’s authority and still need the receiving service to restore a lost appointment. The research question is how the receiving service’s authoritative outcome and correction procedure are made visible, without treating an agent’s own statement as proof.</p>
             <p><a href="https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/f754ee20-be7c-4cd8-bf7b-2915c3b5ae56/">Riigikogu document register (21 December)</a> · <a href={opinion}>Full opinion, table 1 and sections 2.4 and 3.2</a>. Checked 22 December 2026.</p>
+          </section>
+          <section id="payment-conditions" aria-labelledby="payment-conditions-heading">
+            <h2 id="payment-conditions-heading">Permission to pay is not proof that payment is due</h2>
+            <p><time dateTime="2026-12-22">22 December 2026</time> · External opinion, not adopted text.</p>
+            <p>French payments technology company SAS Axokey submitted <a href={axokeyOpinion}>five principles for the governance of autonomous transactions</a>, registered as 1-1/15-1092/4. It distinguishes the authority to initiate a payment from evidence that the commercial conditions for releasing it have been met.</p>
+            <ul>
+              <li>Check agreed conditions before completing a payment initiated by an agent.</li>
+              <li>Keep evidence showing whether the conditions were satisfied.</li>
+              <li>Withhold a conditional payment when its prerequisites are unmet or cannot be verified.</li>
+              <li>Record permissions, checks and decisions so responsibility can be investigated, subject to data-protection requirements.</li>
+              <li>Consider applicable intellectual-property rights when designing the technical infrastructure.</li>
+            </ul>
+            <p>The company cites its own patent portfolio in support of its submission. This is a stakeholder proposal, not an independent assessment of the technology or a recommendation to adopt a particular vendor.</p>
+            <p><strong>A design test for delegated commerce.</strong> Imagine a person authorizes an agent to release payment only after an order is delivered. A valid mandate establishes the permitted action, but not that delivery occurred. The service must distinguish evidence of the prerequisite from the authorization and the eventual payment result. Who can attest to delivery, what happens when evidence is unavailable or disputed, and how can the person inspect or correct the decision?</p>
+            <p>This complements the three-record model below: where authority is conditional, record the condition and the evidence relied on before execution, separately from the service outcome afterward. It is an illustrative design question, not a requirement established by 1092 SE.</p>
+            <p><a href={axokeyRegister}>Riigikogu document register (22 December)</a> · <a href={axokeyOpinion}>Full Axokey opinion</a>. Checked 23 December 2026.</p>
           </section>
           <section id="world" aria-labelledby="world-heading">
             <h2 id="world-heading">Comparisons around the world</h2>

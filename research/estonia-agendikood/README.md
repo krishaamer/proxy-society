@@ -1,6 +1,6 @@
 # Estonia’s agendikood: attributing action is not proving permission
 
-**Estonian legislative status checked 22 December 2026.** Estonia’s government introduced [bill 1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) on 16 November 2026. The first reading was completed on 16 December 2026. The official dossier lists the second-reading stage and an amendment deadline of 4 January 2027 at 16:00 Tallinn (14:00 UTC), with no second reading date or adopted amendment listed on 22 December. The proposal has not been enacted or launched. It would amend the Public Information Act and is separate from Estonia’s implementation of the EU AI Act.
+**Estonian legislative status checked 23 December 2026.** Estonia’s government introduced [bill 1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) on 16 November 2026. The first reading was completed on 16 December 2026. The official dossier lists the second-reading stage and an amendment deadline of 4 January 2027 at 16:00 Tallinn (14:00 UTC), with no second reading date or adopted amendment listed on 23 December. The proposal has not been enacted or launched. It would amend the Public Information Act and is separate from Estonia’s implementation of the EU AI Act.
 
 ## What the bill actually proposes
 
@@ -37,6 +37,20 @@ Compare with [Delegating a reschedule](../delegated-rescheduling/README.md) and 
 - Sections 2.4 and 6: RIA is preferred conditionally, subject to assessed costs, funding and independent oversight. The text calls for a common trust/interoperability framework and testing before requiring it in the state information system.
 
 **Research implication:** the opinion substantially overlaps with the existing three-record distinction. It does not establish a general right to reverse every completed act. The revised MP question targets the actual action: if an assistant checked availability but then booked without authorization, what evidence must the service provide and who can correct the booking itself, not only its attribution? This is a question for legislators, not an assertion of existing rights.
+
+## External opinion, registered 22 December 2026
+
+[SAS Axokey’s submission](https://api.riigikogu.ee/api/files/87ff54c3-6bdf-4290-a823-047892ebdce5/download) (reference 1-1/15-1092/4; [official register](https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/5be2cc2a-ff48-4e43-a75e-2039491c1daf/); sent and registered 22 December, checked 23 December) proposes five principles, not enacted requirements. The public attachment contains a 22 December letter and earlier 21 December correspondence.
+
+1. For payments under agreed commercial conditions, verify the prerequisites before execution.
+2. Establish and retain verifiable evidence of the prerequisite checks.
+3. Defer conditional payment if the prerequisites are not met or their satisfaction cannot be confirmed.
+4. Maintain traceability of permissions, validations and transaction decisions, respecting data protection.
+5. Assess intellectual-property constraints on proposed infrastructure.
+
+Axokey cites its own patent portfolio. The submission is a commercial stakeholder position, not independent evidence of implementation or a patent validity/freedom-to-operate assessment. The official bill register still records first reading completed and the amendment deadline of 4 January 2027 at 16:00 Tallinn. No formal amendment adopting the proposal is established.
+
+**Research implication:** scope of permission may itself depend on verifiable conditions. A mandate to pay upon delivery does not establish that delivery happened. A useful design test requires a clearly specified condition, independent evidence of fulfillment (or an explicit unknown), a decision to hold or release payment, and a service-backed receipt recording the actual result. Keep these records separate; do not infer payment success, consent or a right to reversal from a valid agent code. This extends the authorization and outcome distinction to conditional execution without asserting a fourth legal record or an established implementation.
 
 ## International comparison checked 10 December 2026
 
