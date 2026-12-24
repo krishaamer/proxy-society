@@ -12,6 +12,43 @@
     "zh-TW": {
       "project": "勞動／人類能動性",
       "title": "愛沙尼亞平台工作法生效：Bolt、Wolt、工作者的發聲權與馬尼拉"
+    },
+    "localizedRoutes": true,
+    "ko": {
+      "project": "노동 / 인간의 주체성",
+      "title": "에스토니아 플랫폼노동법 시행: Bolt, Wolt, 노동자 발언권과 마닐라"
+    },
+    "nl": {
+      "project": "Arbeid / menselijke regie",
+      "title": "Estse platformwerkwet van kracht: Bolt, Wolt, inspraak en Manilla"
+    },
+    "ja": {
+      "project": "労働／人間の主体性",
+      "title": "エストニアのプラットフォーム労働法が発効：Bolt、Wolt、労働者の発言権とマニラ"
+    },
+    "zh-CN": {
+      "project": "劳动／人类能动性",
+      "title": "爱沙尼亚平台工作法生效：Bolt、Wolt、劳动者发声权与马尼拉"
+    },
+    "fr": {
+      "project": "Travail / capacité d’agir",
+      "title": "Entrée en vigueur de la loi estonienne sur le travail de plateforme : Bolt, Wolt, voix des travailleurs et Manille"
+    },
+    "de": {
+      "project": "Arbeit / menschliche Handlungsfähigkeit",
+      "title": "Estlands Plattformarbeitsgesetz in Kraft: Bolt, Wolt, Mitsprache und Manila"
+    },
+    "es": {
+      "project": "Trabajo / agencia humana",
+      "title": "Entra en vigor la ley estonia del trabajo en plataformas: Bolt, Wolt, voz laboral y Manila"
+    },
+    "pt": {
+      "project": "Trabalho / agência humana",
+      "title": "Lei estónia do trabalho em plataformas em vigor: Bolt, Wolt, voz dos trabalhadores e Manila"
+    },
+    "ar": {
+      "project": "العمل / الفاعلية الإنسانية",
+      "title": "بدء نفاذ قانون العمل عبر المنصات في إستونيا: Bolt وWolt وصوت العاملين ومانيلا"
     }
   },
   {
@@ -42,6 +79,43 @@
     "zh-TW": {
       "project": "勞動／人類能動性",
       "title": "愛沙尼亞與韓國：誰能對工作中的演算法決策提出異議？"
+    },
+    "localizedRoutes": true,
+    "ko": {
+      "project": "노동 / 인간의 주체성",
+      "title": "에스토니아와 한국: 일터의 알고리즘 결정에 누가 이의를 제기할 수 있는가?"
+    },
+    "nl": {
+      "project": "Arbeid / menselijke regie",
+      "title": "Estland en Zuid-Korea: wie kan een besluit op het werk aanvechten?"
+    },
+    "ja": {
+      "project": "労働／人間の主体性",
+      "title": "エストニアと韓国：職場での決定に誰が異議を申し立てられるのか？"
+    },
+    "zh-CN": {
+      "project": "劳动／人类能动性",
+      "title": "爱沙尼亚与韩国：谁能对工作中的算法决策提出异议？"
+    },
+    "fr": {
+      "project": "Travail / capacité d’agir",
+      "title": "Estonie et Corée du Sud : qui peut contester une décision prise au travail ?"
+    },
+    "de": {
+      "project": "Arbeit / menschliche Handlungsfähigkeit",
+      "title": "Estland und Südkorea: Wer kann eine Entscheidung am Arbeitsplatz anfechten?"
+    },
+    "es": {
+      "project": "Trabajo / agencia humana",
+      "title": "Estonia y Corea del Sur: ¿quién puede impugnar una decisión tomada en el trabajo?"
+    },
+    "pt": {
+      "project": "Trabalho / agência humana",
+      "title": "Estónia e Coreia do Sul: quem pode contestar uma decisão tomada no trabalho?"
+    },
+    "ar": {
+      "project": "العمل / الفاعلية الإنسانية",
+      "title": "إستونيا وكوريا الجنوبية: من يستطيع الاعتراض على قرار اتُّخذ في العمل؟"
     }
   },
   {

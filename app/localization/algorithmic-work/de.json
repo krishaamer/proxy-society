@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Wer kontrolliert die Arbeit, wenn Algorithmen Beschäftigte steuern?",
+    "description": "Wie Plattformbeschäftigte Entscheidungen anfechten können: Beobachtungen aus Tallinn, Jeju und Manila sowie gemeinschaftliche Mitsprache als Gestaltungsfrage."
+  },
+  "hero": {
+    "backLabel": "Forschung",
+    "kicker": "POLITIKVERGLEICH / ARBEIT",
+    "titleLead": "Wer kontrolliert die Arbeit, ",
+    "titleAccent": "wenn Algorithmen Beschäftigte steuern?",
+    "subtitle": "Von einem Menschenrechtsforum auf Jeju über die Straßen von Tallinn bis zu einer kleinen Freiluftbibliothek in Manila.",
+    "cardAriaLabel": "Forschung im Überblick",
+    "cardEyebrow": "Arbeit / menschliche Handlungsfähigkeit",
+    "cardSummary": "Wenn eine App jemandem die Lebensgrundlage entziehen kann – wer hat dann die Macht, sie zurückzugeben?",
+    "scopeLabel": "Forschung",
+    "scopeValue": "Estland, Südkorea und Philippinen",
+    "updatedLabel": "Aktualisiert",
+    "updatedDate": "24. Dezember 2026",
+    "byline": "Kris Haamer · Proxy Society · Forschung mit KI-Unterstützung"
+  },
+  "intro": {
+    "eyebrow": "Die Frage",
+    "continueLabel": "Weiterlesen ↓",
+    "lead": "Am 10. Dezember besuchte ich ein Menschenrechtsforum auf der Insel Jeju. Wir sprachen über KI, Überwachung bei der Arbeit und darüber, wie Menschen mitreden können, wenn neue Technologien in ihr Leben einziehen. Zurück in Estland stand ein neues Plattformarbeitsgesetz kurz vor dem Inkrafttreten. Das brachte mich zum Nachdenken über das Verhältnis zwischen unserer Freiheit in einer App und unserer Freiheit im Leben."
+  },
+  "toc": {
+    "ariaLabel": "Auf dieser Seite",
+    "heading": "Auf dieser Seite",
+    "items": [
+      [
+        "work",
+        "Wenn die App zur Vorgesetzten wird"
+      ],
+      [
+        "autonomy",
+        "Freiheit zu wählen"
+      ],
+      [
+        "estonia",
+        "Was Estland geändert hat"
+      ],
+      [
+        "bolt",
+        "Den Zugang zu Arbeit verlieren"
+      ],
+      [
+        "korea",
+        "Das koreanische Modell"
+      ],
+      [
+        "jeju",
+        "Ein Gespräch auf Jeju"
+      ],
+      [
+        "manila",
+        "Raum schaffen in Manila"
+      ],
+      [
+        "design",
+        "Gestaltungsfragen"
+      ],
+      [
+        "projects",
+        "Zwei Projekte"
+      ]
+    ]
+  },
+  "work": {
+    "heading": "Wenn die App zur Vorgesetzten wird",
+    "paragraphs": [
+      "Stellen Sie sich vor, Sie arbeiten als Kurier oder Taxifahrer. Eines Morgens bietet Ihnen die App plötzlich weniger Aufträge an. Hat jemand eine schlechte Bewertung abgegeben? Haben Sie zu viele Fahrten abgelehnt? Wurde das System umgestellt? Sie müssen Ihren Lebensunterhalt verdienen und wissen womöglich weder, was passiert ist, noch wen Sie fragen könnten.",
+      "Einige der folgenreichsten Entscheidungen eines Arbeitstags fallen heute im Inneren einer Software. Sie verteilt Aufträge, setzt Anreize, bewertet Leistung und kann den Zugang zu Einkommen beschränken. Wie viel Freiheit hat jemand, wenn dieselbe App zugleich Führungskraft und einziger Draht zu den Verantwortlichen dahinter ist?"
+    ]
+  },
+  "autonomy": {
+    "heading": "Freiheit zu wählen",
+    "intro": "Die Soziologin Seonok Lee untersucht in ihrer [[lee|Studie von 2024 über Essenslieferfahrer in den Niederlanden und Südkorea]] eine eigentümliche Spannung: Apps können Menschen das Gefühl geben, unabhängig zu sein, und ihre Arbeit dennoch weitgehend steuern.",
+    "quote": "„Obwohl diese Funktionen oft eher symbolisch als substanziell sind, ermöglichen sie es Kurieren, ein Narrativ von Eigenständigkeit und Würde aufzubauen“",
+    "analysis": "Ein Kurier mag frei sein, eine Lieferung abzulehnen – aber was, wenn diese Entscheidung bedeutet, dass morgen weniger Aufträge eingehen? Für das Interaktionsdesign halte ich das für eine zentrale Frage: Wir achten meist auf die Optionen, die jemand anklicken kann, sollten aber genauso darauf schauen, was danach mit diesem Menschen geschieht.",
+    "sourceNote": "Lee, S. (2024). The “AI Mode”: How Food Delivery Riders in the Netherlands and South Korea Experience Algorithmic Management. [[em|Italian Labour Law e-Journal]], 17(2), 67–88. Übersetzung aus dem Abstract, [[ccBy4|CC BY 4.0]]."
+  },
+  "estonia": {
+    "heading": "Estland: das Recht, einen Menschen zu erreichen",
+    "paragraphs": [
+      "Am 18. November 2026 verabschiedete das estnische Parlament (Riigikogu) das Plattformarbeitsgesetz (1003 SE) zur Umsetzung [[eu|der EU-Plattformarbeitsrichtlinie]]. Das [[act|neue Gesetz trat am 15. Dezember in Kraft]], nur fünf Tage nach dem Forum auf Jeju.",
+      "Nach §§ 11–13 müssen Plattformen erläutern, wie automatisierte Systeme Arbeit, Verdienst und Zuteilung beeinflussen. Über Kontobeschränkung, Sperre oder Schließung muss ein Mensch entscheiden. Wer eine gewichtige automatisierte Entscheidung anficht, kann menschliche Überprüfung verlangen und erhält binnen 14 Kalendertagen eine schriftliche Begründung; verletzte die Entscheidung Rechte, muss die Plattform sie unverzüglich und spätestens binnen 14 Kalendertagen korrigieren oder den Schaden ersetzen und Wiederholungen vorbeugen. § 13 Abs. 5 nimmt gewerbliche Nutzer nach Verordnung (EU) 2019/1150 aus. [[estonia|Englische Sitzungsübersicht des Parlaments lesen.]]",
+      "Ein weiterer Teil des Gesetzes interessiert mich besonders: § 10 gibt Beschäftigten und ihren Vertretungen eine Stimme bei Datenschutz-Folgenabschätzungen, § 12 verlangt menschliche Aufsicht und mindestens alle zwei Jahre eine Bewertung unter Beteiligung von Arbeitnehmervertretungen, § 15 schreibt Anhörungen vor größeren Änderungen vor, § 18 fordert vor der Plattform geschützte Kommunikationskanäle, und § 19 schützt vor Benachteiligung.",
+      "Für jemanden, der allein mit dem Smartphone unterwegs ist, ist der Austausch mit Kolleginnen und Kollegen entscheidend. Wie sonst merkt man, dass ein Problem, das man für sein eigenes hielt, Hunderten anderen ebenso widerfährt?",
+      "Viele dieser Tätigkeiten gehören zugleich zu einer größeren Geschichte über Bildung und Chancen: Ein [[foresight|Bericht des Foresight Centre vom August 2026]] ergab, dass rund ein Fünftel der App-Kuriere und Fahrdienstfahrer in Vollzeit unterhalb ihrer Qualifikation arbeitete."
+    ]
+  },
+  "bolt": {
+    "heading": "Bolt: Was passiert, wenn man nicht mehr online gehen kann?",
+    "intro": "Bolt entstand in Tallinn. Heute verlassen sich weltweit Menschen auf die Software des Unternehmens, um Fahrgäste und Lieferungen zu finden. Für einen Fahrer kann eine Kontosperre den Verlust eines ganzen Tageseinkommens bedeuten.",
+    "perspectivesHeading": "Drei Blickwinkel auf das estnische Gesetz",
+    "submissionParagraphs": [
+      "Bolt, Wolt und der Estnische Gewerkschaftsbund beteiligten sich an der [[docket|Parlamentsdebatte]]. [[boltSubmission|Bolt unterstützte den Entwurf am 23. Oktober]], einschließlich menschlicher Entscheidungen bei Kontobeschränkungen und der 14-tägigen Prüffrist, und warb für Flexibilität und verhältnismäßigen Aufwand.",
+      "[[woltSubmission|Wolt bat am 20. Oktober]] um eine Ausnahme für vorläufige automatische Sperren bei ernstem Risiko mit menschlicher Prüfung binnen 48 Stunden. In den endgültigen § 12 Abs. 6 wurde sie nicht aufgenommen. Wie lässt sich ein System gestalten, in dem ein Mensch zum Schutz der Sicherheit rasch eingreifen kann, ohne Beschäftigte im Dunkeln zu lassen?",
+      "Die [[eaklSubmission|Gewerkschaften forderten am 22. Oktober]] stärkeren Sozialschutz und wirksamere Durchsetzung, vor allem bei vertraulichen Kommunikationswegen. Das Gesetz schreibt den Kanal vor, enthält in den Bußgeldnormen aber keine eigene Geldbuße für § 18."
+    ],
+    "driverSeesHeading": "Was ein Fahrer sieht",
+    "supportParagraph": "Laut [[bolt|Bolts estnischem Support-Leitfaden]] sieht ein gesperrter Fahrer in der App einen Grund und gegebenenfalls das Rückkehrdatum; Sperren ohne Enddatum gelten als dauerhaft. Bei zu vielen abgelehnten Fahrten in der EU beschreibt Bolt eine Mitarbeiterprüfung vor der Sperre und eine Einspruchsmöglichkeit über den Support. Je nach Sperrgrund gelten unterschiedliche Abläufe.",
+    "figureTitle": "Wie sollte ein Fahrer Einspruch einlegen können?",
+    "figureSteps": [
+      [
+        "Erfahren warum.",
+        "Das konkrete Ereignis und die Regel benennen, die zur Sperre führten."
+      ],
+      [
+        "Die eigene Sicht schildern.",
+        "Auch bei gesperrtem Konto Zugang zu einem Menschen und zum Einreichen von Belegen bieten."
+      ],
+      [
+        "In Ordnung bringen.",
+        "Der prüfenden Person erlauben, den Zugang freizuschalten und den Umgang mit Verdienstausfall zu klären."
+      ],
+      [
+        "Regeln verbessern.",
+        "Wiederkehrende Probleme in Einsprüchen erkennen und Beschäftigte bei deren Vermeidung einbinden."
+      ]
+    ],
+    "historyParagraph": "In [[tallinnDrivers|einer Studie von 2024 über Plattformarbeit in Tallinn]] beschreiben Unt, Kall, Roosalu und Ojamäe anhand von 15 Interviews und einer Fokusgruppe aus 2019–2020 Erfahrungen mit Preisen, Bewertungen und begrenztem Einfluss – aber auch geschätzte Flexibilität. Ich wüsste gern, wie viel sich seither verändert hat.",
+    "tableAriaLabel": "Ergebnisse der estnischen Befragung von Plattformbeschäftigten, 2025",
+    "tableHeaders": [
+      "Befund",
+      "Befragte Gruppe"
+    ],
+    "tableRows": [
+      [
+        "Rund 25 % arbeiteten über 50 Stunden pro Woche",
+        "Antwortende Kuriere und Taxifahrer"
+      ],
+      [
+        "14 % hatten keine Krankenversicherung",
+        "Antwortende regelmäßige Plattformbeschäftigte"
+      ],
+      [
+        "32 % hatten eine Arbeitslosenversicherung",
+        "Antwortende regelmäßige Plattformbeschäftigte"
+      ]
+    ],
+    "tableSourceNote": "Quelle: [[conditions|Foresight Centre, Zwischenstudie, 13. Dezember 2025.]]",
+    "surveyComparisonParagraph": "In seiner Parlamentsstellungnahme gab Bolt an, 2025 hätten rund 1 % der Fahrer und unter 2 % der Kuriere mehr als 50 Wochenstunden mit der Ausführung von Aufträgen verbracht. Das Foresight Centre und Bolt zählen unterschiedliche Dinge: Was ist mit einer Stunde Warten auf Fahrgäste oder dem Rückweg nach einer Lieferung? Was, wenn jemand mit zwei Apps arbeitet? Ich möchte verstehen, wie viel Zeit jemand samt Kosten tatsächlich aufwenden muss, um davon zu leben."
+  },
+  "korea": {
+    "heading": "Südkorea: das Recht, eine automatisierte Entscheidung zu hinterfragen",
+    "paragraphs": [
+      "In Südkorea erlaubt [[pipa|Artikel 37-2 des Datenschutzgesetzes]], Erklärungen zu vollautomatisierten Entscheidungen mit erheblicher Wirkung auf Rechte oder Pflichten zu verlangen und sie in bestimmten Fällen abzulehnen; gegebenenfalls muss unter menschlicher Mitwirkung neu geprüft werden. Automatische Verwaltungsakte sind ausgenommen, und die [[pipaRules|Ausführungsregeln]] sehen meist 30 Tage Antwortfrist vor.",
+      "Die Artikel 31 und 34 des [[ai|KI-Grundlagengesetzes]] regeln Hinweise, Sicherheit, Erklärungen und menschliche Aufsicht bei erfasster Hochwirkungs-KI, gewähren Plattformbeschäftigten aber kein dem estnischen Gesetz entsprechendes 14-tägiges Einspruchsverfahren. In [[autonomyAnchor|Lees Feldforschung]] bündelte der standardmäßige „KI-Liefermodus“ koreanischer Liefer-Apps Boni und Aufträge, während Fahrer im manuellen Modus von intransparenten Sperren nach abgelehnten Bestellungen berichteten.",
+      "Zugleich wird diskutiert, wer rechtlich als Beschäftigter gilt. Am 26. November beriet das [[labour|koreanische Arbeitsministerium]] über ein geplantes Gesetz für arbeitende Menschen ([[ko|일하는 사람 기본법]]) einschließlich Freelancern und Plattformtätigen; [[pending|am 22. Dezember wurde über eine Verzögerung berichtet.]] Auch das IAO-Übereinkommen zu [[ilo|menschenwürdiger Arbeit in der Plattformökonomie]] hatte Südkorea bei unserer letzten Prüfung noch nicht ratifiziert."
+    ]
+  },
+  "jeju": {
+    "heading": "Jeju: Wer entscheidet, bevor KI eingeführt wird?",
+    "subheading": "Bibliothek der Fragen, 10. Dezember",
+    "firstParagraph": "Auf dem [[forum|Menschenrechtsforum Jeju]] schlug Rechtsanwalt Choi Ho-ung sechs Bürgerrechte vor: zu wissen, wann KI eingesetzt wird, Entscheidungsgründe zu verstehen, Entscheidungen anzufechten und Abhilfe zu suchen, vor Diskriminierung geschützt zu sein, Überwachung zu begrenzen und über den Einsatz solcher Systeme mitzuentscheiden.",
+    "photoAlt": "Programmguide des Menschenrechtsforums Jeju mit Händen, die einen Brief, eine Mandarine und Alltagsgegenstände halten",
+    "photoCaptionLead": "Jeju, 10. Dezember 2026.",
+    "photoCaptionBody": "Eine Mandarine, eine Blume, ein Brief. Das Plakat des Menschenrechtsforums Jeju vor der Bibliothek der Fragen.",
+    "photoCredit": "Foto: Kris Haamer",
+    "remainingParagraphs": [
+      "Eine der eingeblendeten Fragen lautete, ob jemand nach einer KI-Absage im Bewerbungsverfahren den Grund erfahren und eine Neubewertung verlangen können sollte. Eine andere fragte nach Bürgerbeteiligung vor der Einführung von KI in öffentliche Dienste, ebenso wie nach betrieblicher Konsultation vor KI am Arbeitsplatz.",
+      "Es sind Fragen des richtigen Zeitpunkts: Wer seinen Arbeitsplatz bereits verloren hat, kommt oft zu spät, um das System noch zu beeinflussen. Ich wünsche mir, dass Menschen früher einbezogen werden, solange die Regeln entstehen. Dort fragte ich auch, [[jejuDelegation|was geschieht, wenn ein KI-Agent seine Vollmacht überschreitet]].",
+      "Der Provinzrat von Jeju stimmte [[jejuCouncil|am 23. Oktober mit 44–0]] für eine Verordnung zur KI-Demokratie, die [[jejuOrd4377|im November als Verordnung Nr. 4377 verkündet wurde]]. Der [[jejuBill|eingebrachte Text]] regelt Hinweise zu Einspruch und Neubewertung, und ein [[jejuDecember|Bericht vom Dezember]] beschreibt den Erhalt telefonischer und persönlicher Zugangswege. Wie die Regeln praktisch greifen und wer Entscheidungen aufheben darf, möchte ich noch klären."
+    ],
+    "sourceNote": "Feldnotizen zu den Vortragsfolien und der Diskussion am 10. Dezember; siehe auch [[postForum|die Lokalberichterstattung]]."
+  },
+  "manila": {
+    "heading": "Manila: Raum schaffen für die Betroffenen",
+    "openingParagraphs": [
+      "Für Essenslieferfahrer auf den Philippinen verwandelt ein Tropensturm eine Routinefahrt schnell in ein Risiko. Die [[fairwork|Studie Fairwork Philippines 2025]] untersucht Unwettergefahren und Lieferdruck: Kann ein Fahrer bei Gefahr straffrei ablehnen – und was kostet ihn das?",
+      "Fairwork bewertete neun Plattformen und fand 2025 bei [[grab|GrabFood/Express]] Belege für menschliche Ansprechpartner, zeitnahe Antworten und dokumentierte Einsprüche gegen Sperren und Disziplinarmaßnahmen. Es wäre aufschlussreich zu sehen, wie leicht Beschäftigte diese Wege im Alltag tatsächlich nutzen können."
+    ],
+    "subheading": "Ein Ort zum Reden",
+    "architectureParagraph": "Im Oktober war ich in Manila, wo das [[anthology|Anthology ASEAN Architecture Festival]] Fürsorge, Gemeinschaft und kollektive Zukünfte erkundete. In Intramuros fotografierte ich WTAs [[bookstop|Book Stop]], eine kleine offene Bibliothek unter einem Metalldach, die [[wta|WTA Labs]] als Ort für Nachbarschaft und Experiment entworfen hat.",
+    "photoAlt": "Die beleuchtete Freiluftbibliothek Book Stop in Intramuros mit Bücherregalen unter einem geneigten Metalldach",
+    "photoCaptionLead": "Manila, 4. Oktober 2026.",
+    "photoCaptionBody": "WTAs Book Stop in Intramuros. Die Bücherregale öffnen sich direkt zum Platz.",
+    "photoCredit": "Foto: Kris Haamer",
+    "closingParagraphs": [
+      "Vielleicht fehlt der Plattformarbeit genau solch ein Ort. Wenn Menschen verstreut über die ganze Stadt arbeiten und eine App jedem einzeln sagt, wohin er fahren soll – wo kommen sie zusammen, um über die Arbeit selbst zu sprechen? Ein Raum in der Stadt, eine Vereinigung oder ein geschützter App-Kanal könnte helfen, gemeinsame Probleme zu besprechen und Änderungen vorzuschlagen.",
+      "Und wer das System gestaltet, muss zuhören können: Wenn genügend Beschäftigte melden, dass eine Regel ihre Arbeit unsicherer macht – was ändern wir dann?"
+    ]
+  },
+  "design": {
+    "heading": "Fünf Fragen für die Gestaltung von Arbeit",
+    "intro": "Was wollte ich wissen, wenn mein Einkommen von einer App abhinge?",
+    "tableAriaLabel": "Vorgeschlagene Prüfungsfragen",
+    "tableHeaders": [
+      "Fähigkeit",
+      "Frage, die Beschäftigte stellen können"
+    ],
+    "tableRows": [
+      [
+        "Freiheit",
+        "Kann ich einen Auftrag ablehnen, ohne künftige Arbeit zu verlieren?"
+      ],
+      [
+        "Verständnis",
+        "Warum hat sich diese Zuweisung oder Auszahlung geändert?"
+      ],
+      [
+        "Mitwirkung",
+        "Können wir die Regeln beeinflussen, bevor sie sich ändern?"
+      ],
+      [
+        "Überprüfung",
+        "Mit wem kann ich sprechen, und wann erhalte ich Antwort?"
+      ],
+      [
+        "Korrektur",
+        "Kann diese Person meinen Zugang wiederherstellen oder berichtigen, was mir zusteht?"
+      ]
+    ],
+    "closing": "Diese Fragen berühren auch unsere [[agentCode|Forschung zu KI-Agenten]]. Eine Kennung verrät, wer für eine Entscheidung verantwortlich ist; die nächste Frage lautet, wie Betroffene tatsächlich eine Änderung erreichen."
+  },
+  "projects": {
+    "heading": "Zwei Projekte, in denen wir diese Ideen erproben können",
+    "paragraphs": [
+      "[[humanitysBacklog|Humanity’s Backlog]] ([[yah|yah.quest]]) fragt, wie Menschen nützliche, fair bezahlte Arbeit an drängenden öffentlichen Problemen finden können: vorab wissen, was gezahlt wird, was gute Arbeit ausmacht und wer abnimmt – und bei Ablehnung den Grund erfahren und widersprechen können.",
+      "[[missingWork|MISSING]] fragt, welche Aufgaben in Organisationen liegen bleiben, weil niemand zuständig ist. Schlägt die KI eine Aufgabe vor, müssen die Menschen vor Ort rückmelden können, dass das System die Lage verkennt – manchmal ist Nichtstun die richtige Entscheidung.",
+      "Ich hoffe, das Gespräch mit Plattformbeschäftigten in Estland, Korea und auf den Philippinen fortzusetzen: zu sehen, was Apps im Konfliktfall anzeigen, wie lange der Weg zu einem Menschen dauert, was währenddessen mit dem Einkommen passiert und wie Kolleginnen und Kollegen sich austauschen."
+    ],
+    "sourceRegisterNote": "[[sourceRegister|Forschungsnotizen, Rechtsquellen und Belegdetails.]]"
+  },
+  "footer": {
+    "backToResearch": "Zurück zur Forschung"
+  }
+}

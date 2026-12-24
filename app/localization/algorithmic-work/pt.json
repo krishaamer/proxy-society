@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Quem controla o trabalho quando algoritmos gerem quem trabalha?",
+    "description": "Como trabalhadores de plataformas podem contestar decisões: notas de Talim, Jeju e Manila, e a participação comunitária como questão de design."
+  },
+  "hero": {
+    "backLabel": "Investigação",
+    "kicker": "COMPARAÇÃO DE POLÍTICAS / TRABALHO",
+    "titleLead": "Quem controla o trabalho ",
+    "titleAccent": "quando algoritmos gerem quem trabalha?",
+    "subtitle": "De um fórum de direitos humanos em Jeju às ruas de Talim e a uma pequena biblioteca ao ar livre em Manila.",
+    "cardAriaLabel": "Resumo da investigação",
+    "cardEyebrow": "Trabalho / agência humana",
+    "cardSummary": "Se uma aplicação pode tirar o sustento a alguém, quem tem o poder de o devolver?",
+    "scopeLabel": "Investigação",
+    "scopeValue": "Estónia, Coreia do Sul e Filipinas",
+    "updatedLabel": "Atualizado",
+    "updatedDate": "24 de dezembro de 2026",
+    "byline": "Kris Haamer · Proxy Society · Investigação com apoio de IA"
+  },
+  "intro": {
+    "eyebrow": "A questão",
+    "continueLabel": "Continuar a ler ↓",
+    "lead": "No dia 10 de dezembro fui a um fórum de direitos humanos na ilha de Jeju. Falámos sobre IA, vigilância no trabalho e sobre como as pessoas podem ter voz nas tecnologias introduzidas nas suas vidas. Na Estónia, uma nova lei sobre trabalho em plataformas estava prestes a entrar em vigor. Isso fez-me pensar na relação entre a liberdade que temos numa aplicação e a liberdade que temos na nossa vida."
+  },
+  "toc": {
+    "ariaLabel": "Nesta página",
+    "heading": "Nesta página",
+    "items": [
+      [
+        "work",
+        "Quando a aplicação se torna gestora"
+      ],
+      [
+        "autonomy",
+        "Liberdade de escolher"
+      ],
+      [
+        "estonia",
+        "O que a Estónia mudou"
+      ],
+      [
+        "bolt",
+        "Perder o acesso ao trabalho"
+      ],
+      [
+        "korea",
+        "O modelo coreano"
+      ],
+      [
+        "jeju",
+        "Uma conversa em Jeju"
+      ],
+      [
+        "manila",
+        "Criar espaço em Manila"
+      ],
+      [
+        "design",
+        "Perguntas de design"
+      ],
+      [
+        "projects",
+        "Dois projetos"
+      ]
+    ]
+  },
+  "work": {
+    "heading": "Quando a aplicação se torna gestora",
+    "paragraphs": [
+      "Imagine trabalhar como estafeta ou motorista de táxi. Certa manhã, a aplicação começa a oferecer-lhe menos tarefas. Alguém deu uma má classificação? Recusou demasiados pedidos? O sistema mudou? Precisa de ganhar a vida e talvez não faça ideia do que aconteceu, muito menos a quem perguntar.",
+      "Algumas das decisões mais importantes do dia de trabalho acontecem hoje dentro de um programa informático: distribui tarefas, define incentivos, avalia desempenho e pode restringir o rendimento. Que liberdade resta quando a mesma aplicação é simultaneamente o seu chefe e a única forma de chegar a quem a gere?"
+    ]
+  },
+  "autonomy": {
+    "heading": "Liberdade de escolher",
+    "intro": "O [[lee|estudo de 2024 da socióloga Seonok Lee sobre estafetas nos Países Baixos e na Coreia do Sul]] analisa uma tensão singular: as aplicações podem fazer as pessoas sentirem-se independentes enquanto exercem um controlo considerável sobre o seu trabalho.",
+    "quote": "«Embora estas funcionalidades sejam muitas vezes mais simbólicas do que substantivas, permitem aos estafetas construir uma narrativa de autossuficiência e dignidade»",
+    "analysis": "Um estafeta pode ser livre de recusar uma entrega, mas e se essa escolha significar menos pedidos amanhã? Penso que esta é uma questão decisiva para o design de interação: costumamos olhar para as opções que alguém pode selecionar, mas devemos olhar também para o que acontece à pessoa depois de escolher.",
+    "sourceNote": "Lee, S. (2024). The “AI Mode”: How Food Delivery Riders in the Netherlands and South Korea Experience Algorithmic Management. [[em|Italian Labour Law e-Journal]], 17(2), 67–88. Citação traduzida do resumo, [[ccBy4|CC BY 4.0]]."
+  },
+  "estonia": {
+    "heading": "Estónia: o direito de chegar a um ser humano",
+    "paragraphs": [
+      "Em 18 de novembro de 2026, o Riigikogu aprovou a Lei do Trabalho em Plataformas (1003 SE), transpondo [[eu|a Diretiva europeia do trabalho em plataformas]]. A [[act|nova lei entrou em vigor a 15 de dezembro]], apenas cinco dias após o fórum em Jeju.",
+      "Ao abrigo dos §§ 11–13, as plataformas têm de explicar como os sistemas automatizados afetam o trabalho, os ganhos e as atribuições. Um ser humano tem de decidir qualquer restrição, suspensão ou encerramento de conta. Quem conteste uma decisão automatizada relevante pode pedir revisão humana e receber razões por escrito em 14 dias seguidos; se violou os seus direitos, a plataforma deve corrigi-la prontamente, no máximo em 14 dias seguidos, ou indemnizar o dano e evitar a repetição. O § 13(5) exclui utilizadores empresariais abrangidos pelo Regulamento (UE) 2019/1150. [[estonia|Ler o resumo parlamentar em inglês.]]",
+      "Há outra parte da lei que acho especialmente interessante: o § 10 dá voz aos trabalhadores e representantes nas avaliações de impacto sobre proteção de dados, e o § 12 exige supervisão humana e avaliações pelo menos de dois em dois anos com representantes laborais. O § 15 exige consulta antes de grandes mudanças, o § 18 impõe canais privados sem monitorização pela plataforma, e o § 19 protege contra retaliações.",
+      "Para quem trabalha sozinho com um telemóvel, poder falar com outros que fazem o mesmo trabalho é essencial. De que outra forma descobriria que um problema que julgava só seu está a acontecer a centenas de pessoas?",
+      "Muitos destes trabalhos fazem também parte de uma história mais longa sobre educação e oportunidades: um [[foresight|relatório de agosto de 2026 do Foresight Centre]] concluiu que cerca de um quinto dos estafetas e motoristas por aplicação trabalhava a tempo inteiro abaixo das suas qualificações."
+    ]
+  },
+  "bolt": {
+    "heading": "Bolt: o que acontece quando não pode ficar online?",
+    "intro": "A Bolt nasceu em Talim. Hoje pessoas em todo o mundo dependem do seu software para encontrar passageiros e entregas. Para um motorista, ter a conta suspensa pode significar perder um dia inteiro de rendimento.",
+    "perspectivesHeading": "Três perspetivas sobre a lei estónia",
+    "submissionParagraphs": [
+      "A Bolt, a Wolt e a Confederação dos Sindicatos da Estónia participaram no [[docket|debate parlamentar]]. [[boltSubmission|A Bolt apoiou a proposta a 23 de outubro]], incluindo decisões humanas sobre restrições de conta e o prazo de revisão de 14 dias, defendendo flexibilidade e administração proporcional.",
+      "[[woltSubmission|A Wolt pediu a 20 de outubro]] uma exceção que permitisse restrição automática temporária em casos de risco grave, revista por um humano em 48 horas. A exceção ficou de fora do § 12(6) final. Como desenhar um sistema onde alguém possa intervir depressa pela segurança pública sem deixar o trabalhador às escuras?",
+      "Os [[eaklSubmission|sindicatos defenderam a 22 de outubro]] proteção social mais ampla e fiscalização mais forte, sobretudo quanto à comunicação privada entre trabalhadores. A lei exige esse canal, mas não prevê coima autónoma para a violação do § 18."
+    ],
+    "driverSeesHeading": "O que vê um motorista",
+    "supportParagraph": "Segundo o [[bolt|guia de apoio da Bolt para motoristas na Estónia]], um motorista suspenso vê o motivo na aplicação e, quando aplicável, a data de regresso; sem data final, a suspensão é descrita como permanente. Por recusar demasiadas viagens na UE, a Bolt descreve revisão prévia por equipa e uma oportunidade de recurso pelo suporte. Razões diferentes seguem procedimentos diferentes.",
+    "figureTitle": "Como deveria um motorista poder recorrer?",
+    "figureSteps": [
+      [
+        "Saber porquê.",
+        "Mostrar o evento concreto e a regra que levaram à suspensão."
+      ],
+      [
+        "Contar o seu lado.",
+        "Dar acesso a uma pessoa e um local para partilhar provas, mesmo com a conta suspensa."
+      ],
+      [
+        "Repor a justiça.",
+        "Permitir a quem analisa repor o acesso e explicar o que pode ser feito quanto ao rendimento perdido."
+      ],
+      [
+        "Mudar as regras.",
+        "Procurar problemas recorrentes nos recursos e convidar os trabalhadores a ajudar a preveni-los."
+      ]
+    ],
+    "historyParagraph": "Num [[tallinnDrivers|estudo de 2024 sobre trabalho em plataformas em Talim]], Unt, Kall, Roosalu e Ojamäe descrevem como os trabalhadores viviam preços, classificações e influência limitada, valorizando alguns a flexibilidade, com base em 15 entrevistas e um grupo focal de 2019–2020. Gostava de saber quanto mudou desde então.",
+    "tableAriaLabel": "Resultados do inquérito estónio a trabalhadores de plataformas, 2025",
+    "tableHeaders": [
+      "Conclusão",
+      "Grupo inquirido"
+    ],
+    "tableRows": [
+      [
+        "Cerca de 25% trabalhavam mais de 50 horas por semana",
+        "Estafetas e motoristas de táxi respondentes"
+      ],
+      [
+        "14% não tinham seguro de saúde",
+        "Trabalhadores regulares de plataformas respondentes"
+      ],
+      [
+        "32% tinham seguro de desemprego",
+        "Trabalhadores regulares de plataformas respondentes"
+      ]
+    ],
+    "tableSourceNote": "Fonte: [[conditions|Foresight Centre, estudo intercalar, 13 de dezembro de 2025.]]",
+    "surveyComparisonParagraph": "No seu parecer parlamentar, a Bolt referiu que cerca de 1% dos motoristas e menos de 2% dos estafetas passaram mais de 50 horas semanais a cumprir pedidos em 2025. O Foresight Centre e a Bolt contam coisas diferentes: e a hora passada à espera de passageiro, ou o regresso após uma entrega? E se alguém usar duas aplicações? Quero compreender o tempo total necessário para ganhar a vida, incluindo os custos do trabalho."
+  },
+  "korea": {
+    "heading": "Coreia do Sul: o direito de questionar uma decisão automatizada",
+    "paragraphs": [
+      "Na Coreia do Sul, o [[pipa|artigo 37-2 da Lei de Proteção de Dados Pessoais]] permite pedir explicações sobre decisões totalmente automatizadas com impacto significativo nos direitos ou deveres e, em certos casos, recusá-las; pode haver reapreciação com intervenção humana. Atos administrativos automáticos estão excluídos e as [[pipaRules|regras de execução]] preveem geralmente 30 dias de resposta.",
+      "Os artigos 31 e 34 da [[ai|Lei de Bases da IA]] tratam de aviso, segurança, explicações e supervisão humana na IA de elevado impacto, mas nenhuma das leis dá aos trabalhadores de plataformas o processo específico de recurso em 14 dias da nova lei estónia. No [[autonomyAnchor|trabalho de campo de Lee]], o «modo de entrega por IA» predefinido nas aplicações coreanas concentrava bónus e agregava pedidos, enquanto quem ficava em modo manual relatava bloqueios opacos após recusar entregas.",
+      "Há também um debate sobre quem conta como trabalhador. A 26 de novembro, o [[labour|Ministério do Emprego e do Trabalho coreano]] discutiu uma proposta de lei para quem trabalha ([[ko|일하는 사람 기본법]]), incluindo freelancers e plataformas; [[pending|a 22 de dezembro foi noticiado o atraso legislativo.]] A Coreia também ainda não ratificara a [[ilo|Convenção da OIT sobre Trabalho Digno na Economia de Plataformas]] na nossa última verificação."
+    ]
+  },
+  "jeju": {
+    "heading": "Jeju: quem decide antes de a IA ser introduzida?",
+    "subheading": "Biblioteca das Perguntas, 10 de dezembro",
+    "firstParagraph": "No [[forum|Fórum dos Direitos Humanos de Jeju]], o advogado Choi Ho-ung propôs seis direitos para os cidadãos: saber quando a IA é usada, compreender as razões de uma decisão, contestá-la e procurar reparação, proteção contra discriminação, limites à vigilância e participação nas decisões sobre o uso destes sistemas.",
+    "photoAlt": "Guia do Fórum dos Direitos Humanos de Jeju com mãos segurando uma carta, uma tangerina e objetos do quotidiano",
+    "photoCaptionLead": "Jeju, 10 de dezembro de 2026.",
+    "photoCaptionBody": "Uma tangerina, uma flor, uma carta. O cartaz do Fórum dos Direitos Humanos de Jeju na Biblioteca das Perguntas.",
+    "photoCredit": "Foto: Kris Haamer",
+    "remainingParagraphs": [
+      "Uma das perguntas no ecrã questionava se alguém rejeitado num emprego por IA deveria poder perguntar porquê e pedir nova avaliação; outra perguntava se os cidadãos podiam participar antes de a IA entrar nos serviços públicos, discutindo-se também a consulta aos trabalhadores antes de a IA chegar aos locais de trabalho.",
+      "São questões de oportunidade temporal: quando alguém já perdeu o emprego, pode ser tarde demais para influenciar o sistema que decidiu. Gostaria de ver as pessoas envolvidas mais cedo, quando as regras estão a ser feitas. Perguntei também [[jejuDelegation|o que acontece quando um agente de IA age além da autoridade que lhe foi dada]].",
+      "O conselho provincial de Jeju votou [[jejuCouncil|44–0 em 23 de outubro]] um regulamento sobre democracia da IA, [[jejuOrd4377|promulgado em novembro como Regulamento n.º 4377]]. O [[jejuBill|texto apresentado]] prevê informar os residentes sobre objeções e reapreciação, e [[jejuDecember|uma notícia de dezembro]] descreve esforços para manter atendimento telefónico e presencial. Falta-me ainda apurar como funcionam na prática as novas regras e quem pode reverter uma decisão."
+    ],
+    "sourceNote": "Notas de terreno dos diapositivos e debate de 10 de dezembro; ver também [[postForum|a cobertura local]]."
+  },
+  "manila": {
+    "heading": "Manila: criar espaço para as pessoas afetadas",
+    "openingParagraphs": [
+      "Para um estafeta nas Filipinas, uma tempestade tropical pode tornar uma entrega banal numa viagem perigosa. O [[fairwork|estudo Fairwork Philippines 2025]] aborda o mau tempo e a pressão das entregas: pode um estafeta recusar uma viagem perigosa, e quanto lhe custará?",
+      "A Fairwork avaliou nove plataformas e, em 2025, encontrou na [[grab|GrabFood/Express]] provas de canal humano, respostas atempadas e recursos documentados de suspensões e sanções. Aprenderíamos muito observando quão fácil é usar realmente esses canais."
+    ],
+    "subheading": "Um lugar para conversar",
+    "architectureParagraph": "Em outubro estive em Manila, onde o [[anthology|Festival de Arquitetura da ASEAN Anthology]] explorava cuidado, comunidade e futuros coletivos. Em Intramuros fotografei o [[bookstop|Book Stop]] da WTA, uma pequena biblioteca ao ar livre sob cobertura metálica desenhada pela [[wta|WTA Labs]] para atividades e experimentação comunitária.",
+    "photoAlt": "A biblioteca ao ar livre iluminada Book Stop em Intramuros, com estantes sob uma cobertura metálica inclinada",
+    "photoCaptionLead": "Manila, 4 de outubro de 2026.",
+    "photoCaptionBody": "O Book Stop da WTA em Intramuros. As estantes abrem-se diretamente para a praça.",
+    "photoCredit": "Foto: Kris Haamer",
+    "closingParagraphs": [
+      "Talvez parte do que falta ao trabalho em plataformas seja este tipo de espaço. Quando as pessoas trabalham espalhadas pela cidade com uma aplicação a dizer a cada uma para onde ir, onde se juntam para falar do próprio trabalho? Uma sala na cidade, uma associação ou um canal confidencial na aplicação poderia dar oportunidade de discutir problemas comuns e propor mudanças.",
+      "E quem desenha o sistema precisa de conseguir ouvi-las: se trabalhadores suficientes disserem que uma regra torna o trabalho menos seguro, o que faremos de diferente?"
+    ]
+  },
+  "design": {
+    "heading": "Cinco perguntas para o desenho do trabalho",
+    "intro": "O que gostaria eu de saber se o meu rendimento dependesse de uma aplicação?",
+    "tableAriaLabel": "Perguntas de avaliação propostas",
+    "tableHeaders": [
+      "Capacidade",
+      "Pergunta que um trabalhador pode fazer"
+    ],
+    "tableRows": [
+      [
+        "Liberdade",
+        "Posso recusar uma tarefa sem perder trabalho futuro?"
+      ],
+      [
+        "Compreensão",
+        "Porque mudou esta atribuição ou este pagamento?"
+      ],
+      [
+        "Participação",
+        "Podemos influenciar as regras antes de mudarem?"
+      ],
+      [
+        "Revisão",
+        "Com quem posso falar e quando responderão?"
+      ],
+      [
+        "Correção",
+        "Essa pessoa pode repor o meu acesso ou corrigir o que me é devido?"
+      ]
+    ],
+    "closing": "Estas perguntas ligam-se também à nossa [[agentCode|investigação sobre agentes de IA]]. Um identificador diz-nos quem responde por uma decisão; a pergunta seguinte é como pode quem foi afetado conseguir mudar realmente alguma coisa."
+  },
+  "projects": {
+    "heading": "Dois projetos onde podemos experimentar estas ideias",
+    "paragraphs": [
+      "[[humanitysBacklog|Humanity’s Backlog]] ([[yah|yah.quest]]) pergunta como encontrar trabalho útil e justamente pago nos problemas que a humanidade precisa de resolver: saber antes quanto se ganha, o que é bom trabalho e quem avalia — e, em caso de rejeição, saber porquê e poder contestar.",
+      "[[missingWork|MISSING]] pergunta que tarefas numa organização ficam por fazer por ninguém ser responsável por elas. Se a IA notar uma lacuna e propuser uma tarefa, quem já trabalha no terreno tem de poder dizer que o sistema interpretou mal a situação; às vezes a decisão certa é deixar tudo como está.",
+      "Espero continuar a conversa com quem faz trabalho em plataformas na Estónia, na Coreia e nas Filipinas: ver o que dizem as aplicações quando algo corre mal, quanto demora a chegar a uma pessoa, o que acontece ao rendimento enquanto esperam e como falam entre si sobre os problemas do trabalho."
+    ],
+    "sourceRegisterNote": "[[sourceRegister|Notas de investigação, referências legais e detalhes das fontes.]]"
+  },
+  "footer": {
+    "backToResearch": "Voltar à investigação"
+  }
+}

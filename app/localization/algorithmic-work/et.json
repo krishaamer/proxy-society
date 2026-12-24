@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Kes kontrollib tööd, kui töötajaid juhivad algoritmid?",
+    "description": "Kuidas platvormitöötajad saavad otsuseid vaidlustada: tähelepanekud Tallinnast, Jejust ja Filipiinidelt ning kogukonna osalus kui disainiküsimus."
+  },
+  "hero": {
+    "backLabel": "Uurimistöö",
+    "kicker": "POLIITIKAVÕRDLUS / TÖÖ",
+    "titleLead": "Kes kontrollib tööd, ",
+    "titleAccent": "kui töötajaid juhivad algoritmid?",
+    "subtitle": "Jeju inimõiguste foorumilt Tallinna tänavatele ja väikesesse Manila vabaõhuraamatukokku.",
+    "cardAriaLabel": "Uurimistöö lühivaade",
+    "cardEyebrow": "Töö / inimese otsustusõigus",
+    "cardSummary": "Kui rakendus võib võtta inimeselt elatise, siis kellel on võim see tagasi anda?",
+    "scopeLabel": "Uurimistöö",
+    "scopeValue": "Eesti, Korea ja Filipiinid",
+    "updatedLabel": "Uuendatud",
+    "updatedDate": "24. detsember 2026",
+    "byline": "Kris Haamer · Proxy Society · Uurimistöö tehisintellekti abiga"
+  },
+  "intro": {
+    "eyebrow": "Küsimus",
+    "continueLabel": "Loe edasi ↓",
+    "lead": "10. detsembril käisin Jeju saarel inimõiguste foorumil. Rääkisime tehisintellektist, jälgimisest töökohal ja sellest, kuidas inimesed saaksid kaasa rääkida tehnoloogiate juurutamisel oma ellu. Eestis oli samal ajal jõustumas uus platvormitöö seadus. See pani mind mõtlema seosele rakenduses kogetava vabaduse ja tegeliku elu vabaduse vahel."
+  },
+  "toc": {
+    "ariaLabel": "Sellel lehel",
+    "heading": "Sellel lehel",
+    "items": [
+      [
+        "work",
+        "Kui rakendusest saab juht"
+      ],
+      [
+        "autonomy",
+        "Vabadus valida"
+      ],
+      [
+        "estonia",
+        "Mida Eesti muutis"
+      ],
+      [
+        "bolt",
+        "Tööle ligipääsu kaotamine"
+      ],
+      [
+        "korea",
+        "Korea mudel"
+      ],
+      [
+        "jeju",
+        "Vestlus Jejus"
+      ],
+      [
+        "manila",
+        "Ruumi loomine Manilas"
+      ],
+      [
+        "design",
+        "Disainiküsimused"
+      ],
+      [
+        "projects",
+        "Kaks projekti"
+      ]
+    ]
+  },
+  "work": {
+    "heading": "Kui rakendusest saab juht",
+    "paragraphs": [
+      "Kujutle, et töötad kulleri või taksojuhina. Ühel hommikul hakkab rakendus pakkuma sulle märksa vähem tellimusi. Kas keegi pani halva hinde? Kas lükkasid liiga palju sõite tagasi? Kas süsteemi muudeti? Sul on vaja elatist teenida, kuid sul ei pruugi olla aimugi, mis juhtus – rääkimata sellest, kellelt küsida.",
+      "Suur osa tööpäeva kaalukaimatest otsustest sünnib nüüd tarkvara sees. See jagab tööd, seab boonuseid, hindab tulemusi ja võib piirata ligipääsu sissetulekule. Kui palju vabadust on inimesel siis, kui seesama rakendus on ühtaegu tema ülemus ja ainus viis ülemusteni jõuda?"
+    ]
+  },
+  "autonomy": {
+    "heading": "Vabadus valida",
+    "intro": "Sotsioloog Seonok Lee [[lee|2024. aasta uuring Madalmaade ja Lõuna-Korea toidukulleritest]] avab iselaadse pinge: rakendus võib jätta inimesele sõltumatuse tunde, hoides samal ajal tema töö üle ulatuslikku kontrolli.",
+    "quote": "„Kuigi need funktsioonid on sageli pigem sümboolsed kui sisulised, võimaldavad need kulleritel luua eneseusaldusel ja väärikusel põhineva narratiivi“",
+    "analysis": "Kuller võib küll tellimusest keelduda, aga mis saab siis, kui selle valiku tõttu pakutakse talle homme vähem tööd? Minu meelest on see interaktsioonidisaini jaoks keskne küsimus. Me kipume vaatama valikuid, mida inimene saab ekraanil teha, kuid peaksime vaatama ka seda, mis juhtub inimesega pärast valiku tegemist.",
+    "sourceNote": "Lee, S. (2024). The “AI Mode”: How Food Delivery Riders in the Netherlands and South Korea Experience Algorithmic Management. [[em|Italian Labour Law e-Journal]], 17(2), 67–88. Tõlge kokkuvõttest, [[ccBy4|CC BY 4.0]]."
+  },
+  "estonia": {
+    "heading": "Eesti: õigus jõuda inimeseni",
+    "paragraphs": [
+      "18. novembril 2026 võttis Riigikogu vastu platvormitöö seaduse (1003 SE), millega võeti üle [[eu|ELi platvormitöö direktiiv]]. [[act|Uus seadus jõustus 15. detsembril]], kõigest viis päeva pärast Jeju foorumit.",
+      "§§ 11–13 kohaselt peavad platvormid selgitama töötajatele, kuidas automatiseeritud süsteemid nende tööd, tasu ja tööjaotust mõjutavad. Konto piiramise, peatamise või sulgemise otsuse peab tegema inimene. Töötaja, kes vaidlustab kaaluka automatiseeritud otsuse, saab nõuda inimese poolt läbivaatamist ja kirjalikke põhjendusi 14 kalendripäeva jooksul. Kui otsus rikkus töötaja õigusi, peab platvorm selle viivitamata ja hiljemalt 14 kalendripäeva jooksul rikkumise tuvastamisest parandama; kui see pole võimalik, tuleb kahju hüvitada ja kordumist ennetada. § 13 lõige 5 välistab määrusega (EL) 2019/1150 hõlmatud ärikasutajad. [[estonia|Loe Riigikogu ingliskeelset istungiülevaadet.]]",
+      "Seaduses on veel üks osa, mis tundub mulle eriti huvitav. § 10 annab töötajatele ja nende esindajatele sõnaõiguse andmekaitsealastes mõjuhinnangutes ning § 12 nõuab inimjärelevalvet ja hindamist vähemalt iga kahe aasta järel koos töötajate esindajatega. § 15 nõuab konsulteerimist enne suuremaid muudatusi. § 18 näeb ette privaatsed kanalid, kus töötajad saavad omavahel ja esindajatega suhelda ilma platvormi jälgimiseta, ning § 19 kaitseb õiguste kasutamise eest kättemaksu vastu.",
+      "Inimesele, kes töötab üksi telefoniga, on võimalus teiste sama töö tegijatega rääkida ülioluline. Kuidas muidu avastada, et probleem, mida pidasid ainult enda omaks, puudutab tegelikult sadu inimesi?",
+      "Paljud neist töödest on osa ka pikemast hariduse ja võimaluste loost. 2026. aasta augusti [[foresight|Arenguseire Keskuse raport]] leidis, et umbes viiendik rakendusepõhistest kulleritest ja sõidujagajatest töötas täiskohaga ametis, mida nad pidasid oma kvalifikatsioonist madalamaks."
+    ]
+  },
+  "bolt": {
+    "heading": "Bolt: mis juhtub siis, kui sa ei saa enam liinile minna?",
+    "intro": "Bolt kasvas välja Tallinnast. Täna sõltuvad inimesed üle maailma selle tarkvarast, et leida sõitjaid ja tellimusi. Juhi jaoks võib konto peatamine tähendada terve päeva sissetuleku kaotust.",
+    "perspectivesHeading": "Kolm vaadet Eesti seadusele",
+    "submissionParagraphs": [
+      "Bolt, Wolt ja Eesti Ametiühingute Keskliit osalesid [[docket|parlamentaarses arutelus]]. [[boltSubmission|Bolt toetas eelnõu 23. oktoobril]], sealhulgas inimese otsust konto piiramisel ja 14-päevast läbivaatamistähtaega, rõhutades paindlikkust ja proportsionaalset haldust.",
+      "[[woltSubmission|Wolt palus 20. oktoobril]] erandit, mis lubaks tõsise ohu korral ajutist automaatset piirangut tingimusel, et inimene vaatab otsuse 48 tunni jooksul üle. Lõplikust § 12 lõikest 6 jäi see erand välja. Kuidas kujundada süsteem, kus inimene saab avaliku turvalisuse kaitseks sekkuda kiiresti, jätmata töötajat teadmatusse?",
+      "[[eaklSubmission|Ametiühingud taotlesid 22. oktoobril]] laiemat sotsiaalkaitset ja tugevamat järelevalvet, eriti töötajate omavahelise privaatse suhtluse osas. Seadus nõuab sellist kanalit, kuid karistussätted ei sisalda eraldi trahvi § 18 rikkumise eest."
+    ],
+    "driverSeesHeading": "Mida juht näeb",
+    "supportParagraph": "Vastavalt [[bolt|Bolti Eesti juhtide abijuhendile]] näeb peatatud kontoga juht rakenduses põhjust ja vajaduse korral kuupäeva, millal ta saab tööle naasta. Ilma lõppkuupäevata peatamist kirjeldatakse alalisena. Liiga paljude tagasilükatud sõitude puhul ELis kirjeldab Bolt töötaja ülevaatust enne peatamist ja ühte vaide võimalust klienditoe kaudu. Eri peatamispõhjustel on erinev kord.",
+    "figureTitle": "Kuidas peaks juht saama otsust vaidlustada?",
+    "figureSteps": [
+      [
+        "Saa teada põhjus.",
+        "Näita konkreetset sündmust ja reeglit, mis viis konto peatamiseni."
+      ],
+      [
+        "Räägi oma lugu.",
+        "Anna juhile ligipääs inimesele ja võimalus esitada tõendeid ka siis, kui konto on peatatud."
+      ],
+      [
+        "Tee asi korda.",
+        "Lase läbivaatajal taastada juhi ligipääs ja selgitada, mida saab teha saamata jäänud tuluga."
+      ],
+      [
+        "Muuda reegleid.",
+        "Otsi vaietest korduvaid probleeme ja kutsu töötajad appi neid ennetama."
+      ]
+    ],
+    "historyParagraph": "[[tallinnDrivers|2024. aasta Tallinna platvormitöö uuringus]] kirjeldavad Unt, Kall, Roosalu ja Ojamäe, kuidas töötajad kogesid hinnakujundust, reitinguid ja piiratud mõju platvormile, samas kui osa hindas paindlikkust. Uurijad tuginesid 15 intervjuule ja nelja inimesega fookusrühmale aastatest 2019–2020. Tahaksin teada, kui palju on sellest ajast muutunud.",
+    "tableAriaLabel": "Eesti platvormitöötajate küsitluse leiud, 2025",
+    "tableHeaders": [
+      "Leid",
+      "Küsitlusrühm"
+    ],
+    "tableRows": [
+      [
+        "Umbes 25% töötas üle 50 tunni nädalas",
+        "Vastanud kullerid ja taksojuhid"
+      ],
+      [
+        "14%-l puudus ravikindlustus",
+        "Vastanud regulaarsed platvormitöötajad"
+      ],
+      [
+        "32%-l oli töötuskindlustus",
+        "Vastanud regulaarsed platvormitöötajad"
+      ]
+    ],
+    "tableSourceNote": "Allikas: [[conditions|Arenguseire Keskus, vaheuuring, 13. detsember 2025.]]",
+    "surveyComparisonParagraph": "Oma Riigikogu arvamuses teatas Bolt, et 2025. aastal kulutas tellimuste täitmisele üle 50 tunni nädalas umbes 1% juhtidest ja alla 2% kulleritest. Arenguseire Keskus ja Bolt loevad erinevaid asju. Aga tund sõitjat oodates või tagasisõit pärast kohaletoimetamist? Mis siis, kui inimene töötab kahe rakenduse kaudu? Tahan mõista aega, mis inimesel tegelikult kulub elatise teenimiseks, koos töö tegemise kuludega."
+  },
+  "korea": {
+    "heading": "Korea: õigus seada automatiseeritud otsus kahtluse alla",
+    "paragraphs": [
+      "Lõuna-Koreas lubab [[pipa|isikuandmete kaitse seaduse artikkel 37-2]] küsida selgitust täielikult automatiseeritud otsuste kohta, mis mõjutavad oluliselt inimese õigusi või kohustusi, ning teatud juhtudel sellisest otsusest keelduda. Vastutav töötleja võib pidada otsuse inimese osalusel uuesti läbi vaatama. Automaatsed haldusotsused on välistatud ja [[pipaRules|rakendusreeglid]] annavad vastamiseks üldjuhul 30 päeva.",
+      "[[ai|Tehisintellekti raamseaduse]] artiklid 31 ja 34 käsitlevad suure mõjuga tehisintellekti teavitust, ohutust, selgitusi ja inimjärelevalvet. Kumbki seadus ei anna platvormitöötajatele samasugust konkreetset 14-päevast vaidlustamismenetlust nagu Eesti uus seadus. [[autonomyAnchor|Lee välitöös]] koondas Korea toiduveorakenduste vaikimisi „AI-tarneviis“ boonused ja sidus tellimused kimpudesse, samas kui käsitsirežiimi jäänud kullerid kirjeldasid läbipaistmatuid blokeeringuid pärast sõitudest keeldumist.",
+      "Käib ka arutelu selle üle, keda üldse töötajaks loetakse. 26. novembril arutas [[labour|Korea tööhõive- ja tööministeerium]] kavandatavat töötavate inimeste seadust ([[ko|일하는 사람 기본법]]), mis hõlmaks vabakutselisi ja platvormitöötajaid. [[pending|22. detsembril teatati eelnõu venimisest.]] Meie viimase kontrolli seisuga ei olnud Korea veel ratifitseerinud ka ILO [[ilo|platvormimajanduse inimväärse töö konventsiooni]]."
+    ]
+  },
+  "jeju": {
+    "heading": "Jeju: kes otsustab enne tehisintellekti kasutuselevõttu?",
+    "subheading": "Küsimuste raamatukogu, 10. detsember",
+    "firstParagraph": "[[forum|Jeju inimõiguste foorumil]] pakkus jurist Choi Ho-ung kodanikele välja kuus õigust: teada, millal tehisintellekti kasutatakse, mõista otsuse põhjuseid, otsust vaidlustada ja saada heastamist, olla kaitstud diskrimineerimise eest, piirata jälgimist ning osaleda otsustes selle üle, kuidas neid süsteeme kasutatakse.",
+    "photoAlt": "Jeju inimõiguste foorumi sessioonijuhend, millel on kujutatud kirja, apelsini ja teisi igapäevaesemeid hoidvad käed",
+    "photoCaptionLead": "Jeju, 10. detsember 2026.",
+    "photoCaptionBody": "Apelsin, õis, kiri. Jeju inimõiguste foorumi plakat Küsimuste raamatukogu juures.",
+    "photoCredit": "Foto: Kris Haamer",
+    "remainingParagraphs": [
+      "Üks ekraanil olnud küsimustest uuris, kas tehisintellekti poolt töökonkursil kõrvale jäetud inimene peaks saama küsida põhjust ja taotleda uut hindamist. Teine küsis, kas kodanikud saavad osaleda otsustes enne tehisintellekti toomist avalikesse teenustesse. Räägiti ka töötajatega konsulteerimisest enne, kui tehisintellekt jõuab nende töökohtadesse.",
+      "Need on ajastuse küsimused. Ajaks, mil keegi on töö kaotanud, võib olla juba hilja mõjutada süsteemi, mis otsuse tegi. Tahaksin näha inimesi kaasatuna varem – siis, kui reegleid alles paika pannakse. Küsisin ka seda, [[jejuDelegation|mis juhtub siis, kui tehisintellekti agent ületab talle antud volitusi]].",
+      "Jeju provintsivolikogu hääletas [[jejuCouncil|23. oktoobril tulemusega 44–0]] tehisintellekti demokraatia määruse poolt, mis [[jejuOrd4377|kuulutati novembris välja määrusena nr 4377]]. [[jejuBill|Eelnõu tekst]] näeb ette elanike teavitamist vastuväidetest ja õigusi mõjutavate tehisintellekti otsuste uuest läbivaatamisest. [[jejuDecember|Detsembrikuine ülevaade]] kirjeldab ka püüdlusi säilitada teenustele ligipääs telefoni teel ja kohapeal. Mul tuleb veel välja selgitada, kuidas uued reeglid praktikas toimivad ja kellel on õigus otsust ümber pöörata."
+    ],
+    "sourceNote": "Välimärkmed 10. detsembri foorumi slaididelt ja arutelust; vt ka [[postForum|kohalikku kajastust]]."
+  },
+  "manila": {
+    "heading": "Manila: ruumi loomine puudutatud inimestele",
+    "openingParagraphs": [
+      "Filipiinide toidukulleri jaoks võib troopiline torm muuta tavalise tellimuse ohtlikuks teekonnaks. [[fairwork|Fairwork Philippines 2025 uuring]] käsitleb ränkade ilmaolude riske ja tarnetega kaasnevat survet. Kas kuller saab ohtlikes oludes sõidust keelduda? Mis see talle maksma läheb?",
+      "Fairwork hindas üheksat sõidujagamis- ja kullerplatvormi. [[grab|GrabFood/Expressi]] 2025. aasta hindamisel leiti tõendeid inimsuhtluskanali, õigeaegsete vastuste ning peatamiste ja distsiplinaarotsuste dokumenteeritud vaidlustamise kohta. Meil oleks palju õppida sellest, kui lihtne on töötajatel neid kanaleid päriselt kasutada."
+    ],
+    "subheading": "Paik, kus rääkida",
+    "architectureParagraph": "Oktoobris olin Manilas, kus [[anthology|Anthology ASEANi arhitektuurifestival]] uuris hoolt, kogukonda ja ühiseid tulevikke. Intramuroses pildistasin WTA [[bookstop|Book Stopi]] – väikest vabaõhuraamatukogu metallkatuse all asuvate riiulitega. [[wta|WTA Labs]] kavandas selle kogukonnategevuste ja katsetuste paigaks.",
+    "photoAlt": "Valgustatud vabaõhuraamatukogu Book Stop Intramuroses kaldus metallkatuse all paiknevate raamaturiiulitega",
+    "photoCaptionLead": "Manila, 4. oktoober 2026.",
+    "photoCaptionBody": "WTA Book Stop Intramuroses. Raamaturiiulid avanevad otse väljakule.",
+    "photoCredit": "Foto: Kris Haamer",
+    "closingParagraphs": [
+      "Võib-olla on just selline ruum osa sellest, mis platvormitööst puudu jääb. Kui inimesed töötavad mööda linna laiali ja rakendus ütleb igaühele eraldi, kuhu minna, siis kus saavad nad kokku, et rääkida tööst endast? Tuba linnas, töötajate ühendus või konfidentsiaalne kanal rakenduses võiks anda võimaluse ühiseid muresid arutada ja muudatusi pakkuda.",
+      "Ja kes iganes süsteemi kavandab, peab suutma neid kuulda. Kui piisavalt palju töötajaid ütleb, et mõni reegel muudab töö ohtlikumaks, siis mida me teisiti teeme?"
+    ]
+  },
+  "design": {
+    "heading": "Viis küsimust töö disainimiseks",
+    "intro": "Mida tahaksin teada, kui mu sissetulek sõltuks ühest rakendusest?",
+    "tableAriaLabel": "Pakutud hindamisküsimused",
+    "tableHeaders": [
+      "Võimekus",
+      "Küsimus, mida töötaja saab küsida"
+    ],
+    "tableRows": [
+      [
+        "Vabadus",
+        "Kas saan tööst keelduda ilma tulevasi tellimusi kaotamata?"
+      ],
+      [
+        "Mõistmine",
+        "Miks see tööots või väljamakse muutus?"
+      ],
+      [
+        "Osalemine",
+        "Kas saame reegleid mõjutada enne, kui need muutuvad?"
+      ],
+      [
+        "Läbivaatamine",
+        "Kellega saan rääkida ja millal nad vastavad?"
+      ],
+      [
+        "Parandamine",
+        "Kas see inimene saab mu ligipääsu taastada või tasu õigeks parandada?"
+      ]
+    ],
+    "closing": "Need küsimused haakuvad ka meie [[agentCode|tehisintellekti agentide uurimistööga]]. Kood võib küll öelda, kes otsuse eest vastutab, kuid järgmine küsimus on see, kuidas otsusest puudutatud inimene saab tegelikult midagi muuta."
+  },
+  "projects": {
+    "heading": "Kaks projekti, kus neid mõtteid proovida",
+    "paragraphs": [
+      "[[humanitysBacklog|Humanity’s Backlog]] ([[yah|yah.quest]]) küsib, kuidas inimesed saaksid leida kasulikku ja õiglaselt tasustatud tööd inimkonna oluliste probleemide lahendamisel. Enne ülesande alustamist peaks olema teada tasu, hea töö kriteeriumid ja see, kes otsustab töö valmimise üle; tagasilükkamise korral aga põhjus ja vaidlustamise viis.",
+      "[[missingWork|MISSING]] küsib, millised tööd jäävad organisatsioonis tegemata seetõttu, et keegi ei vastuta nende eest. Kui tehisintellekt märkab lünka ja pakub välja ülesande, peab juba seda tööd tegevatel inimestel olema võimalik öelda, et süsteem sai olukorrast valesti aru. Vahel on õige otsus jätta asjad rahule.",
+      "Loodan jätkata vestlust inimestega, kes teevad platvormitööd Eestis, Koreas ja Filipiinidel. Tahaksin näha, mida rakendused neile vea korral ütlevad, kui kaua võtab aega inimeseni jõudmine, mis saab ootamise ajal sissetulekust ja kuidas nad omavahel töömuredest räägivad. Need vestlused võiksid aidata luua tarkvara, mis annab inimestele oma elatise üle suurema kontrolli."
+    ],
+    "sourceRegisterNote": "[[sourceRegister|Uurimismärkmed, õigusviited ja allikate üksikasjad.]]"
+  },
+  "footer": {
+    "backToResearch": "Tagasi uurimistöö juurde"
+  }
+}
