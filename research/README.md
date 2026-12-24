@@ -37,6 +37,7 @@ This is the project's research index. Updated 25 November 2026 (Asia/Taipei).
 
 ## Policy comparators for delegated action
 
+- [Algorithmic management across Estonia, South Korea, Jeju, Manila and ILO Convention No. 193](algorithmic-work/README.md): enacted Estonian platform-work duties (`1003 SE`, in force 15 December 2026) and Bolt/Wolt/EAKL positions, Korean PIPA Art. 37-2 contractual carve-outs and high-impact AI rules alongside stalled worker-status bills, Jeju Ordinances No. 4179 and No. 4377 plus the 18 December overhaul, Fairwork Philippines / Manila civic space comparators, and Seonok Lee (2024) on substantive autonomy. [Public comparison](https://www.proxysociety.org/research/algorithmic-work) · [Writing record](../writing/cases/algorithmic-work.md). Checked 24 December 2026.
 - [Estonia’s agendikood (1092 SE)](estonia-agendikood/README.md): proposed attribution to a person, separate from authorization and proof of outcome. Legislative status checked 10 December 2026.
 
 ## Observed delegated workflows
