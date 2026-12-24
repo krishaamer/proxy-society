@@ -1,6 +1,6 @@
 # Who controls work when algorithms manage workers?
 
-Status: publication approved 23 December 2026. English comparative research article. The rendered copy is maintained in [the website module](../../app/(en)/research/algorithmic-work/page.tsx); [source register](../../research/algorithmic-work/README.md).
+Status: publication approved 23 December 2026. Multilingual comparative research article (`en`, `et`, `zh-TW`, `ko`, `nl`, `ja`, `zh-CN`, `fr`, `de`, `es`, `pt`, `ar`). The rendered copy is maintained in [AlgorithmicWorkArticle](../../app/components/AlgorithmicWorkArticle.tsx) and [per-locale modules](../../app/localization/algorithmic-work/); [source register](../../research/algorithmic-work/README.md).
 
 The question arose from the December Jeju Human Rights Forum: a worker who depends on a platform for income needs to understand its decisions, participate in shaping workplace systems, and reach a human capable of correcting mistakes. Estonia's adopted Platform Work Act provides a concrete sector-specific comparison; Korea's PIPA and AI Basic Act operate through different scopes, and pending worker-rights reform must not be presented as enacted. Jeju's provincial deliberations provide another form of participation and public-service review without demonstrating how appeals work in practice.
 
@@ -16,3 +16,5 @@ Connect to Humanity's Backlog for fair compensation, acceptance and appeals; MIS
 24 December photo revision: Kris authorized the two field photographs. Jeju's public session guide and the Book Stop's labelled pavilion are cropped, metadata-free direct WebP assets. These illustrate event context and a place for community participation, respectively; neither evidences employment practices. No private records or definitive worker outcome claims are disclosed.
 
 24 December editorial revision: revised all nine sections using Kris Haamer's voice guide. Begin in Jeju, connect the questions to the consequences of app-mediated work, retain the major legal and research findings, and give both photographs concise captions. The detailed methodological and legal qualifications remain in the source register. The website module is the current copy.
+
+24 December multilingual & source-register revision: preserve the `7ad2e5c5` first-person essay voice across 12 languages (`en`, `et`, `zh-TW`, `ko`, `nl`, `ja`, `zh-CN`, `fr`, `de`, `es`, `pt`, `ar`), add one sentence in `#korea` connecting Lee (2024) to Korean delivery-app dispatch alongside Ordinance No. 4377 promulgation in `#jeju`, keep detailed statutory/ordinance anchors in `research/algorithmic-work/README.md`, and fix JSX apostrophe and localization audit checks.
