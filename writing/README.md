@@ -30,7 +30,7 @@
 
 - [Chickens, No Cages: dated website status and 28-language update](chickens-no-cages/2026-11-05-status.md)
 
-Prepared writing lives in this repository alongside the website and research. Index updated 25 November 2026.
+Prepared writing lives in this repository alongside the website and research. Index updated 30 December 2026.
 
 ## Writing index
 

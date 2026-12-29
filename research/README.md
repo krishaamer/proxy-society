@@ -33,7 +33,7 @@
 
 - [Chickens, No Cages: 101 verified sends and current membership](chickens-no-cages/outreach-2026-11-05.md)
 
-This is the project's research index. Updated 25 November 2026 (Asia/Taipei).
+This is the project's research index. Updated 30 December 2026 (Europe/Tallinn).
 
 ## Policy comparators for delegated action
 
