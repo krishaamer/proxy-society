@@ -8,3 +8,9 @@
 
 
 23 December field-evidence revision: added the moderator's restatement of the audience question and a partial answer from the Jeju forum, with explicit recording limits and the design questions that follow. See the dated source register. The original publication date and legislative status remain unchanged.
+
+## 30 December 2026 · Who can put it right?
+
+Current website revision of the [English article](https://www.proxysociety.org/research/agent-code#redress-update), with an Estonian question. The [route source](../../app/%28en%29/research/agent-code/page.tsx) in this revision supersedes the version at `7ad2e5c`. The original publication date remains 10 December. The new opening asks how a clerk can help when an agent has cancelled a slot and someone else has taken it. The example is hypothetical.
+
+The [source record](../../research/estonia-agendikood/README.md#redress-update-30-december-2026) covers the public versions of all five opinions. The two January dates refer to different procedures. The update reports no adopted amendment and makes no claim that any contributor relied on Proxy Society’s work.

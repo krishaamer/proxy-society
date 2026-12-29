@@ -5,20 +5,26 @@ import styles from "../delegating-a-reschedule/Reschedule.module.css";
 
 const path = "/research/agent-code";
 const title = "Who did the agent act for?";
-const description = "Estonia’s proposed agendikood and what laws around the world say about attribution, authorization and correction.";
+const description = "If an AI agent changes an appointment without permission, who can put it right? Estonia’s proposed agendikood, five public opinions and international comparisons.";
 const url = "https://www.proxysociety.org" + path;
 const bill = "https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/";
 const firstReadingVideo = "https://www.youtube.com/watch?v=t5rhXaXkxxY&t=15026s";
-const opinion = "https://api.riigikogu.ee/api/files/4cedbfef-0f11-43af-b08b-cd97747f4e12/download";
-const axokeyOpinion = "https://api.riigikogu.ee/api/files/87ff54c3-6bdf-4290-a823-047892ebdce5/download";
+const opinions = bill + "arvamused/";
+const files = "https://www.riigikogu.ee/wp-json/riigikogu/v1/files/";
+const draft = files + "ffa3ca9d-6e33-408a-af2c-b9b914206f4d/download";
+const consultation = files + "196f4710-a2fc-44db-b914-ec3e7be683e4/download";
+const asOpinion = files + "c847de41-9230-48cf-8ca0-2f65cbde0a29/download";
+const opinion = files + "4cedbfef-0f11-43af-b08b-cd97747f4e12/download";
+const jtOpinion = files + "e610bf5b-94d9-4cf2-b788-ebc35f1caae8/download";
+const vOpinion = files + "f694c1ac-cab3-405c-aee4-8454cf5f4b15/download";
+const axokeyOpinion = files + "87ff54c3-6bdf-4290-a823-047892ebdce5/download";
 const axokeyRegister = "https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/5be2cc2a-ff48-4e43-a75e-2039491c1daf/";
-const draft = "https://adr-docs.karlerss.com/4ergekqRJJnkjOOAiuNOPWGqQmG1AESB/Eeln%C3%B5u.pdf";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url, languages: { en: url, "x-default": url } },
-  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-23" },
+  openGraph: { title: title + " | Proxy Society", description, url, type: "article", publishedTime: "2026-12-10", modifiedTime: "2026-12-30" },
 };
 
 type Comparison = {
@@ -259,21 +265,43 @@ export default function AgentCodeResearch() {
           <aside className={styles.caseCard} aria-label="Estonia’s bill at a glance">
             <span className={styles.eyebrow}>Estonia / 1092 SE</span>
             <p>The proposal would link a software-mediated action to a person. It explicitly says the code does not prove authorization.</p>
-            <dl><div><dt>Status</dt><dd>First reading completed; second-reading stage; not enacted</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-23">23 December 2026</time></dd></div></dl>
+            <dl><div><dt>Status</dt><dd>Awaiting second reading</dd></div><div><dt>Checked</dt><dd><time dateTime="2026-12-30">30 December 2026</time></dd></div></dl>
           </aside>
         </div>
         <div className={styles.byline}><span>Proxy Society research · Developed with AI assistance</span><span>English</span></div>
       </header>
       <div className={`${styles.intro} shell`}>
-        <div className={styles.introLabel}><span className={styles.eyebrow}>The question</span><a href="#estonia">Continue reading <span aria-hidden="true">↓</span></a></div>
-        <div className={styles.introCopy}><p>{"If an AI assistant changes a government appointment in your name, how do you tell whether you authorized the change and whether the office actually made it? Estonia’s proposed agent code answers a narrower question: whose action would it count as?"}</p></div>
+        <div className={styles.introLabel}><span className={styles.eyebrow}>The question</span><a href="#redress-update">Latest update <span aria-hidden="true">↓</span></a></div>
+        <div className={styles.introCopy}><p>You ask an AI assistant to check for an earlier appointment. It cancels the one you had. By the time you call the office, someone else has taken your slot.</p>
+          <p>Estonia’s proposed agent code could link the cancellation to you. How would you show what you asked the assistant to do? Who could get you an appointment in time?</p></div>
       </div>
       <div className={`${styles.articleLayout} shell`}>
         <nav className={styles.contents} aria-label="On this page">
           <span className={styles.eyebrow}>On this page</span>
-          <ol><li><a href="#jeju-delegation">The question in Jeju</a></li><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#december-opinion">21 December opinion</a></li><li><a href="#payment-conditions">22 December opinion</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#authority-and-redress">Authority and redress</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
+          <ol><li><a href="#redress-update">Who can put it right?</a></li><li><a href="#opinions">Five public opinions</a></li><li><a href="#jeju-delegation">The question in Jeju</a></li><li><a href="#estonia">What Estonia proposes</a></li><li><a href="#first-reading">A question for MPs</a></li><li><a href="#december-opinion">Safeguards</a></li><li><a href="#payment-conditions">Conditional payments</a></li><li><a href="#world">Comparisons around the world</a></li><li><a href="#authority-and-redress">Authority and redress</a></li><li><a href="#receipts">Three records to keep</a></li></ol>
         </nav>
         <article className={styles.prose}>
+          <section id="redress-update" aria-labelledby="redress-update-heading">
+            <span className={styles.eyebrow}><time dateTime="2026-12-30">30 December 2026</time> · Estonia</span>
+            <h2 id="redress-update-heading">Who can put it right?</h2>
+            <p>Imagine a clerk looking at the record of a cancelled appointment. It shows the time, the software that sent the request and your agent code. Every detail could be right. How would the clerk know that you only asked the assistant to check for an earlier slot?</p>
+            <p>That distinction now runs through several of the <a href="#opinions">five opinions before Estonia’s Constitutional Committee</a>. The Riigikogu completed the <a href={firstReadingVideo}>first reading</a> of bill 1092 SE on 16 December. As of 30 December, the <a href={bill}>parliamentary record</a> lists no date for the second reading and no adopted amendments. The bill has yet to become law.</p>
+            <p>Parliamentary amendments are due by <time dateTime="2027-01-04T16:00:00+02:00">4 January 2027 at 16:00 Tallinn time</time>. The committee separately asked the <a href={consultation}>organizations it consulted</a> for comments by <time dateTime="2027-01-05">5 January</time>. The <a href="https://www.mkm.ee/ettevotlus-ja-innovatsioon/innovatsioon/ai-agendikood">ministry</a> has given no date for people to start using the code.</p>
+            <p><strong>Our test for redress.</strong> Suppose tomorrow is the last day to appear in person. Can you reach someone at the office today who can check the permission, see what changed and find a lawful way to keep you from missing the deadline? If the office cannot restore your slot, what alternative can it offer without displacing the next person?</p>
+            <p>Estonia already has procedures for <a href="https://www.riigiteataja.ee/akt/HMS">challenging administrative action</a> and, under specific conditions, <a href="https://www.riigiteataja.ee/akt/RVastS">removing unlawful consequences or claiming compensation</a>. Which remedy applies depends on what the authority did. The <a href={draft}>draft’s six paragraphs</a> leave open how the office should handle this report while there is still time to help.</p>
+            <p lang="et"><strong>Kes saab vea õigel ajal parandada?</strong> Palusid agendil uurida, kas saaksid varem vastuvõtule. Agent tühistas su senise broneeringu ja keegi teine sai selle aja endale. Kui pead homme kohale minema, kes saab su juhtumi juba täna läbi vaadata ja lahenduse leida?</p>
+          </section>
+          <section id="opinions" aria-labelledby="opinions-heading">
+            <h2 id="opinions-heading">Five public opinions</h2>
+            <p>The <a href={opinions}>committee file</a> contains a consultation letter and five responses. These are the contributors’ proposals. The dates are those in the register.</p>
+            <ul>
+              <li><a href={vOpinion}>29 December · V OÜ</a> asks what happens if an agent sends VAT data to the tax authority before the taxpayer has reviewed it. Each party would keep evidence of its part, including the limits in force and the checks the service made. The person could verify that evidence independently. V OÜ also asks which ordinary software would need a code and how much time services would have to adapt.</li>
+              <li><a href={jtOpinion}>23 December · J. T.</a> uses an agent that books a slot when asked only to check availability. Proposal 2 separates <a href="#receipts">attribution, authorization and outcome</a> and asks for a way to challenge the attribution and correct the booking itself. Other proposals address the agent’s own identity and possible future autonomy.</li>
+              <li><a href="#payment-conditions">22 December · SAS Axokey</a> asks how a payment service can verify that the conditions for releasing money have been met.</li>
+              <li><a href="#december-opinion">21 December · DigitalTrade4.EU</a> proposes a way to rebut attribution, inspect the checks and seek review. Its table 5 distinguishes correcting a record from resolving a dispute over an obligation.</li>
+              <li><a href={asOpinion}>17 December · A. S. (public version)</a> proposes that people be able to limit or withdraw permission for specific kinds of action. Where a person’s expression of intent matters in a state service, the authority would check whether permission covered the action when the request arrived.</li>
+            </ul>
+          </section>
           <section id="jeju-delegation" aria-labelledby="jeju-delegation-heading">
             <h2 id="jeju-delegation-heading">Jeju: how do we know the person granted authority?</h2>
             <p><time dateTime="2026-12-23">23 December field-note update</time>. At the Human Rights Forum in Jeju on 10 December, moderator Shin Kang-hyeop restated a question from the audience: when an AI acts using someone’s personal identifiers or accounts and affects somebody else, how can we establish that the person actually authorized the action?</p>
@@ -289,7 +317,6 @@ export default function AgentCodeResearch() {
           </section>
           <section id="first-reading" aria-labelledby="first-reading-heading">
             <h2 id="first-reading-heading">A question for MPs</h2>
-            <p>1092 SE completed its <a href={firstReadingVideo}>first reading</a> on <time dateTime="2026-12-16">16 December 2026</time>. The <a href={bill}>Riigikogu dossier</a> lists it at the second-reading stage, not as law. The amendment deadline is <time dateTime="2027-01-04T16:00:00+02:00">4 January 2027 at 16:00 Tallinn time</time> (14:00 UTC). No second-reading sitting date or adopted amendment was listed on 23 December.</p>
             <p>In the <a href="https://www.riigikogu.ee/tegevus/dokumendiregister/dokument/54073131-630c-4bf0-95ec-970c53f0b27a/">23 November committee discussion</a>, Pipi-Liis Siemann asked how to establish who used an agent and who was responsible after misuse. Minister Liina Vahtras described controls to prevent or stop misuse. Her reply there did not identify a process for correcting an action already completed.</p>
             <p>Say you allow an assistant to check available appointments in a public service, but it books one. Under the proposal, the code can link that booking to you without showing you gave permission to book.</p>
             <p><strong>If an agent books an appointment when it was only authorized to check availability, what evidence must the public service provide to resolve the dispute, and who can correct the booking itself rather than only the attribution record?</strong></p>
@@ -361,7 +388,7 @@ export default function AgentCodeResearch() {
                 <tbody>{layers.map(([name, question, detail]) => <tr key={name}><th scope="row">{name}</th><td><strong>{question}</strong> {detail}</td></tr>)}</tbody>
               </table>
             </div>
-            <p>The appointment is a hypothetical test, not an Estonian deployment. A useful receipt would let the resident see what the assistant was allowed to do and what the office actually did, without displaying a permanent identifier unnecessarily. If the two records disagree, the resident needs a named place to ask for a correction.</p>
+            <p>The appointment is a hypothetical test of how a public service might work. A useful receipt would let the resident see what the assistant was allowed to do and what the office actually did, without displaying a permanent identifier unnecessarily. If the two records disagree, the resident needs a named place to ask for a correction.</p>
             <p>Related research: <Link href="/research/algorithmic-work">Who controls work when algorithms manage workers?</Link>, <Link href="/research/delegating-a-reschedule">Delegating a reschedule</Link> and <Link href="/human-intent">Maintaining human intent</Link>.</p>
           </section>
         </article>

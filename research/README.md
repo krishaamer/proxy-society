@@ -7,7 +7,7 @@
 - [Chickens, No Cages · Hanah Lahe’s 7 December response](chickens-no-cages/reply-lahe-2026-12-07.json) · [16 December count](../public/data/outreach-2026-12-16.json)
 
 - [Legislative watch](legislative-watch/README.md): 1092 SE agendikood and cage-hen bills 970 SE / 828 SE, with official source links and a shared monitoring protocol.
-- [Estonia’s agendikood](estonia-agendikood/README.md): attribution, authorization and service outcomes; proposal at first-reading stage, checked 10 December 2026.
+- [Estonia’s agendikood](estonia-agendikood/README.md): first reading completed 16 December. [Five opinions and the question of redress](estonia-agendikood/README.md#redress-update-30-december-2026), checked 30 December 2026.
 
 - [Chickens, No Cages December 8 website update and aggregate outreach](chickens-no-cages/website-update-2026-12-08.md) · [Legislative snapshot](chickens-no-cages/legislation-2026-12-08.json)
 
@@ -33,11 +33,11 @@
 
 - [Chickens, No Cages: 101 verified sends and current membership](chickens-no-cages/outreach-2026-11-05.md)
 
-This is the project's research index. Updated 25 November 2026 (Asia/Taipei).
+This is the project's research index. Updated 30 December 2026 (Europe/Tallinn).
 
 ## Policy comparators for delegated action
 
-- [Estonia’s agendikood (1092 SE)](estonia-agendikood/README.md): proposed attribution to a person, separate from authorization and proof of outcome. Legislative status checked 10 December 2026.
+- [Estonia’s agendikood (1092 SE)](estonia-agendikood/README.md): proposed attribution to a person, separate from authorization and proof of outcome. Awaiting second reading as of 30 December 2026.
 
 ## Observed delegated workflows
 

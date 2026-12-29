@@ -30,7 +30,7 @@
 
 - [Chickens, No Cages: dated website status and 28-language update](chickens-no-cages/2026-11-05-status.md)
 
-Prepared writing lives in this repository alongside the website and research. Index updated 25 November 2026.
+Prepared writing lives in this repository alongside the website and research. Index updated 30 December 2026.
 
 ## Writing index
 
@@ -38,7 +38,7 @@ Prepared writing lives in this repository alongside the website and research. In
 | --- | --- | --- |
 | [Who controls work when algorithms manage workers?](cases/algorithmic-work.md) | English comparison, authorized 23 December 2026 | Estonia, Korea and Jeju; [source register](../research/algorithmic-work/README.md). |
 | [MISSING: organizational agency](propositions/missing-work.md) | Recovered November 2026 case, publication revision 23 December | Current source `app/missing-work.json`; [proposed pilot](../research/missing-work/README.md). |
-| [Who did the agent act for?](cases/agent-code.md) | English policy comparison, authorized 10 December 2026 | Estonia’s proposed code, international comparators and separate evidence of authorization and outcome. |
+| [Who did the agent act for?](cases/agent-code.md) | English policy comparison, authorized 10 December 2026 | Updated 30 December 2026. Five external opinions on 1092 SE and a test of timely redress for a lost appointment. [Public update](https://www.proxysociety.org/research/agent-code#redress-update). |
 | [A Conversation I Didn't Know I Was Having](cases/a-conversation-i-didnt-know-i-was-having.md) | English website field note; publication authorized 7 December 2026; live release tracked separately | Anonymized academic correspondence, asynchronous delegated presence, human provenance and relationship handoff. Rendered source: `app/(en)/research/a-conversation-i-didnt-know-i-was-having/page.tsx`. [Evidence and method](../research/delegated-academic-correspondence/README.md). |
 | [Delegating a reschedule](cases/delegating-a-reschedule.md) | English website field note; recorded 25 November 2026 | An anonymized observed interaction, developed with AI assistance. Rendered source: `app/(en)/research/delegating-a-reschedule/page.tsx`. Bounded authority, user correction, verification, representation and outcome limits. [Evidence and method](../research/delegated-rescheduling/README.md). |
 | [Ten further language and regional editions](localization/next-language-editions.md) | Assistant translation and editorial review complete, 5–6 November 2026; release verification pending | Eight additional language/script editions and two regional adaptations, Arabic direction and mixed-script handling, self-hosted script fonts and bounded cross-reviews. |

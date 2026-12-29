@@ -40,13 +40,13 @@ export default function ResearchUpdates({ locale, archive = false }: {locale: Ac
           const translation = locale === "et" ? entry.et : locale === "zh-TW" ? entry["zh-TW"] : undefined;
           const language = translation ? locale === "zh-TW" ? "zh-Hant-TW" : "et" : "en";
           const [path, fragment] = entry.href.split("#");
-          // The funding update is available in these three editions only.
+          // An entry can have translated link text even when the article is English-only.
           const localTarget = entry.localizedRoutes && (locale === "et" || locale === "zh-TW");
           const href = localTarget ? localePath(locale,path) + (fragment ? "#" + fragment : "") : entry.href;
           return (
             <li className={styles.row} key={entry.id}>
               <time dateTime={entry.date} className={styles.date}>{dateFormat.format(new Date(entry.date + "T00:00:00Z"))}</time>
-              <a className={styles.entry} href={href} hrefLang={localTarget ? language : "en"} lang={language} dir="auto">
+              <a className={styles.entry} href={href} hrefLang={localTarget ? language : "en"} lang={language} data-research-fallback={!translation && locale !== "en" ? "en" : undefined} dir="auto">
                 <span className={styles.project}>{translation?.project ?? entry.project}</span>
                 <span className={styles.title}>{translation?.title ?? entry.title}</span>
                 <span className={styles.arrow} aria-hidden="true">↗</span>
