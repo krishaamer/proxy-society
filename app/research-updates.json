@@ -1,5 +1,20 @@
 [
   {
+    "id": "agent-code-redress",
+    "date": "2026-12-30",
+    "project": "Agent code",
+    "title": "Five opinions on Estonia’s agent code. Who can restore a lost appointment?",
+    "href": "/research/agent-code#redress-update",
+    "et": {
+      "project": "Agendikood",
+      "title": "Viis arvamust agendikoodi eelnõu kohta. Kes saab taastada ekslikult tühistatud broneeringu?"
+    },
+    "zh-TW": {
+      "project": "代理人識別碼",
+      "title": "愛沙尼亞代理人識別碼草案收到五份意見。誰能恢復遭誤取消的預約？"
+    }
+  },
+  {
     "id": "algorithmic-work-bolt-manila",
     "date": "2026-12-24",
     "project": "Labour / human agency",
