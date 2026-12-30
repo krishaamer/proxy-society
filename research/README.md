@@ -7,7 +7,7 @@
 - [Chickens, No Cages · Hanah Lahe’s 7 December response](chickens-no-cages/reply-lahe-2026-12-07.json) · [16 December count](../public/data/outreach-2026-12-16.json)
 
 - [Legislative watch](legislative-watch/README.md): 1092 SE agendikood and cage-hen bills 970 SE / 828 SE, with official source links and a shared monitoring protocol.
-- [Estonia’s agendikood](estonia-agendikood/README.md): first reading completed 16 December. [Five opinions and the question of redress](estonia-agendikood/README.md#redress-update-30-december-2026), checked 30 December 2026.
+- [Estonia’s agendikood](estonia-agendikood/README.md): first reading completed 16 December. [Five opinions](estonia-agendikood/README.md#redress-update-30-december-2026) and [Jeju’s traffic camera and four proposed safeguards](estonia-agendikood/README.md#proactive-redress-30-december-2026), checked 30 December 2026.
 
 - [Chickens, No Cages December 8 website update and aggregate outreach](chickens-no-cages/website-update-2026-12-08.md) · [Legislative snapshot](chickens-no-cages/legislation-2026-12-08.json)
 

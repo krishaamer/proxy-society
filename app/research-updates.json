@@ -1,5 +1,20 @@
 [
   {
+    "id": "agent-code-jeju-proactive-redress",
+    "date": "2026-12-30",
+    "project": "Agent code",
+    "title": "831 fines set too high on Jeju Island. We propose four safeguards for proactive redress.",
+    "href": "/research/agent-code#proactive-redress",
+    "et": {
+      "project": "Agendikood",
+      "title": "Jeju saarel määrati 831 liiga suurt trahvi. Pakume agendikoodi eelnõusse neli kaitsemeedet."
+    },
+    "zh-TW": {
+      "project": "代理人識別碼",
+      "title": "濟州島 831 張罰單金額過高。我們提議採取四項保障措施，讓政府在民眾申訴前就主動補救。"
+    }
+  },
+  {
     "id": "agent-code-redress",
     "date": "2026-12-30",
     "project": "Agent code",

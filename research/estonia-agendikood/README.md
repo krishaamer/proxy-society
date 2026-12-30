@@ -28,6 +28,18 @@ Compare with [Delegating a reschedule](../delegated-rescheduling/README.md) and 
 
 **Watch next:** committee consideration of opinions, actual amendment texts, changes to attribution and authorization, and any published RIA criteria or pilot showing how a resident can inspect, dispute, or correct an attributed act.
 
+## Proactive redress, 30 December 2026
+
+[Jeju traffic enforcement case](https://www.proxysociety.org/research/agent-code#proactive-redress) · [Our four safeguards](https://www.proxysociety.org/research/agent-code#four-safeguards) · [Estonian wording](https://www.proxysociety.org/research/agent-code#eesti-keeles)
+
+**Evidence checked 30 December 2026.** [Newsis](https://mobile.newsis.com/view/NISX20240607_0002764029) reports that one enforcement camera in Seogwipo had a school zone setting on an ordinary road. The fine for running a red light in a passenger car was ₩130,000 instead of ₩70,000. [Yonhap](https://www.yna.co.kr/view/AKR20240607059300056) reports that the camera began operating on 17 April 2023. Police discovered the error during a May 2024 internal review. Of 831 excessive fines, around 700 had been paid. On 7 June police described notification, refunds of the excess and reassessment of outstanding fines. [JIBS](https://www.jibs.co.kr/news/articles/articlesDetail/39314) also reported the error.
+
+**Two different periods.** Under South Korea’s [Act on the Regulation of Violations of Public Order, Articles 17–20](https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=70556&key=9&type=part), the general period for a written objection runs for 60 days from receipt of a formal fine notice. Article 18 separately covers early voluntary payment of a reduced fine. The interval from installation to discovery exceeded one year. We do not know the individual notice dates, whether anyone missed a deadline, how long any challenge took, the number of distinct people, or whether every refund was completed. The evidence establishes a configuration error in automated enforcement. It does not establish AI agency or a fully automated final decision. This incident is separate from the Jeju forum field note below.
+
+**Policy proposal.** The [introduced text of 1092 SE](https://www.riigikogu.ee/wp-json/riigikogu/v1/files/ffa3ca9d-6e33-408a-af2c-b9b914206f4d/download) contains six paragraphs. Proxy Society proposes paragraphs 7–10 for direct reporting, immediate protection and human review on request, time to use a remedy, and action on the authority’s own initiative. Reasonable grounds to suspect an error or unauthorized action would trigger checks of related cases. Each person would be contacted and helped as identified. A confirmed error would trigger corrective action within the authority’s powers. No provision is presented as adopted or as an additional opinion in the register.
+
+**What to measure.** [DigitalTrade4.EU](https://www.riigikogu.ee/wp-json/riigikogu/v1/files/4cedbfef-0f11-43af-b08b-cd97747f4e12/download) gives the hypothetical withdrawal on page 10 and measures including time to a reasoned response in table 12. We propose also measuring elapsed time from discovery to notice for each person and the time left for them to act. [Estonia’s Administrative Procedure Act](https://www.riigiteataja.ee/akt/HMS), particularly §§ 6 and 34, is relevant to fact-finding and possible restoration of procedural deadlines. A report would not automatically extend a deadline.
+
 ## Redress update, 30 December 2026
 
 Compared with the 23 December check, two more opinions appear in the register and a public version of the 17 December opinion can now be read. Dates below are the register dates. Only public copies were used. All five submissions are external proposals.

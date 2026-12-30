@@ -11,6 +11,12 @@
 
 ## 30 December 2026 · Who can put it right?
 
-Current website revision of the [English article](https://www.proxysociety.org/research/agent-code#redress-update), with an Estonian question. The [route source](../../app/%28en%29/research/agent-code/page.tsx) in this revision supersedes the version at `7ad2e5c`. The original publication date remains 10 December. The new opening asks how a clerk can help when an agent has cancelled a slot and someone else has taken it. The example is hypothetical.
+Earlier opening of the [English article](https://www.proxysociety.org/research/agent-code#redress-update), with an Estonian question. The [route source](../../app/%28en%29/research/agent-code/page.tsx) in this revision supersedes the version at `7ad2e5c`. The original publication date remains 10 December. That opening asks how a clerk can help when an agent has cancelled a slot and someone else has taken it. The example is hypothetical.
 
 The [source record](../../research/estonia-agendikood/README.md#redress-update-30-december-2026) covers the public versions of all five opinions. The two January dates refer to different procedures. The update reports no adopted amendment and makes no claim that any contributor relied on Proxy Society’s work.
+
+## 30 December 2026 · Proactive redress
+
+Current [public article](https://www.proxysociety.org/research/agent-code#proactive-redress). The [route source](../../app/%28en%29/research/agent-code/page.tsx) in this revision supersedes `04bc74c`. The article retains its original title and 10 December publication date. The Jeju camera case opens the article. The earlier appointment example and forum accounts keep their own anchors.
+
+Proxy Society proposes four safeguards for Estonia’s bill. The [English explanation](https://www.proxysociety.org/research/agent-code#four-safeguards) is adapted for the web. The [Estonian section](https://www.proxysociety.org/research/agent-code#eesti-keeles) reproduces the proposed paragraphs 7–10 from the 30 December third version of the policy text. These are our proposals. Publication makes no claim of parliamentary filing or adoption. The [source record](../../research/estonia-agendikood/README.md#proactive-redress-30-december-2026) separates the documented traffic case, Korean objection rules and proposed safeguards.
