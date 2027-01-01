@@ -1,4 +1,4 @@
-import { openGraphLanguages, pageAlternates } from "../../../../localization/locales";
+import {pageAlternates} from "../../../../localization/locales";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProjectCasePage from "../../../../components/ProjectCasePage";
@@ -12,24 +12,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const project = getProject(slug, "zh-TW");
   if (!project) return {};
-  const alternates = pageAlternates(`/projects/${slug}`, "zh-TW");
   return {
     title: project.name,
     description: project.summary,
-    alternates,
-    openGraph: {
-      title: project.name,
-      description: project.summary,
-      url: alternates.canonical,
-      siteName: "Proxy Society",
-      type: "website",
-      locale: openGraphLanguages["zh-TW"]
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: project.name,
-      description: project.summary
-    }
+    alternates: pageAlternates(`/projects/${slug}`,"zh-TW")
   };
 }
 

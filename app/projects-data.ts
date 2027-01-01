@@ -13,7 +13,6 @@ export type ProjectCase = {
   humanIntent: string;
   systemAction: string;
   boundary: string;
-  corePrinciple?: string;
   evidence: string[];
   question: string;
   status: string;
