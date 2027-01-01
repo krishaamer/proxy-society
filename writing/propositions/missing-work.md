@@ -1,75 +1,60 @@
 # MISSING: organizational agency
 
-**23 December 2026 publication revision:** recovered the unpublished November case into the current website. The current public copy is in `app/missing-work.json`; the earlier source references below describe the historical local revision. The MISSING README at local revision 0c26c10 documents a company review workflow with purpose, corrections, disagreement, approval and 30-/90-day follow-up. Deployment of the review persistence is not verified; no participant outcomes are claimed. See the [comparative labour research](../cases/algorithmic-work.md).
+**24 December 2026 revision:** verified production deployment of MISSING’s private company review persistence (`docs/releases/2026-10-25-company-review.md`, Vercel deployment `dpl_9L12QEVCf26bbYZPoxv7SWwCP8Fw`, Supabase migration `20261025120000_missing_work_reviews.sql`, and Edge Function `missing-work-reviews`) and incorporated the 11 November 2026 public-evidence counter-evidence screenings across 13 company groups (`docs/case-studies/2026-11-11/`). Updated trilingual public copy (`en`, `et`, `zh-TW`) in [app/missing-work.json](../../app/missing-work.json), eliminated duplicate boundary text in [ProjectCasePage](../../app/components/ProjectCasePage.tsx), localized cross-project links to **HAAM Jobs** and **Humanity’s Backlog**, and updated [protocol v0.2](../../research/missing-work/README.md). No external company pilot or organizational outcome is claimed.
 
-Status: research case; website-derived record, revised 6 November 2026 (Asia/Taipei). Project inclusion and organizational-agency framing approved in the project conversation on 6 November; pilot proposed. Publication of this revision has not been verified.
+**23 December 2026 publication revision:** recovered the unpublished November case into the current website (`app/missing-work.json`) alongside the [comparative labour research](../cases/algorithmic-work.md).
 
-Website source: [app/projects-data.ts](../../app/projects-data.ts), case `missing-work`, in English and Traditional Chinese, and its optional research section in [ProjectCasePage](../../app/components/ProjectCasePage.tsx). Homepage research-topic and agenda copy lives in [app/site-content.ts](../../app/site-content.ts), rendered by [SitePage](../../app/components/SitePage.tsx). The 6 November revision updates the existing local case to the agreed project headline and summary and includes organizational agency in the homepage research topics and agenda; product details remain in the system-action section. It builds on the earlier 13 October field-case framing, whose repository baseline at inspection was `3fa3c70`. The route/content modules remain the source of rendered copy. The independent proposed method lives in [research/missing-work/README.md](../../research/missing-work/README.md).
+Status: active HAAM product and Proxy Society research case; trilingual public case (`en`, `et`, `zh-TW`) maintained in [app/missing-work.json](../../app/missing-work.json) and rendered by [ProjectCasePage](../../app/components/ProjectCasePage.tsx) and [MissingWorkResearch](../../app/components/MissingWorkResearch.tsx). Qualitative organizational pilot proposed; no external participant findings.
 
-Product evidence: the MISSING repository, inspected at revision `e9e0eb6`, especially its root README, `docs/ROADMAP.md`, `web/src/app/page.tsx` and the public/owner workflow descriptions. The homepage and footer now include the reciprocal research link in the local source. These observations describe the implementation and its documented boundaries; they do not establish organizational outcomes or a live deployment of this revision.
+Product evidence: `krishaamer/missing.work` inspected through `2f766a8` (reconciling `0c26c10`, PRs #1–#3, `docs/COMPANY_REVIEW.md`, `docs/releases/2026-10-25-company-review.md`, `docs/case-studies/2026-11-11/`, and `docs/pitch/2026-11-16/pilot-brief.md`) together with live verification on `https://www.missing.work/`.
 
 ## The connection
 
 Current website headline: **MISSING — How human purposes become accountable work.**
 
-Current website summary: A HAAM product and Proxy Society research case examining how AI identifies unowned responsibilities, and how people review, contest and authorize the resulting proposals.
+Current website summary: A HAAM product and Proxy Society research case examining how AI identifies potentially unowned responsibilities, and how people review, contest and authorize the resulting proposals.
 
-The existing project entry appears in the shared homepage preview and project index, with dedicated English and Traditional Chinese cases. Its earlier product-oriented headline, “Find the work before the job,” is superseded here by the organizational-agency framing.
-
-## Homepage research topic
-
-MISSING also appears as **Organizational agency / MISSING** under the homepage's **Research topics** (`/#research`, `/zh-tw#research`). The Research navigation opens the topics, followed by the intellectual lineage at `#lineage`.
-
-English topic text: How do human purposes become accountable work? MISSING is a HAAM product and research case for studying how people review, contest and authorize AI-proposed responsibilities.
-
-The topic links directly to the research direction and proposed study at `/projects/missing-work#research-heading`, or `/zh-tw/projects/missing-work#research-heading` in Traditional Chinese.
-
-The research agenda includes: **Who decides what work an organization needs, and when can an AI proposal become an authorized mandate?**
-
-## Organizational agency
-
-MISSING is a HAAM product and a Proxy Society research case exploring how human purposes become accountable work, and how AI-proposed responsibilities become authorized mandates.
-
-Organizations translate purposes into roles, responsibilities and measures of success. MISSING examines where that translation appears incomplete: consequential work may be unowned, split across teams or structurally absent. Proxy Society asks how intent survives delegation, whose interests are represented, and who can authorize or contest the resulting action.
-
-The research question is: **where does human purpose lose an owner, and how can AI-proposed work acquire legitimate purpose, responsibility and authority?**
-
-HAAM remains the product home. Proxy Society provides the research programme and questions about organizational agency. This framing does not record a transfer of product ownership or operations.
+HAAM remains the product home. Proxy Society provides the research programme on organizational agency: how intent survives delegation, whose interests a diagnosis represents, and who can contest or authorize a proposed responsibility.
 
 ## Two meanings of mandate
 
-In the current product, a generated mandate is a proposed role brief: responsibilities and intended outcomes. Delegated authority concerns who permits an action, for what purpose, within which limits, and with what path for correction or withdrawal. People establish the purpose and grant authority to act. The transition between those states is the subject of the proposed study.
+In MISSING, a generated mandate begins as a **proposed role brief**: candidate responsibilities, dependencies, and 90-day check-in criteria inferred from public evidence. Delegated **organizational authority** concerns who permits an action, for whose purpose, within what resource and decision limits, and with what route for correction or withdrawal.
 
-## Human intent and system action
+The deployed `/review/[id]` workflow bridges part of the operational recording gap—preserving objective, corrections, disagreement, approval or *no intervention*, and 30-/90-day outcome checks in a private facilitator-held browser record—while keeping authority self-reported and multi-party deliberation human-governed.
 
-The intended research outcome is to understand which purposes lack accountable ownership before deciding who should do the work. A recommendation can serve growth, employee wellbeing, customer access or another purpose; those purposes may conflict. The research asks whose purpose defines missing work and how affected people can challenge it.
+## Public-evidence falsification before headcount
 
-The system maps visible capabilities and ownership, tests hypotheses against counter-evidence, identifies responsibility collisions, and proposes 90-day outcomes, dependencies and candidate search language for review.
+Between 11 and 16 November 2026, MISSING’s diagnostic method was tested against 13 company groups using public documentation, release notes, and employer-hosted role briefs (`docs/case-studies/2026-11-11/`):
 
-The current entry point takes a company website. Explicit purpose-setting, stakeholder disagreement, mandate acceptance/revision/rejection, bounded authority and outcome review against approved intent are proposed research activities, not implemented product workflows.
+- **Initial three-company set**: **Katana** surfaced a concrete post-sync stock-adjustment exception across product, implementation, support, and customer finance; **Scoro** narrowed from missing AI/customer leadership to how commercial assumptions in draft quotes hold up through delivery; **Modash** demonstrated counter-evidence falsifying a new role because datapoint quality, API customer outcomes, and refresh explanations already had explicit owners.
+- **Batch 01 (ten company groups)**: Seven of ten screenings concluded *already recognized* or *insufficient public evidence* rather than proposing an extra role, leaving three bounded workflow handoff hypotheses for internal verification.
+
+These public-evidence screenings demonstrate that falsification and *no new role* are central to the method, while confirming that public sources alone never establish missing internal ownership.
 
 ## Boundaries and evidence
 
-- A gap in public evidence remains a hypothesis. Internal ownership needs confirmation from people who know the organization.
-- A proposed mandate does not authorize hiring or restructuring.
-- Public candidate output is limited to archetypes and search briefs. Access to HAAM's private relationship graph is restricted to the owner workflow.
-- Counter-evidence, visible awareness, ownership and proposed interventions are separate parts of the documented investigation.
-- A generated plan is a proposal. No hiring result, organizational benefit or validated research finding is claimed here.
+- A gap in public evidence remains a hypothesis until people with internal context review it.
+- A proposed role brief or recorded review draft does not authorize hiring or restructuring.
+- Private review records (`/review/[id]`) are stored in separate RLS-protected tables behind a browser-held `HttpOnly` credential and never enter public analysis responses or model prompts.
+- Public candidate output stops at archetypes and search briefs; HAAM’s private `people` relationship graph stays outside public routes.
+- No external company trial, hiring outcome, or validated participant finding is claimed.
 
 ## Position among the field cases
 
-HAAM Jobs examines how an agent represents a person seeking work. MISSING examines how an agent proposes work an organization might need. Humanity's Backlog examines how useful work on public problems could be specified, verified and fairly paid. Together they raise questions about representation, mandate and acceptance of work.
-
-MISSING's strongest connection is to maintaining human intent and organizational agency. It can inform architectural research when responsibilities meet buildings and services. The diagnosis alone does not establish a spatial contribution.
+- **HAAM Jobs** (`/projects/haam-jobs`) examines how an agent represents a person seeking work.
+- **MISSING** (`/projects/missing-work`) examines how an agent proposes work an organization might need—and when existing ownership rules out new headcount.
+- **Humanity’s Backlog** (`/projects/humanitys-backlog`) examines how public-interest work can be specified, verified, and fairly paid.
+- Together with [comparative algorithmic-work research](../cases/algorithmic-work.md) and [Agent code](../cases/agent-code.md), they test who holds explanation, contestation, and mandate authority across modern work.
 
 ## Proposed pilot
 
-Compare an ordinary human responsibility map with MISSING-assisted review. Record the purpose and stakeholder disagreements first, preserve the public diagnosis, then collect internal corrections and document acceptance, revision, rejection, deferral or no intervention. Where work is accepted, identify its owner and bounded authority, then review outcomes against the agreed purpose.
+Compare an ordinary human responsibility map with MISSING-assisted review on the same public snapshot before introducing internal context. Record human purposes and disagreements first, preserve the public diagnosis, collect internal corrections, and document acceptance, revision, rejection, deferral, or *no intervention*. Where work is accepted, name the accountable owner and authority limits, then check outcomes at 30 and 90 days against the agreed purpose.
 
-The [proposed protocol](../../research/missing-work/README.md) defines the evidence fields, comparison, follow-up and limits. No participants have been recruited, no study has been conducted and no research findings are claimed. Rejection or no intervention is a valid research outcome.
+See [research/missing-work/README.md](../../research/missing-work/README.md) for the full v0.2 protocol and evidence table.
 
 ## Routes
 
 - English case: `/projects/missing-work`
+- Estonian case: `/et/projects/missing-work`
 - Traditional Chinese case: `/zh-tw/projects/missing-work`
-- Product: [missing.work](https://missing.work)
+- Product: [https://www.missing.work/](https://www.missing.work/)

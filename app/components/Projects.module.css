@@ -456,6 +456,16 @@
   margin-top: 28px;
 }
 
+.researchSection {
+  margin-top: 40px;
+}
+
+.researchNote {
+  margin: 18px 0 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
 .caseNav {
   margin-top: 54px;
   display: flex;
