@@ -1,5 +1,5 @@
 import updates from "../research-updates.json";
-import { localePath, type ActiveLocale } from "../localization/locales";
+import { htmlLanguages, localePath, localesForPath, type ActiveLocale } from "../localization/locales";
 import styles from "./ResearchUpdates.module.css";
 
 const labels: Record<ActiveLocale, readonly [string, string]> = {
@@ -24,6 +24,8 @@ const labels: Record<ActiveLocale, readonly [string, string]> = {
   "es-419": ["Novedades de investigación", "Todas las novedades"],
 };
 
+type LocalizedEntryCopy = { project: string; title: string };
+
 export default function ResearchUpdates({ locale, archive = false }: {locale: ActiveLocale; archive?: boolean}) {
   const [heading, all] = labels[locale];
   const sorted = [...updates].sort((a,b) => b.date.localeCompare(a.date));
@@ -37,16 +39,25 @@ export default function ResearchUpdates({ locale, archive = false }: {locale: Ac
       </div>
       <ol className={styles.list}>
         {visible.map(entry => {
-          const translation = locale === "et" ? entry.et : locale === "zh-TW" ? entry["zh-TW"] : undefined;
-          const language = translation ? locale === "zh-TW" ? "zh-Hant-TW" : "et" : "en";
+          const record = entry as Record<string, unknown>;
+          const candidate = locale !== "en" ? record[locale] as LocalizedEntryCopy | undefined : undefined;
+          const translation = candidate && typeof candidate.project === "string" && typeof candidate.title === "string" ? candidate : undefined;
+          const language = translation ? htmlLanguages[locale] : "en";
           const [path, fragment] = entry.href.split("#");
-          // The funding update is available in these three editions only.
-          const localTarget = entry.localizedRoutes && (locale === "et" || locale === "zh-TW");
+          const localTarget = Boolean(entry.localizedRoutes && localesForPath(path).includes(locale));
           const href = localTarget ? localePath(locale,path) + (fragment ? "#" + fragment : "") : entry.href;
+          const targetHrefLang = localTarget ? htmlLanguages[locale] : "en";
           return (
             <li className={styles.row} key={entry.id}>
               <time dateTime={entry.date} className={styles.date}>{dateFormat.format(new Date(entry.date + "T00:00:00Z"))}</time>
-              <a className={styles.entry} href={href} hrefLang={localTarget ? language : "en"} lang={language} dir="auto">
+              <a
+                className={styles.entry}
+                href={href}
+                hrefLang={targetHrefLang}
+                lang={language}
+                dir={language === "ar" ? "rtl" : "auto"}
+                data-research-fallback={language === "en" && locale !== "en" ? "en" : undefined}
+              >
                 <span className={styles.project}>{translation?.project ?? entry.project}</span>
                 <span className={styles.title}>{translation?.title ?? entry.title}</span>
                 <span className={styles.arrow} aria-hidden="true">↗</span>

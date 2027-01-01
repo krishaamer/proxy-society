@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Qui contrôle le travail lorsque des algorithmes dirigent les travailleurs ?",
+    "description": "Comment les travailleurs des plateformes peuvent contester une décision : observations de Tallinn, Jeju et Manille, et participation collective comme question de design."
+  },
+  "hero": {
+    "backLabel": "Recherche",
+    "kicker": "COMPARAISON POLITIQUE / TRAVAIL",
+    "titleLead": "Qui contrôle le travail ",
+    "titleAccent": "lorsque des algorithmes dirigent les travailleurs ?",
+    "subtitle": "D’un forum des droits humains à Jeju aux rues de Tallinn et à une petite bibliothèque ouverte à Manille.",
+    "cardAriaLabel": "Aperçu de la recherche",
+    "cardEyebrow": "Travail / capacité d’agir",
+    "cardSummary": "Si une application peut priver quelqu’un de son gagne-pain, qui détient le pouvoir de le lui rendre ?",
+    "scopeLabel": "Terrain",
+    "scopeValue": "Estonie, Corée du Sud et Philippines",
+    "updatedLabel": "Mis à jour",
+    "updatedDate": "24 décembre 2026",
+    "byline": "Kris Haamer · Proxy Society · Recherche avec l’appui de l’IA"
+  },
+  "intro": {
+    "eyebrow": "La question",
+    "continueLabel": "Lire la suite ↓",
+    "lead": "Le 10 décembre, je me suis rendu à un forum des droits humains sur l’île de Jeju. Nous avons parlé d’IA, de surveillance au travail et de la manière dont chacun peut avoir voix au chapitre face aux technologies introduites dans sa vie. En Estonie, une nouvelle loi sur le travail de plateforme s’apprêtait à entrer en vigueur. Cela m’a amené à réfléchir au lien entre la liberté que nous avons sur une application et celle que nous avons dans nos vies."
+  },
+  "toc": {
+    "ariaLabel": "Sur cette page",
+    "heading": "Sur cette page",
+    "items": [
+      [
+        "work",
+        "Quand l’application devient le patron"
+      ],
+      [
+        "autonomy",
+        "La liberté de choisir"
+      ],
+      [
+        "estonia",
+        "Ce que l’Estonie a changé"
+      ],
+      [
+        "bolt",
+        "Perdre l’accès au travail"
+      ],
+      [
+        "korea",
+        "Le modèle coréen"
+      ],
+      [
+        "jeju",
+        "Une conversation à Jeju"
+      ],
+      [
+        "manila",
+        "Faire place à Manille"
+      ],
+      [
+        "design",
+        "Questions de design"
+      ],
+      [
+        "projects",
+        "Deux projets"
+      ]
+    ]
+  },
+  "work": {
+    "heading": "Quand l’application devient le patron",
+    "paragraphs": [
+      "Imaginez travailler comme coursier ou chauffeur de taxi. Un matin, l’application vous propose nettement moins de courses. Quelqu’un a-t-il laissé une mauvaise note ? Avez-vous refusé trop de commandes ? Le système a-t-il changé ? Vous devez gagner votre vie sans savoir ce qui s’est passé, ni même à qui poser la question.",
+      "Certaines des décisions les plus lourdes d’une journée de travail se prennent désormais à l’intérieur d’un logiciel : il répartit les tâches, fixe les primes, évalue la performance et peut restreindre l’accès au revenu. Quelle liberté reste-t-il lorsque la même application est à la fois votre supérieur et votre seul moyen de joindre ceux qui la dirigent ?"
+    ]
+  },
+  "autonomy": {
+    "heading": "La liberté de choisir",
+    "intro": "L’[[lee|étude menée en 2024 par la sociologue Seonok Lee auprès de livreurs aux Pays-Bas et en Corée du Sud]] éclaire une tension singulière : une application peut donner le sentiment d’être indépendant tout en exerçant un contrôle considérable sur le travail.",
+    "quote": "« Bien que ces fonctionnalités soient souvent plus symboliques que substantielles, elles permettent aux livreurs de construire un récit d’autonomie et de dignité »",
+    "analysis": "Un coursier est peut-être libre de décliner une livraison, mais que vaut ce choix s’il reçoit moins de commandes le lendemain ? C’est à mes yeux une question essentielle pour le design d’interaction : nous regardons volontiers les options qu’une personne peut sélectionner, mais nous devrions aussi regarder ce qui lui arrive une fois ce choix fait.",
+    "sourceNote": "Lee, S. (2024). The “AI Mode”: How Food Delivery Riders in the Netherlands and South Korea Experience Algorithmic Management. [[em|Italian Labour Law e-Journal]], 17(2), 67–88. Citation traduite du résumé, [[ccBy4|CC BY 4.0]]."
+  },
+  "estonia": {
+    "heading": "Estonie : le droit de joindre un être humain",
+    "paragraphs": [
+      "Le 18 novembre 2026, le Riigikogu a adopté la loi sur le travail via des plateformes (1003 SE), transposant [[eu|la directive européenne sur le travail des plateformes]]. La [[act|nouvelle loi est entrée en vigueur le 15 décembre]], cinq jours seulement après le forum de Jeju.",
+      "En vertu des §§ 11–13, les plateformes doivent expliquer aux travailleurs comment les systèmes automatisés affectent leur travail, leurs revenus et leurs attributions. Un être humain doit prendre toute décision de restreindre, suspendre ou clôturer un compte. Un travailleur qui conteste une décision automatisée importante peut demander un réexamen humain et recevoir des motifs écrits sous 14 jours calendaires ; si ses droits ont été lésés, la plateforme doit corriger la décision sans délai et au plus tard sous 14 jours calendaires, ou indemniser le préjudice et prévenir sa répétition. Le § 13(5) exclut les entreprises utilisatrices relevant du règlement (UE) 2019/1150. [[estonia|Lire le compte rendu parlementaire en anglais.]]",
+      "Un autre volet de la loi m’intéresse tout particulièrement : le § 10 associe les travailleurs et leurs représentants aux analyses d’impact relatives à la protection des données, et le § 12 impose une supervision humaine ainsi qu’une évaluation au moins bisannuelle avec les représentants des salariés. Le § 15 exige une consultation avant tout changement majeur, le § 18 impose des canaux privés permettant aux travailleurs d’échanger entre eux et avec leurs représentants sans surveillance de la plateforme, et le § 19 protège contre les représailles.",
+      "Pour quelqu’un qui travaille seul avec un téléphone, pouvoir parler à d’autres personnes faisant le même métier change tout. Comment découvrir autrement qu’un problème que l’on croyait isolé touche en réalité des centaines de personnes ?",
+      "Beaucoup de ces emplois s’inscrivent aussi dans une histoire plus large de formation et de débouchés : un [[foresight|rapport du Foresight Centre d’août 2026]] relevait qu’environ un cinquième des coursiers et chauffeurs sur application travaillaient à temps plein dans des postes qu’ils jugeaient inférieurs à leurs qualifications."
+    ]
+  },
+  "bolt": {
+    "heading": "Bolt : que se passe-t-il quand on ne peut plus passer en ligne ?",
+    "intro": "Bolt est née à Tallinn. Aujourd’hui, partout dans le monde, des personnes comptent sur son logiciel pour trouver des passagers et des livraisons. Pour un chauffeur, une suspension de compte peut signifier perdre toute une journée de revenu.",
+    "perspectivesHeading": "Trois regards sur la loi estonienne",
+    "submissionParagraphs": [
+      "Bolt, Wolt et la Confédération des syndicats estoniens ont pris part au [[docket|débat parlementaire]]. [[boltSubmission|Bolt a soutenu le projet le 23 octobre]], y compris la décision humaine pour les restrictions de compte et le délai de réexamen de 14 jours, tout en défendant la flexibilité et une administration proportionnée.",
+      "[[woltSubmission|Wolt a demandé le 20 octobre]] une exception autorisant une restriction automatique temporaire en cas de risque grave, suivie d’un examen humain sous 48 heures. L’exception n’a pas été retenue dans le § 12(6) final. Comment concevoir un dispositif permettant à une personne d’intervenir vite pour la sécurité publique sans laisser le travailleur dans le flou ?",
+      "Les [[eaklSubmission|syndicats ont plaidé le 22 octobre]] pour une protection sociale élargie et des contrôles renforcés, notamment sur la communication privée entre travailleurs. La loi impose ce canal, mais ses dispositions pénales ne prévoient pas d’amende distincte en cas de violation du § 18."
+    ],
+    "driverSeesHeading": "Ce que voit un chauffeur",
+    "supportParagraph": "D’après le [[bolt|guide d’assistance de Bolt pour les chauffeurs en Estonie]], un chauffeur suspendu voit dans l’application un motif et, le cas échéant, la date de reprise ; sans date de fin, la suspension est dite permanente. Pour un nombre excessif de courses refusées dans l’UE, Bolt décrit une vérification par son équipe avant suspension et une possibilité d’appel auprès du support. Chaque motif suit sa propre procédure.",
+    "figureTitle": "Comment un chauffeur devrait-il pouvoir faire appel ?",
+    "figureSteps": [
+      [
+        "Comprendre pourquoi.",
+        "Indiquer l’événement précis et la règle ayant conduit à la suspension."
+      ],
+      [
+        "Donner sa version.",
+        "Permettre au chauffeur de joindre une personne et de transmettre des preuves, même lorsque son compte est suspendu."
+      ],
+      [
+        "Réparer.",
+        "Donner à l’examinateur le pouvoir de rétablir l’accès et d’expliquer ce qui est prévu pour le manque à gagner."
+      ],
+      [
+        "Faire évoluer les règles.",
+        "Repérer les problèmes récurrents dans les recours et inviter les travailleurs à aider à les prévenir."
+      ]
+    ],
+    "historyParagraph": "Dans [[tallinnDrivers|une étude de 2024 sur le travail de plateforme à Tallinn]], Unt, Kall, Roosalu et Ojamäe décrivent l’expérience des tarifs, des notes et d’une influence limitée, tandis que certains appréciaient la souplesse, à partir de 15 entretiens et d’un groupe focal menés en 2019–2020. J’aimerais savoir ce qui a changé depuis.",
+    "tableAriaLabel": "Résultats de l’enquête estonienne auprès des travailleurs de plateforme, 2025",
+    "tableHeaders": [
+      "Constat",
+      "Groupe interrogé"
+    ],
+    "tableRows": [
+      [
+        "Environ 25 % travaillaient plus de 50 heures par semaine",
+        "Coursiers et chauffeurs de taxi répondants"
+      ],
+      [
+        "14 % n’avaient pas d’assurance maladie",
+        "Travailleurs réguliers de plateforme répondants"
+      ],
+      [
+        "32 % disposaient d’une assurance chômage",
+        "Travailleurs réguliers de plateforme répondants"
+      ]
+    ],
+    "tableSourceNote": "Source : [[conditions|Foresight Centre, étude intermédiaire, 13 décembre 2025.]]",
+    "surveyComparisonParagraph": "Dans sa contribution parlementaire, Bolt indiquait qu’environ 1 % de ses chauffeurs et moins de 2 % de ses coursiers avaient passé plus de 50 heures par semaine à exécuter des commandes en 2025. Le Foresight Centre et Bolt ne comptent pas la même chose : qu’en est-il d’une heure passée à attendre un client ou du trajet retour après une livraison ? Et si quelqu’un travaille sur deux applications ? Je voudrais comprendre le temps réel qu’il faut consacrer au travail pour en vivre, frais compris."
+  },
+  "korea": {
+    "heading": "Corée du Sud : le droit de questionner une décision automatisée",
+    "paragraphs": [
+      "En Corée du Sud, l’[[pipa|article 37-2 de la loi sur la protection des données personnelles]] permet de demander l’explication d’une décision entièrement automatisée affectant sensiblement des droits ou obligations, et dans certains cas de la refuser ; un réexamen humain peut s’imposer. Les actes administratifs automatiques sont exclus et les [[pipaRules|règles d’application]] prévoient généralement un délai de réponse de 30 jours.",
+      "Les articles 31 et 34 de la [[ai|loi fondamentale sur l’IA]] encadrent l’information, la sécurité, les explications et la supervision humaine des systèmes à fort impact, sans offrir aux travailleurs des plateformes la procédure dédiée de recours sous 14 jours prévue par la loi estonienne. Dans [[autonomyAnchor|l’enquête de terrain de Lee]], le « mode de livraison IA » activé par défaut sur les applications coréennes concentrait d’ailleurs les primes et jumelait les commandes, tandis que les livreurs restés en mode manuel signalaient des blocages opaques après des refus.",
+      "Le débat porte aussi sur qui est reconnu comme travailleur. Le 26 novembre, le [[labour|ministère coréen de l’Emploi et du Travail]] a débattu d’un projet de loi pour les personnes au travail ([[ko|일하는 사람 기본법]]) incluant indépendants et travailleurs de plateforme ; [[pending|le 22 décembre, un retard législatif a été rapporté.]] Lors de notre dernière vérification, la Corée n’avait pas non plus ratifié la [[ilo|convention de l’OIT sur le travail décent dans l’économie des plateformes]]."
+    ]
+  },
+  "jeju": {
+    "heading": "Jeju : qui décide avant l’introduction de l’IA ?",
+    "subheading": "Bibliothèque des questions, 10 décembre",
+    "firstParagraph": "Au [[forum|Forum des droits humains de Jeju]], l’avocat Choi Ho-ung a proposé six droits citoyens : savoir quand l’IA est utilisée, comprendre les motifs d’une décision, la contester et obtenir réparation, être protégé contre les discriminations, limiter la surveillance et participer aux choix d’usage de ces systèmes.",
+    "photoAlt": "Affiche du Forum des droits humains de Jeju illustrée de mains tenant une lettre, une mandarine et des objets du quotidien",
+    "photoCaptionLead": "Jeju, 10 décembre 2026.",
+    "photoCaptionBody": "Une mandarine, une fleur, une lettre. L’affiche du Forum des droits humains de Jeju devant la Bibliothèque des questions.",
+    "photoCredit": "Photo : Kris Haamer",
+    "remainingParagraphs": [
+      "L’une des questions projetées à l’écran demandait si un candidat écarté par une IA lors d’un recrutement devait pouvoir demander pourquoi et obtenir une nouvelle évaluation ; une autre demandait si les citoyens pouvaient participer avant l’arrivée de l’IA dans les services publics, et l’on a aussi discuté de la consultation des salariés avant son déploiement au travail.",
+      "Tout est affaire de moment : lorsqu’une personne a déjà perdu son emploi, il est souvent trop tard pour peser sur le système qui a tranché. J’aimerais voir les personnes concernées associées plus tôt, quand les règles s’écrivent. J’ai également demandé [[jejuDelegation|ce qui se passe lorsqu’un agent IA dépasse l’autorité qu’on lui a confiée]].",
+      "Le conseil provincial de Jeju a adopté [[jejuCouncil|à l’unanimité (44–0) le 23 octobre]] un règlement sur la démocratie de l’IA, [[jejuOrd4377|promulgué en novembre sous le n° 4377]]. Le [[jejuBill|texte déposé]] prévoit d’informer les habitants sur les voies d’objection et de réexamen, et [[jejuDecember|un article de décembre]] évoque le maintien d’un accueil téléphonique et physique. Il me reste à vérifier comment ces règles fonctionnent concrètement et qui a le pouvoir d’inverser une décision."
+    ],
+    "sourceNote": "Notes de terrain prises lors des présentations et échanges du 10 décembre ; voir aussi [[postForum|la presse locale]]."
+  },
+  "manila": {
+    "heading": "Manille : faire place aux personnes concernées",
+    "openingParagraphs": [
+      "Pour un livreur aux Philippines, une tempête tropicale transforme vite une course ordinaire en trajet périlleux. L’[[fairwork|étude Fairwork Philippines 2025]] aborde les risques climatiques et la pression des livraisons : un coursier peut-il refuser une course devenue dangereuse, et à quel prix ?",
+      "Fairwork a évalué neuf plateformes. Son analyse 2025 de [[grab|GrabFood/Express]] a relevé un canal de contact humain, des réponses rapides et des procédures documentées d’appel contre les suspensions et sanctions. Il y aurait beaucoup à apprendre en observant la facilité réelle d’accès à ces recours."
+    ],
+    "subheading": "Un lieu pour se parler",
+    "architectureParagraph": "En octobre, j’étais à Manille où le [[anthology|festival d’architecture de l’ASEAN Anthology]] explorait le soin, la communauté et les futurs collectifs. À Intramuros, j’ai photographié le [[bookstop|Book Stop]] de WTA, une petite bibliothèque de plein air sous un toit métallique conçue par [[wta|WTA Labs]] comme espace d’activités et d’expérimentations locales.",
+    "photoAlt": "La bibliothèque ouverte éclairée Book Stop à Intramuros, avec des étagères sous une toiture métallique inclinée",
+    "photoCaptionLead": "Manille, 4 octobre 2026.",
+    "photoCaptionBody": "Le Book Stop de WTA à Intramuros. Les étagères s’ouvrent directement sur la place.",
+    "photoCredit": "Photo : Kris Haamer",
+    "closingParagraphs": [
+      "C’est peut-être ce genre d’espace qui manque au travail de plateforme. Quand chacun travaille dispersé dans la ville, guidé séparément par une application, où se retrouve-t-on pour parler du métier lui-même ? Une salle en ville, une association ou un canal confidentiel dans l’application pourrait offrir ce lieu d’échange et de proposition.",
+      "Encore faut-il que celles et ceux qui conçoivent le système sachent écouter : si de nombreux travailleurs signalent qu’une règle rend leur travail moins sûr, que changerons-nous ?"
+    ]
+  },
+  "design": {
+    "heading": "Cinq questions pour concevoir le travail",
+    "intro": "Qu’aimerais-je savoir si mon revenu dépendait d’une application ?",
+    "tableAriaLabel": "Questions d’évaluation proposées",
+    "tableHeaders": [
+      "Capacité",
+      "Question qu’un travailleur peut poser"
+    ],
+    "tableRows": [
+      [
+        "Liberté",
+        "Puis-je refuser une mission sans perdre du travail demain ?"
+      ],
+      [
+        "Compréhension",
+        "Pourquoi cette attribution ou ce paiement a-t-il changé ?"
+      ],
+      [
+        "Participation",
+        "Pouvons-nous peser sur les règles avant qu’elles ne changent ?"
+      ],
+      [
+        "Réexamen",
+        "À qui puis-je parler, et quand me répondra-t-on ?"
+      ],
+      [
+        "Correction",
+        "Cette personne peut-elle rétablir mon accès ou rectifier ce qui m’est dû ?"
+      ]
+    ],
+    "closing": "Ces questions rejoignent aussi notre [[agentCode|recherche sur les agents IA]]. Un identifiant indique qui répond d’une décision ; la question suivante est de savoir comment la personne touchée peut réellement obtenir un changement."
+  },
+  "projects": {
+    "heading": "Deux projets pour mettre ces idées à l’épreuve",
+    "paragraphs": [
+      "[[humanitysBacklog|Humanity’s Backlog]] ([[yah|yah.quest]]) cherche comment permettre de trouver un travail utile et justement rémunéré sur des problèmes collectifs majeurs : connaître d’avance la rémunération, les critères de qualité et le valideur, et pouvoir contester un refus motivé.",
+      "[[missingWork|MISSING]] s’intéresse aux tâches qui ne sont jamais accomplies dans une organisation faute de responsable désigné. Si l’IA repère un angle mort et propose une mission, les personnes déjà sur le terrain doivent pouvoir dire au système qu’il se trompe — parfois, la bonne décision consiste à ne rien toucher.",
+      "J’espère poursuivre cet échange avec des travailleurs de plateforme en Estonie, en Corée et aux Philippines : voir ce que disent leurs applications en cas d’incident, combien de temps il faut pour joindre un humain, ce qu’il advient de leur revenu pendant l’attente et comment ils en parlent entre collègues."
+    ],
+    "sourceRegisterNote": "[[sourceRegister|Notes de recherche, références juridiques et détail des sources.]]"
+  },
+  "footer": {
+    "backToResearch": "Retour à la recherche"
+  }
+}
