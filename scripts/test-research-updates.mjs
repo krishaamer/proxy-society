@@ -34,9 +34,10 @@ try {
       const feed = page.locator("#research-updates");
       await feed.waitFor();
       assert.equal(await feed.locator("li").count(),5);
-      const englishFallback = !["", "/et", "/zh-tw"].includes(prefix);
+      const localeCode = prefix === "" ? "en" : prefix === "/zh-tw" ? "zh-TW" : prefix.slice(1);
+      const expectedFallbacks = localeCode === "en" ? 0 : sorted.slice(0,5).filter(e => !e[localeCode]).length;
       const entries = feed.locator("li a");
-      assert.equal(await feed.locator('li a[data-research-fallback="en"][lang="en"][hreflang="en"]').count(), englishFallback ? 5 : 0);
+      assert.equal(await feed.locator('li a[data-research-fallback="en"][lang="en"][hreflang="en"]').count(), expectedFallbacks);
       assert.equal(await entries.first().getAttribute("lang"), prefix === "/et" ? "et" : prefix === "/zh-tw" ? "zh-Hant-TW" : "en");
       assert.deepEqual(await feed.locator("time").evaluateAll(nodes=>nodes.map(n=>n.getAttribute("datetime"))),sorted.slice(0,5).map(e=>e.date));
       assert(await feed.evaluate(el=>el.scrollWidth<=el.clientWidth+1), "No overflow: "+prefix+" "+width);

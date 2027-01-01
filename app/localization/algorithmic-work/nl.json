@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Wie stuurt het werk wanneer algoritmen werkenden aansturen?",
+    "description": "Hoe platformwerkenden besluiten kunnen aanvechten: inzichten uit Tallinn, Jeju en de Filipijnen, met gemeenschapsinspraak als ontwerpvraag."
+  },
+  "hero": {
+    "backLabel": "Onderzoek",
+    "kicker": "BELEIDSVERGELIJKING / ARBEID",
+    "titleLead": "Wie stuurt het werk ",
+    "titleAccent": "wanneer algoritmen werkenden aansturen?",
+    "subtitle": "Van een mensenrechtenforum op Jeju tot de straten van Tallinn en een kleine openluchtbibliotheek in Manilla.",
+    "cardAriaLabel": "Onderzoek in één oogopslag",
+    "cardEyebrow": "Arbeid / menselijke regie",
+    "cardSummary": "Als een app iemands broodwinning kan wegnemen, wie heeft dan de macht om haar terug te geven?",
+    "scopeLabel": "Onderzoek",
+    "scopeValue": "Estland, Zuid-Korea en de Filipijnen",
+    "updatedLabel": "Bijgewerkt",
+    "updatedDate": "24 december 2026",
+    "byline": "Kris Haamer · Proxy Society · Onderzoek met AI-ondersteuning"
+  },
+  "intro": {
+    "eyebrow": "De vraag",
+    "continueLabel": "Verder lezen ↓",
+    "lead": "Op 10 december bezocht ik een mensenrechtenforum op het eiland Jeju. We spraken over AI, toezicht op het werk en hoe mensen invloed kunnen uitoefenen op technologie die hun leven binnenkomt. Terug in Estland stond een nieuwe wet op platformwerk op het punt in werking te treden. Het zette me aan het denken over de verhouding tussen onze vrijheid in een app en onze vrijheid in het dagelijks leven."
+  },
+  "toc": {
+    "ariaLabel": "Op deze pagina",
+    "heading": "Op deze pagina",
+    "items": [
+      [
+        "work",
+        "Wanneer de app de manager wordt"
+      ],
+      [
+        "autonomy",
+        "Vrijheid om te kiezen"
+      ],
+      [
+        "estonia",
+        "Wat Estland veranderde"
+      ],
+      [
+        "bolt",
+        "Geen toegang meer tot werk"
+      ],
+      [
+        "korea",
+        "Het Koreaanse model"
+      ],
+      [
+        "jeju",
+        "Een gesprek op Jeju"
+      ],
+      [
+        "manila",
+        "Ruimte maken in Manilla"
+      ],
+      [
+        "design",
+        "Ontwerpvragen"
+      ],
+      [
+        "projects",
+        "Twee projecten"
+      ]
+    ]
+  },
+  "work": {
+    "heading": "Wanneer de app de manager wordt",
+    "paragraphs": [
+      "Stel je voor dat je werkt als koerier of taxichauffeur. Op een ochtend biedt de app je plotseling minder ritten aan. Gaf iemand een lage beoordeling? Weigerde je te veel opdrachten? Is het systeem aangepast? Je moet rondkomen en hebt misschien geen idee wat er is gebeurd, laat staan bij wie je terechtkunt.",
+      "Enkele van de meest ingrijpende beslissingen op een werkdag vallen tegenwoordig binnenin software. Die verdeelt werk, bepaalt bonussen, beoordeelt prestaties en kan de toegang tot inkomen beperken. Hoeveel vrijheid heeft iemand nog wanneer dezelfde app zowel leidinggevende is als de enige route naar de mensen achter dat systeem?"
+    ]
+  },
+  "autonomy": {
+    "heading": "Vrijheid om te kiezen",
+    "intro": "Socioloog Seonok Lee onderzoekt in haar [[lee|studie uit 2024 onder maaltijdbezorgers in Nederland en Zuid-Korea]] een opmerkelijke spanning: apps kunnen mensen een gevoel van zelfstandigheid geven terwijl ze hun werk vergaand aansturen.",
+    "quote": "“Hoewel deze functies vaak eerder symbolisch dan inhoudelijk zijn, stellen ze bezorgers in staat een verhaal van zelfredzaamheid en waardigheid op te bouwen”",
+    "analysis": "Een koerier is misschien vrij om een rit te weigeren, maar wat als die keuze betekent dat er morgen minder opdrachten binnenkomen? Voor interactieontwerp vind ik dat een wezenlijke vraag. We kijken vaak naar de opties die iemand kan aanklikken, maar we moeten ook kijken naar wat er met die persoon gebeurt nadat die keuze is gemaakt.",
+    "sourceNote": "Lee, S. (2024). The “AI Mode”: How Food Delivery Riders in the Netherlands and South Korea Experience Algorithmic Management. [[em|Italian Labour Law e-Journal]], 17(2), 67–88. Vertaling uit de samenvatting, [[ccBy4|CC BY 4.0]]."
+  },
+  "estonia": {
+    "heading": "Estland: het recht om een mens te bereiken",
+    "paragraphs": [
+      "Op 18 november 2026 nam het Estse parlement (Riigikogu) de Wet op het platformwerk (1003 SE) aan ter uitvoering van [[eu|de Europese richtlijn platformwerk]]. De [[act|nieuwe wet trad op 15 december in werking]], slechts vijf dagen na het forum op Jeju.",
+      "Op grond van §§ 11–13 moeten platforms werkenden uitleggen hoe geautomatiseerde systemen hun werk, verdiensten en rittoewijzing beïnvloeden. Een mens moet beslissen over het beperken, opschorten of sluiten van een account. Wie een ingrijpend geautomatiseerd besluit aanvecht, kan menselijke herbeoordeling vragen en krijgt binnen 14 kalenderdagen schriftelijk gemotiveerd antwoord. Schond het besluit de rechten van de werkende, dan moet het platform dit onverwijld en uiterlijk binnen 14 kalenderdagen na vaststelling herstellen, of anders schade vergoeden en herhaling voorkomen. § 13(5) sluit zakelijke gebruikers onder Verordening (EU) 2019/1150 uit. [[estonia|Lees het Engelstalige zittingsverslag van het parlement.]]",
+      "Een ander onderdeel van de wet vind ik minstens zo interessant. § 10 geeft werkenden en hun vertegenwoordigers een stem bij gegevensbeschermingseffectbeoordelingen, en § 12 vereist menselijk toezicht en minstens elke twee jaar een evaluatie met werknemersvertegenwoordigers. § 15 schrijft overleg vóór grote wijzigingen voor, § 18 verplicht tot besloten kanalen waar werkenden onderling en met vertegenwoordigers kunnen spreken zonder dat het platform meekijkt, en § 19 beschermt tegen benadeling.",
+      "Voor wie alleen met een telefoon op zak werkt, is contact met vakgenoten cruciaal. Hoe ontdek je anders dat een probleem waarvan je dacht dat het aan jou lag, honderden anderen net zo treft?",
+      "Veel van dit werk maakt ook deel uit van een breder verhaal over scholing en kansen. Een [[foresight|rapport van het Foresight Centre uit augustus 2026]] stelde vast dat ongeveer een vijfde van de app-koeriers en taxichauffeurs voltijds werkte onder hun opleidingsniveau."
+    ]
+  },
+  "bolt": {
+    "heading": "Bolt: wat gebeurt er wanneer je niet online kunt gaan?",
+    "intro": "Bolt groeide vanuit Tallinn uit tot een wereldwijd platform. Overal vertrouwen mensen op zijn software om passagiers en bezorgingen te vinden. Voor een chauffeur kan een geschorst account een hele dag zonder inkomen betekenen.",
+    "perspectivesHeading": "Drie perspectieven op de Estse wet",
+    "submissionParagraphs": [
+      "Bolt, Wolt en de Estse Vakbondsconfederatie droegen bij aan het [[docket|parlementaire debat]]. [[boltSubmission|Bolt steunde het wetsvoorstel op 23 oktober]], inclusief menselijke besluiten bij accountbeperkingen en de beoordelingstermijn van 14 dagen, met een pleidooi voor flexibiliteit en evenredige uitvoeringslasten.",
+      "[[woltSubmission|Wolt vroeg op 20 oktober]] om een uitzondering voor een tijdelijke automatische blokkade bij ernstig risico, gevolgd door menselijke beoordeling binnen 48 uur. Die uitzondering haalde het uiteindelijke § 12(6) niet. Hoe ontwerp je een systeem waarin een mens snel kan ingrijpen voor de veiligheid zonder een werkende in het ongewisse te laten?",
+      "De [[eaklSubmission|vakbonden pleitten op 22 oktober]] voor ruimere sociale bescherming en strengere handhaving, vooral rond vertrouwelijke onderlinge communicatie. De wet verplicht dat kanaal wel, maar koppelt in de strafbepalingen geen aparte boete aan § 18."
+    ],
+    "driverSeesHeading": "Wat een chauffeur ziet",
+    "supportParagraph": "Volgens [[bolt|Bolts Estse hulpgids voor chauffeurs]] ziet een geschorste chauffeur in de app een reden en, waar van toepassing, de datum waarop die weer kan werken; zonder einddatum geldt de schorsing als permanent. Bij te veel geweigerde ritten in de EU beschrijft Bolt een controle door medewerkers vóór schorsing en één beroepsmogelijkheid via support. Verschillende redenen kennen verschillende procedures.",
+    "figureTitle": "Hoe zou een chauffeur in beroep moeten kunnen gaan?",
+    "figureSteps": [
+      [
+        "Weet waarom.",
+        "Toon het specifieke voorval en de regel die tot de schorsing leidden."
+      ],
+      [
+        "Vertel je eigen verhaal.",
+        "Geef toegang tot een mens en een plek om bewijs te delen, ook terwijl het account geschorst is."
+      ],
+      [
+        "Herstel de fout.",
+        "Laat de beoordelaar de toegang herstellen en uitleggen wat er met gemist inkomen gebeurt."
+      ],
+      [
+        "Pas de regels aan.",
+        "Spoor terugkerende problemen in beroepszaken op en betrek werkenden bij het voorkomen ervan."
+      ]
+    ],
+    "historyParagraph": "In [[tallinnDrivers|een onderzoek uit 2024 naar platformwerk in Tallinn]] beschrijven Unt, Kall, Roosalu en Ojamäe hoe werkenden tarieven, beoordelingen en beperkte inspraak ervoeren, terwijl sommigen de flexibiliteit waardeerden, op basis van 15 interviews en een focusgroep uit 2019–2020. Ik ben benieuwd hoeveel er sindsdien is veranderd.",
+    "tableAriaLabel": "Bevindingen Estse enquête onder platformwerkenden, 2025",
+    "tableHeaders": [
+      "Bevinding",
+      "Onderzochte groep"
+    ],
+    "tableRows": [
+      [
+        "Circa 25% werkte meer dan 50 uur per week",
+        "Responderende koeriers en taxichauffeurs"
+      ],
+      [
+        "14% had geen zorgverzekering",
+        "Responderende reguliere platformwerkenden"
+      ],
+      [
+        "32% had een werkloosheidsverzekering",
+        "Responderende reguliere platformwerkenden"
+      ]
+    ],
+    "tableSourceNote": "Bron: [[conditions|Foresight Centre, tussentijdse studie, 13 december 2025.]]",
+    "surveyComparisonParagraph": "In zijn parlementaire inbreng meldde Bolt dat in 2025 ongeveer 1% van zijn chauffeurs en minder dan 2% van zijn koeriers meer dan 50 uur per week besteedde aan het uitvoeren van ritten. Het Foresight Centre en Bolt tellen verschillende dingen. Hoe zit het met een uur wachten op een passagier, of de terugrit na een bezorging? En wat als iemand op twee apps tegelijk werkt? Ik wil begrijpen hoeveel tijd iemand daadwerkelijk kwijt is om rond te komen, inclusief de kosten van het werk."
+  },
+  "korea": {
+    "heading": "Zuid-Korea: het recht om een geautomatiseerd besluit te bevragen",
+    "paragraphs": [
+      "In Zuid-Korea geeft [[pipa|artikel 37-2 van de Wet bescherming persoonsgegevens]] mensen het recht om uitleg te vragen over volledig geautomatiseerde besluiten die hun rechten of plichten aanzienlijk raken, en zo’n besluit in bepaalde gevallen te weigeren. Een verwerkingsverantwoordelijke kan het met menselijke tussenkomst opnieuw moeten beoordelen. Automatische bestuursbeschikkingen zijn uitgezonderd en de [[pipaRules|uitvoeringsregels]] bieden doorgaans 30 dagen reactietijd.",
+      "Artikelen 31 en 34 van de [[ai|AI-basiswet]] regelen kennisgeving, veiligheid, uitleg en menselijk toezicht bij impactvolle AI, maar geen van beide wetten biedt platformwerkenden dezelfde specifieke beroepsprocedure van 14 dagen als de nieuwe Estse wet. In [[autonomyAnchor|Lee’s veldwerk]] concentreerde de standaard ‘AI-bezorgmodus’ van Koreaanse bezorgapps bonussen en gekoppelde ritten, terwijl zelfstandige bezorgers in de handmatige modus ondoorzichtige blokkades meldden na geweigerde bestellingen.",
+      "Daarnaast loopt er een debat over wie als werknemer telt. Op 26 november besprak het [[labour|Koreaanse ministerie van Werkgelegenheid en Arbeid]] een wetsvoorstel voor werkenden ([[ko|일하는 사람 기본법]]), inclusief freelancers en platformwerkenden. [[pending|Op 22 december werd gemeld dat de wetgeving vertraging opliep.]] Ook had Zuid-Korea bij onze laatste controle het IAO-verdrag over [[ilo|waardig werk in de platformeconomie]] nog niet geratificeerd."
+    ]
+  },
+  "jeju": {
+    "heading": "Jeju: wie beslist voordat AI wordt ingevoerd?",
+    "subheading": "Vragenbibliotheek, 10 december",
+    "firstParagraph": "Op het [[forum|Jeju Human Rights Forum]] stelde advocaat Choi Ho-ung zes burgerrechten voor: weten wanneer AI wordt ingezet, de redenen achter een besluit begrijpen, het kunnen aanvechten en herstel krijgen, bescherming tegen discriminatie, grenzen aan surveillance en inspraak in hoe zulke systemen worden gebruikt.",
+    "photoAlt": "Sessiegids van het Jeju Human Rights Forum met handen die een brief, een sinaasappel en alledaagse voorwerpen vasthouden",
+    "photoCaptionLead": "Jeju, 10 december 2026.",
+    "photoCaptionBody": "Een sinaasappel, een bloem, een brief. De poster van het Jeju Human Rights Forum bij de Vragenbibliotheek.",
+    "photoCredit": "Foto: Kris Haamer",
+    "remainingParagraphs": [
+      "Een van de vragen op het scherm was of iemand die door AI voor een baan wordt afgewezen moet kunnen vragen waarom en een nieuwe beoordeling mag aanvragen. Een andere vroeg of burgers kunnen meepraten voordat AI in publieke diensten wordt ingevoerd, en er werd gesproken over overleg met werkenden voordat AI op de werkvloer verschijnt.",
+      "Het zijn vragen over timing. Tegen de tijd dat iemand zijn werk kwijt is, kan het te laat zijn om het systeem bij te sturen. Ik zou graag zien dat mensen eerder worden betrokken, wanneer de spelregels worden gemaakt. Ik vroeg daar ook [[jejuDelegation|wat er gebeurt wanneer een AI-agent buiten zijn mandaat treedt]].",
+      "De provinciale raad van Jeju stemde [[jejuCouncil|op 23 oktober met 44–0]] voor een verordening over AI-democratie, [[jejuOrd4377|in november afgekondigd als Verordening nr. 4377]]. De [[jejuBill|ingediende tekst]] regelt voorlichting aan inwoners over bezwaar en heroverweging bij AI-besluiten die hun rechten raken, en een [[jejuDecember|bericht uit december]] beschrijft het behoud van telefonische en fysieke loketten. Hoe de nieuwe regels in de praktijk werken en wie een besluit kan terugdraaien, moet ik nog vaststellen."
+    ],
+    "sourceNote": "Veldnotities van de forumdia’s en discussie op 10 december; zie ook [[postForum|de lokale verslaggeving]]."
+  },
+  "manila": {
+    "heading": "Manilla: ruimte maken voor wie geraakt wordt",
+    "openingParagraphs": [
+      "Voor een maaltijdbezorger op de Filipijnen kan een tropische storm een gewone rit veranderen in een gevaarlijke tocht. De [[fairwork|Fairwork Philippines-studie uit 2025]] behandelt noodweer en bezorgdruk. Kan een koerier een rit weigeren als het gevaarlijk wordt, en wat kost dat?",
+      "Fairwork beoordeelde negen rit- en bezorgplatforms. Bij [[grab|GrabFood/Express]] vonden de onderzoekers in 2025 bewijs voor een menselijk aanspreekpunt, tijdige antwoorden en gedocumenteerde beroepsprocedures bij schorsingen en sancties. We zouden veel kunnen leren door te bekijken hoe toegankelijk die kanalen in de praktijk zijn."
+    ],
+    "subheading": "Een plek om te praten",
+    "architectureParagraph": "In oktober was ik in Manilla, waar het [[anthology|Anthology ASEAN Architecture Festival]] zorg, gemeenschap en gedeelde toekomsten verkende. In Intramuros fotografeerde ik WTA’s [[bookstop|Book Stop]], een kleine openluchtbibliotheek onder een metalen dak, door [[wta|WTA Labs]] ontworpen als plek voor buurtactiviteiten en experiment.",
+    "photoAlt": "De verlichte openluchtbibliotheek Book Stop in Intramuros, met boekenkasten onder een hellend metalen dak",
+    "photoCaptionLead": "Manilla, 4 oktober 2026.",
+    "photoCaptionBody": "WTA’s Book Stop in Intramuros. De boekenkasten openen direct naar het plein.",
+    "photoCredit": "Foto: Kris Haamer",
+    "closingParagraphs": [
+      "Misschien ontbreekt precies dit soort ruimte bij platformwerk. Wanneer mensen verspreid over de stad werken terwijl een app ieder afzonderlijk vertelt waarheen te rijden, waar komen ze dan samen om over het werk zelf te praten? Een ruimte in de stad, een belangenvereniging of een vertrouwelijk kanaal in een app kan mensen helpen gedeelde problemen te bespreken en wijzigingen voor te stellen.",
+      "En wie het systeem ontwerpt moet hen willen horen. Als genoeg werkenden aangeven dat een regel hun werk onveiliger maakt, wat doen we dan anders?"
+    ]
+  },
+  "design": {
+    "heading": "Vijf vragen voor het ontwerp van werk",
+    "intro": "Wat zou ik willen weten als mijn inkomen van een app afhing?",
+    "tableAriaLabel": "Voorgestelde evaluatievragen",
+    "tableHeaders": [
+      "Vermogen",
+      "Vraag die een werkende kan stellen"
+    ],
+    "tableRows": [
+      [
+        "Vrijheid",
+        "Kan ik een opdracht weigeren zonder toekomstig werk te verliezen?"
+      ],
+      [
+        "Begrip",
+        "Waarom veranderde deze rittoewijzing of uitbetaling?"
+      ],
+      [
+        "Inspraak",
+        "Kunnen we de regels beïnvloeden voordat ze veranderen?"
+      ],
+      [
+        "Herbeoordeling",
+        "Met wie kan ik spreken, en wanneer krijg ik antwoord?"
+      ],
+      [
+        "Correctie",
+        "Kan die persoon mijn toegang herstellen of rechtzetten waar ik recht op heb?"
+      ]
+    ],
+    "closing": "Deze vragen raken ook aan ons [[agentCode|onderzoek naar AI-agenten]]. Een identificatiecode kan vertellen wie verantwoordelijk is voor een besluit; de volgende vraag is hoe iemand die erdoor geraakt wordt daadwerkelijk iets veranderd krijgt."
+  },
+  "projects": {
+    "heading": "Twee projecten om deze ideeën te beproeven",
+    "paragraphs": [
+      "[[humanitysBacklog|Humanity’s Backlog]] ([[yah|yah.quest]]) onderzoekt hoe mensen zinvol en eerlijk betaald werk kunnen vinden aan urgente maatschappelijke vraagstukken. Vooraf moet duidelijk zijn wat een taak oplevert, wanneer het werk goed is en wie dat beoordeelt—en bij afwijzing waarom en hoe je bezwaar maakt.",
+      "[[missingWork|MISSING]] vraagt welk werk binnen een organisatie blijft liggen omdat niemand ervoor verantwoordelijk is. Als AI een gat ziet en een taak voorstelt, moeten de mensen op de werkvloer kunnen aangeven dat het systeem de situatie verkeerd inschat. Soms is niets veranderen het juiste besluit.",
+      "Ik hoop het gesprek voort te zetten met mensen die platformwerk doen in Estland, Zuid-Korea en de Filipijnen: wat apps hun tonen als er iets misgaat, hoe lang het duurt om een mens te bereiken, wat er intussen met hun inkomen gebeurt en hoe ze onderling problemen bespreken."
+    ],
+    "sourceRegisterNote": "[[sourceRegister|Onderzoeksnotities, wetsverwijzingen en brondetails.]]"
+  },
+  "footer": {
+    "backToResearch": "Terug naar onderzoek"
+  }
+}

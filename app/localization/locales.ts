@@ -50,9 +50,13 @@ export function localePath(locale: ActiveLocale, path: string): string {
   return `/${locale.toLowerCase()}` + (canonical === "/" ? "" : canonical);
 }
 
+export const algorithmicWorkLocales = ["en", "et", "zh-TW", "ko", "nl", "ja", "zh-CN", "fr", "de", "es", "pt", "ar"] as const;
+export type AlgorithmicWorkLocale = typeof algorithmicWorkLocales[number];
+
 export function localesForPath(path: string): ActiveLocale[] {
   const canonical = canonicalPath(path);
   if (canonical === "/projects/missing-work") return ["en", "et", "zh-TW"];
+  if (canonical === "/research/algorithmic-work") return [...algorithmicWorkLocales];
   if (!translatedPaths.includes(canonical)) return ["en"];
   return articlePaths.includes(canonical) ? activeLocales.filter(code=>code!=="zh-TW") : [...activeLocales];
 }
