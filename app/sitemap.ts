@@ -23,10 +23,10 @@ export default function sitemap():MetadataRoute.Sitemap {
   const check = "/research/agent-check";
   const paths = [check, consent, ...translatedPaths, "/research/delegating-a-reschedule", "/research/a-conversation-i-didnt-know-i-was-having", "/research/ecological-stewardship", "/research/agent-code", "/research/algorithmic-work", "/projects/missing-work"];
   return paths.flatMap(path=>localesForPath(path).map(locale=>({
-    url:(path===check||path===consent||path==="/research/agent-code"||path==="/research/ecological-stewardship"||path==="/research/algorithmic-work"?"https://www.proxysociety.org":"https://proxysociety.org")+localePath(locale,path),
+    url:(path===check||path===consent||path==="/research/agent-code"||path==="/research/ecological-stewardship"?"https://www.proxysociety.org":"https://proxysociety.org")+localePath(locale,path),
     lastModified: new Date(modified[path] ?? "2026-11-05"),
     changeFrequency:path.endsWith("/rights")?"yearly" as const:"monthly" as const,
     priority:path==="/"?1:path.endsWith("/rights")?0.5:0.8,
-    alternates:{languages:path===check||path===consent||path==="/research/agent-code"||path==="/research/ecological-stewardship"||path==="/research/algorithmic-work"?{en:"https://www.proxysociety.org"+path,"x-default":"https://www.proxysociety.org"+path}:pageAlternates(path,locale).languages},
+    alternates:{languages:path===check||path===consent||path==="/research/agent-code"||path==="/research/ecological-stewardship"?{en:"https://www.proxysociety.org"+path,"x-default":"https://www.proxysociety.org"+path}:pageAlternates(path,locale).languages},
   })));
 }
