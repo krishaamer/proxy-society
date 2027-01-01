@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-16",
+  "membershipCheckedAt": "2026-12-07",
+  "original": {
+    "date": "2026-11-05",
+    "sent": 101
+  },
+  "reminders": {
+    "date": "2026-11-10",
+    "sent": 96
+  },
+  "christmas": {
+    "date": "2026-12-07",
+    "sent": 90
+  },
+  "distinctMembersContacted": 101,
+  "totalDispatches": 287,
+  "reviewedPublishedReplies": 13,
+  "newRepliesPendingReview": 0,
+  "distinctRepliesRecorded": 13,
+  "noReplyRecorded": 88,
+  "source": "/data/outreach-2026-12-16.json",
+  "method": "This count follows the 101 members contacted on 5 November. Each member counts once, including anyone who replied more than once. We checked incoming mail on 16 December and matched 11 replies from November and two replies dated 7 December to this group. The register contains 11 original excerpts and two attributed summaries. The dispatch total covers only the three rounds listed here. Separate inquiries to later members, thank-you messages and institutional correspondence are outside this count. A sent copy establishes dispatch only.",
+  "originalExcerpts": 11,
+  "decemberSummaries": 2
+}

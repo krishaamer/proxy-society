@@ -57,6 +57,24 @@ async function main() {
         await field.fill("Kruuse");
         assert.equal(await page.locator("#outreach details").count(), 1, "Search filters all 101 records");
         await field.fill("");
+        const outreach = page.locator('#outreach select').filter({ has: page.locator('option[value="replied"]') });
+        const results = page.locator('#outreach [role="status"]');
+        await outreach.selectOption("replied");
+        assert.match(await results.innerText(), /\/ 13\b/, "13 distinct respondents in the directory");
+        for (const [name, id] of [["Hanah Lahe", "hanah-lahe"], ["Vilja Toomast", "vilja-toomast"]]) {
+          await field.fill(name);
+          const member = page.locator("#outreach details");
+          assert.equal(await member.count(), 1, name + " found among respondents");
+          await member.locator("summary").click();
+          assert((await member.innerText()).includes("2026-12-07"), "Original reply date for " + name);
+          assert.equal(await member.locator(`a[href="#reply-${id}"]`).count(), 1, "Summary link for " + name);
+          await member.locator("summary").click();
+        }
+        await outreach.selectOption("contacted");
+        assert.equal(await page.locator("#outreach details").count(), 0, "Answered members excluded from outstanding inquiries");
+        await field.fill("");
+        assert.match(await results.innerText(), /\/ 88\b/, "88 original recipients without a recorded reply");
+        await outreach.selectOption("all");
         await page.locator("#outreach details summary").first().click();
       }
       const result = await new AxeBuilder({ page }).withTags(tags).analyze();

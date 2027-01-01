@@ -3,7 +3,7 @@ import ts from 'typescript';
 const readModule=async path=>import('data:text/javascript;base64,'+Buffer.from(ts.transpileModule(fs.readFileSync(path,'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText).toString('base64'));
 const {chickenMembers}=await readModule('app/chicken-outreach-data.ts');
 const {civicPortraits}=await readModule('app/chicken-portrait-rights.ts');
-export const publicIdentities=new Set(['haam-pay','MODE: HUMAN_PROXY / v0.1','24 FPS','hello@proxysociety.org ↗','Jahu tn 14-219, Põhja-Tallinna linnaosa, 10415 Tallinn, Harju maakond, Estonia']);
+export const publicIdentities=new Set(['haam-pay','MISSING','yah.quest ↗','MODE: HUMAN_PROXY / v0.1','24 FPS','hello@proxysociety.org ↗','Jahu tn 14-219, Põhja-Tallinna linnaosa, 10415 Tallinn, Harju maakond, Estonia']);
 const publicCoverage=JSON.parse(fs.readFileSync('research/chickens-no-cages/public-responses-2026-11-21.json','utf8'));
 for(const item of publicCoverage.items)publicIdentities.add(item.publisher);
 const ministryReply=JSON.parse(fs.readFileSync('research/chickens-no-cages/ministry-reply-2026-12-02.json','utf8'));

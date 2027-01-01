@@ -1,0 +1,12 @@
+.page {background:var(--void);color:var(--ink);padding-bottom:6rem}
+.intro,.paper,.study {display:block;width:min(92%,44rem);margin-inline:auto}
+.intro {padding:clamp(2rem,6vw,5rem) 0 2rem}
+.intro h1 {font-size:clamp(2rem,6vw,4.2rem);line-height:1.04;letter-spacing:-.04em;margin-block:1.5rem;overflow-wrap:anywhere}
+.intro p,.paper p {font-size:1.125rem;line-height:1.68;margin-block:1.1rem}
+.intro a,.paper a {color:var(--cyan);text-decoration:underline;text-underline-offset:.2em}
+.study {background:var(--cyan);color:var(--void);padding:1.2rem;border-radius:1rem;font-weight:700;text-align:center}
+.study:hover {background:var(--acid)}
+.paper {padding-top:3rem;scroll-margin-top:5rem}
+.paper h2 {margin-top:2.5rem;font-size:clamp(1.6rem,4vw,2.1rem);line-height:1.15}
+.paper p:first-child {color:var(--muted);font-size:1rem}
+

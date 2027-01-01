@@ -1,0 +1,22 @@
+{
+  "id": "hanah-lahe",
+  "name": "Hanah Lahe",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-16",
+  "bill": "970 SE",
+  "kind": "correspondence_paraphrase",
+  "copy": {
+    "en": {
+      "label": "Christmas follow-up · reply summary",
+      "body": "Lahe said she personally supports the bill’s aim of ending cage housing for laying hens. She did not say whether she supports the proposed 2035 deadline or how she would vote."
+    },
+    "et": {
+      "label": "Jõulueelse järelpäringu vastuse kokkuvõte",
+      "body": "Lahe ütles, et toetab isiklikult eelnõu eesmärki lõpetada munakanade puurispidamine. Ta ei öelnud, kas toetab kavandatud 2035. aasta tähtaega või kuidas ta hääletaks."
+    },
+    "zh-TW": {
+      "label": "聖誕節前追蹤信的回覆摘要",
+      "body": "Lahe 表示，她個人支持法案終止蛋雞籠飼的目標。她沒有說明是否支持提案中的 2035 年期限，也未表明會如何投票。"
+    }
+  }
+}

@@ -1,15 +1,13 @@
 "use client";
 
 import { chickenCampaignCopy } from "../chicken-campaign-copy";
-import { chickenReplies } from "../chicken-replies";
-import christmasReply from "../../research/chickens-no-cages/reply-toomast-2026-12-07.json";
-import outreachSummary from "../../research/chickens-no-cages/outreach-summary-2026-12-08.json";
+import { chickenReplies, christmasReplies, publishedRepliesByName } from "../chicken-replies";
+import outreachSummary from "../../public/data/outreach-2026-12-16.json";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import {
   chickenMembers,
   chickenMembershipAudit,
-  chickenOutreachSnapshot,
   type ChickenAction,
   type ChickenMember,
 } from "../chicken-outreach-data";
@@ -488,7 +486,6 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
   const copyLocale = sourceLocale(locale);
   const t = translatedObject(text[copyLocale],catalog);
   const euPoultry = euPoultryCopy[copyLocale];
-  const christmasReplyCopy = christmasReply.copy[copyLocale];
   const replyCopy = translatedObject(chickenCampaignCopy[copyLocale],catalog);
   const [query, setQuery] = useState("");
   const [evidence, setEvidence] = useState<EvidenceFilter>("all");
@@ -508,7 +505,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
       chickenMembers
         .filter((m) => normalizeName([m.name, ...(m.knownAs ?? [])].join(" ")).includes(normalizeName(query.trim())))
         .filter((m) => evidence === "all" || evidenceKind(m) === evidence)
-        .filter((m) => outreach === "all" || (m.name === christmasReply.name ? "replied" : m.outreach.status) === outreach)
+        .filter((m) => outreach === "all" || (publishedRepliesByName.has(m.name) ? "replied" : m.outreach.status) === outreach)
         .sort((a, b) => {
           const weight = (m: ChickenMember) => (m.quote ? 2 : m.actions.length > 0 ? 1 : 0);
           return weight(b) - weight(a) || a.name.localeCompare(b.name, "et");
@@ -539,9 +536,9 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
         </div>
         <aside className={styles.snapshot}>
           <span>{t.snapshotLabel}</span>
-          <strong>{chickenOutreachSnapshot}</strong>
+          <strong>{outreachSummary.checkedAt}</strong>
           <p>{t.snapshotNote}</p>
-          <a href={outreachSummary.source} target="_blank" rel="noopener noreferrer">{t.source} · 2026-12-07</a>
+          <a href={outreachSummary.source} target="_blank" rel="noopener noreferrer">{t.source} · {outreachSummary.checkedAt}</a>
         </aside>
       </div>
 
@@ -569,14 +566,18 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
         <div className={styles.subhead}>
           <h3 id="replies-heading">{replyCopy.repliesTitle}</h3>
         </div>
-        <article id={`reply-${christmasReply.id}`} className={styles.quoteCard} lang={copyLocale} dir="ltr" aria-labelledby="christmas-reply-name">
-          <div className={styles.quoteHead}>
-            <h4 id="christmas-reply-name">{christmasReply.name}</h4>
-            <time dateTime={christmasReply.date}>{christmasReply.date}</time>
-          </div>
-          <p className={styles.languageNote}>{christmasReplyCopy.label} / {christmasReply.bill}</p>
-          <p>{christmasReplyCopy.body}</p>
-        </article>
+        <div className={`${styles.quoteGrid} ${styles.summaryGrid}`}>
+          {christmasReplies.map((reply) => (
+            <article id={`reply-${reply.id}`} className={styles.quoteCard} key={reply.id} aria-labelledby={`reply-name-${reply.id}`}>
+              <div className={styles.quoteHead}>
+                <h4 id={`reply-name-${reply.id}`}>{reply.name}</h4>
+                <time dateTime={reply.date}>{reply.date}</time>
+              </div>
+              <p className={styles.languageNote}>{reply.copy[copyLocale].label} / {reply.bill}</p>
+              <p>{reply.copy[copyLocale].body}</p>
+            </article>
+          ))}
+        </div>
         <div className={styles.subhead}>
           <p>{replyCopy.repliesIntro}</p>
         </div>
@@ -757,9 +758,8 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
             </div>
             {pageMembers.map((member) => {
               const kind = evidenceKind(member);
-              const latestReply = member.name === christmasReply.name ? christmasReply : undefined;
-              const publishedReply = latestReply ?? chickenReplies.find((reply) => reply.name === member.name);
-              const repliedAt = latestReply?.date ?? member.outreach.repliedAt;
+              const publishedReply = publishedRepliesByName.get(member.name);
+              const repliedAt = publishedReply?.date ?? member.outreach.repliedAt;
               return (
                 <details className={styles.entry} key={member.name}>
                   <summary>
@@ -885,7 +885,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           <a href="https://github.com/krishaamer/proxy-society/blob/main/app/chicken-outreach-data.ts" target="_blank" rel="noreferrer">{t.sourceCode}</a>
           <a href={locale === "et" ? "/et/projects/chickens-no-cages/rights" : locale === "en" ? "/projects/chickens-no-cages/rights" : "/zh-tw/projects/chickens-no-cages/rights"}>{t.rightsAndSources}</a>
           <a href="mailto:hello@proxysociety.org?subject=Chickens%2C%20No%20Cages%20-%20source%20correction">{t.correct}</a>
-          <span>{t.snapshotLabel}: {chickenOutreachSnapshot}</span>
+          <span>{t.snapshotLabel}: {outreachSummary.checkedAt}</span>
           <span>MP / {chickenMembershipAudit}</span>
         </div>
       </div>
