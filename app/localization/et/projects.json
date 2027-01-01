@@ -102,6 +102,8 @@
   "When an agent interprets something as intimate as the body, how do we keep observation, inference and advice from collapsing into one authority?": "Kui agent tõlgendab midagi nii isiklikku kui keha, siis kuidas hoida mõõtmine, järeldus ja nõuanne selgelt eristatavana?",
   "Working personal-data product and architecture experiment": "Töötav isikuandmete toode ja arhitektuurikatse",
   "Humanity's Backlog": "Humanity's Backlog",
+  "Humanity's Backlog ↗": "Humanity's Backlog ↗",
+  "yah.quest ↗": "yah.quest ↗",
   "LABOR / PUBLIC PURPOSE": "TÖÖ / ÜHINE HÜVE",
   "Useful human work after AI.": "Kasulik inimtöö AI ajastul.",
   "A research prototype for turning human capacity into useful, verifiable and eventually fairly paid work on important public problems.": "Uurimisprototüüp, mille eesmärk on suunata inimeste võimekust oluliste avalike probleemide lahendamisse: töö peaks olema kasulik, kontrollitav ja lõpuks ka õiglaselt tasustatud.",
@@ -201,7 +203,5 @@
   "JUHTUM": "JUHTUM",
   "FIELD SYSTEM": "JUHTUM PÄRISELUST",
   "/ in the wild": "/ päriselus",
-  "Kõik projektid": "Kõik projektid",
-  "yah.quest ↗": "yah.quest ↗",
-  "Humanity's Backlog ↗": "Humanity's Backlog ↗"
+  "Kõik projektid": "Kõik projektid"
 }
