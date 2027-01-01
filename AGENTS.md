@@ -15,6 +15,10 @@
 - Do not assume prior relationships or prior outreach. Record actual communications and outcomes only when evidenced.
 - Keep the contact map's JSON, CSV and readable report consistent when changing a record.
 
+## Public research updates
+
+- For every substantive public research change, including field-project changes, add a dated entry to `app/research-updates.json` in the same commit. Use the actual publication date, stable unique ID, concise project label, factual headline and an existing public route or section anchor. Add Estonian and Traditional Chinese copy; distinguish proposals from adopted outcomes. Set `localizedRoutes` only when the exact anchor exists in both localized editions. Do not list private work, minor maintenance, speculative findings or redundant commits. The homepage shows five recent entries and the research index shows the complete feed, with no external API or runtime logging.
+
 ## Prepared writing
 
 - Store proposals, essays, briefs and correspondence drafts under `writing/`, with a clear status, date and provenance.

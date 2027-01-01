@@ -1,3 +1,5 @@
+import { projectCountLabel } from "./project-count";
+import { localesForPath, localePath, htmlLanguages } from "../localization/locales";
 import { localizedTree } from "../localization/render";
 import {getCatalog} from "../localization/catalogs";
 import {contentLocale} from "../localization/locales";
@@ -43,7 +45,7 @@ const copy = {
 export default function ProjectsIndex({ locale }: { locale: ProjectLocale }) {
   const t = copy[contentLocale(locale)];
   const projects = getProjects(locale);
-  const base = locale === "zh-TW" ? "/zh-tw/projects" : "/projects";
+  const base = localePath(locale,"/projects");
 
   return localizedTree((
     <main id="main-content" className={styles.page} lang={t.lang}>
@@ -61,19 +63,19 @@ export default function ProjectsIndex({ locale }: { locale: ProjectLocale }) {
 
       <section className={`${styles.hero} shell`}>
         <div className={styles.statusLine}>
-          <p className="section-kicker">{t.kicker}</p>
+          <p className="section-kicker">{projectCountLabel(t.kicker,locale)}</p>
           <span>{t.status}</span>
         </div>
         <div className={styles.heroGrid}>
           <h1><span>{t.title}</span><em>{t.accent}</em></h1>
-          <p className={styles.heroCopy}>{t.intro}</p>
+          <p className={styles.heroCopy}>{projectCountLabel(t.intro,locale)}</p>
         </div>
       </section>
 
       <section className={`${styles.gridSection} shell`}>
         <div className={styles.projectGrid}>
           {projects.map((project) => (
-            <a className={styles.projectCard} href={`${base}/${project.slug}`} key={project.slug}>
+            <a className={styles.projectCard} href={localesForPath(`/projects/${project.slug}`).includes(locale) ? `${base}/${project.slug}` : `/projects/${project.slug}`} lang={localesForPath(`/projects/${project.slug}`).includes(locale) ? htmlLanguages[locale] : "en"} hrefLang={localesForPath(`/projects/${project.slug}`).includes(locale) ? htmlLanguages[locale] : "en"} data-research-fallback={!localesForPath(`/projects/${project.slug}`).includes(locale) ? "en" : undefined} key={project.slug}>
               <div className={styles.cardTop}>
                 <span className={styles.cardNumber}>{project.number}</span>
                 <span className={styles.cardDomain}>{project.domain}</span>
@@ -83,7 +85,7 @@ export default function ProjectsIndex({ locale }: { locale: ProjectLocale }) {
               <p>{project.summary}</p>
               <div className={styles.cardBottom}>
                 <span>{project.status}</span>
-                <b>{t.open} ↗</b>
+                <b>{localesForPath(`/projects/${project.slug}`).includes(locale) ? t.open : "EN"} ↗</b>
               </div>
             </a>
           ))}
@@ -92,7 +94,7 @@ export default function ProjectsIndex({ locale }: { locale: ProjectLocale }) {
 
       <footer className="site-footer shell">
         <span>© 2026 PROXY SOCIETY MTÜ</span>
-        <span>{t.footer}</span>
+        <span>{projectCountLabel(t.footer,locale)}</span>
         <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
       </footer>
     </main>

@@ -1,3 +1,5 @@
+import { projectCountLabel } from "./project-count";
+import { localesForPath, localePath, htmlLanguages } from "../localization/locales";
 import { localizedTree } from "../localization/render";
 import {getCatalog} from "../localization/catalogs";
 import {contentLocale} from "../localization/locales";
@@ -24,28 +26,28 @@ const copy = {
 export default function ProjectsPreview({ locale }: { locale: ProjectLocale }) {
   const t = copy[contentLocale(locale)];
   const projects = getProjects(locale);
-  const base = locale === "zh-TW" ? "/zh-tw/projects" : "/projects";
+  const base = localePath(locale,"/projects");
 
   return localizedTree((
     <section className={styles.preview} id="projects">
       <div className="shell">
         <div className={styles.previewHeading}>
           <div>
-            <p className="section-kicker">{t.kicker}</p>
+            <p className="section-kicker">{projectCountLabel(t.kicker,locale)}</p>
             <h2>{t.title}</h2>
           </div>
           <div>
             <p>{t.copy}</p>
-            <a className="button primary" href={base}>{t.action}</a>
+            <a className="button primary" href={base}>{projectCountLabel(t.action,locale)}</a>
           </div>
         </div>
         <div className={styles.previewGrid}>
           {projects.map((project) => (
-            <a className={styles.previewCard} href={`${base}/${project.slug}`} key={project.slug}>
+            <a className={styles.previewCard} href={localesForPath(`/projects/${project.slug}`).includes(locale) ? `${base}/${project.slug}` : `/projects/${project.slug}`} lang={localesForPath(`/projects/${project.slug}`).includes(locale) ? htmlLanguages[locale] : "en"} hrefLang={localesForPath(`/projects/${project.slug}`).includes(locale) ? htmlLanguages[locale] : "en"} data-research-fallback={!localesForPath(`/projects/${project.slug}`).includes(locale) ? "en" : undefined} key={project.slug}>
               <span>{project.number}</span>
               <h3>{project.name}</h3>
               <p>{project.tagline}</p>
-              <small>{project.domain} / {t.open}</small>
+              <small>{project.domain} / {localesForPath(`/projects/${project.slug}`).includes(locale) ? t.open : "EN"}</small>
             </a>
           ))}
         </div>
