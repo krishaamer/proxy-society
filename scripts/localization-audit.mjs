@@ -42,8 +42,8 @@ try{
     diagramIssues:[...main.querySelectorAll('svg text')].flatMap(t=>{const b=t.getBBox(),v=t.closest('svg').viewBox.baseVal,budget=Number(t.getAttribute('data-fit-width')||Infinity);return b.x< -1||b.x+b.width>v.width+1||b.width>budget+1?[{text:t.textContent,width:b.width,budget}]:[];})};
   });
   assert.equal(content.lang,"et",route+" HTML language");assert.equal(content.mainLang,"et",route+" content language");
-  assert.equal(await page.locator("h1").count(),1,route+" heading");assert(content.description,route+" description");assert.equal(content.canonical,"https://proxysociety.org"+route,route+" canonical");
-  const expected=localesForPath(path).map(code=>[htmlLanguages[code],"https://proxysociety.org"+localePath(code,path)]);expected.push(["x-default","https://proxysociety.org"+path]);
+  assert.equal(await page.locator("h1").count(),1,route+" heading");assert(content.description,route+" description");assert.equal(content.canonical,"https://www.proxysociety.org"+route,route+" canonical");
+  const expected=localesForPath(path).map(code=>[htmlLanguages[code],"https://www.proxysociety.org"+localePath(code,path)]);expected.push(["x-default","https://www.proxysociety.org"+path]);
   assert.deepEqual(content.alternates,expected,route+" alternate languages");
   assert.deepEqual([...new Set([...content.texts,...content.labels].filter(t=>untranslated.has(t)))],[],route+" untranslated visible text or accessible labels");
   assert.deepEqual(content.diagramIssues,[],route+" diagram text fits");
@@ -54,7 +54,7 @@ try{
   for(const code of localesForPath(path).filter(code=>code!=="et")){
    const other=await fetch(base+localePath(code,path)).then(r=>r.text());
    assert(other.includes(`<html lang="${htmlLanguages[code]}"`),route+" equivalent page HTML language "+code);
-   assert(other.includes(`hrefLang="et" href="https://proxysociety.org${route}"`) || other.includes(`hreflang="et" href="https://proxysociety.org${route}"`),route+" reciprocal language alternative from "+code);
+   assert(other.includes(`hrefLang="et" href="https://www.proxysociety.org${route}"`) || other.includes(`hreflang="et" href="https://www.proxysociety.org${route}"`),route+" reciprocal language alternative from "+code);
   }
   review.push({route,...content});
  }

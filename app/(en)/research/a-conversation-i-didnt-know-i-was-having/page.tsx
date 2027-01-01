@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: title + " | Proxy Society",
     description,
-    url: "https://proxysociety.org" + path,
+    url: pageAlternates(path, "en").canonical,
     siteName: "Proxy Society",
     type: "article",
     locale: "en_US",
