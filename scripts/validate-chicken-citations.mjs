@@ -14,7 +14,7 @@ const audit=JSON.parse(readFileSync("research/chickens-no-cages/official-2026-sp
 const campaign=JSON.parse(readFileSync("research/chickens-no-cages/outreach-2026-11-05.json","utf8"));
 const replies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-21.json","utf8"));
 const firstReading=JSON.parse(readFileSync("research/chickens-no-cages/first-reading-970-2026-11-12.json","utf8"));
-assert.equal(source.match(/export const chickenOutreachSnapshot = "([^"]+)"/)[1],replies.reviewedAt,"visible outreach date matches the reply review");
+assert.equal(source.match(/export const chickenOutreachSnapshot = "([^"]+)"/)[1],replies.reviewedAt,"archived member table matches the November review");
 assert.equal(source.match(/export const chickenMembershipAudit = "([^"]+)"/)[1],replies.reviewedAt,"membership date matches the fresh roster check");
 const previousReplies=JSON.parse(readFileSync("research/chickens-no-cages/replies-2026-11-17.json","utf8"));
 assert.deepEqual(replies.replies,previousReplies.replies,"eleven published MP replies and their original dates preserved");
@@ -79,6 +79,31 @@ assert(/^[a-f0-9]{64}$/.test(firstReading.sourceSha256),"preserved source retrie
 assert.equal(firstReading.summaryClaims.length,4,"four attributed debate-summary points");
 for(const claim of [firstReading.procedure,...firstReading.summaryClaims]){
  assert(claim.references.length>0&&claim.references.every(ref=>Number.isInteger(ref.speechId)&&ref.speechId>0&&ref.speaker&&ref.startTimeEstonia.startsWith(firstReading.eventDate)),"named and dated speech references for each claim");
+}
+const register=JSON.parse(readFileSync("public/data/outreach-2026-12-16.json","utf8"));
+const decemberReplies=["lahe","toomast"].map(name=>
+ JSON.parse(readFileSync(`research/chickens-no-cages/reply-${name}-2026-12-07.json`,"utf8"))
+);
+const published=[...replies.replies,...decemberReplies];
+assert.equal(register.originalExcerpts,replies.replies.length);
+assert.equal(register.decemberSummaries,decemberReplies.length);
+assert.equal(new Set(published.map(r=>r.name)).size,published.length,"no duplicate respondents");
+assert.equal(new Set(published.map(r=>r.id)).size,published.length,"no duplicate public anchors");
+assert.equal(published.length,register.reviewedPublishedReplies);
+assert.equal(published.length+register.newRepliesPendingReview,register.distinctRepliesRecorded);
+assert.equal(register.distinctRepliesRecorded+register.noReplyRecorded,register.distinctMembersContacted);
+assert.equal(register.distinctMembersContacted,members.length);
+assert.equal(register.original.sent+register.reminders.sent+register.christmas.sent,register.totalDispatches);
+for(const reply of decemberReplies){
+ assert(members.some(m=>m.name===reply.name),"respondent in the original group");
+ assert.equal(reply.kind,"correspondence_paraphrase");
+ assert.equal(reply.date,register.christmas.date);
+ assert(reply.date <= reply.publishedAt && reply.publishedAt <= register.checkedAt);
+ assert.equal(reply.bill,"970 SE");
+ for(const locale of ["en","et","zh-TW"]){
+  const copy=reply.copy[locale];
+  assert(copy.label && copy.body.includes("2035") && !/@|https?:|Message-ID/i.test(copy.body));
+ }
 }
 const replyByName=new Map(replies.replies.map(reply=>[reply.name,reply]));
 assert.equal(replyByName.size,replies.replies.length,"one counted reply per distinct member");
@@ -154,5 +179,5 @@ assert.equal(additionalExternal,2);
 assert.equal(membershipRecords,1);
 assert.equal(withQuoted,20);
 assert.equal(issueExcerpt+nonIssue,101);
-const summary={members:members.length,individualPublicExcerpts:withExcerpt,sourceCheckedQuoted:withQuoted,topicRelatedSpeechExcerpts:issueExcerpt,otherSpeechExcerpts:nonIssue,fallbackExternalStatements:additionalExternal,membershipRecords,contacted:members.filter(m=>m.outreach.status!=="not_contacted").length,replies:members.filter(m=>m.outreach.status==="replied").length};
+const summary={members:members.length,individualPublicExcerpts:withExcerpt,sourceCheckedQuoted:withQuoted,topicRelatedSpeechExcerpts:issueExcerpt,otherSpeechExcerpts:nonIssue,fallbackExternalStatements:additionalExternal,membershipRecords,contacted:members.filter(m=>m.outreach.status!=="not_contacted").length,novemberReplies:members.filter(m=>m.outreach.status==="replied").length,replies:published.length,noReply:register.noReplyRecorded};
 console.log("PUBLIC_RESEARCH_VALIDATION",JSON.stringify(summary));

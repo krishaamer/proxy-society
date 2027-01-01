@@ -1,11 +1,15 @@
+import { AgentCheckLink, ConsentCaseLink, StewardshipCaseLink } from "./EnglishResearchLinks";
 import { localizedTree } from "../localization/render";
 import {getCatalog} from "../localization/catalogs";
 import {contentLocale, type ActiveLocale} from "../localization/locales";
 import Link from "next/link";
 import SiteHeader from "./SiteHeader";
+import ResearchUpdates from "./ResearchUpdates";
 import { researchTracks } from "./RelatedResearch";
 import ReschedulingCaseLink from "./ReschedulingCaseLink";
 import DelegatedCorrespondenceCaseLink from "./DelegatedCorrespondenceCaseLink";
+import LabourResearchLink from "./LabourResearchLink";
+import AgentCodeCaseLink from "./AgentCodeCaseLink";
 
 type Locale = ActiveLocale;
 
@@ -83,6 +87,7 @@ export default function ResearchIndex({ locale }: { locale: Locale }) {
           <div className="hero-sidecopy"><p>{t.intro}</p></div>
         </div>
       </section>
+      <ResearchUpdates locale={locale} archive />
       <section className="section shell" aria-labelledby="research-tracks-heading">
         <div className="section-heading">
           <div><p className="section-kicker">01 / RESEARCH PROGRAM</p><h2 id="research-tracks-heading">{t.tracks}</h2></div>
@@ -103,7 +108,10 @@ export default function ResearchIndex({ locale }: { locale: Locale }) {
           })}
         </nav>
       </section>
-      {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div></>}
+      <LabourResearchLink locale={locale} />
+      {locale === "en" && <AgentCodeCaseLink />}
+      {locale === "en" && <StewardshipCaseLink />}
+      {locale === "en" && <><div className="section shell"><DelegatedCorrespondenceCaseLink /></div><div className="section shell"><ReschedulingCaseLink /></div><AgentCheckLink /><ConsentCaseLink /></>}
       <section className="section shell" aria-labelledby="research-foundations-heading">
         <div className="section-heading">
           <div><p className="section-kicker">02 / BACKGROUND & PRACTICE</p><h2 id="research-foundations-heading">{t.foundations}</h2></div>

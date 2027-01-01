@@ -10,6 +10,8 @@ import ChickenLegislativeUpdate from "./ChickenLegislativeUpdate";
 import { chickenLegislativeSources } from "../chicken-legislation";
 import { getProject, getProjects } from "../projects-data";
 import {civicLanguageRoutes, estonianChickensProject} from "../chicken-locales";
+import LabourResearchLink from "./LabourResearchLink";
+import MissingWorkResearch from "./MissingWorkResearch";
 import ReschedulingCaseLink from "./ReschedulingCaseLink";
 
 const labels = {
@@ -59,7 +61,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
   const fallbackLocale = contentLocale(locale);
   const projects = getProjects(fallbackLocale);
   const originalProject = locale === "et" && slug === "chickens-no-cages"
-    ? estonianChickensProject : getProject(slug, fallbackLocale);
+    ? estonianChickensProject : getProject(slug, slug==="missing-work"?locale:fallbackLocale);
   if (!originalProject) return null;
   const civic = slug === "chickens-no-cages";
   const update = civicUpdate[sourceLocale(locale)];
@@ -82,6 +84,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
       <SiteHeader
         locale={locale}
         active="projects"
+        currentPath={`/projects/${project.slug}`}
         languageLinks={slug === "chickens-no-cages"
           ? ([
               { code: "et", label: "ET", hrefLang: "et", href: civicLanguageRoutes.et },
@@ -127,7 +130,7 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
           <article className={styles.signal}><span>02 / {t.action}</span><h2>{t.action}</h2><p>{project.systemAction}</p></article>
           <article className={styles.signal}><span>03 / {t.boundary}</span><h2>{t.boundary}</h2><p>{project.boundary}</p></article>
         </div>
-        <div className={styles.boundary}><span>INTENT PRESERVATION / CORE</span><p>{project.boundary}</p></div>
+        <div className={styles.boundary}><span>{locale === "zh-TW" ? "意圖保存／核心邊界" : "INTENT PRESERVATION / CORE"}</span><p>{project.corePrinciple ?? project.boundary}</p></div>
         <div className={styles.lowerGrid}>
           <section className={styles.evidencePanel}>
             <span>{t.evidence}</span><h2>{t.evidence}</h2>
@@ -141,17 +144,18 @@ export default function ProjectCasePage({ locale, slug }: { locale: ActiveLocale
             <div className={styles.statusBox}><small>{t.status}</small><strong>{project.status}</strong></div>
           </aside>
         </div>
+        {slug === "missing-work" && <MissingWorkResearch locale={locale} indexHref={t.index} />}
+        {["humanitys-backlog","missing-work"].includes(slug) && <LabourResearchLink locale={locale} />}
         {locale === "en" && slug === "haam-jobs" && <ReschedulingCaseLink />}
-        <nav className={styles.caseNav} aria-label={locale === "et" ? "Projektide vahel liikumine" : "Project cases"}>
+        <nav className={styles.caseNav} aria-label={locale === "et" ? "Projektide vahel liikumine" : locale === "zh-TW" ? "專案案例導覽" : "Project cases"}>
           <Link href={`${t.index}/${previous.slug}`}>← {t.previous}: {previous.name}</Link>
           <Link href={`${t.index}/${next.slug}`}>{t.next}: {next.name} →</Link>
         </nav>
       </section>
       <footer className="site-footer shell">
-        <span>© 2026 PROXY SOCIETY MTÜ</span><span>{locale === "et" ? "JUHTUM" : "FIELD SYSTEM"} {project.number} / 11</span>
+        <span>© 2026 PROXY SOCIETY MTÜ</span><span>{locale === "et" ? "JUHTUM" : locale === "zh-TW" ? "實地系統" : "FIELD SYSTEM"} {project.number} / {projects.length}</span>
         <a href="mailto:hello@proxysociety.org">hello@proxysociety.org</a>
       </footer>
     </main>
   ), locale, getCatalog(locale,"projects"));
 }
-

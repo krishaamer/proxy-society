@@ -1,7 +1,7 @@
 import type { CivicLocale } from "./chicken-locales";
 import { chickenCampaignCopy } from "./chicken-campaign-copy";
 import firstReading from "../research/chickens-no-cages/first-reading-970-2026-11-12.json";
-import legislation from "../research/chickens-no-cages/legislation-2026-11-21.json";
+import legislation from "../research/chickens-no-cages/legislation-2026-12-08.json";
 
 type Localized = Record<CivicLocale, string>;
 export const chickenLegislationChecked = legislation.checkedAt;
@@ -25,16 +25,17 @@ export type LegislativeDevelopment = {
   description: Localized;
   source: string;
   copy?: string;
+  additionalSource?: string;
 };
 
 export const chickenLegislativeDevelopments: LegislativeDevelopment[] = [
   {
-    id: "970-status-2026-11-13", eventDate: "2026-11-13", kind: "status_snapshot",
+    id: "970-status-2026-12-08", eventDate: "2026-12-08", kind: "status_snapshot",
     description: {
       en: chickenCampaignCopy.en.legislation,
       et: chickenCampaignCopy.et.legislation,
       "zh-TW": chickenCampaignCopy["zh-TW"].legislation
-    }, source: chickenLegislativeSources.bill970
+    }, source: chickenLegislativeSources.bill970, additionalSource: legislation.committeeSchedule.source
   },
   {
     id: "970-first-reading-proposal-2026-10-26", eventDate: "2026-10-26", kind: "status_snapshot",

@@ -1,13 +1,13 @@
 "use client";
 
 import { chickenCampaignCopy } from "../chicken-campaign-copy";
-import { chickenReplies } from "../chicken-replies";
+import { chickenReplies, christmasReplies, publishedRepliesByName } from "../chicken-replies";
+import outreachSummary from "../../public/data/outreach-2026-12-16.json";
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import {
   chickenMembers,
   chickenMembershipAudit,
-  chickenOutreachSnapshot,
   type ChickenAction,
   type ChickenMember,
 } from "../chicken-outreach-data";
@@ -415,7 +415,6 @@ const counts = {
   quotes: chickenMembers.filter((m) => m.quote !== null).length,
   actionOnly: chickenMembers.filter((m) => m.quote === null && m.actions.length > 0).length,
   contacted: chickenMembers.filter((m) => m.outreach.status !== "not_contacted").length,
-  replies: chickenMembers.filter((m) => m.outreach.status === "replied").length,
 };
 const unverified = counts.members - counts.quotes - counts.actionOnly;
 
@@ -453,9 +452,40 @@ function evidenceKind(member: ChickenMember): EvidenceFilter {
   return "unknown";
 }
 
+const euPoultryCopy = {
+  "en": {
+    "title": "EU poultry proposal: what it means for 2035",
+    "summary": "The European Commission published COM(2026) 1187 on 9 December 2026. Parliament and the Council have not adopted it. As drafted, cages would be phased out one year after entry into force for new, rebuilt or first-used sites and after 12 years for other covered laying-hen sites. If it entered into force in 2027, the latter deadline would fall in 2039. That is an illustration, not a date in the proposal.",
+    "scope": "The draft covers enriched cages too, but cage-free need not mean free-range. It excludes establishments keeping fewer than 350 birds for egg production and exempts selection breeders from the cage prohibition. Imports have separate requirements and phase-in dates.",
+    "estonia": "Estonia’s 970 SE and 828 SE proposed 1 January 2035 in their original texts. Both completed first reading. The four producers’ 2035 pledge is separate and voluntary. Article 15 allows some stricter national rules, subject to conditions, but does not expressly list a new, earlier cage ban. How it would apply to Estonia’s proposal remains an open question.",
+    "draft": "Commission proposal (Articles 1, 3, 13, 15 and 25)",
+    "docket": "EU legislative tracker",
+    "pledge": "Estonian producers’ pledge"
+  },
+  "et": {
+    "title": "ELi kodulindude eelnõu: mida see tähendab 2035. aasta jaoks?",
+    "summary": "Euroopa Komisjon avaldas ettepaneku COM(2026) 1187 9. detsembril 2026. Euroopa Parlament ja nõukogu ei ole seda vastu võtnud. Eelnõu järgi rakenduks puurikeeld uutes, ümberehitatud või esimest korda kasutusele võetud pidamiskohtades aasta pärast määruse jõustumist ning teistes hõlmatud munakanade pidamiskohtades 12 aasta pärast. Kui määrus jõustuks 2027. aastal, langeks viimane tähtaeg 2039. aastasse. See on näide, mitte eelnõus sätestatud kuupäev.",
+    "scope": "Eelnõu hõlmab ka täiustatud puure, kuid puurivaba pidamine ei tähenda tingimata vabapidamist. Alla 350 munatootmiseks peetava linnuga ettevõtted jäävad kohaldamisalast välja ning aretusvaliku lindudele puurikeeld ei kehti. Impordile kehtiksid eraldi nõuded ja üleminekuajad.",
+    "estonia": "Eesti eelnõude 970 SE ja 828 SE algtekstides on keelutähtajaks pakutud 1. jaanuarit 2035. Mõlemad on läbinud esimese lugemise. Nelja tootja kokkulepe minna üle puurivabale tootmisele 2035. aastaks on eraldiseisev ja vabatahtlik. Artikkel 15 lubab tingimustel mõningaid rangemaid riigisiseseid nõudeid, kuid ei nimeta otsesõnu uue varasema puurikeelu kehtestamist. Kuidas see Eesti ettepanekule kohalduks, on lahtine.",
+    "draft": "Komisjoni eelnõu (artiklid 1, 3, 13, 15 ja 25)",
+    "docket": "ELi menetluse ülevaade",
+    "pledge": "Eesti tootjate kokkulepe"
+  },
+  "zh-TW": {
+    "title": "歐盟家禽福利提案：對 2035 年有何影響？",
+    "summary": "歐盟執委會於 2026 年 12 月 9 日公布 COM(2026) 1187，歐洲議會及歐盟理事會尚未通過。依草案，禁籠規定會在法規生效一年後適用於新建、改建或首次啟用的場所，其他適用的蛋雞飼養場所則有 12 年過渡期。若於 2027 年生效，後者將在 2039 年適用；這只是推算，並非提案已訂日期。",
+    "scope": "提案也涵蓋改良式雞籠，但非籠飼不等於必須戶外放養。飼養少於 350 隻產蛋禽鳥的場所不在適用範圍內，選育用種禽也不受禁籠規定限制。進口另有要求及過渡期。",
+    "estonia": "愛沙尼亞的 970 SE 和 828 SE 兩項法案原文都提議於 2035 年 1 月 1 日禁籠，兩案均已完成一讀。四家業者承諾在 2035 年前轉型，屬另一項自願承諾。第 15 條允許會員國在一定條件下採取部分較嚴格的規定，但未明列可另訂更早的禁籠期限；該條如何適用於愛沙尼亞的提案仍待釐清。",
+    "draft": "歐盟執委會提案（第 1、3、13、15、25 條）",
+    "docket": "歐盟立法進度",
+    "pledge": "愛沙尼亞業者承諾"
+  }
+};
+
 export default function ChickenOutreachTracker({ locale, catalog = {} }: { locale: ActiveLocale;catalog?:TranslationCatalog }) {
   const copyLocale = sourceLocale(locale);
   const t = translatedObject(text[copyLocale],catalog);
+  const euPoultry = euPoultryCopy[copyLocale];
   const replyCopy = translatedObject(chickenCampaignCopy[copyLocale],catalog);
   const [query, setQuery] = useState("");
   const [evidence, setEvidence] = useState<EvidenceFilter>("all");
@@ -475,7 +505,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
       chickenMembers
         .filter((m) => normalizeName([m.name, ...(m.knownAs ?? [])].join(" ")).includes(normalizeName(query.trim())))
         .filter((m) => evidence === "all" || evidenceKind(m) === evidence)
-        .filter((m) => outreach === "all" || m.outreach.status === outreach)
+        .filter((m) => outreach === "all" || (publishedRepliesByName.has(m.name) ? "replied" : m.outreach.status) === outreach)
         .sort((a, b) => {
           const weight = (m: ChickenMember) => (m.quote ? 2 : m.actions.length > 0 ? 1 : 0);
           return weight(b) - weight(a) || a.name.localeCompare(b.name, "et");
@@ -506,8 +536,9 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
         </div>
         <aside className={styles.snapshot}>
           <span>{t.snapshotLabel}</span>
-          <strong>{chickenOutreachSnapshot}</strong>
+          <strong>{outreachSummary.checkedAt}</strong>
           <p>{t.snapshotNote}</p>
+          <a href={outreachSummary.source} target="_blank" rel="noopener noreferrer">{t.source} · {outreachSummary.checkedAt}</a>
         </aside>
       </div>
 
@@ -522,7 +553,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           [counts.profiles, t.metrics.profiles],
           [counts.quotes, t.metrics.quotes],
           [counts.contacted, t.metrics.contacted],
-          [counts.replies, t.metrics.replies],
+          [outreachSummary.distinctRepliesRecorded, t.metrics.replies],
         ].map(([value, label]) => (
           <div className={styles.stat} key={label}>
             <strong>{value}</strong>
@@ -534,6 +565,20 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
       <section id="replies" className={styles.featuredSection} aria-labelledby="replies-heading">
         <div className={styles.subhead}>
           <h3 id="replies-heading">{replyCopy.repliesTitle}</h3>
+        </div>
+        <div className={`${styles.quoteGrid} ${styles.summaryGrid}`}>
+          {christmasReplies.map((reply) => (
+            <article id={`reply-${reply.id}`} className={styles.quoteCard} key={reply.id} aria-labelledby={`reply-name-${reply.id}`}>
+              <div className={styles.quoteHead}>
+                <h4 id={`reply-name-${reply.id}`}>{reply.name}</h4>
+                <time dateTime={reply.date}>{reply.date}</time>
+              </div>
+              <p className={styles.languageNote}>{reply.copy[copyLocale].label} / {reply.bill}</p>
+              <p>{reply.copy[copyLocale].body}</p>
+            </article>
+          ))}
+        </div>
+        <div className={styles.subhead}>
           <p>{replyCopy.repliesIntro}</p>
         </div>
         <div className={`${styles.quoteGrid} ${styles.replyGrid}`}>
@@ -588,6 +633,21 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           </a>
         </div>
         <p className={styles.noLaw}>{t.noLaw}</p>
+
+        <article id="eu-poultry-proposal" className={styles.quoteCard} lang={copyLocale === "zh-TW" ? "zh-Hant-TW" : copyLocale} data-research-fallback={copyLocale === "en" && locale !== "en" ? "en" : undefined} dir="ltr" aria-labelledby="eu-poultry-heading">
+          <div className={styles.subhead}>
+            <h4 id="eu-poultry-heading">{euPoultry.title}</h4>
+            <time dateTime="2026-12-09">2026-12-09</time>
+          </div>
+          <p>{euPoultry.summary}</p>
+          <p>{euPoultry.scope}</p>
+          <p>{euPoultry.estonia}</p>
+          <ul>
+            <li><a href="https://publications.europa.eu/resource/cellar/2f20983f-f3ed-11f1-a9c0-01aa75ed71a1.0001.03/DOC_1">{euPoultry.draft}</a></li>
+            <li><a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0392%28COD%29">{euPoultry.docket}</a></li>
+            <li><a href="https://epkk.ee/eesti-suurimad-munatootjad-allkirjastasid-pidulikult-kokkuleppe-uleminekuks-puurivabadele-tootmisviisidele-hiljemalt-2035-aastaks/">{euPoultry.pledge}</a></li>
+          </ul>
+        </article>
       </div>
 
       <div className={styles.timelineSection}>
@@ -698,7 +758,8 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
             </div>
             {pageMembers.map((member) => {
               const kind = evidenceKind(member);
-              const publishedReply = chickenReplies.find((reply) => reply.name === member.name);
+              const publishedReply = publishedRepliesByName.get(member.name);
+              const repliedAt = publishedReply?.date ?? member.outreach.repliedAt;
               return (
                 <details className={styles.entry} key={member.name}>
                   <summary>
@@ -708,7 +769,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                     </span>
                     <span className={styles.contactState}>
                       {member.outreach.status === "not_contacted"
-                        ? t.notContacted : member.outreach.status === "replied" ? t.replied : t.contacted}
+                        ? t.notContacted : repliedAt ? t.replied : t.contacted}
                     </span>
                     <span className={styles.expand} aria-hidden="true">+</span>
                   </summary>
@@ -780,9 +841,9 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
                       {member.outreach.contactedAt ? (
                         <p>{t.sentOn}: {member.outreach.contactedAt}</p>
                       ) : <p>{t.noSent}</p>}
-                      {member.outreach.repliedAt && (
+                      {repliedAt && (
                         <>
-                          <p>{t.repliedOn}: {member.outreach.repliedAt}.</p>
+                          <p>{t.repliedOn}: {repliedAt}.</p>
                           {publishedReply
                             ? <a href={`#reply-${publishedReply.id}`}>{replyCopy.readReply} ↑</a>
                             : <p>{t.replyCaution}</p>}
@@ -824,7 +885,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
           <a href="https://github.com/krishaamer/proxy-society/blob/main/app/chicken-outreach-data.ts" target="_blank" rel="noreferrer">{t.sourceCode}</a>
           <a href={locale === "et" ? "/et/projects/chickens-no-cages/rights" : locale === "en" ? "/projects/chickens-no-cages/rights" : "/zh-tw/projects/chickens-no-cages/rights"}>{t.rightsAndSources}</a>
           <a href="mailto:hello@proxysociety.org?subject=Chickens%2C%20No%20Cages%20-%20source%20correction">{t.correct}</a>
-          <span>{t.snapshotLabel}: {chickenOutreachSnapshot}</span>
+          <span>{t.snapshotLabel}: {outreachSummary.checkedAt}</span>
           <span>MP / {chickenMembershipAudit}</span>
         </div>
       </div>

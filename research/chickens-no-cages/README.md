@@ -1,8 +1,14 @@
 # Chickens, No Cages: public evidence and outreach
 
+- [16 December mailbox review](../../public/data/outreach-2026-12-16.json) · [Hanah Lahe](reply-lahe-2026-12-07.json) · [Vilja Toomast](reply-toomast-2026-12-07.json) · [Publication notes](../../writing/chickens-no-cages/2026-12-16-replies.md)
+
+- [8 December website update: 90 Christmas follow-ups, 13 verified respondents](website-update-2026-12-08.md) · [Aggregate outreach](outreach-summary-2026-12-08.json) · [Legislative snapshot](legislation-2026-12-08.json)
+
 - [Christmas follow-up research and 90 verified sends, 7 December](christmas-review-2026-12-07.md) · [Source table for the 90 outstanding replies](member-evidence-2026-12-07.csv) · [Estonian question](../../writing/chickens-no-cages/2026-12-07-christmas-question.md)
 
 - [PTA poultry inspection figures, 2025 and 2026 to date](pta-inspections-2026-12-03.md) · [Structured figures](../../public/data/pta-inspections-2025-2026.json)
+
+- [18 December ministry follow-up on cage-free conversion funding](update-2026-12-18.md)
 
 - [2 December ministry reply and open grant question](update-2026-12-02.md) · [Source record](ministry-reply-2026-12-02.json)
 
@@ -12,7 +18,7 @@
 
 - [Ten replies: current reviewed excerpts, 15 November](replies-2026-11-15.json) · [Source review](replies-update-2026-11-15.md) · [Previous ten-reply snapshot](replies-2026-11-13.json)
 
-**Legislative snapshot, 21 November 2026.** Both 970 SE and 828 SE are at the second-reading stage. Amendments to 970 SE are due on 26 November at 17:15 Estonian time. The secretariat reported on 17 November that the committee had yet to set a date to discuss preparations for the second reading. [Structured legislative record](legislation-2026-11-21.json) · [First-reading transcript review](first-reading-2026-11-12.md) · [Named speech references](first-reading-970-2026-11-12.json).
+**Historical legislative snapshot, 21 November 2026.** Both 970 SE and 828 SE are at the second-reading stage. Amendments to 970 SE are due on 26 November at 17:15 Estonian time. The secretariat reported on 17 November that the committee had yet to set a date to discuss preparations for the second reading. [Structured legislative record](legislation-2026-11-21.json) · [First-reading transcript review](first-reading-2026-11-12.md) · [Named speech references](first-reading-970-2026-11-12.json).
 
 - [Nine replies: current reviewed excerpts and source notes, 11 November 2026](replies-2026-11-11.json) · [Current editorial record](../../writing/chickens-no-cages/2026-11-11-replies.md) · [Five replies, 9 November](replies-2026-11-09.json) · [First three replies, 6 November](replies-2026-11-06.json)
 

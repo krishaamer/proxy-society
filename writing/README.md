@@ -1,5 +1,15 @@
 # Proxy Society prepared writing
 
+- [Would you pay an AI to protect you from another AI?](../writing/delegation/agent-check.md) · 17 December 2026 · Current English working paper v1, AI-assisted draft · [Study protocol](../research/agent-check/README.md) · [Interactive route source](../app/%28en%29/research/agent-check/page.tsx)
+
+- [When the interface disappears, where does consent go?](delegation/where-does-consent-go.md) · 16 December 2026 · English research note on delegated invitations and correction.
+
+- [Chickens, No Cages · 16 December reply summaries and register update](chickens-no-cages/2026-12-16-replies.md)
+
+- [Chickens, No Cages: December 8 website update in 38 editions](chickens-no-cages/2026-12-08-website-update.md)
+
+- [Delegated ecological stewardship](propositions/delegated-ecological-stewardship.md): English website proposition, 7 December 2026; not an observed result.
+
 - [Chickens, No Cages Christmas question in Estonian, sent individually to 90 MPs on 7 December](chickens-no-cages/2026-12-07-christmas-question.md)
 
 - [Chickens, No Cages: PTA inspection figures in 38 editions, 4 December](chickens-no-cages/2026-12-04-pta-update.md)
@@ -20,12 +30,15 @@
 
 - [Chickens, No Cages: dated website status and 28-language update](chickens-no-cages/2026-11-05-status.md)
 
-Prepared writing lives in this repository alongside the website and research. Index updated 25 November 2026.
+Prepared writing lives in this repository alongside the website and research. Index updated 30 December 2026.
 
 ## Writing index
 
 | Writing | Status | Purpose and provenance |
 | --- | --- | --- |
+| [Who controls work when algorithms manage workers?](cases/algorithmic-work.md) | 12-language comparison (`en`, `et`, `zh-TW`, `ko`, `nl`, `ja`, `zh-CN`, `fr`, `de`, `es`, `pt`, `ar`), updated 24 December 2026 | Estonia, Korea, Jeju and Manila; [source register](../research/algorithmic-work/README.md). |
+| [MISSING: organizational agency](propositions/missing-work.md) | Trilingual case (`en`, `et`, `zh-TW`), revised 24 December 2026 | Current source `app/missing-work.json`; verified review boundaries, 13-company counter-evidence notes and [proposed pilot v0.2](../research/missing-work/README.md). |
+| [Who did the agent act for?](cases/agent-code.md) | English policy comparison, authorized 10 December 2026 | Updated 30 December 2026. [Jeju traffic enforcement](https://www.proxysociety.org/research/agent-code#proactive-redress) and four safeguards proposed by Proxy Society, with [Estonian wording](https://www.proxysociety.org/research/agent-code#eesti-keeles). The [earlier update](https://www.proxysociety.org/research/agent-code#redress-update) covers the five outside opinions and the lost appointment. |
 | [A Conversation I Didn't Know I Was Having](cases/a-conversation-i-didnt-know-i-was-having.md) | English website field note; publication authorized 7 December 2026; live release tracked separately | Anonymized academic correspondence, asynchronous delegated presence, human provenance and relationship handoff. Rendered source: `app/(en)/research/a-conversation-i-didnt-know-i-was-having/page.tsx`. [Evidence and method](../research/delegated-academic-correspondence/README.md). |
 | [Delegating a reschedule](cases/delegating-a-reschedule.md) | English website field note; recorded 25 November 2026 | An anonymized observed interaction, developed with AI assistance. Rendered source: `app/(en)/research/delegating-a-reschedule/page.tsx`. Bounded authority, user correction, verification, representation and outcome limits. [Evidence and method](../research/delegated-rescheduling/README.md). |
 | [Ten further language and regional editions](localization/next-language-editions.md) | Assistant translation and editorial review complete, 5–6 November 2026; release verification pending | Eight additional language/script editions and two regional adaptations, Arabic direction and mixed-script handling, self-hosted script fonts and bounded cross-reviews. |

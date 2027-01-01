@@ -1,3 +1,4 @@
+import VisitAnalytics from "./VisitAnalytics";
 import { localizedTree } from "../localization/render";
 import {getCatalog} from "../localization/catalogs";
 import {localeFromHtml, type ActiveLocale} from "../localization/locales";
@@ -6,6 +7,7 @@ import SectionNav from "./SectionNav";
 import EtiquetteLab from "./EtiquetteLab";
 import LineageTrail from "./LineageTrail";
 import ProjectsPreview from "./ProjectsPreview";
+import ResearchUpdates from "./ResearchUpdates";
 import variStyles from "./VariFilmClub.module.css";
 import type { SiteContent } from "../site-content";
 
@@ -15,7 +17,7 @@ export default function SitePage({ content, locale }: { content: SiteContent;loc
   const variHref = content.lang === "zh-Hant-TW" ? "/zh-tw/vari" : "/vari";
   const isTraditionalChinese = content.lang === "zh-Hant-TW";
 
-  return localizedTree((
+  const home = localizedTree((
     <main id="main-content" lang={content.lang}>
       <div className="ambient-grid" aria-hidden="true" />
       <SiteHeader
@@ -82,6 +84,8 @@ export default function SitePage({ content, locale }: { content: SiteContent;loc
           </div>
         </div>
       </section>
+
+      <ResearchUpdates locale={renderLocale} />
 
       <section className="statement" id="thesis">
         <div className="shell statement-grid">
@@ -261,4 +265,5 @@ export default function SitePage({ content, locale }: { content: SiteContent;loc
       </footer>
     </main>
   ), renderLocale, getCatalog(renderLocale,"home"));
+  return <>{home}<VisitAnalytics /></>;
 }
