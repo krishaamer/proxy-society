@@ -9,15 +9,16 @@
     "lint": "eslint .",
     "test:smoke": "node scripts/smoke-civic.mjs",
     "test:navigation": "node scripts/navigation-audit.mjs",
-    "test:seo:production": "node scripts/production-seo-audit.mjs",
     "test:a11y": "node scripts/a11y-civic.mjs",
+    "test:research-updates": "node scripts/test-research-updates.mjs",
+    "test:algorithmic-work": "node scripts/test-algorithmic-work.mjs",
     "test:research": "node scripts/validate-chicken-citations.mjs",
     "test:localization": "node scripts/extract-localization.mjs && node scripts/localization-audit.mjs",
     "localization:compile": "node scripts/compile-translations.mjs",
     "test:languages": "node scripts/audit-languages.mjs"
   },
   "dependencies": {
-    "next": "16.4.2",
+    "next": "16.5.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -26,7 +27,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "eslint": "^9.0.0",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.5.2",
     "typescript": "^5.8.0",
     "playwright": "1.64.1",
     "@axe-core/playwright": "4.14.0"

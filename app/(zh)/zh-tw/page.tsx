@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Proxy Society | AI 代理人禮儀",
     description: "AI 已經開始替我們行動。怎樣才算有禮貌？",
-    url: pageAlternates("/","zh-TW").canonical,
+    url: "https://proxysociety.org/zh-tw",
     locale: "zh_TW",
   },
 };

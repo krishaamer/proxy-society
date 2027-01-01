@@ -1,8 +1,5 @@
 import {completedTranslations} from "./availability.generated";
 
-/** Public HTTPS origin; Vercel redirects the apex domain to this host. */
-export const SITE_ORIGIN = "https://www.proxysociety.org";
-
 export type ActiveLocale = typeof languagePlan[number][0];
 export type SourceLocale = "en" | "et" | "zh-TW";
 export function sourceLocale(locale:ActiveLocale):SourceLocale{return locale==="et"||locale==="zh-TW"?locale:"en";}
@@ -53,8 +50,13 @@ export function localePath(locale: ActiveLocale, path: string): string {
   return `/${locale.toLowerCase()}` + (canonical === "/" ? "" : canonical);
 }
 
+export const algorithmicWorkLocales = ["en", "et", "zh-TW", "ko", "nl", "ja", "zh-CN", "fr", "de", "es", "pt", "ar"] as const;
+export type AlgorithmicWorkLocale = typeof algorithmicWorkLocales[number];
+
 export function localesForPath(path: string): ActiveLocale[] {
   const canonical = canonicalPath(path);
+  if (canonical === "/projects/missing-work") return ["en", "et", "zh-TW"];
+  if (canonical === "/research/algorithmic-work") return [...algorithmicWorkLocales];
   if (!translatedPaths.includes(canonical)) return ["en"];
   return articlePaths.includes(canonical) ? activeLocales.filter(code=>code!=="zh-TW") : [...activeLocales];
 }
@@ -69,10 +71,10 @@ export function localizeHref(href: string, locale: ActiveLocale): string {
 
 export function pageAlternates(path: string, locale: ActiveLocale) {
   return {
-    canonical: SITE_ORIGIN + localePath(locale,path),
+    canonical: "https://proxysociety.org" + localePath(locale,path),
     languages: Object.fromEntries([
-      ...localesForPath(path).map(code=>[htmlLanguages[code],SITE_ORIGIN+localePath(code,path)]),
-      ["x-default",SITE_ORIGIN+canonicalPath(path)],
+      ...localesForPath(path).map(code=>[htmlLanguages[code],"https://proxysociety.org"+localePath(code,path)]),
+      ["x-default","https://proxysociety.org"+canonicalPath(path)],
     ]),
   };
 }

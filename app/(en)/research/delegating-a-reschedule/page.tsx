@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Delegating a reschedule | Proxy Society",
     description,
-    url: pageAlternates(path, "en").canonical,
+    url: "https://proxysociety.org" + path,
     siteName: "Proxy Society",
     type: "article",
     locale: "en_US",

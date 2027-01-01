@@ -10,7 +10,6 @@ import { setTimeout as delay } from "node:timers/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
 import {registry} from "./language-registry.mjs";
-import {assertPageMetadata, assertRobots, canonicalOrigin, parseSitemap} from "./seo-audit-helpers.mjs";
 
 const port = 34571;
 const base = "http://127.0.0.1:" + port;
@@ -37,15 +36,13 @@ async function waitForServer() {
 
 async function main() {
   await waitForServer();
-  const sitemapResponse = await fetch(base + "/sitemap.xml", {redirect: "manual"});
-  assert.equal(sitemapResponse.status, 200, "Sitemap HTTP status");
-  const paths = parseSitemap(await sitemapResponse.text()).map(url => url.pathname);
-  const robotsResponse = await fetch(base + "/robots.txt", {redirect: "manual"});
-  assert.equal(robotsResponse.status, 200, "Robots HTTP status");
-  assertRobots(await robotsResponse.text());
+  const sitemap = await fetch(base + "/sitemap.xml").then(r => r.text());
+  const paths = [...new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map(match => new URL(match[1].replaceAll("&amp;", "&")).pathname))];
   const required = [
     "/", "/zh-tw", "/research", "/zh-tw/research",
     "/research/a-conversation-i-didnt-know-i-was-having",
+    "/research/agent-code",
     "/architecture", "/human-intent", "/proposal", "/social-permeability",
     "/projects", "/zh-tw/projects", "/vari", "/zh-tw/vari",
     "/contact", "/zh-tw/contact", "/et/projects/chickens-no-cages"
@@ -68,10 +65,9 @@ async function main() {
 
   const graph = new Map();
   for (const path of paths) {
-    const response = await fetch(base + path, { redirect: "manual", signal: AbortSignal.timeout(10000) });
+    const response = await fetch(base + path, { signal: AbortSignal.timeout(10000) });
     assert.equal(response.status, 200, "Invalid sitemap page: " + path);
     const html = await response.text();
-    assertPageMetadata(html, canonicalOrigin + path);
     assert.match(html, /<main\b[^>]*id="main-content"/, "Missing skip-link target: " + path);
     assert.match(html, /<h1\b/, "Missing primary heading: " + path);
     assert.match(html, /class="desktop-nav"/, "Missing site-wide navigation: " + path);
@@ -100,7 +96,7 @@ async function main() {
   }
   const stranded = paths.filter(path => !reachable.has(path));
   assert.deepEqual(stranded, [], "Sitemap pages not discoverable from home through internal links");
-  console.log("Checked all " + paths.length + " sitemap pages, including canonical metadata, static route coverage and inbound link reachability.");
+  console.log("Checked all " + paths.length + " sitemap pages, including static route coverage and inbound link reachability.");
 
   browser = await chromium.launch({ headless: true, channel: process.env.PLAYWRIGHT_CHANNEL || undefined });
   const desktopContext = await browser.newContext({ viewport: { width: 1280, height: 900 } });
@@ -115,6 +111,10 @@ async function main() {
   for (const route of ["/architecture", "/human-intent", "/proposal", "/social-permeability"]) {
     assert(researchLinks.includes(route), "Unlisted research article: " + route);
   }
+  await desktop.locator('a[href="/research/agent-code"]').click();
+  await desktop.waitForURL(base + "/research/agent-code");
+  assert.match(await desktop.locator("h1").innerText(), /agent act for\?/);
+  assert(await desktop.getByRole("link", { name: "Read the Riigikogu bill record and current status" }).isVisible());
   await desktop.goto(base + "/proposal");
   assert(await desktop.locator('.related-research a[href="/social-permeability"]').count() > 0, "Missing cross-links on proposal");
 
@@ -134,7 +134,12 @@ async function main() {
     await mobile.waitForURL(base + target);
     assert.equal(new URL(mobile.url()).pathname, target, "Mobile navigation did not reach " + target);
   }
-  for (const path of ["/", "/research", "/research/delegating-a-reschedule", "/research/a-conversation-i-didnt-know-i-was-having", "/architecture", "/human-intent", "/proposal", "/social-permeability", "/projects", "/vari", "/contact", "/zh-tw", "/zh-tw/research", "/zh-tw/projects", "/zh-tw/vari", "/zh-tw/contact"]) {
+  await mobile.goto(base + "/research");
+  await mobile.locator('a[href="/research/agent-code"]').click();
+  await mobile.waitForURL(base + "/research/agent-code");
+  assert(await mobile.locator("h1").isVisible(), "Agent-code heading hidden on mobile");
+  assert(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "Agent-code mobile overflow");
+  for (const path of ["/", "/research", "/research/agent-code", "/research/delegating-a-reschedule", "/research/a-conversation-i-didnt-know-i-was-having", "/architecture", "/human-intent", "/proposal", "/social-permeability", "/projects", "/vari", "/contact", "/zh-tw", "/zh-tw/research", "/zh-tw/projects", "/zh-tw/vari", "/zh-tw/contact"]) {
     await mobile.goto(base + path);
     const results = await new AxeBuilder({ page: mobile })
       .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])

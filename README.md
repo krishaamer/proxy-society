@@ -1,5 +1,19 @@
 # Proxy Society
 
+[Research updates](https://www.proxysociety.org/research#research-updates) is the public chronological editorial record; the homepage shows the five latest entries. For substantive public research changes across all strands and field projects, update [the feed data](app/research-updates.json) alongside the affected page. See [project conventions](AGENTS.md).
+
+- [Would you pay an AI to protect you from another AI?](writing/delegation/agent-check.md) · 17 December 2026 · Current English working paper v1, AI-assisted draft · [Study protocol](research/agent-check/README.md) · [Interactive route source](app/%28en%29/research/agent-check/page.tsx)
+
+- [When the interface disappears, where does consent go?](writing/delegation/where-does-consent-go.md) · 16 December 2026 · English research note on delegated invitations and correction.
+
+[Chickens, No Cages · 16 December](writing/chickens-no-cages/2026-12-16-replies.md) · [13 respondents from the original 101 MPs](public/data/outreach-2026-12-16.json)
+
+[Legislative watch](research/legislative-watch/README.md): two research tracks, three Riigikogu bills (1092 SE on AI agent identity and 970 SE / 828 SE on cage housing); source-verified baseline 10 December 2026.
+
+[8 December Chickens, No Cages website update](research/chickens-no-cages/website-update-2026-12-08.md): 90 Christmas follow-ups sent, 13 distinct respondents recorded, both cage-housing bills awaiting second reading.
+
+[Delegated ecological stewardship](research/ecological-stewardship/README.md): shared Stability 3000 research proposition on ecological continuity and accountable delegation, 7 December 2026.
+
 [7 December Christmas research review](research/chickens-no-cages/christmas-review-2026-12-07.md) · [Estonian follow-up question](writing/chickens-no-cages/2026-12-07-christmas-question.md). All 90 Christmas follow-ups were sent individually and verified on 7 December.
 
 Latest update on [PTA’s poultry inspections in 2025 and 2026 to date](research/chickens-no-cages/pta-inspections-2026-12-03.md). [Agriculture ministry’s 2 December reply and the grant question](research/chickens-no-cages/update-2026-12-02.md).
@@ -19,6 +33,7 @@ This repository is the home for the entire Proxy Society project: the website, r
 | Area | Record |
 | --- | --- |
 | Research and project index | [research/README.md](research/README.md) |
+| Who did the agent act for? | [30 December 2026 · Jeju traffic camera and proactive redress](https://www.proxysociety.org/research/agent-code#proactive-redress) · [Our four proposed safeguards](https://www.proxysociety.org/research/agent-code#four-safeguards) · [Five opinions and a lost appointment](https://www.proxysociety.org/research/agent-code#redress-update) · [Public policy comparison](https://www.proxysociety.org/research/agent-code) · [Research and legislative record](research/estonia-agendikood/README.md) · [Writing record](writing/cases/agent-code.md). |
 | A Conversation I Didn't Know I Was Having | [English field note](https://proxysociety.org/research/a-conversation-i-didnt-know-i-was-having) · [Writing record](writing/cases/a-conversation-i-didnt-know-i-was-having.md) · [Evidence and method](research/delegated-academic-correspondence/README.md). Anonymized academic exchange observed 7 December; principal awareness, human provenance, possible AI-assisted expression, and handoff. Website publication authorized 7 December; deployment tracked separately. |
 | Delegating a reschedule | [English field note](https://proxysociety.org/research/delegating-a-reschedule) · [Evidence and method](research/delegated-rescheduling/README.md) · [Writing record](writing/cases/delegating-a-reschedule.md). One anonymized observed interaction, recorded 25 November: bounded authority, user correction, verification handoff, representation and reconciliation of the original commitment. |
 | Architecture and PhD contact leads | [Contact map](research/phd-contact-map/README.md) · [CSV tracker](research/phd-contact-map/contacts.csv) · [Structured records](research/phd-contact-map/contacts.json) |
@@ -61,6 +76,8 @@ The repository is public. Keep public research and publishable writing here, and
 
 The website source adds 25 languages after the [Estonian-first phase](writing/localization/README.md), using the corrected Kris Haamer voice guide. Each new language covers 21 pages: 11 cases, four research texts, the home, research and project indexes, contact, VARI and the civic rights notice. See the [translation and review record](writing/localization/multilingual-rollout.md), [reading copies](writing/localization/copy/README.md) and [verification](research/localization/README.md). `app/localization/locales.ts` records actual coverage; complete catalogs supply the native-language picker, metadata, interactive copy and diagrams. The registry now contains 38 language and regional editions, including 210 additional content routes from the ten-edition expansion. Traditional Chinese retains 17 pages and its explicit article-overview links; Simplified Chinese has all 21 routes. Publication status is recorded in the [deployment history](https://github.com/krishaamer/proxy-society/deployments).
 
+The 23 December labour comparison is available in English. MISSING’s recovered project case is available in English, Estonian and Traditional Chinese; other project indexes link to the English case with language marked. Both are tracked in the research update feed. Existing language coverage is maintained.
+
 ## Public website navigation
 
 The website has a shared, responsive primary navigation: **Home · Projects · Research · Cinema · Contact**. Keep the core navigation in `app/components/SiteHeader.tsx` rather than creating independent menus on each page. The compact mobile menu uses native HTML disclosure and stays keyboard operable. Use `SectionNav` separately for links to sections *within* a long article.
@@ -75,8 +92,6 @@ The website has a shared, responsive primary navigation: **Home · Projects · R
 | Contact and registered association | `/contact` and localized equivalents |
 
 When publishing a new public page, make sure it has a discoverable inbound link from the appropriate index or another relevant page, a logical path in `app/sitemap.ts`, a unique `<h1>`, `id="main-content"` on its `<main>`, and the shared `SiteHeader`. For localized pages, send visitors to the translated equivalent where it exists. Otherwise, label the language of the destination explicitly rather than pretending a translation exists.
-
-The canonical website origin is `https://www.proxysociety.org`; the apex domain permanently redirects to it. Sitemap entries, hreflang, canonical metadata and robots.txt must use www. After a production release, run `npm run test:seo:production` (or `npm run test:seo:production -- --all` for every sitemap page) to verify live redirects and canonical metadata.
 
 After building, `npm run test:navigation` exercises the sitemap, verifies that pages can be reached from the homepage, checks desktop and keyboard-driven mobile navigation, and runs automated accessibility scans. `npm run test:a11y` still covers the civic tracker. Automated scans are useful regression checks but cannot substitute for human accessibility testing.
 
