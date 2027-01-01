@@ -634,7 +634,7 @@ export default function ChickenOutreachTracker({ locale, catalog = {} }: { local
         </div>
         <p className={styles.noLaw}>{t.noLaw}</p>
 
-        <article id="eu-poultry-proposal" className={styles.quoteCard} lang={copyLocale} dir="ltr" aria-labelledby="eu-poultry-heading">
+        <article id="eu-poultry-proposal" className={styles.quoteCard} lang={copyLocale === "zh-TW" ? "zh-Hant-TW" : copyLocale} data-research-fallback={copyLocale === "en" && locale !== "en" ? "en" : undefined} dir="ltr" aria-labelledby="eu-poultry-heading">
           <div className={styles.subhead}>
             <h4 id="eu-poultry-heading">{euPoultry.title}</h4>
             <time dateTime="2026-12-09">2026-12-09</time>

@@ -317,6 +317,16 @@
   margin-top: auto;
   align-self: flex-start;
 }
+
+/* Give the EU poultry proposal's source links accessible touch targets. */
+.issuePanel > .quoteCard > ul > li > a {
+  display: inline-block;
+  min-height: 32px;
+  padding-block: 6px;
+}
+.issuePanel > .quoteCard > ul > li + li {
+  margin-top: 4px;
+}
 .controls {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr) minmax(0, 1fr);

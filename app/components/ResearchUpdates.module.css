@@ -1,0 +1,69 @@
+.feed {
+  margin-block: 0 clamp(28px, 5vw, 58px);
+  padding: clamp(14px, 2.4vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--panel-soft);
+  scroll-margin-top: 110px;
+  position: relative;
+}
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 18px;
+  padding-bottom: 10px;
+}
+.header h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px !important;
+  font-family: inherit !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.4;
+}
+.archiveLink {
+  color: var(--acid);
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: .85rem;
+}
+.list { margin: 0; padding: 0; list-style: none; }
+.row {
+  display: grid;
+  grid-template-columns: minmax(100px, 9.5rem) minmax(0, 1fr);
+  align-items: center;
+  gap: 8px 20px;
+  border-top: 1px solid var(--line);
+}
+.date { color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.entry {
+  min-height: 50px;
+  padding-block: 9px;
+  display: grid;
+  grid-template-columns: minmax(100px, 11rem) minmax(0, 1fr) 1rem;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.project { color: var(--muted); font-size: .79rem; }
+.title { font-size: .93rem; line-height: 1.4; }
+.arrow { color: var(--acid); text-align: center; }
+.entry:hover .title, .entry:focus-visible .title { text-decoration: underline; text-underline-offset: 4px; }
+.entry:focus-visible, .archiveLink:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; border-radius: 3px; }
+@media (max-width: 700px) {
+  .row { grid-template-columns: 1fr; gap: 2px; padding-block-start: 10px; }
+  .entry { grid-template-columns: minmax(0, 1fr) 1rem; gap: 4px 12px; padding-block-start: 0; padding-block-end: 10px; }
+  .project { grid-column: 1; }
+  .title { grid-column: 1; }
+  .arrow { grid-column: 2; grid-row: 1 / 3; }
+}

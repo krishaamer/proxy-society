@@ -4,17 +4,17 @@
 
 ## Tracked bills
 
-Status verified against the official Riigikogu dockets on 10 December 2026.
+1092 SE checked on 30 December 2026; other entries retain the 10 December 2026 docket check.
 
 | Bill | Research track | Introduced | Current parliamentary status | Lead committee |
 | --- | --- | --- | --- | --- |
-| [1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) | [AI agent identity and accountable delegation](../estonia-agendikood/README.md) | 16 November 2026 | Sent to first reading (Saadetud esimesele lugemisele) | Constitutional Committee (Põhiseaduskomisjon) |
+| [1092 SE](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/) | [AI agent identity and accountable delegation](../estonia-agendikood/README.md) | 16 November 2026 | First reading completed 16 December; second-reading stage; amendments due 4 January 2027 at 16:00 Tallinn (14:00 UTC). | Constitutional Committee (Põhiseaduskomisjon) |
 | [970 SE](https://www.riigikogu.ee/tegevus/eelnoud/17d85189-4af5-4c62-bddb-becd8b3c01f3/loomakaitseseaduse-muutmise-seadus/) | [Chickens, No Cages](../chickens-no-cages/README.md) | 17 June 2026 | First reading completed; second-reading stage | Rural Affairs Committee (Maaelukomisjon) |
 | [828 SE](https://www.riigikogu.ee/tegevus/eelnoud/e5671f5a-d571-4fcb-96d5-cd2afd5734c4/loomakaitseseaduse-muutmise-seadus/) | [Chickens, No Cages](../chickens-no-cages/README.md) | 19 February 2026 | First reading completed; second-reading stage | Rural Affairs Committee (Maaelukomisjon) |
 
 ## Research questions
 
-**1092 SE: agendikood.** The proposed Public Information Act amendment establishes a legal basis for a code associated with a natural person to attribute AI-mediated actions. Attribution is not proof of authentication, authorization or a service outcome. Track changes to these distinctions, scope of application, security, RIA criteria, implementation evidence, human review, revocation, dispute and correction mechanisms. The government introduced the proposal; the official docket names Ando Kiviberg as the lead committee's representative and lists one opinion. Neither enactment nor operational deployment is established.
+**1092 SE: agendikood.** The proposed Public Information Act amendment establishes a legal basis for a code associated with a natural person to attribute AI-mediated actions. Attribution is not proof of authentication, authorization or a service outcome. Track changes to these distinctions, scope of application, security, RIA criteria, implementation evidence, human review, revocation, dispute and correction mechanisms. The government introduced the proposal. Ando Kiviberg represents the lead committee. The [register](https://www.riigikogu.ee/tegevus/eelnoud/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec/avaliku-teabe-seaduse-taiendamise-seadus-agendikood/arvamused/) lists the committee’s invitation for comments by 5 January 2027 and five external opinions. A public version of the 17 December opinion and the 23 and 29 December submissions are covered in the [30 December redress update](../estonia-agendikood/README.md#redress-update-30-december-2026). The 4 January parliamentary deadline is separate. No second-reading date, adopted changes or launch date were listed at this check.
 
 **970 SE and 828 SE: cage housing.** The proposed 2027 restriction on new entrants and 2035 prohibition remain proposals, not enacted law. The official dockets record amendment deadlines of 26 November 2026 at 17:15 for 970 SE and 7 May 2026 at 17:15 for 828 SE. Follow committee decisions, amendments, votes, effective dates, transition arrangements and producer/implementation evidence. Retain the existing field project's separate outreach and publication protocol.
 

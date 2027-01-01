@@ -1,0 +1,107 @@
+{
+  "en": {
+    "number": "12",
+    "slug": "missing-work",
+    "name": "MISSING",
+    "year": "2026",
+    "domain": "ORGANIZATIONAL AGENCY",
+    "tagline": "How human purposes become accountable work.",
+    "summary": "A HAAM product and Proxy Society research case examining how AI identifies potentially unowned responsibilities, and how people review, contest and authorize the resulting proposals.",
+    "humanIntent": "Understand which purposes lack accountable ownership before deciding who should do the work. Ask whose purpose a recommendation serves and how people can correct, contest or decline it.",
+    "systemAction": "Read public company and hiring evidence, map visible capabilities and ownership, test hypotheses against counter-evidence, and propose 90-day role briefs for human review. The documented company review workflow records purpose, disagreement, corrections, decisions and follow-up.",
+    "boundary": "A proposed role brief does not authorize hiring or restructuring. A gap in public evidence remains a hypothesis until people with internal knowledge review it. Public candidate output is limited to archetypes and search briefs. Reviewers’ authority is self-reported, and MISSING does not grant it.",
+    "evidence": [
+      "The product distinguishes visible awareness from responsibility and tests hypotheses against counter-evidence.",
+      "The review workflow records acceptance, revision, rejection or no intervention, as well as approved purpose and 30-/90-day follow-up.",
+      "Private relationship data is outside public analysis. Review persistence deployment and organisational outcomes have not been independently verified."
+    ],
+    "question": "Where does human purpose lose an owner, and how can AI-proposed work acquire legitimate purpose, responsibility and authority?",
+    "status": "HAAM product / proposed research pilot; no participant findings",
+    "links": [
+      {
+        "label": "Open MISSING ↗",
+        "href": "https://www.missing.work/"
+      }
+    ],
+    "research": {
+      "title": "How purpose becomes accountable work.",
+      "questions": [
+        "Whose purpose defines missing work, and who can challenge it?",
+        "When does a proposed responsibility become an accepted mandate with an accountable owner and bounded authority?",
+        "Does accepted work serve the agreed purpose, and when is no intervention better?"
+      ],
+      "method": "Compare an ordinary human responsibility map with MISSING-assisted review. Record purposes and disagreements before mapping; preserve the diagnosis, collect corrections, and record acceptance, revision, rejection, deferral or no intervention. Where work is accepted, identify the owner and authority, then review outcomes against the agreed purpose.",
+      "status": "Proposed qualitative pilot. No participant recruitment, completed study or research findings."
+    }
+  },
+  "et": {
+    "number": "12",
+    "slug": "missing-work",
+    "name": "MISSING",
+    "year": "2026",
+    "domain": "ORGANISATSIOON / TEGUTSEMISVÕIME",
+    "tagline": "Kuidas inimese eesmärgist saab vastutusega töö.",
+    "summary": "HAAMi toode ja Proxy Society uurimisjuhtum: kuidas AI tuvastab võimalikke vastutuslünki ning kuidas inimesed ettepanekuid hindavad, vaidlustavad ja heaks kiidavad.",
+    "humanIntent": "Enne töö jagamist mõista, millistel eesmärkidel puudub selge vastutaja. Kelle eesmärki soovitus teenib ning kuidas inimesed saavad seda parandada, vaidlustada või tagasi lükata?",
+    "systemAction": "Analüüsib ettevõtte avalikke andmeid ja töökuulutusi, kaardistab nähtava vastutuse, otsib vastutõendeid ja koostab 90 päeva tööettepanekud. Kirjeldatud ülevaatuse töövoog talletab eesmärgi, eriarvamused, parandused, otsused ja järelhindamise.",
+    "boundary": "Tööettepanek ei anna õigust värvata ega organisatsiooni ümber korraldada. Avalikes andmetes ilmnev lünk on hüpotees, kuni organisatsiooni tundvad inimesed seda hindavad. Avalikud kandidaadisoovitused piirduvad rollitüüpide ja otsingusuundadega. Otsustaja volitus põhineb tema enda kinnitusel; MISSING ei anna volitust.",
+    "evidence": [
+      "Toode eristab nähtavat teadlikkust vastutusest ja kontrollib hüpoteese vastutõenditega.",
+      "Ülevaatus talletab heakskiidu, muutmise, tagasilükkamise või sekkumata jätmise ning eesmärgi ja 30/90 päeva järelhindamise.",
+      "Privaatsed suhteandmed ei kuulu avalikku analüüsi. Ülevaatuse andmesalvestuse kasutuselevõtt ja organisatsioonilised tulemused pole sõltumatult kontrollitud."
+    ],
+    "question": "Kus jääb inimese eesmärk vastutajata ja kuidas saab AI pakutud töö õiguspärase eesmärgi, vastutuse ja volituse?",
+    "status": "HAAMi toode / kavandatav pilootuuring; osalejatelt tulemusi veel pole",
+    "links": [
+      {
+        "label": "Ava MISSING ↗",
+        "href": "https://www.missing.work/"
+      }
+    ],
+    "research": {
+      "title": "Kuidas eesmärgist saab vastutusega töö.",
+      "questions": [
+        "Kelle eesmärk määrab puuduva töö ja kes saab seda vaidlustada?",
+        "Millal saab tööettepanekust heakskiidetud ülesanne, millel on vastutaja ja piiratud volitus?",
+        "Kas töö teenib kokkulepitud eesmärki ning millal on parem mitte sekkuda?"
+      ],
+      "method": "Võrdle inimese koostatud vastutuskaarti MISSINGi toel tehtud ülevaatusega. Pane enne kaardistamist kirja eesmärgid ja eriarvamused, säilita analüüs, kogu parandused ja talleta otsus: heakskiit, muutmine, tagasilükkamine, edasilükkamine või sekkumata jätmine. Heakskiidetud töö puhul määra vastutaja ja volitus ning hinda hiljem tulemusi kokkulepitud eesmärgi järgi.",
+      "status": "Kavandatav kvalitatiivne pilootuuring; osalejaid pole värvatud ega uuringut läbi viidud."
+    }
+  },
+  "zh-TW": {
+    "number": "12",
+    "slug": "missing-work",
+    "name": "MISSING",
+    "year": "2026",
+    "domain": "組織能動性",
+    "tagline": "人類目的如何成為有人負責的工作。",
+    "summary": "HAAM 的產品，也是 Proxy Society 的研究案例，探討 AI 如何找出可能尚無人負責的職責，以及人如何審查、質疑並授權這些提案。",
+    "humanIntent": "先理解哪些目的尚未有明確的負責者，再決定由誰來做。研究追問一項建議服務誰的目的，人又如何修正、質疑或拒絕它。",
+    "systemAction": "讀取公司公開資料與徵才資訊，整理可見的能力與責任歸屬，用反證檢驗假設，並提出 90 天職責說明供人審查。文件所述的公司審查流程會記錄目的、歧見、修正、決策與後續評估。",
+    "boundary": "職責提案不代表獲准招聘或重整組織。公開資料中的缺口仍是假設，需要熟悉內部情況的人確認。公開結果只提供候選人類型與搜尋方向。審查者的權限由本人申報，MISSING 不會授予權限。",
+    "evidence": [
+      "產品區分可見的認知與責任歸屬，並以反證檢驗假設。",
+      "審查流程記錄接受、修改、拒絕或不介入，以及核准目的與 30／90 天後續評估。",
+      "私人關係資料不納入公開分析。審查資料儲存的正式部署與組織成效尚未獨立驗證。"
+    ],
+    "question": "人類目的在哪裡失去負責者？AI 提出的工作又如何取得正當的目的、責任歸屬與行動權限？",
+    "status": "HAAM 產品／擬議試點研究；尚無參與者研究結果",
+    "links": [
+      {
+        "label": "開啟 MISSING ↗",
+        "href": "https://www.missing.work/"
+      }
+    ],
+    "research": {
+      "title": "目的如何成為有人負責的工作。",
+      "questions": [
+        "誰的目的決定哪些工作算是缺少的？誰可以質疑這個目的？",
+        "一項職責提案何時成為被接受、具有負責者與有限權限的任務？",
+        "被接受的工作是否符合原先同意的目的？何時不介入更好？"
+      ],
+      "method": "比較一般由人整理的責任分工圖與 MISSING 輔助審查。先記錄目的與歧見，保留分析，再蒐集修正，記錄接受、修改、拒絕、暫緩或不介入。若接受一項工作，就確認負責者與行動權限，再依原先同意的目的檢視成果。",
+      "status": "擬議的質性試點研究；尚未招募參與者、完成研究或提出研究結果。"
+    }
+  }
+}
